@@ -1,277 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>隐律工所</title>
-        <link rel="stylesheet" href="style.css" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
-            rel="stylesheet"
-        />
-        <style>
-            .custom-cursor {
-                position: fixed;
-                left: 0;
-                top: 0;
-                width: 10px;
-                height: 10px;
-                margin-left: -5px;
-                margin-top: -5px;
-                background: #b8302a;
-                border: 1px solid rgba(255, 255, 255, 0.35);
-                border-radius: 50%;
-                pointer-events: none;
-                z-index: 9999;
-                transition:
-                    width 0.25s ease,
-                    height 0.25s ease,
-                    margin 0.25s ease;
-            }
-            .custom-cursor.hover {
-                width: 20px;
-                height: 20px;
-                margin-left: -10px;
-                margin-top: -10px;
-            }
-            body,
-            a,
-            label,
-            .business-item,
-            .cta-link,
-            .menu-btn,
-            .menu-close,
-            .lang-switch,
-            .return-top {
-                cursor: none;
-            }
-            @media (pointer: coarse) {
-                .custom-cursor {
-                    display: none;
-                }
-                body,
-                a,
-                label,
-                .business-item,
-                .cta-link,
-                .menu-btn,
-                .menu-close,
-                .lang-switch,
-                .return-top {
-                    cursor: auto;
-                }
-            }
-            .reveal {
-                opacity: 0;
-                transform: translateY(28px);
-                transition:
-                    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
-                    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-            }
-            .reveal.revealed {
-                opacity: 1;
-                transform: translateY(0);
-            }
-            .fv-line1,
-            .fv-line2 {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            .fv-line1 {
-                animation: fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.2s
-                    forwards;
-            }
-            .fv-line2 {
-                animation: fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.45s
-                    forwards;
-            }
-            @keyframes fadeUp {
-                to {
-                    opacity: 1;
-                    transform: translateY(0);
-                }
-            }
-            .business-item {
-                transition:
-                    background 0.2s ease,
-                    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-            }
-            .business-item:hover {
-                transform: translateY(-3px);
-            }
-            .cta-link {
-                transition:
-                    opacity 0.15s ease,
-                    transform 0.25s ease;
-            }
-            .cta-link:hover {
-                transform: translateX(3px);
-            }
-        </style>
-    </head>
-    <body>
-        <div class="custom-cursor"></div>
-        <input type="checkbox" class="menu-check" id="menu-opener" />
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Audio products, engineering services and research from ylv engineering.">
+<title>ylv engineering</title>
+<link rel="icon" type="image/png" href="./assets/brand/logo.png">
+<link rel="stylesheet" href="./style.css">
+<script src="./menu.js" defer></script>
+</head>
+<body id="top"><a href="#main" class="skip">Skip to content</a>
+<svg class="logo-filter" width="0" height="0" aria-hidden="true" focusable="false">
+<defs>
+<filter id="ylv-logo-ink" color-interpolation-filters="sRGB">
+<feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1 0 0 0 1" result="logo-ink"/>
+<feComposite in="logo-ink" in2="SourceAlpha" operator="in"/>
+</filter>
+</defs>
+</svg>
+<header class="site-header">
+<a href="./" class="logo"><img src="./assets/brand/logo.png" width="49" height="60" alt="" style="filter:url(#ylv-logo-ink)"><span>ylv engineering</span></a>
+<button type="button" class="menu-btn" hidden aria-haspopup="dialog" aria-controls="menu">Menu</button>
+</header>
+<dialog id="menu" aria-labelledby="menu-title">
+<div class="menu-header"><h2 id="menu-title">Menu</h2><form method="dialog"><button type="submit" class="menu-close" autofocus>Close</button></form></div>
+<nav aria-label="Main"><ul><li><a href="./products/">Products</a></li><li><a href="./services/">Services</a></li><li><a href="./research/">Research</a></li><li><a href="./about/">About</a></li></ul></nav>
+</dialog>
 
-        <header class="site-header">
-            <a href="/" class="logo">
-                <img src="Logo/logo_c.drawio.png" alt="ylv" />
-                <span class="logo-text">｜隐律工所</span>
-            </a>
-            <div class="header-actions">
-                <a href="en.html" class="lang-switch">EN</a>
-                <label for="menu-opener" class="menu-btn">选单</label>
-            </div>
-        </header>
-
-        <div class="global-menu">
-            <div class="menu-header">
-                <span class="menu-logo">隐律工所</span>
-                <label for="menu-opener" class="menu-close">关闭</label>
-            </div>
-            <div class="menu-body">
-                <h2>选单</h2>
-                <ul class="menu-list">
-                    <li><a href="#products">核心技术</a></li>
-                    <li><a href="#knowledge">知识库</a></li>
-                    <li><a href="#software">软件</a></li>
-                    <li><a href="#about">关于</a></li>
-                </ul>
-            </div>
-        </div>
-
-        <main>
-            <section class="fv">
-                <h1 class="fv-copy">
-                    <span class="fv-line1"> 洞见 </span>
-                    <span class="fv-line2">隐律.</span>
-                </h1>
-            </section>
-
-            <section class="business reveal" id="products">
-                <div class="business-grid">
-                    <a href="#" class="business-item bg-core">
-                        <svg
-                            class="i-arrow"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                        >
-                            <path d="M7 17L17 7M17 7H7M17 7V17" />
-                        </svg>
-                        <span>核心技术</span>
-                    </a>
-                    <a href="#" class="business-item bg-kb">
-                        <svg
-                            class="i-arrow"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                        >
-                            <path d="M7 17L17 7M17 7H7M17 7V17" />
-                        </svg>
-                        <span>知识库</span>
-                    </a>
-                    <a href="#" class="business-item bg-sw">
-                        <svg
-                            class="i-arrow"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                        >
-                            <path d="M7 17L17 7M17 7H7M17 7V17" />
-                        </svg>
-                        <span>软件</span>
-                    </a>
-                    <a href="about.html" class="business-item bg-about">
-                        <svg
-                            class="i-arrow"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                        >
-                            <path d="M7 17L17 7M17 7H7M17 7V17" />
-                        </svg>
-                        <span>关于</span>
-                    </a>
-                </div>
-            </section>
-
-            <section class="cta reveal" id="contact">
-                <div class="cta-inner">
-                    <h2>发起对话</h2>
-                    <a href="mailto:hello@ylv.audio" class="cta-link">
-                        <svg
-                            class="i-arrow"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                        >
-                            <path d="M7 17L17 7M17 7H7M17 7V17" />
-                        </svg>
-                        hello@ylv.audio
-                    </a>
-                </div>
-            </section>
-        </main>
-
-        <footer class="site-footer reveal" id="about">
-            <a
-                href="#"
-                class="return-top"
-                onclick="
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                    return false;
-                "
-            >
-                <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                >
-                    <path d="M18 15L12 9L6 15" />
-                </svg>
-            </a>
-            <div class="copyright">&copy; 2026 ylv engineering</div>
-        </footer>
-        <script>
-            const cursor = document.querySelector(".custom-cursor");
-            document.addEventListener("mousemove", (e) => {
-                cursor.style.left = e.clientX + "px";
-                cursor.style.top = e.clientY + "px";
-            });
-            const hoverables = document.querySelectorAll(
-                "a, label, .business-item, .cta-link, .menu-btn, .menu-close",
-            );
-            hoverables.forEach((el) => {
-                el.addEventListener("mouseenter", () =>
-                    cursor.classList.add("hover"),
-                );
-                el.addEventListener("mouseleave", () =>
-                    cursor.classList.remove("hover"),
-                );
-            });
-            const reveals = document.querySelectorAll(".reveal");
-            const observer = new IntersectionObserver(
-                (entries) => {
-                    entries.forEach((entry) => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add("revealed");
-                            observer.unobserve(entry.target);
-                        }
-                    });
-                },
-                { threshold: 0.08 },
-            );
-            reveals.forEach((el) => observer.observe(el));
-        </script>
-    </body>
-</html>
+<main id="main" tabindex="-1">
+<section class="fv" aria-labelledby="hero-title">
+<h1 class="fv-copy" id="hero-title"><span class="fv-line1">reveal</span><span class="fv-line2">the invisible architecture of sound.</span></h1>
+<p class="fv-desc">We build audio products and help teams solve audio engineering problems.</p>
+</section>
+<section class="business" aria-labelledby="business-title"><h2 id="business-title" class="visually-hidden">Explore ylv engineering</h2><div class="business-grid"><a class="business-item tile-products" href="./products/"><span class="tile-top"><span class="label">For individuals</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6m-9 0h9v9"/></svg></span><span class="tile-bottom"><strong>Products</strong><span>Olen and future audio tools</span></span></a><a class="business-item tile-services" href="./services/"><span class="tile-top"><span class="label">For businesses</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6m-9 0h9v9"/></svg></span><span class="tile-bottom"><strong>Services</strong><span>Audio consulting and design</span></span></a><a class="business-item tile-research" href="./research/"><span class="tile-top"><span class="label"><span class="brand-case">ylv</span> <span class="brand-case">LABORATORIES</span></span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6m-9 0h9v9"/></svg></span><span class="tile-bottom"><strong>Research</strong><span>How we test and choose</span></span></a><a class="business-item tile-about" href="./about/"><span class="tile-top"><span class="label">Behind <span class="brand-case">ylv</span></span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6m-9 0h9v9"/></svg></span><span class="tile-bottom"><strong>About</strong><span>The studio behind the work</span></span></a></div></section>
+<section class="cta" id="contact"><h2>start a conversation</h2><p>Looking for an audio engineering partner? See how we scope a first project.</p><a class="under" href="./services/#first-project">How we start</a></section></main>
+<footer class="site-footer"><div><span>© 2026 ylv engineering</span><small>Private preview</small></div><nav id="footer-nav" aria-label="Footer"><ul><li><a href="./products/">Products</a></li><li><a href="./services/">Services</a></li><li><a href="./research/">Research</a></li><li><a href="./about/">About</a></li></ul></nav><a href="#top">Back to top</a></footer>
+</body></html>
