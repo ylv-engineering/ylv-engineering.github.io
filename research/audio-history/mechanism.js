@@ -218,7 +218,7 @@
   }
 
   const starts=[0,8,11]
-  let t=cros?4.85:2.25,preview=true,running=false,last=0,raf,active=-1
+  let t=cros?4.85:4.18,preview=true,running=false,last=0,raf,active=-1
   function draw() {
     const phase=t<8?0:t<11?1:2
     const transfer=phase===1?(t-8)/3:0
@@ -231,11 +231,9 @@
       })
       active=phase
     }
-    if(cros){
-      host.frame3D={u,phase,transfer}
-      host.render3D?.(host.frame3D)
-    }
-    if(!cros||!host.render3D||!find('.demo-drawings').hidden) {
+    host.frame3D={u,phase,transfer}
+    host.render3D?.(host.frame3D)
+    if(!host.render3D||!find('.demo-drawings').hidden) {
       if(cros) showDisc(u,phase,transfer)
       else if(paper) showPaper(u,phase,lift)
       else showFoil(u,phase,lift)
@@ -244,7 +242,7 @@
     range.value=Math.round(t*100)
     range.setAttribute('aria-valuetext',parts[phase].textContent.trim()+' · '+Math.round(100*(phase===1?transfer:u))+'%')
   }
-  if(cros)host.addEventListener("flatview",draw)
+  host.addEventListener("flatview",draw)
   function frame(now) {
     if(!running)return
     const dt=Math.max(0,Math.min(.08,(now-last)/1000))

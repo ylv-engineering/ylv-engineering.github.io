@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
 <link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
@@ -35,7 +36,26 @@
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
       <button type="button" aria-pressed="true"><span>01</span> Emboss</button><button type="button" aria-pressed="false"><span>02</span> Return</button><button type="button" aria-pressed="false"><span>03</span> Read</button>
     </div>
-    <div class="demo-drawings" hidden><figure><figcaption>Strip from the side</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Strip from the side" aria-describedby="step-copy"></svg></figure><figure><figcaption>Depth of the mark</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Depth of the mark" aria-describedby="step-copy"></svg></figure></div>
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Point close-up</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Cutaway</button><button type="button" aria-pressed="false">2D</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of Edison’s paper strip. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div><div class="demo-drawings" hidden><figure><figcaption>Strip from the side</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Strip from the side" aria-describedby="step-copy"></svg></figure><figure><figcaption>Depth of the mark</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Depth of the mark" aria-describedby="step-copy"></svg></figure></div>
     <div class="demo-bar" hidden>
       <button type="button" class="demo-start">▶ Animate</button>
       <input type="range" min="0" max="1900" value="0" aria-label="Animation position">
@@ -43,7 +63,7 @@
     </div>
     <div class="demo-text">
       <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Emboss.</b> Sound pressure bends a thin membrane called a diaphragm. A point attached to its centre presses into waxed paper. Stronger inward motion leaves a deeper dent.</li><li><b>Return.</b> Lift the point and bring the strip back to the start. The dents stay in the paper. Without the moving strip, every vibration would press on the same spot.</li><li><b>Read.</b> Imagine a light point riding over the dents. The paper pushes it up and lets it drop. That motion would shake the diaphragm and send pressure waves into the air.</li></ol>
-      <small>Edison described making impressions in paraffined paper. The rollers illustrate the feed. The last step shows the intended playback principle, without assuming clear speech was recovered in July. Motion is slowed and enlarged.</small></div>
+      <small>Edison described making impressions in paraffined paper. The rollers illustrate the feed. Red marks the recorded track. The cutaway shows a slice along it. Playback illustrates the idea. The July notes establish that the point left impressions. Motion is slowed and enlarged.</small></div>
       <div class="demo-listen" hidden>
         <label>Playback speed <select><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>
         <button type="button">Hear example</button>
@@ -88,4 +108,5 @@
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
 <script src="../mechanism.js"></script>
+<script type="module" src="../edison.js"></script>
 </body></html>

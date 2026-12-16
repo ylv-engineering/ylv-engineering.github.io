@@ -26,7 +26,7 @@ const cases = {
       ['Return','Lift the point and bring the strip back to the start. The dents stay in the paper. Without the moving strip, every vibration would press on the same spot.'],
       ['Read','Imagine a light point riding over the dents. The paper pushes it up and lets it drop. That motion would shake the diaphragm and send pressure waves into the air.']
     ],
-    note:'Edison described making impressions in paraffined paper. The rollers illustrate the feed. The last step shows the intended playback principle, without assuming clear speech was recovered in July.',
+    note:'Edison described making impressions in paraffined paper. The rollers illustrate the feed. Red marks the recorded track. The cutaway shows a slice along it. Playback illustrates the idea. The July notes establish that the point left impressions.',
     credit:[1]
   },
   'edison-tinfoil': {
@@ -38,19 +38,19 @@ const cases = {
       ['Return','Lift the recording point and turn the crank back. The screw brings the beginning of the same track under the head. The dents stay in the foil.'],
       ['Play back','A second point follows the dents. Each change in depth moves the playback diaphragm, which sets the air vibrating again. The crank supplies the energy.']
     ],
-    note:'The screw sets the path. Red shows the recorded part of the spiral. The dents in the foil carry the sound. The drawing shows both heads in the same position in turn and straightens the foil in close-up.',
+    note:'The screw sets the path. The red line follows the recorded track. The dents in the foil carry the sound. The model shows the two heads in turn at one position. The cutaway unrolls a length of foil along the track.',
     credit:[1,2]
   }
 }
-const viewer = `<div class="cros-view" hidden>
+const viewer = slug => `<div class="cros-view" hidden>
       <div class="view-tools" role="group" aria-label="Viewing angle">
         <button type="button" aria-pressed="true">Whole machine</button>
         <button type="button" aria-pressed="false">Point close-up</button>
         <button type="button" aria-pressed="false">From above</button>
-        <button type="button" aria-pressed="false">2D</button>
+        ${slug==='cros'?'':'<button type="button" aria-pressed="false">Cutaway</button>'}<button type="button" aria-pressed="false">2D</button>
       </div>
       <div class="stage3">
-        <canvas tabindex="0" role="img" aria-label="Rotatable model of Cros’s sound reproducer. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of ${slug==='cros'?'Cros’s sound reproducer':slug==='edison-paper'?'Edison’s paper strip':'Edison’s tinfoil phonograph'}. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
         <svg aria-hidden="true" class="leaders"></svg>
         <div class="labels3" aria-hidden="true"></div>
         <div class="orbit-tools">
@@ -70,7 +70,7 @@ function render(slug){
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
       ${item.steps.map(([label],i)=>`<button type="button" aria-pressed="${i===0}"><span>0${i+1}</span> ${label}</button>`).join('')}
     </div>
-    ${slug==='cros'?viewer:''}<div class="demo-drawings" hidden>${item.views.map((name,i)=>`<figure><figcaption>${name}</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="${name}" aria-describedby="step-copy"></svg></figure>`).join('')}</div>
+    ${viewer(slug)}<div class="demo-drawings" hidden>${item.views.map((name,i)=>`<figure><figcaption>${name}</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="${name}" aria-describedby="step-copy"></svg></figure>`).join('')}</div>
     <div class="demo-bar" hidden>
       <button type="button" class="demo-start">▶ Animate</button>
       <input type="range" min="0" max="1900" value="0" aria-label="Animation position">

@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
 <link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
@@ -35,7 +36,26 @@
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
       <button type="button" aria-pressed="true"><span>01</span> Record</button><button type="button" aria-pressed="false"><span>02</span> Return</button><button type="button" aria-pressed="false"><span>03</span> Play back</button>
     </div>
-    <div class="demo-drawings" hidden><figure><figcaption>Cylinder from the side</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Cylinder from the side" aria-describedby="step-copy"></svg></figure><figure><figcaption>Depth of the mark</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Depth of the mark" aria-describedby="step-copy"></svg></figure></div>
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Point close-up</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Cutaway</button><button type="button" aria-pressed="false">2D</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of Edison’s tinfoil phonograph. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div><div class="demo-drawings" hidden><figure><figcaption>Cylinder from the side</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Cylinder from the side" aria-describedby="step-copy"></svg></figure><figure><figcaption>Depth of the mark</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Depth of the mark" aria-describedby="step-copy"></svg></figure></div>
     <div class="demo-bar" hidden>
       <button type="button" class="demo-start">▶ Animate</button>
       <input type="range" min="0" max="1900" value="0" aria-label="Animation position">
@@ -43,7 +63,7 @@
     </div>
     <div class="demo-text">
       <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Record.</b> Turn the crank. The threaded shaft slides the cylinder one groove spacing per turn. Sound flexes a thin diaphragm, making its point press the foil into the groove at varying depths.</li><li><b>Return.</b> Lift the recording point and turn the crank back. The screw brings the beginning of the same track under the head. The dents stay in the foil.</li><li><b>Play back.</b> A second point follows the dents. Each change in depth moves the playback diaphragm, which sets the air vibrating again. The crank supplies the energy.</li></ol>
-      <small>The screw sets the path. Red shows the recorded part of the spiral. The dents in the foil carry the sound. The drawing shows both heads in the same position in turn and straightens the foil in close-up. Motion is slowed and enlarged.</small></div>
+      <small>The screw sets the path. The red line follows the recorded track. The dents in the foil carry the sound. The model shows the two heads in turn at one position. The cutaway unrolls a length of foil along the track. Motion is slowed and enlarged.</small></div>
       <div class="demo-listen" hidden>
         <label>Playback speed <select><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>
         <button type="button">Hear example</button>
@@ -97,4 +117,5 @@
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
 <script src="../mechanism.js"></script>
+<script type="module" src="../edison.js"></script>
 </body></html>
