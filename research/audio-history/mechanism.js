@@ -4,7 +4,7 @@
   const host = document.getElementById('mechanism')
   if (!host) return
   const cros = host.dataset.model === 'cros', paper = host.dataset.model === 'edison-paper'
-  const [machine, detail] = host.querySelectorAll('svg')
+  const [machine, detail] = host.querySelectorAll('.demo-drawings svg')
   const find = selector => host.querySelector(selector)
   const parts = [...host.querySelectorAll('.demo-steps button')]
   const copy = [...host.querySelectorAll('#step-copy li')]
@@ -103,15 +103,15 @@
     <text x="14" y="258" id="surface"></text>`
 
   const spiral = u => {
-    const r = 97 - 68*u + 3*wave(u)
-    return pos(168+r*Math.cos(4*tau*u),132+r*Math.sin(4*tau*u))
+    const r = 97 - 65*u + 4.5*wave(u)
+    return pos(168+r*Math.cos(3*tau*u),132+r*Math.sin(3*tau*u))
   }
   function showDisc(u,phase,transfer) {
     const hard=phase===2||transfer>=.5
     const length=phase===0?u:1
-    const x=168+97-68*u+3*wave(u)
+    const x=168+97-65*u+4.5*wave(u)
     line('track',path(Math.max(1,Math.ceil(800*length)),t=>spiral(length*t)))
-    find('#revolve').setAttribute('transform',`rotate(${-1440*u} 168 132)`)
+    find('#revolve').setAttribute('transform',`rotate(${-1080*u} 168 132)`)
     find('#face').setAttribute('fill',hard?'url(#steel)':'#353637')
     find('#track').setAttribute('stroke',hard?'#493c31':'#fffaf0')
     find('#disc-arm').style.opacity=phase===1?0:1
@@ -218,7 +218,7 @@
   }
 
   const starts=[0,8,11]
-  let t=2.25,preview=true,running=false,last=0,raf,active=-1
+  let t=cros?4.85:2.25,preview=true,running=false,last=0,raf,active=-1
   function draw() {
     const phase=t<8?0:t<11?1:2
     const transfer=phase===1?(t-8)/3:0
@@ -231,13 +231,20 @@
       })
       active=phase
     }
-    if(cros) showDisc(u,phase,transfer)
-    else if(paper) showPaper(u,phase,lift)
-    else showFoil(u,phase,lift)
-    closeup(u,phase,transfer,lift)
+    if(cros){
+      host.frame3D={u,phase,transfer}
+      host.render3D?.(host.frame3D)
+    }
+    if(!cros||!host.render3D||!find('.demo-drawings').hidden) {
+      if(cros) showDisc(u,phase,transfer)
+      else if(paper) showPaper(u,phase,lift)
+      else showFoil(u,phase,lift)
+      closeup(u,phase,transfer,lift)
+    }
     range.value=Math.round(t*100)
     range.setAttribute('aria-valuetext',parts[phase].textContent.trim()+' · '+Math.round(100*(phase===1?transfer:u))+'%')
   }
+  if(cros)host.addEventListener("flatview",draw)
   function frame(now) {
     if(!running)return
     const dt=Math.max(0,Math.min(.08,(now-last)/1000))

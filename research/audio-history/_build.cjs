@@ -48,12 +48,14 @@ function write(path,title,description,markup,demo=false){
     .replace('href="history.css"','href="../history.css"')
     .replace('<body id="top">','<body class="story" id="top">')
     .replace('href="../../#audio-history"','href="../"')
-  const html=(demo?head.replace('</head>','<link rel="stylesheet" href="../mechanism.css">\n</head>'):head)+markup+`
+  const viewer=path==='../stories/cros.html'
+  const pageHead=viewer?head.replace('</head>','<link rel="stylesheet" href="../cros.css">\n</head>'):head
+  const html=(demo?pageHead.replace('</head>','<link rel="stylesheet" href="../mechanism.css">\n</head>'):head)+markup+`
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
-<script src="../reader.js"></script>${demo?'\n<script src="../mechanism.js"></script>':''}
+<script src="../reader.js"></script>${demo?'\n<script src="../mechanism.js"></script>':''}${viewer?'\n<script type="module" src="../cros.js"></script>':''}
 </body></html>\n`
   fs.writeFileSync(path.slice(3),html.replace(/[ \t]+$/gm,''))
 }

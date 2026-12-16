@@ -6,15 +6,15 @@ const sources = [
 ]
 const cases = {
   cros: {
-    heading:'How can a drawn line move a needle?',
-    scope:'Cros’s proposal · disc version',
+    heading:'How does a groove turn back into sound?',
+    scope:'1877 proposal · interactive model',
     views:['Disc from above','Track from above'],
     steps:[
-      ['Trace','Sound flexes a thin membrane called a diaphragm. A light point brushes soot off a turning disc. As the point swings sideways, it draws a wavy spiral.'],
+      ['Trace','Sound pushes and pulls a thin membrane called a diaphragm. The rod carries that sideways motion to the red point. It brushes a wavy line through soot as the disc turns and slides across the table.'],
       ['Transfer','A line in soot is too fragile to steer a needle. Cros proposed copying its shape photographically into hard material. Here the pale line becomes a recessed groove.'],
-      ['Follow','The walls of the hard groove push a metal point from side to side. The point moves a diaphragm, which pushes and pulls the surrounding air to produce sound.']
+      ['Follow','Now the groove walls steer the red point sideways. The rod pushes and pulls the diaphragm. Its vibrations move the air, recreating the sound. The rotating disc supplies the energy.']
     ],
-    note:'An interpretation of the proposal. The close-up straightens a short stretch of the spiral. Up and down on this drawing means sideways across the disc.',
+    note:'This model interprets Cros’s proposal. The support and linkage are illustrative. The transfer step shows the shape being copied, with the two surfaces separated for comparison.',
     credit:[0]
   },
   'edison-paper': {
@@ -42,6 +42,26 @@ const cases = {
     credit:[1,2]
   }
 }
+const viewer = `<div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Point close-up</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">2D</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of Cros’s sound reproducer. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>`
 function render(slug){
   const item=cases[slug]
   if(!item)return ''
@@ -50,7 +70,7 @@ function render(slug){
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
       ${item.steps.map(([label],i)=>`<button type="button" aria-pressed="${i===0}"><span>0${i+1}</span> ${label}</button>`).join('')}
     </div>
-    <div class="demo-drawings" hidden>${item.views.map((name,i)=>`<figure><figcaption>${name}</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="${name}" aria-describedby="step-copy"></svg></figure>`).join('')}</div>
+    ${slug==='cros'?viewer:''}<div class="demo-drawings" hidden>${item.views.map((name,i)=>`<figure><figcaption>${name}</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="${name}" aria-describedby="step-copy"></svg></figure>`).join('')}</div>
     <div class="demo-bar" hidden>
       <button type="button" class="demo-start">▶ Animate</button>
       <input type="range" min="0" max="1900" value="0" aria-label="Animation position">
