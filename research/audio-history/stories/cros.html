@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -29,7 +30,28 @@
   <article>
     <header class="story-title"><p class="label">1877 &nbsp; / &nbsp; France &nbsp; / &nbsp; Concept</p>
     <h1>Cros’s proposed sound reproducer</h1><p class="basis">Paper · April</p></header>
-    <div class="spread">
+    <section id="mechanism" aria-labelledby="how-title" data-model="cros">
+    <div class="demo-heading"><h2 id="how-title">How can a drawn line move a needle?</h2><span>Cros’s proposal · disc version</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
+      <button type="button" aria-pressed="true"><span>01</span> Trace</button><button type="button" aria-pressed="false"><span>02</span> Transfer</button><button type="button" aria-pressed="false"><span>03</span> Follow</button>
+    </div>
+    <div class="demo-drawings" hidden><figure><figcaption>Disc from above</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Disc from above" aria-describedby="step-copy"></svg></figure><figure><figcaption>Track from above</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Track from above" aria-describedby="step-copy"></svg></figure></div>
+    <div class="demo-bar" hidden>
+      <button type="button" class="demo-start">▶ Animate</button>
+      <input type="range" min="0" max="1900" value="0" aria-label="Animation position">
+      <button type="button" class="demo-reset" aria-label="Return to the start" title="Return to the start">↺</button>
+    </div>
+    <div class="demo-text">
+      <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Trace.</b> Sound flexes a thin membrane called a diaphragm. A light point brushes soot off a turning disc. As the point swings sideways, it draws a wavy spiral.</li><li><b>Transfer.</b> A line in soot is too fragile to steer a needle. Cros proposed copying its shape photographically into hard material. Here the pale line becomes a recessed groove.</li><li><b>Follow.</b> The walls of the hard groove push a metal point from side to side. The point moves a diaphragm, which pushes and pulls the surrounding air to produce sound.</li></ol>
+      <small>An interpretation of the proposal. The close-up straightens a short stretch of the spiral. Up and down on this drawing means sideways across the disc. Motion is slowed and enlarged.</small></div>
+      <div class="demo-listen" hidden>
+        <label>Playback speed <select><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>
+        <button type="button">Hear example</button>
+        <small class="pitch" aria-live="polite"></small>
+        <small>Choose 2× to hear the pitch rise. A synthesized tone plays once at normal speed, then at your chosen speed.</small>
+      </div>
+    </div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Charles Cros outlined a way to turn a sound trace back into sound. The crucial distinction is between a written proposal and a demonstrated machine.</p>
         <h2>How could a line speak again?</h2><p>A drawn trace of a voice preserves a sequence of movements. To hear it, a second device has to follow that line at the right pace and move enough air for the ear to detect. In April 1877, Charles Cros put that second operation at the centre of his proposal.</p>
         <p>Consider a curve drawn on paper. One person can inspect the entire curve at once. A listener has to experience it in order, one instant after another. The physical problem was to turn the distance along the line back into elapsed time. The Edison machine pictured here offers a useful comparison because its crank makes that time base visible.</p>
@@ -48,7 +70,8 @@
 
     <div class="related"><span class="label">Related story · 1877</span><a href="../stories/edison-tinfoil.html">Edison tinfoil phonograph →</a></div>
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" rel="noopener noreferrer" target="_blank">History of the Cylinder Phonograph ↗</a> <small>loc.gov</small></li>
+  <ul><li><a href="https://www.phonozoic.net/primtexts/n0130.htm" rel="noopener noreferrer" target="_blank">Charles Cros · 1877 proposal, French text and Patrick Feaster’s translation ↗</a> <small>phonozoic.net</small></li>
+<li><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" rel="noopener noreferrer" target="_blank">History of the Cylinder Phonograph ↗</a> <small>loc.gov</small></li>
 <li><a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/" rel="noopener noreferrer" target="_blank">The Gramophone ↗</a> <small>loc.gov</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li></ul></section>
   </article>
@@ -58,4 +81,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script src="../mechanism.js"></script>
 </body></html>

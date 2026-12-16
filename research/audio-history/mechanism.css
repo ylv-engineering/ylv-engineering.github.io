@@ -1,0 +1,61 @@
+/* Kinematic figures, 1877 */
+.story main article #mechanism {padding:1.6rem 0 2.4rem}
+.demo-heading,.demo-bar,.demo-listen {display:flex;align-items:center;gap:1rem}
+.demo-heading {justify-content:space-between;margin-bottom:1.35rem;flex-wrap:wrap;gap:.5rem}
+.demo-heading h2 {margin:0;font-size:clamp(1.55rem,2.45vw,2.4rem);letter-spacing:-.035em}
+.demo-heading span,.demo-drawings figcaption {font-size:.85rem;color:var(--muted)}
+.demo-steps,.demo-drawings,.demo-text {display:grid}
+.demo-steps {grid-template-columns:repeat(3,1fr);gap:1px}
+#mechanism button,#mechanism input,#mechanism select {cursor:pointer}
+#mechanism button:focus-visible {z-index:1}
+.demo-steps button {border:0;border-bottom:2px solid var(--line);text-align:left;font-size:1.08rem;padding:.55rem .75rem}
+.demo-steps button span {font-size:.8rem;letter-spacing:.06em;margin-right:.55rem;opacity:.8}
+.demo-steps button:hover {background:#ebe7e0}
+.demo-steps button[aria-pressed=true] {color:var(--accent);border-color:var(--accent);background:#ebe7e0}
+.demo-drawings {grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
+.demo-drawings figure {margin:0;background:#eeeae3;min-width:0;text-align:center;padding:1rem 0 .7rem}
+.demo-drawings figcaption {letter-spacing:.025em}
+.demo-drawings svg {display:block;width:100%;max-height:clamp(235px,33vh,370px);margin:.4rem auto 0}
+.demo-drawings text {fill:#292824;font:17px 'DM Sans',sans-serif}
+.demo-drawings .ink {fill:#34312d}
+.demo-drawings .brass,.demo-drawings .metal {stroke:#433d34;stroke-width:1.4;fill:url(#brass)}
+.demo-drawings .metal {fill:url(#steel)}
+.demo-drawings .point {fill:#af2f24;stroke:#fff5e7;stroke-width:1.8}
+.demo-drawings .direction,.demo-drawings .wire,.demo-drawings .leader {fill:none;stroke-linecap:round;stroke-linejoin:round}
+.demo-drawings .direction {stroke:var(--accent);stroke-width:2;marker-end:url(#tip)}
+.demo-drawings .wire {stroke:#2d2b28;stroke-width:3}
+.demo-drawings #air {stroke:#9e2d25;stroke-width:2.2}
+.demo-drawings .leader {stroke:#70695d;stroke-width:1.2}
+.demo-bar {padding:.7rem 0;border-bottom:1px solid var(--line)}
+.demo-start {background:var(--fg);color:var(--bg);min-width:8rem}
+.demo-start:hover,.demo-listen button:hover {background:var(--accent);color:var(--bg)}
+.demo-reset {font-size:1.6rem;line-height:1;padding:.3rem;width:46px}
+.demo-bar input {border:0;accent-color:var(--accent);padding:0}
+.demo-text {grid-template-columns:1.5fr 1fr;gap:5vw;padding-top:1.35rem}
+#step-copy {padding-left:1.25rem;max-width:65ch;font-size:clamp(1.06rem,1.4vw,1.3rem);line-height:1.42}
+.ready #step-copy {list-style:none;padding:0}
+#step-copy b {color:var(--accent)}
+.demo-text small {max-width:76ch;margin-top:.8rem;line-height:1.43}
+.demo-listen {align-self:start;flex-wrap:wrap;gap:.45rem .8rem;font-size:.94rem}
+.demo-listen small {flex-basis:100%;margin:0}
+.demo-listen .pitch {color:var(--fg);font-variant-numeric:tabular-nums;font-size:1rem}
+.demo-listen select {margin-left:.35rem}
+.demo-listen button {min-width:8.5rem}
+.demo-listen button,.demo-listen select {padding:.35rem .6rem}
+@media(max-width:900px){
+  .demo-text {grid-template-columns:1fr;gap:1rem}
+  .demo-drawings figure {padding:.6rem 0}
+}
+@media(max-width:670px){
+  .demo-drawings {grid-template-columns:1fr}
+  .demo-drawings svg {max-height:clamp(165px,23vh,230px);margin:0 auto}
+  .demo-steps button {padding:.5rem .2rem;text-align:center;font-size:.95rem}
+  .demo-steps button span {display:none}
+  .demo-heading {margin-bottom:.75rem}
+  .demo-drawings figcaption {font-size:.8rem}
+  .demo-bar {gap:.5rem;padding:.4rem 0}
+  .demo-start {min-width:6.5rem;font-size:.9rem;padding:.5rem}
+  .demo-text {padding-top:.9rem}
+  .demo-listen {gap:.4rem;font-size:.89rem}
+  .demo-listen button {min-width:0}
+}

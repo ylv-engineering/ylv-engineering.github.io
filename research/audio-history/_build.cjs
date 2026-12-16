@@ -2,6 +2,7 @@
 const fs = require('node:fs')
 process.chdir(__dirname)
 const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners} = require('./catalogue.js')
+const models = require('./_mechanisms.cjs')
 const base = fs.readFileSync('index.html', 'utf8')
 const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const number = n => String(n).padStart(2,'0')
@@ -19,10 +20,9 @@ const figure = (key,first=false) => {
     <figcaption>${escape(caption)}<small>${escape(credit)}</small></figcaption>
   </figure>`
 }
-function credits(sources){
+function credits(sources,model){
   return `<section class="credits"><h2>Sources and credits</h2>
-  <ul>${[...new Set(sources)].map(key=>{
-    const [name,url] = refs[key]
+  <ul>${[...(model?.credit||[]).map(i=>models.sources[i]),...[...new Set(sources)].map(k=>refs[k])].map(([name,url])=>{
     return `<li><a href="${escape(url)}" rel="noopener noreferrer" target="_blank">${escape(name)} ↗</a> <small>${new URL(url).hostname.replace(/^www\./,'')}</small></li>`
   }).join('\n')}</ul></section>`
 }
@@ -40,7 +40,7 @@ function audio(n,solo=false){
     <p>${escape(note)}</p>
   </div>`
 }
-function write(path,title,description,markup){
+function write(path,title,description,markup,demo=false){
   const head=base.slice(0,base.indexOf('<section class="page-header">'))
     .replace(/<title>.*?<\/title>/,()=>`<title>${escape(title)} | ylv laboratories</title>`)
     .replace(/<meta name="description".*?>/,()=>`<meta name="description" content="${escape(description)}">`)
@@ -48,12 +48,12 @@ function write(path,title,description,markup){
     .replace('href="history.css"','href="../history.css"')
     .replace('<body id="top">','<body class="story" id="top">')
     .replace('href="../../#audio-history"','href="../"')
-  const html=head+markup+`
+  const html=(demo?head.replace('</head>','<link rel="stylesheet" href="../mechanism.css">\n</head>'):head)+markup+`
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
-<script src="../reader.js"></script>
+<script src="../reader.js"></script>${demo?'\n<script src="../mechanism.js"></script>':''}
 </body></html>\n`
   fs.writeFileSync(path.slice(3),html.replace(/[ \t]+$/gm,''))
 }
@@ -81,7 +81,7 @@ stories.forEach(({slug,heading,body,related},i)=>{
   <article>
     <header class="story-title"><p class="label">${year} &nbsp; / &nbsp; ${escape(place)} &nbsp; / &nbsp; ${escape(category)}</p>
     <h1>${escape(title)}</h1><p class="basis">${escape(basis)}</p></header>
-    <div class="spread">
+    ${models.render(slug)}<div class="spread">
       <div class="copy"><p class="lead">${escape(lead)}</p>
         <h2>${escape(heading)}</h2><p>${escape(body[0])}</p>
         <p>${escape(body[1])}</p>
@@ -96,10 +96,10 @@ stories.forEach(({slug,heading,body,related},i)=>{
     <p>Thomas Edison National Historical Park · National Park Service. Each waveform shows the peak level relative to its own recording.</p>
     <div class="takes">${sounds.map(k=>audio(k)).join('\n')}</div></section>`:''}
     <div class="related"><span class="label">Related story · ${more[0]}</span><a href="${storyPath(related)}">${escape(more[1])} →</a></div>
-    ${credits(evidence)}
+    ${credits(evidence,models.cases[slug])}
   </article>
   ${pager(sequence.indexOf(n)+1,sequence,i=>storyPath(sequence[i-1]),i=>records[i-1][1],'catalogue')}`
-  write(storyPath(n),title,lead,article)
+  write(storyPath(n),title,lead,article,!!models.cases[slug])
 })
 tracks.forEach(([key,date,title,place,note,ref,secs],i)=>{
   const n=i+1,owner=trackOwners[i],r=records[owner-1],image=r[9].split(' ')[0]

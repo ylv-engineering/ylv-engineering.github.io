@@ -36,7 +36,7 @@ function entry(r,i){
   <img loading="lazy" width="116" height="84" src="${media[im]}" alt="">
   <span><span class="name">${escapeHTML(title)}</span>
     <small>${escapeHTML(place)} · ${escapeHTML(type)} · ${escapeHTML(d)}</small>
-    <span class="teaser">${escapeHTML(DATA.stories[i].heading)}${sound?' · Audio':''}${id===39||id===40?' · Film':''}</span>
+    <span class="teaser">${escapeHTML(DATA.stories[i].heading)}${y==='1877'?' · ▶ Animation':''}${sound?' · Audio':''}${id===39||id===40?' · Film':''}</span>
   </span><span class="arrow" aria-hidden="true">↗</span></a>`
 }
 $('list').innerHTML=years.map(([title,note,s],j)=>{
