@@ -1,0 +1,74 @@
+html {scroll-behavior:auto}
+.page-header {padding-bottom:clamp(2rem,4vw,4rem)}
+.chapters {margin-top:1.8rem;row-gap:0}
+.chapters a,main section:not(.page-header) a {text-decoration:underline;text-underline-offset:.23em;text-decoration-thickness:1px}
+main section:not(.page-header) {border-top:1px solid var(--line);padding:clamp(2.4rem,5vw,5rem) var(--space);scroll-margin-top:1rem}
+main section:not(.page-header) a:hover {color:var(--accent)}
+main section:not(.page-header) p {max-width:70ch;margin:.75rem 0 1rem;color:var(--muted)}
+h2 {font-size:clamp(2rem,4.5vw,4rem);line-height:1.08;letter-spacing:-.045em;font-weight:400;margin-bottom:1.3rem}
+h3,.name {font-size:clamp(1.4rem,2vw,2rem);font-weight:400;line-height:1.15;letter-spacing:-.03em}
+small,.num,.refs {font-size:.875rem;color:var(--muted)}
+small {display:block;margin:.35rem 0}
+.refs a {display:inline-block;margin:.25rem 1.25rem .25rem 0}
+button,input,select {color:inherit;font:inherit;background:transparent;border-radius:0;border:1px solid var(--line);padding:.62rem .96rem;min-height:44px}
+button:hover,select:hover {border-color:var(--fg)}
+input {min-width:0;flex:1}
+.tools,.flex {display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:1.7rem 0 1rem}
+.flex {justify-content:space-between}
+.years {display:grid;grid-template-columns:repeat(12,1fr);gap:4px}
+.years button {padding:.48rem 0;font-variant-numeric:tabular-nums}
+.years .on {background:var(--fg);color:var(--bg)}
+.year {display:grid;grid-template-columns:21% 1fr;gap:1rem;border-top:1px solid var(--line);padding:2.5rem 0 1.8rem;margin-top:2.4rem}
+.year h3 {font-size:clamp(1.85rem,3vw,3.1rem)}
+.date {color:var(--accent);font-size:clamp(2.1rem,4.5vw,4rem);line-height:1;letter-spacing:-.045em}
+.record {margin-left:calc(21% + 1rem);border-top:1px solid var(--line);scroll-margin:1.5rem}
+.record summary {display:grid;align-items:center;grid-template-columns:2rem 1fr 1.5rem;gap:.75rem;padding:1.2rem 0;cursor:pointer}
+.record summary::-webkit-details-marker {display:none}
+.record summary::after {content:'+';font-size:1.7rem}
+.record[open] summary::after {content:'−'}
+.record summary:hover,.record[open] .name {color:var(--accent)}
+.record .name {font-size:clamp(1.25rem,1.8vw,1.65rem)}
+.body {padding:0 1rem 2.2rem 2.75rem}
+.thumb {display:flex;gap:1rem;flex-wrap:wrap;font-size:.875rem}
+.thumb img {max-height:250px;width:auto;object-fit:contain}
+.thumb br {display:none}
+.grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}
+.grid figure,.listen article {margin:0;border-top:1px solid var(--line);padding-top:1.5rem;font-size:.965rem}
+.grid img {width:100%;height:clamp(200px,21vw,350px);object-fit:contain;cursor:zoom-in;background:#ebe9e4;margin-bottom:1rem}
+.grid figcaption {padding:.3rem 0}
+.listen,.movie {grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 5vw;margin-top:2rem}
+.listen article {display:flex;flex-direction:column;scroll-margin:1rem}
+.listen h3 {margin-top:.65rem}
+.listen p {flex:1}
+audio,video {display:block;width:100%;margin:.65rem 0}
+video {height:auto;aspect-ratio:800/576;background:#111}
+.movie {display:grid;align-items:center}
+.online {margin-top:3rem}
+.online a {display:block;padding:.4rem 0}
+.scroll {overflow:auto;margin:1.2rem 0 2.5rem}
+table {width:100%;border-collapse:collapse;text-align:left}
+td,th {border-bottom:1px solid var(--line);padding:.75rem 1rem .75rem 0;vertical-align:top}
+.sources {columns:2;column-gap:4rem;padding-left:1.4rem;margin-top:2.5rem;overflow-wrap:anywhere}
+.sources li {break-inside:avoid;margin-bottom:1rem}
+#zoom {margin:auto;width:min(94%,1100px);height:fit-content;max-height:94dvh;padding:1rem}
+#zoom img {margin:1rem auto;max-height:70dvh;object-fit:contain}
+#zoom::backdrop {background:#111c}
+[hidden] {display:none!important}
+@media(max-width:940px){
+  .years {grid-template-columns:repeat(8,1fr)}
+  .grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .year {grid-template-columns:8rem 1fr}
+  .record {margin:0}
+  .tools input {flex-basis:100%}
+}
+@media(max-width:680px){
+  .grid,.movie,.year {grid-template-columns:1fr}
+  .grid img {height:260px}
+  .sources {columns:1}
+  .body {padding-inline:0}
+  .years {grid-template-columns:repeat(4,minmax(0,1fr))}
+  .record summary {grid-template-columns:1.5rem 1fr 1rem}
+  .tools select {max-width:100%;flex:1;min-width:0}
+  .chapters {font-size:.925rem}
+  .scroll {font-size:.875rem}
+}

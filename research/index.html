@@ -1,32 +1,94 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="description" content="How ylv engineering evaluates audio models and workflows.">
-<title>Research | ylv engineering</title>
-<link rel="icon" type="image/png" href="../assets/brand/logo.png">
+<meta name="description" content="Audio research, listening tests and the history of recorded sound at ylv LABORATORIES.">
+<title>ylv LABORATORIES</title>
+<link rel="icon" type="image/png" href="../Logo/ylv_lab_logo.png">
 <link rel="stylesheet" href="../style.css">
-<script src="../menu.js" defer></script>
-</head>
-<body id="top"><a href="#main" class="skip">Skip to content</a>
-<svg class="logo-filter" width="0" height="0" aria-hidden="true" focusable="false">
-<defs>
-<filter id="ylv-logo-ink" color-interpolation-filters="sRGB">
-<feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -1 0 0 0 1" result="logo-ink"/>
-<feComposite in="logo-ink" in2="SourceAlpha" operator="in"/>
-</filter>
-</defs>
-</svg>
-<header class="site-header">
-<a href="../" class="logo"><img src="../assets/brand/logo.png" width="49" height="60" alt="" style="filter:url(#ylv-logo-ink)"><span>ylv engineering</span></a>
-<button type="button" class="menu-btn" hidden aria-haspopup="dialog" aria-controls="menu">Menu</button>
-</header>
-<dialog id="menu" aria-labelledby="menu-title">
-<div class="menu-header"><h2 id="menu-title">Menu</h2><form method="dialog"><button type="submit" class="menu-close" autofocus>Close</button></form></div>
-<nav aria-label="Main"><ul><li><a href="../products/">Products</a></li><li><a href="../services/">Services</a></li><li><a href="../research/" aria-current="page">Research</a></li><li><a href="../about/">About</a></li></ul></nav>
-</dialog>
+<link rel="stylesheet" href="./lab.css">
 
-<main id="main" tabindex="-1"><section class="page-header"><p class="label">Research</p><h1>How we test</h1><p class="intro">We choose the approach that serves the listener and the workflow, whether it is in-house or open source.</p></section>
-<section class="article"><div><p class="label">Evaluation approach</p><h2>Show the trade-off</h2></div><ul class="steps"><li><h3>Use a real task</h3><p>Agree on the target output and compare against a credible baseline on the same material.</p></li><li><h3>Measure what matters</h3><p>Check what the listener hears as well as speed, compute and the review work left to the editor.</p></li><li><h3>Report limitations</h3><p>Release only reproducible results with cleared examples. Record where the chosen approach fails as well as where it helps.</p></li></ul></section></main>
-<footer class="site-footer"><div><span>© 2026 ylv engineering</span><small>Private preview</small></div><nav id="footer-nav" aria-label="Footer"><ul><li><a href="../products/">Products</a></li><li><a href="../services/">Services</a></li><li><a href="../research/" aria-current="page">Research</a></li><li><a href="../about/">About</a></li></ul></nav><a href="#top">Back to top</a></footer>
-</body></html>
+</head>
+<body id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="./"><img src="../Logo/ylv_lab_logo.png" width="681" height="1101" alt=""><span>ylv LABORATORIES</span></a>
+  <nav aria-label="Laboratories">
+    <a href="./#research">Research</a>
+    <a href="./#evaluation">Evaluation</a>
+    <a href="./#audio-history">Audio history</a>
+  </nav>
+  <a class="back" href="../" aria-label="Back to ylv.engineering">Back<span> to ylv.engineering</span></a>
+</header>
+<main id="main" tabindex="-1">
+<section class="page-header" id="research">
+  <h1>Research</h1>
+  <p class="intro">How does a recording change on its way to the listener? We study the tools that capture sound and the processing that shapes what we hear.</p>
+</section>
+<section class="article" id="evaluation">
+  <div>
+    <h2>Evaluation</h2>
+    <p class="intro">How we test</p>
+    <ul class="steps">
+      <li><h3>Use a real task</h3><p>Choose a target and compare approaches on the same recording.</p></li>
+      <li><h3>Listen and measure</h3><p>Check what listeners hear, how much processing the task requires and how much work remains for the editor.</p></li>
+      <li><h3>Report limitations</h3><p>Document the setup and where each approach fails. Share reproducible results and examples cleared for release.</p></li>
+    </ul>
+  </div>
+  <div class="study">
+    <p class="label">Listening example &nbsp; / &nbsp; 1888</p>
+    <h3>One voice, two transfers</h3>
+    <p>Listen to the same metal cylinder before and after restoration. Follow the voice through the surface noise, then compare the consonants and the gaps between words.</p>
+    <div class="sample">
+      <label for="original">A &nbsp; Unrestored</label>
+      <audio id="original" controls preload="metadata" src="audio-history/media/d11.mp3"></audio>
+    </div>
+    <div class="sample">
+      <label for="restored">B &nbsp; Restored</label>
+      <audio id="restored" controls preload="metadata" src="audio-history/media/d10.mp3"></audio>
+    </div>
+    <p class="credit">Twinkle, Twinkle, Little Star · EDIS 1279<br>Thomas Edison National Historical Park, National Park Service</p>
+    <a class="under" href="audio-history/#r26">About the cylinder</a>
+  </div>
+</section>
+<section class="article" id="audio-history">
+  <div><h2>Audio history</h2><p class="intro">1877–1899</p></div>
+  <div>
+    <h3>When sound could return</h3>
+    <p>Trace the path from Edison’s tinfoil phonograph to magnetic wire. Explore 64 entries on the machines, experiments and recording formats of the first 23 years of sound playback.</p>
+    <a class="under" href="audio-history/">Explore the archive ↗</a>
+  </div>
+</section>
+<nav class="business-grid collection" aria-label="Explore audio history">
+  <a class="business-item" href="audio-history/#catalogue">
+    <span class="tile-top"><span class="label">64 entries</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6m-9 0h9v9"/></svg></span>
+    <img loading="lazy" src="audio-history/media/foil.jpg" width="360" height="216" alt="">
+    <span class="tile-bottom"><strong>Catalogue</strong></span>
+  </a>
+  <a class="business-item" href="audio-history/#listen">
+    <span class="tile-top"><span class="label">14 audio files</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6m-9 0h9v9"/></svg></span>
+    <img loading="lazy" src="audio-history/media/workshop.gif" width="360" height="216" alt="">
+    <span class="tile-bottom"><strong>Listening room</strong></span>
+  </a>
+  <a class="business-item" href="audio-history/#film">
+    <span class="tile-top"><span class="label">1894–95</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6m-9 0h9v9"/></svg></span>
+    <img loading="lazy" src="audio-history/media/frame.jpg" width="360" height="216" alt="">
+    <span class="tile-bottom"><strong>Dickson film</strong></span>
+  </a>
+  <a class="business-item" href="audio-history/#photos">
+    <span class="tile-top"><span class="label">17 images</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 18 18 6m-9 0h9v9"/></svg></span>
+    <img loading="lazy" src="audio-history/media/3b362970.jpg" width="360" height="216" alt="">
+    <span class="tile-bottom"><strong>Gallery</strong></span>
+  </a>
+</nav>
+<p class="caption">Images by Daderot (CC0), Scientific American via the National Park Service, and the Library of Congress. <a class="under" href="audio-history/#photos">Full credits</a></p>
+</main>
+<footer class="site-footer">
+  <span>© 2026 ylv LABORATORIES</span>
+  <a href="#top">Back to top</a>
+</footer>
+<script src="playback.js"></script>
+</body>
+</html>
