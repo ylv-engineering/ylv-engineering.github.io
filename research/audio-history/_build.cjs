@@ -1,0 +1,119 @@
+// Rebuild all permalink pages with node research/audio-history/_build.cjs
+const fs = require('node:fs')
+process.chdir(__dirname)
+const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners} = require('./catalogue.js')
+const base = fs.readFileSync('index.html', 'utf8')
+const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const number = n => String(n).padStart(2,'0')
+const storyPath = n => '../stories/' + stories[n-1].slug + '.html'
+const trackPath = n => '../recordings/' + tracks[n-1][0] + '.html'
+const plate = key => plates.find(p => p[0] === key)
+const duration = t => Math.floor(t/60) + ':' + number(Math.floor(t%60))
+const sequence = records.map((r,i)=>i+1).sort((a,b)=>records[a-1][0]-records[b-1][0])
+const figure = (key,first=false) => {
+  const [id,caption,src,credit]=plate(key)
+  return `<figure>
+    <a href="../${media[id]}" class="magnify" data-zoom aria-label="Enlarge image — ${escape(caption)}">
+      <img src="../${media[id]}" alt="${escape(caption)}" ${first?'':'loading="lazy"'}><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>${escape(caption)}<small>${escape(credit)}</small></figcaption>
+  </figure>`
+}
+function credits(sources){
+  return `<section class="credits"><h2>Sources and credits</h2>
+  <ul>${[...new Set(sources)].map(key=>{
+    const [name,url] = refs[key]
+    return `<li><a href="${escape(url)}" rel="noopener noreferrer" target="_blank">${escape(name)} ↗</a> <small>${new URL(url).hostname.replace(/^www\./,'')}</small></li>`
+  }).join('\n')}</ul></section>`
+}
+function audio(n,solo=false){
+  const [key,date,title,place,note,ref,secs,peaks]=tracks[n-1]
+  const bars=peaks.map((x,i)=>`M${2*i+1} ${50-x/2}v${Math.max(x,1)}`).join('')
+  return `<div class="take" id="take-${n}">
+    ${solo?'':`<p class="label">${escape(date)} · ${duration(secs)}</p><h3><a href="${trackPath(n)}">${escape(title)} ↗</a></h3>`}
+    <small>${escape(place)}</small>
+    <div class="wave" aria-hidden="true">
+      <svg viewBox="0 0 480 100" preserveAspectRatio="none"><path d="${bars}" stroke="currentColor" stroke-width="1.45"/></svg>
+      <span></span>
+    </div>
+    <audio controls preload="none" src="../${media[key]}" aria-label="${escape(title)} · ${escape(place)}"></audio>
+    <p>${escape(note)}</p>
+  </div>`
+}
+function write(path,title,description,markup){
+  const head=base.slice(0,base.indexOf('<section class="page-header">'))
+    .replace(/<title>.*?<\/title>/,()=>`<title>${escape(title)} | ylv laboratories</title>`)
+    .replace(/<meta name="description".*?>/,()=>`<meta name="description" content="${escape(description)}">`)
+    .replaceAll('href="..','href="../..').replaceAll('src="..','src="../..')
+    .replace('href="history.css"','href="../history.css"')
+    .replace('<body id="top">','<body class="story" id="top">')
+    .replace('href="../../#audio-history"','href="../"')
+  const html=head+markup+`
+</main>
+<footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
+<dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
+<script src="../../playback.js"></script>
+<script src="../reader.js"></script>
+</body></html>\n`
+  fs.writeFileSync(path.slice(3),html.replace(/[ \t]+$/gm,''))
+}
+const crumb = (id,label,section) => `<nav class="trail" aria-label="Breadcrumb">
+  <a href="../">Audio history</a><span>/</span><a href="../#${section}">${label}</a><span>/</span>${id}
+</nav>`
+function pager(n,all,path,name,section){
+  const item=(k,label)=>k>0&&k<=all.length?`<a href="${path(k)}"><small>${label}</small>${escape(name(all[k-1]))}</a>`:`<a href="../#${section}"><small>All entries</small>Audio history</a>`
+  return `<nav class="pager" aria-label="Read in sequence">${item(n-1,'← Previous')}${item(n+1,'Next →')}</nav>`
+}
+const film = `<div class="film-take"><video controls playsinline width="800" height="576" preload="none" poster="../media/frame.jpg" src="../media/dickson.mp4" aria-label="Violinist playing into a horn as two men dance"></video>
+<p>Violin and surface noise · 16 seconds · No dialogue</p>
+<small>W. K. L. Dickson and William Heise, 1894–95. Cropped excerpt from the later synchronized presentation, 1:17.2–1:33.2. Synchronization by Walter Murch. Library of Congress, Motion Picture, Broadcasting, and Recorded Sound Division.</small>
+<a class="under" href="../media/black-maria.mp4">View the silent excerpt</a></div>`
+fs.mkdirSync('stories',{recursive:true})
+fs.mkdirSync('recordings',{recursive:true})
+stories.forEach(({slug,heading,body,related},i)=>{
+  const n=i+1, [year,title,place,category,basis,lead,context,note,cites,images]=records[i]
+  const pics=images.split(' '), sounds=audioByStory[n]||[], hasFilm=n===39||n===40
+  const evidence=[...cites.split(' '),...pics.map(k=>plate(k)[2]),...sounds.map(k=>tracks[k-1][5])]
+  if(hasFilm)evidence.push('film','b70')
+  const more=records[related-1]
+  const labels={25:'London and New Jersey · 1888',26:'Two transfers of one metal ring',27:'Two metal rings at different speeds',28:'The pianist and the European tour',29:'A contemporary march, recorded in 1889',31:'Earlier metal prototypes',35:'Earlier brown-wax examples from the tour',37:'For comparison · Edison’s American doll trials',41:'Earlier cylinder speech · 1888',48:'A performance recorded before the Home',53:'A musical cylinder recorded in 1889'}
+  const article=`${crumb(number(sequence.indexOf(n)+1),'Catalogue','catalogue')}
+  <article>
+    <header class="story-title"><p class="label">${year} &nbsp; / &nbsp; ${escape(place)} &nbsp; / &nbsp; ${escape(category)}</p>
+    <h1>${escape(title)}</h1><p class="basis">${escape(basis)}</p></header>
+    <div class="spread">
+      <div class="copy"><p class="lead">${escape(lead)}</p>
+        <h2>${escape(heading)}</h2><p>${escape(body[0])}</p>
+        <p>${escape(body[1])}</p>
+        <h3>Historical context</h3><p>${escape(context)}</p>
+        <h3>Reading the evidence</h3><p>${escape(note)}</p>
+      </div>
+      <aside aria-label="Story media">${hasFilm?film:''}
+      ${pics.map((k,j)=>hasFilm&&k==='frame'?'':figure(k,j===0)).join('\n')}
+      </aside>
+    </div>
+    ${sounds.length?`<section class="sound-block"><h2>${labels[n]}</h2>
+    <p>Thomas Edison National Historical Park · National Park Service. Each waveform shows the peak level relative to its own recording.</p>
+    <div class="takes">${sounds.map(k=>audio(k)).join('\n')}</div></section>`:''}
+    <div class="related"><span class="label">Related story · ${more[0]}</span><a href="${storyPath(related)}">${escape(more[1])} →</a></div>
+    ${credits(evidence)}
+  </article>
+  ${pager(sequence.indexOf(n)+1,sequence,i=>storyPath(sequence[i-1]),i=>records[i-1][1],'catalogue')}`
+  write(storyPath(n),title,lead,article)
+})
+tracks.forEach(([key,date,title,place,note,ref,secs],i)=>{
+  const n=i+1,owner=trackOwners[i],r=records[owner-1],image=r[9].split(' ')[0]
+  const carrier=i===0||i===1?'Metal prototype · 80 rpm':i===2?'Metal cylinder · 95 rpm':i<14?'Brown-wax cylinder · European tour':'Yellow paraffin cylinder'
+  const caption=i<3?'The photograph shows the later production mechanism.':owner===28?'Portrait of the recording engineer.':'Period illustration for context. The recording apparatus for this performance has not been identified from the sound.'
+  const suffix=i===0?' · Restored':i===1?' · Unrestored':''
+  write(trackPath(n),title+suffix,note,`${crumb(number(n),'Listening room','listen')}
+  <article><header class="story-title"><p class="label">${escape(date)} / ${duration(secs)}</p><h1>${escape(title+suffix)}</h1><p class="basis">${carrier}</p></header>
+  <div class="spread"><div class="copy">${audio(n,true)}
+    <small>Waveform normalized to this transfer’s peak. The audio is the original park MP3.</small>
+    <h2>${escape(stories[owner-1].heading)}</h2><p>${escape(stories[owner-1].body[0])}</p>
+    <p><a class="under" href="${storyPath(owner)}">${escape(r[1])} →</a></p>
+    <p>Thomas Edison National Historical Park · National Park Service</p>
+  </div><aside>${figure(image,true)}<small>${caption}</small></aside></div>
+  ${credits([ref,plate(image)[2],...r[8].split(' ')])}</article>
+  ${pager(n,tracks,trackPath,t=>t[2],'listen')}`)
+})
