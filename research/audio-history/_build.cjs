@@ -4,9 +4,12 @@ process.chdir(__dirname)
 const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners} = require('./catalogue.js')
 const models = require('./_mechanisms.cjs')
 const archive=fs.readFileSync('index.html','utf8')
-const base=archive.replace(/<div id="list"(?: data-models="[^"]*")?>/, `<div id="list" data-models="${Object.keys(models.cases).join(' ')}">`)
+const animated=Object.keys(models.cases)
+const stills=Object.keys(models.references)
+const base=archive.replace(/<div id="list"(?: data-models="[^"]*")?(?: data-stills="[^"]*")?>/,
+  `<div id="list" data-models="${animated.join(' ')}" data-stills="${stills.join(' ')}">`)
 if(base!==archive)fs.writeFileSync('index.html',base)
-for(const slug of Object.keys(models.cases)){
+for(const slug of [...animated,...stills]){
   if(!fs.existsSync('media/model-'+slug+'.jpg'))throw Error('Missing model preview for '+slug)
 }
 for(const [slug,target] of Object.entries(models.references)){

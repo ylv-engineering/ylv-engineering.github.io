@@ -29,11 +29,12 @@ $('gallery').innerHTML=plates.map(([id,cap,s,credit],i)=>{
 }).join('')
 const sequence=records.map((r,i)=>i+1).sort((a,b)=>records[a-1][0]-records[b-1][0])
 const animated=new Set(($('list').dataset.models||'').split(' '))
+const stills=new Set(opts($('list').dataset.stills))
 function entry(r,i){
  const [y,title,place,type,d,desc,context,note,s,images]=r,id=i+1
  const {slug}=DATA.stories[i], sound=DATA.audioByStory[id]
  const model=animated.has(slug)
- const thumbnail=model?'media/model-'+slug+'.jpg':media[opts(images)[0]]
+ const thumbnail=(model||stills.has(slug))?'media/model-'+slug+'.jpg':media[opts(images)[0]]
  return `<a class="record" id="r${id}" href="${story(id)}">
   <span class="num">${two(sequence.indexOf(id)+1)}</span>
   <img loading="lazy" width="116" height="84" src="${thumbnail}" alt="">
