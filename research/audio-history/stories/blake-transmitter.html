@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1879 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Microphone</p>
-    <h1>Francis Blake’s spring transmitter</h1><p class="basis">British patent · 20 January</p></header>
+    <h1>Francis Blake’s spring transmitter</h1><p class="basis">British patent · 20 January</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a spring maintain useful pressure without immobilizing the plate?</p><p>A weighted spring helped maintain contact as the plate moved.</p></div>
     <div><h2>Drawback</h2><p>The pressure still had to leave the diaphragm free to vibrate. Compare the screw adjustment on Berliner’s metal ball.</p></div>
     <a class="under" href="../stories/berliner-contact.html">Compare · 1877 · Berliner’s loose-contact transmitter →</a>
   </div>
-    <div id="mechanism" class="related"><span class="label">The single contact · 1877</span><a href="berliner-contact.html#mechanism">Explore Berliner’s loose-contact transmitter in 3D →</a></div><figure class="study-still"><img src="../media/model-blake-transmitter.jpg" alt="Francis Blake’s spring transmitter"><figcaption>ylv laboratories · interpretive study of Francis Blake’s spring transmitter</figcaption></figure><div class="spread">
+    <section id="mechanism" class="study" data-model="blake-transmitter" data-study="69" data-kind="contact" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Francis Blake’s spring transmitter</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Pressure</button><button type="button" aria-pressed="false"><span>02</span>Inertia</button><button type="button" aria-pressed="false"><span>03</span>Contact</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of blake transmitter. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-blake-transmitter.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Pressure.</b> The light electrode follows the moving diaphragm.</li><li><b>Inertia.</b> The weighted support moves less in the same interval.</li><li><b>Contact.</b> Watch the red junction change as pressure varies between the two parts.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Motion<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Response<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">One electrode touches the back of a diaphragm. Its other end meets a carbon contact carried by a weighted spring. Francis Blake used the different motions of those parts to keep a single contact working through speech.</p>
         <h2>How a contact stays in adjustment</h2><p>The lighter part can follow a rapid change of pressure. The heavier contact tends to stay where it is over the same short interval. Their relative movement varies the force at the junction, so the battery current carries a pattern of speech.</p>
         <p>The spring gives the weight a resting position and lets it yield to a slow movement. Without that flexibility a small change in assembly could separate the electrodes. With too much pressure the diaphragm would be loaded down.</p>
@@ -42,18 +74,25 @@
         <h3>Reading the evidence</h3><p>Trace the two springs separately. The claim concerns the mount and its moving mass. The text allows several electrode materials, so a drawing of the mechanism cannot establish the material of a surviving contact.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-blake-transmitter.jpg" class="magnify" data-zoom aria-label="Enlarge image — Bell’s early box telephone. The enclosure illustrates the acoustic and electrical setting in which alternative transmitters were tested.">
+      <img src="../media/photo-blake-transmitter.jpg" alt="Bell’s early box telephone. The enclosure illustrates the acoustic and electrical setting in which alternative transmitters were tested." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Bell’s early box telephone. The enclosure illustrates the acoustic and electrical setting in which alternative transmitters were tested.<small>Daderot · CC0 1.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/publicdomain/zero/1.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/US250126.jpg" class="magnify" data-zoom aria-label="Enlarge image — Blake’s speaking telephone. Two spring-mounted parts meet behind the diaphragm.">
-      <img src="../media/US250126.jpg" alt="Blake’s speaking telephone. Two spring-mounted parts meet behind the diaphragm." ><span aria-hidden="true">+</span>
+      <img src="../media/US250126.jpg" alt="Blake’s speaking telephone. Two spring-mounted parts meet behind the diaphragm." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Blake’s speaking telephone. Two spring-mounted parts meet behind the diaphragm.<small>United States Patent Office · US250126 · first drawing sheet</small></figcaption>
   </figure>
-      </aside>
+      <p class="model-link"><a class="under" href="berliner-contact.html#mechanism">▶ 3D · Compare the earlier single contact →</a></p></aside>
     </div>
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://patents.google.com/patent/US250126A/en" rel="noopener noreferrer" target="_blank">US 250126 · Blake’s speaking telephone ↗</a> <small>patents.google.com</small></li></ul></section>
+  <ul><li><a href="https://patents.google.com/patent/US250126A/en" rel="noopener noreferrer" target="_blank">US 250126 · Blake’s speaking telephone ↗</a> <small>patents.google.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell's_big_box_telephone%2C_1876%2C_one_of_the_first_commercially_available_telephones_-_National_Museum_of_American_History_-_DSC06223.JPG" rel="noopener noreferrer" target="_blank">Photograph · Daderot · Alexander Graham Bell's big box telephone, 1876, one of the first commercially available telephones - National Museum of American History - DSC06223.JPG ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/parlor-1586.html"><small>← Previous</small>Edison Parlor phonograph No. 1586</a><a href="../stories/chalk-receiver.html"><small>Next →</small>Edison’s loud-speaking telephone</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

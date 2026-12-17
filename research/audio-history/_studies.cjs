@@ -127,13 +127,8 @@ study('floating-stylus','How does the groove guide the playback point?','Suspens
  'Feed|A carriage moves towards the spindle at a steady average rate. The model exaggerates a small offset between groove centre and axle.',
  'Correct|Watch the free end move sideways relative to its support. It follows the slowly wandering track.',
  'Reproduce|A separate, quicker vertical motion follows the changing groove depth. This is the movement that excites the diaphragm.')
-const references={
- 'parlor-1586':'edison-tinfoil',
- 'blake-transmitter':'berliner-contact',
- 'composite-disc':'volta-electrotype',
- 'bell-voice':'green-wax'
-}
-const stills=['tainter-home-journal']
+Object.assign(studies,require('./_scenes.cjs'))
+const references={},stills=[]
 const adjust={
  'berliner-contact':['Screw','Just touching','Backed out','Clamped'],
  'carbon-button':['Button','Light pressure','Gap','Clamped'],
@@ -142,12 +137,12 @@ const adjust={
 function render(slug,viewer){
  const m=studies[slug]
  const setting=adjust[slug]
- return `<section id="mechanism" class="study" data-model="${slug}" aria-labelledby="how-title">
-    <div class="demo-heading"><h2 id="how-title">${m.title}</h2><span>Interactive study · simplified motion</span></div>
+ return `<section id="mechanism" class="study" data-model="${slug}"${m.kind?` data-study="${m.n}" data-kind="${m.kind}"`:''} aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">${m.title.replaceAll('&','&amp;')}</h2><span>${m.kind?'Simplified model · motion exaggerated':'Interactive study · simplified motion'}</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>${m.steps.map(([name],i)=>`<button type="button" aria-pressed="${!i}"><span>0${i+1}</span>${name}</button>`).join('')}</div>
     ${setting?`<div class="setting" hidden><label>${setting[0]} <select><option value="light">${setting[1]}</option><option value="open">${setting[2]}</option><option value="fixed">${setting[3]}</option></select></label><span aria-live="polite"></span></div>`:''}
     ${viewer(slug,m)}
-    <div class="demo-drawings" hidden><img src="${m.modern?'../media/path-'+slug+'.svg':'../media/model-'+slug+'.jpg'}" alt="${m.title}"></div>
+    <div class="demo-drawings" hidden><img src="${m.kind?'../'+m.still:m.modern?'../media/path-'+slug+'.svg':'../media/model-'+slug+'.jpg'}" alt="${m.kind?'Story illustration':m.title}"></div>
     <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite">${m.steps.map(([title,body])=>`<li><b>${title}.</b> ${body}</li>`).join('')}</ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>

@@ -53,6 +53,16 @@
    const length=echo?x.length+3*delay:layers?Math.max(x.length,delay+Math.ceil(x.length/Number(mode))):x.length
    const result=context.createBuffer(stereo?2:1,length,rate)
    const y=result.getChannelData(0),z=stereo?result.getChannelData(1):null
+   if(slug==='dt48'){
+     // Simple leak model. The low-frequency component escapes through the gap.
+     const decay=Math.exp(-2*Math.PI*Number(mode)/rate)
+     let low=0
+     for(let i=0;i<length;i++){
+       low=decay*low+(1-decay)*x[i]
+       y[i]=x[i]-low
+     }
+     return result
+   }
    for(let i=0;i<length;i++){
      const p=x[i]||0
      if(echo)y[i]=.62*p+.34*(x[i-delay]||0)+.22*(x[i-2*delay]||0)+.13*(x[i-3*delay]||0)

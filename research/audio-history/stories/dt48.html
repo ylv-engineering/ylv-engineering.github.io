@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,51 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1937">1937 catalogue</a><span>/</span>131
+  <a href="../">History</a><span>/</span><a href="../#y1937">1937 catalogue</a><span>/</span>139
 </nav>
   <article>
     <header class="story-title"><p class="label">1937 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Headphones</p>
-    <h1>Beyer DT 48 headphones</h1><p class="basis">Model introduction</p></header>
+    <h1>Beyer DT 48 headphones</h1><p class="basis">Model introduction</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Give a technician a close listening position without a room speaker leaking back into a microphone.</p></div>
     <div><h2>Drawback</h2><p>The seal around the ear and the small enclosed air volume affect bass and resonance. Two listeners can hear different balances.</p></div>
     <a class="under" href="../stories/rice-kellogg.html">Compare · 1925 · Rice and Kellogg’s cone loudspeaker →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="dt48" data-study="127" data-kind="phones" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Beyer DT 48 headphones</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Current</button><button type="button" aria-pressed="false"><span>02</span>Motion</button><button type="button" aria-pressed="false"><span>03</span>Leak</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of dt48. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-dt48.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Current.</b> The copper winding sits in a fixed magnetic gap. Reversing current reverses the force.</li><li><b>Motion.</b> Watch the winding and silver diaphragm travel together. A small displacement compresses the air beside the ear.</li><li><b>Leak.</b> The pad opens slightly. Slow pressure changes escape through the gap even though the diaphragm keeps moving.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Coil current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Pressure change<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  <div id="speech" class="speech" data-experiment="dt48"><h3>How does a gap under the pad change a voice?</h3><p>Play the original, then listen for the loss of low notes as you loosen the seal. A simple high-pass filter models air escaping from the cavity. The cutoff values illustrate the effect and do not measure a DT 48.</p>
+   <div class="demo-listen"><label>Pad seal <select><option value="360">Loose</option><option value="130">Small gap</option><option value="25">Close fit</option></select></label>
+   <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
+   <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
+ </div></section><div class="spread">
       <div class="copy"><p class="lead">Eugen Beyer’s DT 48 brought moving-coil drive to a headphone that remained in production through many revisions.</p>
         <h2>What changes when the room is only centimetres wide?</h2><p>The current produces force on a coil attached to a diaphragm. Instead of moving enough air for a hall, the diaphragm changes pressure in a small cavity next to the ear.</p>
         <p>A leak lets slow pressure changes escape. High frequencies interact with the shape of the ear and reflections inside the cup. Measuring a loose driver in air cannot predict the whole listening response.</p>
@@ -42,9 +78,15 @@
         <h3>Reading the evidence</h3><p>Beyerdynamic’s retrospective dates the launch to 1937. Later cushions, impedances and studio variants should be identified individually.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-dt48.jpg" class="magnify" data-zoom aria-label="Enlarge image — Beyer DT 48, Milan museum inventory 10600. The museum dates this pair to 1950–74. The design entered production in 1937.">
+      <img src="../media/photo-dt48.jpg" alt="Beyer DT 48, Milan museum inventory 10600. The museum dates this pair to 1950–74. The design entered production in 1937." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Beyer DT 48, Milan museum inventory 10600. The museum dates this pair to 1950–74. The design entered production in 1937.<small>Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milan · CC BY-SA 4.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-dt48.svg" class="magnify" data-zoom aria-label="Enlarge image — Coil → Diaphragm → Ear cavity. What changes when the room is only centimetres wide?">
-      <img src="../media/path-dt48.svg" alt="Coil → Diaphragm → Ear cavity. What changes when the room is only centimetres wide?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-dt48.svg" alt="Coil → Diaphragm → Ear cavity. What changes when the room is only centimetres wide?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Coil → Diaphragm → Ear cavity. What changes when the room is only centimetres wide?<small>ylv laboratories · explanatory diagram · 1937</small></figcaption>
   </figure>
@@ -53,7 +95,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://blog-en.beyerdynamic.com/time-travel-100-years-beyerdynamic/" rel="noopener noreferrer" target="_blank">A journey through 100 years of beyerdynamic ↗</a> <small>blog-en.beyerdynamic.com</small></li></ul></section>
+  <ul><li><a href="https://blog-en.beyerdynamic.com/time-travel-100-years-beyerdynamic/" rel="noopener noreferrer" target="_blank">A journey through 100 years of beyerdynamic ↗</a> <small>blog-en.beyerdynamic.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Cuffia_dinamica_-_Museo_scienza_tecnologia_Milano_10600.jpg" rel="noopener noreferrer" target="_blank">Photograph · Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milan · Cuffia dinamica - Museo scienza tecnologia Milano 10600.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/reeves-pcm.html"><small>← Previous</small>Alec Reeves and pulse-code modulation</a><a href="../stories/uniphase.html"><small>Next →</small>Bauer’s directional microphone patent</a></nav>
 </main>
@@ -61,4 +104,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script src="../voice.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

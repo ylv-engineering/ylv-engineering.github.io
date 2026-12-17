@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1911">1911 catalogue</a><span>/</span>94
+  <a href="../">History</a><span>/</span><a href="../#y1911">1911 catalogue</a><span>/</span>96
 </nav>
   <article>
     <header class="story-title"><p class="label">1911 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Dictation</p>
-    <h1>The Dictaphone at the typist’s desk</h1><p class="basis">Documented use · 1911</p></header>
+    <h1>The Dictaphone at the typist’s desk</h1><p class="basis">Documented use · 1911</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Separate the time a letter was dictated from the time a typist was available to take it down.</p></div>
     <div><h2>Drawback</h2><p>Repeated starts and uncertain words make locating a phrase important. Shaving a reusable blank destroys the previous message.</p></div>
     <a class="under" href="../stories/perfected.html">Compare · 1888 · Edison Improved and Perfected phonographs →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="dictation-cylinder" data-study="94" data-kind="cyl" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · The Dictaphone at the typist’s desk</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Speak</button><button type="button" aria-pressed="false"><span>02</span>Pause</button><button type="button" aria-pressed="false"><span>03</span>Repeat</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of dictation cylinder. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-dictation-cylinder.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Speak.</b> Cut dictation onto a rotating blank.</li><li><b>Pause.</b> Pause the travel while a typist catches up.</li><li><b>Repeat.</b> Back up a short distance to repeat the last phrase.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">An office cylinder held working speech. A surviving illustration shows a typist using a Dictaphone in 1911.</p>
         <h2>What did an office need from replay?</h2><p>The speaker moves a recording diaphragm through a speaking tube. A cutter follows the turning wax and leaves the words in its surface. The cylinder can then move to a second desk.</p>
         <p>A typist needs to pause after a phrase, return to an unclear name and resume at the right word. These short movements make access to the groove as important as the total playing time.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The year belongs to the illustration discussed by Sound &amp; Science. It documents a use of the system rather than its invention.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-dictation-cylinder.jpg" class="magnify" data-zoom aria-label="Enlarge image — A wax cylinder in a later Dictaphone, pictured in the 1920s. Look above the cylinder for the head.">
+      <img src="../media/photo-dictation-cylinder.jpg" alt="A wax cylinder in a later Dictaphone, pictured in the 1920s. Look above the cylinder for the head." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A wax cylinder in a later Dictaphone, pictured in the 1920s. Look above the cylinder for the head.<small>Columbia Phonograph Co. · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-dictation-cylinder.svg" class="magnify" data-zoom aria-label="Enlarge image — Dictation → Wax groove → Transcript. What did an office need from replay?">
-      <img src="../media/path-dictation-cylinder.svg" alt="Dictation → Wax groove → Transcript. What did an office need from replay?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-dictation-cylinder.svg" alt="Dictation → Wax groove → Transcript. What did an office need from replay?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Dictation → Wax groove → Transcript. What did an office need from replay?<small>ylv laboratories · explanatory diagram · 1911</small></figcaption>
   </figure>
@@ -53,12 +91,14 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://soundandscience.net/artefacts/dictaphone-dictation-machine/" rel="noopener noreferrer" target="_blank">Sound and Science ↗</a> <small>soundandscience.net</small></li></ul></section>
+  <ul><li><a href="https://soundandscience.net/artefacts/dictaphone-dictation-machine/" rel="noopener noreferrer" target="_blank">Sound and Science ↗</a> <small>soundandscience.net</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Wax_cylinder_in_Dictaphone.jpg" rel="noopener noreferrer" target="_blank">Photograph · Columbia Phonograph Co. · Wax cylinder in Dictaphone.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
-  <nav class="pager" aria-label="Read in sequence"><a href="../stories/met-opera.html"><small>← Previous</small>Opera over the Metropolitan’s rooftop aerial</a><a href="../stories/blue-amberol.html"><small>Next →</small>Blue Amberol cylinders</a></nav>
+  <nav class="pager" aria-label="Read in sequence"><a href="../stories/baldwin-headset.html"><small>← Previous</small>Nathaniel Baldwin’s headset</a><a href="../stories/blue-amberol.html"><small>Next →</small>Blue Amberol cylinders</a></nav>
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

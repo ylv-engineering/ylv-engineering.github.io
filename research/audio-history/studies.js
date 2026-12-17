@@ -1,5 +1,6 @@
 // Illustrated transfers. The same normalized time drives the
 // moving geometry, the reading cursor and the two explanatory traces.
+import {bench,signals} from './workbench.js'
 import {display} from './viewer.js'
 const host=document.getElementById('mechanism')
 const slug=host.dataset.model
@@ -9,6 +10,7 @@ const notes=[[0,0,2],[2,2,1],[4,3,1],[1,4,2],[3,6,1],[5,7,1],[0,8,2],[4,8,2],[2,
 const playing=(t,start,len)=>t*16>=start&&t*16<start+len
 const setting=host.querySelector('.setting select')
 function sample(t){
+ if(host.dataset.kind)return signals(t)
  const a=sin(6*t),b=cos(2*t), pulse=.5+.46*a
  if(setting){
    const grains=slug==='hunnings-granules'
@@ -97,7 +99,7 @@ play.onclick=()=>{
  raf=requestAnimationFrame(tick)
 }
 seek.oninput=()=>{stop();set(+seek.value)}
-const guided=setting||get('.demo-drawings img')?.src.endsWith('.svg')
+const guided=host.dataset.kind||setting||get('.demo-drawings img')?.src.endsWith('.svg')
 steps.forEach((el,i)=>el.onclick=()=>{
  stop()
  set(600*i+(guided?0:i===2?300:120))
@@ -322,7 +324,9 @@ function build(api){
        }}
    }}
  }
- if(slug==='wente-condenser'){
+ if(host.dataset.kind){
+   bench({...api,base,blue,copper,honey,paper,ink,pane,wire,post,drum,disk,spiral,stand,coil,sound,controls})
+ }else if(slug==='wente-condenser'){
    const waves=sound(-3,2),rimGroup=group(base,-1,2)
    rimGroup.rotation.z=-Math.PI/2
    ring(rimGroup,1.32,.085,0,brass)

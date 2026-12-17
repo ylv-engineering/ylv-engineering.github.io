@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
 <link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
@@ -25,21 +26,51 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1950">1950 catalogue</a><span>/</span>148
+  <a href="../">History</a><span>/</span><a href="../#y1950">1950 catalogue</a><span>/</span>160
 </nav>
   <article>
     <header class="story-title"><p class="label">1950 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
-    <h1>RCA Victor adds long-playing albums</h1><p class="basis">Classical catalogue · February</p></header>
+    <h1>RCA Victor adds long-playing albums</h1><p class="basis">Classical catalogue · February</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Offer long classical works on uninterrupted sides while keeping the short selection and automatic changer business.</p></div>
     <div><h2>Drawback</h2><p>One household now needs to identify speed, groove and centre fitting before it can play every record it owns.</p></div>
     <a class="under" href="../stories/rca-45.html">Compare · 1949 · RCA Victor’s 45 rpm changer →</a>
   </div>
-    <div id="speech" class="speech" data-experiment="rca-lp"><h3>What if the player is set to 45?</h3><p>This voice represents a 33⅓ rpm record. The speed ratio sets both the frequency shift and how soon the fourth word arrives.</p>
+    <section id="mechanism" class="study" data-model="rca-lp" data-study="144" data-kind="disc" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · RCA Victor adds long-playing albums</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Choose</button><button type="button" aria-pressed="false"><span>02</span>Speed</button><button type="button" aria-pressed="false"><span>03</span>Trace</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of rca lp. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-rca-lp.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Choose.</b> The programme and its groove geometry determine the playback setting.</li><li><b>Speed.</b> A record intended for 33⅓ turns too quickly at 45.</li><li><b>Trace.</b> Restore the correct speed and use a point sized for the groove.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  <div id="speech" class="speech" data-experiment="rca-lp"><h3>What if the player is set to 45?</h3><p>This voice represents a 33⅓ rpm record. The speed ratio sets both the frequency shift and how soon the fourth word arrives.</p>
    <div class="demo-listen"><label>Player speed <select><option value="45">45 rpm</option><option value="33.333333">33⅓ rpm</option><option value="78">78 rpm</option></select></label>
    <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
    <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div><div class="spread">
+ </div></section><div class="spread">
       <div class="copy"><p class="lead">RCA Victor began issuing ten- and twelve-inch long-playing albums. By 1950 the size of the disc alone was a poor guide to the player it required.</p>
         <h2>What did the format contest leave listeners with?</h2><p>A 33⅓ rpm side played at 45 runs 1.35 times as fast. A one-minute passage finishes in about forty-four seconds and every note rises by the same frequency ratio.</p>
         <p>A speed selector corrects that error. It cannot correct a point too large for the groove, an incompatible arm or the wrong centre fitting. Those remain mechanical questions even in a player with an electronic amplifier.</p>
@@ -47,9 +78,15 @@
         <h3>Reading the evidence</h3><p>The RCA album discography separates early classical releases from later catalogue additions. The format transition was a period of overlap, not a single replacement date.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-rca-lp.jpg" class="magnify" data-zoom aria-label="Enlarge image — Record production at RCA Victor, photographed by Conrad Poirier. The factory had to support a changing range of formats.">
+      <img src="../media/photo-rca-lp.jpg" alt="Record production at RCA Victor, photographed by Conrad Poirier. The factory had to support a changing range of formats." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Record production at RCA Victor, photographed by Conrad Poirier. The factory had to support a changing range of formats.<small>Conrad Poirier · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-rca-lp.svg" class="magnify" data-zoom aria-label="Enlarge image — Speed → Stylus → Programme. What did the format contest leave listeners with?">
-      <img src="../media/path-rca-lp.svg" alt="Speed → Stylus → Programme. What did the format contest leave listeners with?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-rca-lp.svg" alt="Speed → Stylus → Programme. What did the format contest leave listeners with?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Speed → Stylus → Programme. What did the format contest leave listeners with?<small>ylv laboratories · explanatory diagram · 1950</small></figcaption>
   </figure>
@@ -58,7 +95,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.friktech.com/labels/LPM1to99.pdf#page=2" rel="noopener noreferrer" target="_blank">RCA Victor LPM-1 Series ↗</a> <small>friktech.com</small></li></ul></section>
+  <ul><li><a href="https://www.friktech.com/labels/LPM1to99.pdf#page=2" rel="noopener noreferrer" target="_blank">RCA Victor LPM-1 Series ↗</a> <small>friktech.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Feature._The_Recording_Machine_-_R.C.A._Victor_Company_BAnQ_P48S1P10517.jpg" rel="noopener noreferrer" target="_blank">Photograph · Conrad Poirier · Feature. The Recording Machine - R.C.A. Victor Company BAnQ P48S1P10517.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/sony-g-type.html"><small>← Previous</small>Tokyo Tsushin Kogyo G-Type</a><a href="../#catalogue"><small>All entries</small>History</a></nav>
 </main>
@@ -67,4 +105,5 @@
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
 <script src="../voice.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

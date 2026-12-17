@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1928">1928 catalogue</a><span>/</span>118
+  <a href="../">History</a><span>/</span><a href="../#y1928">1928 catalogue</a><span>/</span>122
 </nav>
   <article>
     <header class="story-title"><p class="label">1928 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Tape</p>
-    <h1>Pfleumer’s magnetic paper</h1><p class="basis">Patent</p></header>
+    <h1>Pfleumer’s magnetic paper</h1><p class="basis">Patent</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Replace a heavy continuous metal carrier with an inexpensive backing bearing magnetic particles.</p></div>
     <div><h2>Drawback</h2><p>A weak backing tears. A brittle coating sheds particles and leaves gaps in the recording.</p></div>
     <a class="under" href="../stories/paris-wire.html">Compare · 1900 · Poulsen’s Telegraphone in Paris →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="pfleumer-paper" data-study="147" data-kind="reel" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Pfleumer’s magnetic paper</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Base</button><button type="button" aria-pressed="false"><span>02</span>Coat</button><button type="button" aria-pressed="false"><span>03</span>Write</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of pfleumer paper. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-pfleumer-paper.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Base.</b> A flexible substrate carries the load.</li><li><b>Coat.</b> Magnetic material covers the moving surface.</li><li><b>Write.</b> The head writes into the coating. A missing patch would interrupt the stored pattern.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Fritz Pfleumer proposed a paper carrier coated with magnetic material. The idea allowed the support and recording layer to serve different purposes.</p>
         <h2>Why separate the magnetic layer from the strip?</h2><p>The support takes the pulling force of the reels. A thin coating faces the recording head. Only that layer has to retain a magnetic pattern. The backing can be chosen for flexibility and ease of winding.</p>
         <p>A crease lifts the active layer away from the head. The field from closely spaced magnetic changes falls off rapidly with distance, so a small separation can take the brightness out of a phrase.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The Computer History Museum records earlier proposals as well as Pfleumer’s 1928 patent and licensing to AEG. The commercial Magnetophon followed years later.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-pfleumer-paper.jpg" class="magnify" data-zoom aria-label="Enlarge image — A later open reel of magnetic tape. The thin backing carries a separate magnetic coating.">
+      <img src="../media/photo-pfleumer-paper.jpg" alt="A later open reel of magnetic tape. The thin backing carries a separate magnetic coating." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A later open reel of magnetic tape. The thin backing carries a separate magnetic coating.<small>Toki-ho · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-pfleumer-paper.svg" class="magnify" data-zoom aria-label="Enlarge image — Paper → Coating → Head. Why separate the magnetic layer from the strip?">
-      <img src="../media/path-pfleumer-paper.svg" alt="Paper → Coating → Head. Why separate the magnetic layer from the strip?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-pfleumer-paper.svg" alt="Paper → Coating → Head. Why separate the magnetic layer from the strip?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Paper → Coating → Head. Why separate the magnetic layer from the strip?<small>ylv laboratories · explanatory diagram · 1928</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/" rel="noopener noreferrer" target="_blank">Computer History Museum · From paper to coated tape ↗</a> <small>computerhistory.org</small></li></ul></section>
+  <ul><li><a href="https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/" rel="noopener noreferrer" target="_blank">Computer History Museum · From paper to coated tape ↗</a> <small>computerhistory.org</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Open_reel_audio_tape.jpg" rel="noopener noreferrer" target="_blank">Photograph · Toki-ho · Open reel audio tape.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/radio-transcription.html"><small>← Previous</small>Recorded programmes for radio stations</a><a href="../stories/photophone-film.html"><small>Next →</small>RCA Photophone’s variable-area track</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

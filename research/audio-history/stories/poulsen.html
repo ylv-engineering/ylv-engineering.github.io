@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1898 &nbsp; / &nbsp; Denmark &nbsp; / &nbsp; Experiment</p>
-    <h1>Poulsen magnetic wire apparatus</h1><p class="basis">Recording experiment · 1898</p></header>
+    <h1>Poulsen magnetic wire apparatus</h1><p class="basis">Recording experiment · 1898</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a working magnetic recorder preserve a telephone signal?</p><p>Moving a magnetic head relative to steel wire made it possible to store a telephone signal without a groove.</p></div>
     <div><h2>Drawback</h2><p>The head must move past the pattern again to recover a voltage. See how Smith posed that problem with a coil.</p></div>
     <a class="under" href="../stories/smith-magnetism.html">Compare · 1878 · Oberlin Smith’s magnetic experiments →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="poulsen" data-study="55" data-kind="reel" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Poulsen magnetic wire apparatus</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Steel</button><button type="button" aria-pressed="false"><span>02</span>Write</button><button type="button" aria-pressed="false"><span>03</span>Read</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of poulsen. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-smith-magnetism.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Steel.</b> A steel carrier moves past the poles.</li><li><b>Write.</b> A varying field leaves a magnetic pattern along the steel.</li><li><b>Read.</b> The changing flux can induce a small signal in a listening coil.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Valdemar Poulsen used a telephone microphone signal to vary an electromagnet moving along a steel piano wire. The wire retained the magnetic pattern of his voice.</p>
         <h2>A trace without a groove</h2><p>In the early experiment the electromagnet moved along a wire. In the later illustration two reels move the wire past the head. The difference is mechanical, but the essential quantity in both cases is the changing position of the steel relative to the magnetic field.</p>
         <p>In the lower drawings, follow the path first from transmitter to magnet and then from magnet to receiver. The two circuits explain why a continuous wire can carry a message even when there is nothing for a stylus to trace. The later photograph documents a developed instrument rather than the 1898 test bench.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Separate the experimental wire arrangement from later commercial Telegraphones. Label the date by event and jurisdiction before assigning a patent priority.</p>
       </div>
       <aside aria-label="Story media">
-      <figure id="iles">
+      <figure id="photograph">
+    <a href="../media/photo-smith-magnetism.jpg" class="magnify" data-zoom aria-label="Enlarge image — Poulsen’s later Telegraphone shows one solution to the problem of moving steel past a magnetic head.">
+      <img src="../media/photo-smith-magnetism.jpg" alt="Poulsen’s later Telegraphone shows one solution to the problem of moving steel past a magnetic head." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Poulsen’s later Telegraphone shows one solution to the problem of moving steel past a magnetic head.<small>Photographer unknown · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure id="iles">
     <a href="../media/illo360.jpg" class="magnify" data-zoom aria-label="Enlarge image — A later Telegraphone diagram separates the recording and listening circuits.">
-      <img src="../media/illo360.jpg" alt="A later Telegraphone diagram separates the recording and listening circuits." ><span aria-hidden="true">+</span>
+      <img src="../media/illo360.jpg" alt="A later Telegraphone diagram separates the recording and listening circuits." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>A later Telegraphone diagram separates the recording and listening circuits.<small>George Iles · 1907 · Project Gutenberg</small></figcaption>
   </figure>
@@ -60,7 +98,8 @@
 
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/" rel="noopener noreferrer" target="_blank">1898: Poulsen records voice on magnetic wire ↗</a> <small>computerhistory.org</small></li>
-<li><a href="https://www.gutenberg.org/cache/epub/48454/pg48454-images.html#Fig208" rel="noopener noreferrer" target="_blank">George Iles · Inventors at Work (1907), pp. 313–315 ↗</a> <small>gutenberg.org</small></li></ul></section>
+<li><a href="https://www.gutenberg.org/cache/epub/48454/pg48454-images.html#Fig208" rel="noopener noreferrer" target="_blank">George Iles · Inventors at Work (1907), pp. 313–315 ↗</a> <small>gutenberg.org</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Telegraphon.jpg" rel="noopener noreferrer" target="_blank">Photograph · Photographer unknown · Telegraphon.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/lioret-weights.html"><small>← Previous</small>Lioret three-weight phonograph</a><a href="../stories/columbia-q.html"><small>Next →</small>Columbia Type Q</a></nav>
 </main>
@@ -68,4 +107,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

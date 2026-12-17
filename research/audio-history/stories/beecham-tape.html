@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1936">1936 catalogue</a><span>/</span>129
+  <a href="../">History</a><span>/</span><a href="../#y1936">1936 catalogue</a><span>/</span>137
 </nav>
   <article>
     <header class="story-title"><p class="label">1936 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Recording</p>
-    <h1>Beecham’s orchestra on Type C tape</h1><p class="basis">Ludwigshafen · 19 November</p></header>
+    <h1>Beecham’s orchestra on Type C tape</h1><p class="basis">Ludwigshafen · 19 November</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Test a new tape stock on quiet passages, forceful peaks and sustained notes in one continuous performance.</p></div>
     <div><h2>Drawback</h2><p>Tape noise masks the softest sounds. Large excursions can enter a nonlinear region and add harmonics.</p></div>
     <a class="under" href="../stories/magnetophon.html">Compare · 1935 · AEG and BASF’s Magnetophon →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="beecham-tape" data-study="125" data-kind="reel" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Beecham’s orchestra on Type C tape</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Capture</button><button type="button" aria-pressed="false"><span>02</span>Store</button><button type="button" aria-pressed="false"><span>03</span>Replay</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of beecham tape. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-beecham-tape.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Capture.</b> An orchestra supplies a constantly changing signal.</li><li><b>Store.</b> The moving coating holds a sequence of magnetic changes.</li><li><b>Replay.</b> A reproducing head follows the stored pattern after the musicians stop.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">BASF technicians recorded Sir Thomas Beecham and the London Philharmonic in the company’s auditorium. The concert tested a whole recording chain under performance conditions.</p>
         <h2>What does an orchestra reveal about tape?</h2><p>A steady note exposes variations in transport speed. A pause exposes the background noise. A rapid crescendo tests the headroom between an adequate signal and magnetic overload.</p>
         <p>Raising the recording level helps the quiet passage sit above the noise floor. The same change leaves less room for a loud peak. This compromise made improvements to the magnetization process especially valuable.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Engel and Hammar identify the Type C test and venue. The concert preceded the German wartime adoption of high-frequency bias.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-beecham-tape.jpg" class="magnify" data-zoom aria-label="Enlarge image — Thomas Beecham, photographed in the 1940s.">
+      <img src="../media/photo-beecham-tape.jpg" alt="Thomas Beecham, photographed in the 1940s." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Thomas Beecham, photographed in the 1940s.<small>Unknown employee(s) of RCO · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-beecham-tape.svg" class="magnify" data-zoom aria-label="Enlarge image — Orchestra → Tape → Replay. What does an orchestra reveal about tape?">
-      <img src="../media/path-beecham-tape.svg" alt="Orchestra → Tape → Replay. What does an orchestra reveal about tape?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-beecham-tape.svg" alt="Orchestra → Tape → Replay. What does an orchestra reveal about tape?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Orchestra → Tape → Replay. What does an orchestra reveal about tape?<small>ylv laboratories · explanatory diagram · 1936</small></figcaption>
   </figure>
@@ -53,12 +91,14 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://aes.org/wp-content/uploads/2025/03/Engel_Hammar-Magnetic_Tape_History.pdf#page=4" rel="noopener noreferrer" target="_blank">Engel and Hammar · The Type C concert test ↗</a> <small>aes.org</small></li></ul></section>
+  <ul><li><a href="https://aes.org/wp-content/uploads/2025/03/Engel_Hammar-Magnetic_Tape_History.pdf#page=4" rel="noopener noreferrer" target="_blank">Engel and Hammar · The Type C concert test ↗</a> <small>aes.org</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Sir_Thomas_Beecham_1940s.jpg" rel="noopener noreferrer" target="_blank">Photograph · Unknown employee(s) of RCO · Sir Thomas Beecham 1940s.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
-  <nav class="pager" aria-label="Read in sequence"><a href="../stories/magnetophon.html"><small>← Previous</small>AEG and BASF’s Magnetophon</a><a href="../stories/reeves-pcm.html"><small>Next →</small>Alec Reeves and pulse-code modulation</a></nav>
+  <nav class="pager" aria-label="Read in sequence"><a href="../stories/hammond-organ.html"><small>← Previous</small>Hammond tonewheel organ</a><a href="../stories/reeves-pcm.html"><small>Next →</small>Alec Reeves and pulse-code modulation</a></nav>
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

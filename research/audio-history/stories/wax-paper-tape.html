@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1886 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Experiment</p>
-    <h1>Bell–Tainter wax-paper tape recorder</h1><p class="basis">US 341214 · 4 May</p></header>
+    <h1>Bell–Tainter wax-paper tape recorder</h1><p class="basis">US 341214 · 4 May</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a long recording fit into a smaller machine?</p><p>Reels store a long track in a compact space and let the operator wind it back.</p></div>
     <div><h2>Drawback</h2><p>Wax still needs a physical groove. What if the strip could carry an invisible pattern instead?</p></div>
     <a class="under" href="../stories/smith-magnetism.html">Compare · 1878 · Oberlin Smith’s magnetic experiments →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="wax-paper-tape" data-study="20" data-kind="reel" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Bell–Tainter wax-paper tape recorder</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Feed</button><button type="button" aria-pressed="false"><span>02</span>Support</button><button type="button" aria-pressed="false"><span>03</span>Cut</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of wax paper tape. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-volta-air.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Feed.</b> Draw the strip off the supply reel with the wax face exposed.</li><li><b>Support.</b> The backing under the point resists the load from the cutter.</li><li><b>Cut.</b> A groove travels away from the point on the strip. Keep the tension steady.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">A hand-driven mechanism moved a waxed paper strip 3/16 inch wide between eight-inch reels. A mica diaphragm drove a sharp cutting point. A different head traced the groove for listening through a tube.</p>
         <h2>A tape machine before magnetic tape</h2><p>The paper strip ran from a supply reel round a flanged pulley and onto a second reel. At the pulley the recording head had a firm backing against which to cut the wax coating. Moving the head across the narrow strip provided room for more than one track.</p>
         <p>Look for the shared mounting points in the patent drawing. A mica diaphragm and cutter occupied the position during recording. A different assembly with a tracing point, rubber diaphragm and ear tube served during playback. The mechanism stores a groove along the length of a strip. There is no magnetic head in that path.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The Smithsonian account describes brittle tape and warped reels. Document the path, flanges and interchangeable heads without threading surviving material.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-volta-air.jpg" class="magnify" data-zoom aria-label="Enlarge image — A Volta graphophone for comparison. Look for the supported recording surface and the mechanical head above it.">
+      <img src="../media/photo-volta-air.jpg" alt="A Volta graphophone for comparison. Look for the supported recording surface and the mechanical head above it." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A Volta graphophone for comparison. Look for the supported recording surface and the mechanical head above it.<small>Daderot · CC0 1.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/publicdomain/zero/1.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/i013.jpg" class="magnify" data-zoom aria-label="Enlarge image — Patent 341214, 1886. Look for the pair of reels and the path of the recording strip.">
-      <img src="../media/i013.jpg" alt="Patent 341214, 1886. Look for the pair of reels and the path of the recording strip." ><span aria-hidden="true">+</span>
+      <img src="../media/i013.jpg" alt="Patent 341214, 1886. Look for the pair of reels and the path of the recording strip." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Patent 341214, 1886. Look for the pair of reels and the path of the recording strip.<small>Bell and Tainter · fig. 4</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" rel="noopener noreferrer" target="_blank">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a> <small>gutenberg.org</small></li></ul></section>
+  <ul><li><a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" rel="noopener noreferrer" target="_blank">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a> <small>gutenberg.org</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Graphophone_with_wax_recording_of_Alexander_Melville_Bell%2C_Alexander_Graham_Bell%2C_deposited_in_October_1881_-_National_Museum_of_American_History_-_DSC00104.jpg" rel="noopener noreferrer" target="_blank">Photograph · Daderot · Graphophone with wax recording of Alexander Melville Bell, Alexander Graham Bell, deposited in October 1881 - National Museum of American History - DSC00104.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/wax-graphophone.html"><small>← Previous</small>Bell–Tainter cylinder graphophone</a><a href="../stories/travelling-table.html"><small>Next →</small>Tainter moving-turntable graphophone</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

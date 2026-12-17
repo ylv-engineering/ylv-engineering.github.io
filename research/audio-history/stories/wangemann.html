@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1889 &nbsp; / &nbsp; Europe &nbsp; / &nbsp; System</p>
-    <h1>Wangemann’s travelling recording equipment</h1><p class="basis">Tour · 1889–90</p></header>
+    <h1>Wangemann’s travelling recording equipment</h1><p class="basis">Tour · 1889–90</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-19">Listen ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could the recording room travel to the performer?</p><p>Travelling equipment could capture performers in their own rooms.</p></div>
     <div><h2>Drawback</h2><p>The cylinder can outlive the itinerary. Without notes, a listener may have no way to identify a speaker or place.</p></div>
     <a class="under" href="../stories/fewkes.html">Compare · 1890 · Fewkes field recording cylinders →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="wangemann" data-study="28" data-kind="cyl" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Wangemann’s travelling recording equipment</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Begin</button><button type="button" aria-pressed="false"><span>02</span>Message</button><button type="button" aria-pressed="false"><span>03</span>End</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of wangemann. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/wangemann.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Begin.</b> The announcer and player share one continuous length of wax.</li><li><b>Message.</b> The carriage keeps advancing through pauses as well as notes.</li><li><b>End.</b> Once the point reaches the far end, another take needs fresh space.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Edison representative Theo Wangemann took cylinder recording into exhibition spaces, private rooms and musical performances. The park’s archive follows the route from Paris to Germany and Austria.</p>
         <h2>From a public exhibition to a family message</h2><p>Wangemann appears on both sides of the recording horn. In West Orange he accompanied Effie Stewart on piano. In Paris he recorded a quartet. By the following January his own voice was among those sending a message to a relative in Chicago.</p>
         <p>The park numbers let us compare two takes made at Kreisau on 21 October. Follow Moltke’s delivery across the pair, then compare the piano performances from Vienna and Cologne. A single speaker on the same day gives a closer comparison than two instruments recorded in different rooms. One undated English letter remains outside the firm itinerary.</p>
@@ -42,7 +74,7 @@
         <h3>Reading the evidence</h3><p>This is a documented working practice. The transfers alone cannot identify a machine serial or the exact horn at every session. Keep EDIS accession numbers with their individual takes.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
     <a href="../media/wangemann.jpg" class="magnify" data-zoom aria-label="Enlarge image — Theo Wangemann, Berlin. The park caption gives 1889. His tour continued into 1890.">
       <img src="../media/wangemann.jpg" alt="Theo Wangemann, Berlin. The park caption gives 1889. His tour continued into 1890." ><span aria-hidden="true">+</span>
     </a>
@@ -192,4 +224,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

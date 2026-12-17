@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1915">1915 catalogue</a><span>/</span>99
+  <a href="../">History</a><span>/</span><a href="../#y1915">1915 catalogue</a><span>/</span>101
 </nav>
   <article>
     <header class="story-title"><p class="label">1915 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Loudspeaker</p>
-    <h1>Jensen and Pridham’s outdoor loudspeaker</h1><p class="basis">Golden Gate Park · December</p></header>
+    <h1>Jensen and Pridham’s outdoor loudspeaker</h1><p class="basis">Golden Gate Park · December</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Project speech outdoors beyond the range of a passive speaking horn.</p></div>
     <div><h2>Drawback</h2><p>A horn directs energy unevenly. A listener well to one side can hear a different balance from someone on axis.</p></div>
     <a class="under" href="../stories/chalk-receiver.html">Compare · 1879 · Edison’s loud-speaking telephone →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="magnavox-park" data-study="99" data-kind="horn" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Jensen and Pridham’s outdoor loudspeaker</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Current</button><button type="button" aria-pressed="false"><span>02</span>Coil</button><button type="button" aria-pressed="false"><span>03</span>Project</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of magnavox park. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-magnavox-park.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Current.</b> An amplified signal supplies current to the winding.</li><li><b>Coil.</b> The winding drives a diaphragm in the magnetic gap.</li><li><b>Project.</b> The expanding horn channels that motion toward the audience.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Input vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Outlet vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">An outdoor demonstration in San Francisco put the moving coil to a practical test. A small motion at the microphone had to move a great deal of air at the far end.</p>
         <h2>How can a small coil address a crowd?</h2><p>Run the speech current through a coil in a magnetic gap. The current and field exert a force. Reverse the current and the force reverses. A diaphragm attached to the coil follows that motion.</p>
         <p>The narrow throat loads the diaphragm. An expanding passage couples it to a broad mouth, helping transfer energy into the air. The electrical source supplies the power the speaker’s lungs could never deliver alone.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Contemporary public address and later domestic cone speakers share an actuator. Their acoustic loading and intended listening distances differ.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-magnavox-park.jpg" class="magnify" data-zoom aria-label="Enlarge image — Magnavox PX-4 horn loudspeaker, a later example of the company’s acoustic loading.">
+      <img src="../media/photo-magnavox-park.jpg" alt="Magnavox PX-4 horn loudspeaker, a later example of the company’s acoustic loading." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Magnavox PX-4 horn loudspeaker, a later example of the company’s acoustic loading.<small>Badseed · CC BY-SA 3.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by-sa/3.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-magnavox-park.svg" class="magnify" data-zoom aria-label="Enlarge image — Microphone → Voice coil → Horn. How can a small coil address a crowd?">
-      <img src="../media/path-magnavox-park.svg" alt="Microphone → Voice coil → Horn. How can a small coil address a crowd?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-magnavox-park.svg" alt="Microphone → Voice coil → Horn. How can a small coil address a crowd?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Microphone → Voice coil → Horn. How can a small coil address a crowd?<small>ylv laboratories · explanatory diagram · 1915</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://acousticsresearchcentre.no/a-brief-history-of-electroacoustics-pt-4-early-moving-coil-loudspeakers-2/" rel="noopener noreferrer" target="_blank">A brief history of electroacoustics, pt. 4 · Early moving coil loudspeakers ↗</a> <small>acousticsresearchcentre.no</small></li></ul></section>
+  <ul><li><a href="https://acousticsresearchcentre.no/a-brief-history-of-electroacoustics-pt-4-early-moving-coil-loudspeakers-2/" rel="noopener noreferrer" target="_blank">A brief history of electroacoustics, pt. 4 · Early moving coil loudspeakers ↗</a> <small>acousticsresearchcentre.no</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Magnavox_PX-4_loudspeaker.JPG" rel="noopener noreferrer" target="_blank">Photograph · Badseed · Magnavox PX-4 loudspeaker.JPG ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/transcontinental.html"><small>← Previous</small>The transcontinental telephone line</a><a href="../stories/wente-condenser.html"><small>Next →</small>Wente’s condenser transmitter</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

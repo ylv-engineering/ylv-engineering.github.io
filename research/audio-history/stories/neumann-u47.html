@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1949">1949 catalogue</a><span>/</span>146
+  <a href="../">History</a><span>/</span><a href="../#y1949">1949 catalogue</a><span>/</span>158
 </nav>
   <article>
     <header class="story-title"><p class="label">1949 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Microphone</p>
-    <h1>Neumann U 47</h1><p class="basis">Introduction</p></header>
+    <h1>Neumann U 47</h1><p class="basis">Introduction</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Choose between a focused voice and a fuller room perspective without removing the microphone or swapping heads.</p></div>
     <div><h2>Drawback</h2><p>Changing the pattern also changes the contribution of reflections and the bass response close to a source.</p></div>
     <a class="under" href="../stories/neumann-bottle.html">Compare · 1928 · Neumann CMV 3 →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="neumann-u47" data-study="142" data-kind="polar" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Neumann U 47</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Front</button><button type="button" aria-pressed="false"><span>02</span>Combine</button><button type="button" aria-pressed="false"><span>03</span>Rear</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of neumann u47. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-neumann-u47.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Front.</b> The front diaphragm faces the source.</li><li><b>Combine.</b> Bringing in the second side changes the directional weighting.</li><li><b>Rear.</b> Compare the rear response after changing from cardioid to an ideal omnidirectional pattern.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Source angle<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Sensitivity<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">The U 47 brought a switchable directional response to Neumann’s valve condenser line. The change takes place electrically at the capsule.</p>
         <h2>How can one microphone change its listening direction?</h2><p>Imagine combining two opposite-facing cardioid responses. Use the front response by itself for a forward preference. Combine corresponding front and rear contributions and the idealized result approaches omnidirectional pickup.</p>
         <p>A voice on axis may stay prominent in both settings while a wall reflection behind the microphone changes markedly. At close range, a pressure-gradient component can also emphasize bass.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Neumann dates the introduction to 1949. The two ideal patterns simplify a response that in practice varies with frequency and the microphone body.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-neumann-u47.jpg" class="magnify" data-zoom aria-label="Enlarge image — Neumann U 47 from Radio Belgrade. The grille protects the capsule above the cylindrical amplifier body.">
+      <img src="../media/photo-neumann-u47.jpg" alt="Neumann U 47 from Radio Belgrade. The grille protects the capsule above the cylindrical amplifier body." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Neumann U 47 from Radio Belgrade. The grille protects the capsule above the cylindrical amplifier body.<small>Goldfinger at Serbian Wikipedia · CC BY-SA 3.0 RS · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by-sa/3.0/rs/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-neumann-u47.svg" class="magnify" data-zoom aria-label="Enlarge image — Front capsule → Rear response → Pattern. How can one microphone change its listening direction?">
-      <img src="../media/path-neumann-u47.svg" alt="Front capsule → Rear response → Pattern. How can one microphone change its listening direction?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-neumann-u47.svg" alt="Front capsule → Rear response → Pattern. How can one microphone change its listening direction?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Front capsule → Rear response → Pattern. How can one microphone change its listening direction?<small>ylv laboratories · explanatory diagram · 1949</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.neumann.com/en-gb/products/historical/u-47" rel="noopener noreferrer" target="_blank">U 47 - Switchable Condenser Microphone ↗</a> <small>neumann.com</small></li></ul></section>
+  <ul><li><a href="https://www.neumann.com/en-gb/products/historical/u-47" rel="noopener noreferrer" target="_blank">U 47 - Switchable Condenser Microphone ↗</a> <small>neumann.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Microphone_Neumann_U-47_(1949).jpg" rel="noopener noreferrer" target="_blank">Photograph · Goldfinger at Serbian Wikipedia · Microphone Neumann U-47 (1949).jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/rca-45.html"><small>← Previous</small>RCA Victor’s 45 rpm changer</a><a href="../stories/sony-g-type.html"><small>Next →</small>Tokyo Tsushin Kogyo G-Type</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

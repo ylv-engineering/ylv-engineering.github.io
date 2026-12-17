@@ -13,7 +13,7 @@ const content = new Map(pages.map(f=>[f,fs.readFileSync(f,'utf8')]))
 assert.equal(content.size, pages.length)
 assert.equal(records.length, stories.length)
 assert.deepEqual(order.slice().sort((a,b)=>a-b), stories.map((_,i)=>i+1))
-const hashes = new Set()
+const hashes = new Set(),thumbnails=new Set()
 const years = new Set()
 for(const [i,n] of order.entries()){
   const [year] = records[n-1]
@@ -37,13 +37,23 @@ for(const [i,n] of order.entries()){
   for(const j of [i-1,i+1]){
     if(order[j]) assert(pager.includes('../'+storyPath(order[j])),slug)
   }
-  if(+year>=1900){
+  assert(cases[slug]&&html.includes('<canvas'),slug)
+  assert(stories[n-1].photo&&html.includes(media[stories[n-1].photo]),slug)
+  assert(html.split('id="photograph"')[1]?.split('</figure>')[0].includes(media[stories[n-1].photo]),slug)
+  const story=stories[n-1]
+  const image=media[story.photo]
+  assert(/\.(?:png|jpg|jpeg|gif)$/i.test(image),slug+' needs a photograph')
+  const thumbnail=story.preview?'media/model-'+slug+'.jpg':image
+  const digest=crypto.createHash('sha256').update(fs.readFileSync(thumbnail)).digest('hex')
+  assert(!thumbnails.has(digest),'Duplicate thumbnail for '+slug)
+  thumbnails.add(digest)
+  if(media['path-'+slug]){
     const item=stories[n-1]
     assert(item.stages?.length===3&&html.includes('media/path-'+slug+'.svg'),slug)
     assert.equal(html.includes('<canvas'),Boolean(cases[slug]),slug)
     if(item.listening)assert(html.includes('data-experiment=')&&html.includes('voice.js'),slug)
   }
-  if(+year<=1885||cases[slug]){
+  if(stories[n-1].preview){
     assert(cases[slug]||references[slug]||stills.includes(slug),slug)
     const photo = fs.readFileSync('media/model-'+slug+'.jpg')
     const hash = crypto.createHash('sha256').update(photo).digest('hex')

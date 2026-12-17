@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1912">1912 catalogue</a><span>/</span>96
+  <a href="../">History</a><span>/</span><a href="../#y1912">1912 catalogue</a><span>/</span>98
 </nav>
   <article>
     <header class="story-title"><p class="label">1912 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
-    <h1>Edison Diamond Disc</h1><p class="basis">Player development</p></header>
+    <h1>Edison Diamond Disc</h1><p class="basis">Player development</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Make the groove carry fine changes of depth while a mechanism supplies the slow inward travel.</p></div>
     <div><h2>Drawback</h2><p>A dedicated reproducer and mechanical feed tie the record to a particular system. A lateral steel-needle player can damage the surface.</p></div>
     <a class="under" href="../stories/pathe-sapphire.html">Compare · 1905 · Pathé’s sapphire discs →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="diamond-disc" data-study="96" data-kind="disc" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Edison Diamond Disc</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Screw</button><button type="button" aria-pressed="false"><span>02</span>Diamond</button><button type="button" aria-pressed="false"><span>03</span>Depth</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of diamond disc. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-diamond-disc.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Screw.</b> The drive advances the head at the average groove pitch.</li><li><b>Diamond.</b> A diamond rests on the moving floor of the groove.</li><li><b>Depth.</b> Watch the vertical vibration superimposed on the slow inward travel.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Edison transferred vertical recording to a thick flat disc. The machine took responsibility for advancing the reproducer.</p>
         <h2>Why drive the arm from the motor?</h2><p>Separate two movements. The motor carries the head gradually across the disc. At the same time a diamond follows much faster rises and falls in the bottom of the groove.</p>
         <p>A typical lateral machine lets the spiral walls carry the arm towards the centre. Matching dimensions and rotational speed alone cannot make those two systems interchangeable.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The Library of Congress describes three basic player models developed by the end of 1912. This is a development date, distinct from the subsequent expansion of sales.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-diamond-disc.jpg" class="magnify" data-zoom aria-label="Enlarge image — Edison Diamond Disc phonograph, circa 1920, at the Nethercutt Collection.">
+      <img src="../media/photo-diamond-disc.jpg" alt="Edison Diamond Disc phonograph, circa 1920, at the Nethercutt Collection." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Edison Diamond Disc phonograph, circa 1920, at the Nethercutt Collection.<small>Daderot · CC0 1.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/publicdomain/zero/1.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-diamond-disc.svg" class="magnify" data-zoom aria-label="Enlarge image — Feed screw → Diamond → Vertical cut. Why drive the arm from the motor?">
-      <img src="../media/path-diamond-disc.svg" alt="Feed screw → Diamond → Vertical cut. Why drive the arm from the motor?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-diamond-disc.svg" alt="Feed screw → Diamond → Vertical cut. Why drive the arm from the motor?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Feed screw → Diamond → Vertical cut. Why drive the arm from the motor?<small>ylv laboratories · explanatory diagram · 1912</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/" rel="noopener noreferrer" target="_blank">History of the Edison Disc Phonograph ↗</a> <small>loc.gov</small></li></ul></section>
+  <ul><li><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/" rel="noopener noreferrer" target="_blank">History of the Edison Disc Phonograph ↗</a> <small>loc.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Edison_Diamond_Disc_Phonograph_Player%2C_Thomas_A._Edison_Inc.%2C_c._1920_-_Nethercutt_Collection_-_Los_Angeles%2C_CA_-_DSC02274.jpg" rel="noopener noreferrer" target="_blank">Photograph · Daderot · Edison Diamond Disc Phonograph Player, Thomas A. Edison Inc., c. 1920 - Nethercutt Collection - Los Angeles, CA - DSC02274.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/blue-amberol.html"><small>← Previous</small>Blue Amberol cylinders</a><a href="../stories/kinetophone-1913.html"><small>Next →</small>Edison’s projecting Kinetophone</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

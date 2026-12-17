@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1919">1919 catalogue</a><span>/</span>103
+  <a href="../">History</a><span>/</span><a href="../#y1919">1919 catalogue</a><span>/</span>105
 </nav>
   <article>
     <header class="story-title"><p class="label">1919 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
-    <h1>Gennett’s lateral records</h1><p class="basis">April releases</p></header>
+    <h1>Gennett’s lateral records</h1><p class="basis">April releases</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Reach owners of lateral machines without requiring a new reproducer for every label.</p></div>
     <div><h2>Drawback</h2><p>Compatibility in groove direction leaves differences in speed, groove dimensions and playback wear unresolved.</p></div>
     <a class="under" href="../stories/berliner.html">Compare · 1887 · Berliner gramophone →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="gennett-lateral" data-study="103" data-kind="disc" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Gennett’s lateral records</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Side</button><button type="button" aria-pressed="false"><span>02</span>Needle</button><button type="button" aria-pressed="false"><span>03</span>Lever</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of gennett lateral. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-gennett-lateral.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Side.</b> Look for the red tip moving across the radius.</li><li><b>Needle.</b> The needle rocks from side to side rather than riding a changing depth.</li><li><b>Lever.</b> A lever passes this motion to the sound box.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Gennett entered the lateral market while Victor and Columbia held a formidable position in American disc recording.</p>
         <h2>Who could make records for an existing player?</h2><p>Trace one groove from above. The centre line wanders across the spiral while its nominal depth stays nearly steady. A needle following the walls rocks the pickup sideways.</p>
         <p>A listener with a compatible sound box could now buy programmes from an additional supplier. That gave a legal dispute about a mechanical movement consequences for the music available in shops.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The Library of Congress separates the April issues, the October injunction decision and the later court ruling in 1922. These were distinct events.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-gennett-lateral.jpg" class="magnify" data-zoom aria-label="Enlarge image — Gramophone diaphragms in Kanazawa. A lateral groove needs a mechanical path from the moving needle to the membrane.">
+      <img src="../media/photo-gennett-lateral.jpg" alt="Gramophone diaphragms in Kanazawa. A lateral groove needs a mechanical path from the moving needle to the membrane." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Gramophone diaphragms in Kanazawa. A lateral groove needs a mechanical path from the moving needle to the membrane.<small>Daderot · CC0 1.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/publicdomain/zero/1.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-gennett-lateral.svg" class="magnify" data-zoom aria-label="Enlarge image — Side cut → Needle → Sound box. Who could make records for an existing player?">
-      <img src="../media/path-gennett-lateral.svg" alt="Side cut → Needle → Sound box. Who could make records for an existing player?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-gennett-lateral.svg" alt="Side cut → Needle → Sound box. Who could make records for an existing player?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Side cut → Needle → Sound box. Who could make records for an existing player?<small>ylv laboratories · explanatory diagram · 1919</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf" rel="noopener noreferrer" target="_blank">Library of Congress · Recorded sound timeline ↗</a> <small>loc.gov</small></li></ul></section>
+  <ul><li><a href="https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf" rel="noopener noreferrer" target="_blank">Library of Congress · Recorded sound timeline ↗</a> <small>loc.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Gramophone_diaphragms_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC01026.jpg" rel="noopener noreferrer" target="_blank">Photograph · Daderot · Gramophone diaphragms - Kanazawa Phonograph Museum - Kanazawa, Japan - DSC01026.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/superheterodyne.html"><small>← Previous</small>Armstrong’s superheterodyne receiver</a><a href="../stories/abbey-recording.html"><small>Next →</small>A microphone at Westminster Abbey</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

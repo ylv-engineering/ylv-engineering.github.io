@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1924">1924 catalogue</a><span>/</span>109
+  <a href="../">History</a><span>/</span><a href="../#y1924">1924 catalogue</a><span>/</span>111
 </nav>
   <article>
     <header class="story-title"><p class="label">1924 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Microphone</p>
-    <h1>The Marconi–Sykes microphone outdoors</h1><p class="basis">Nightingale broadcasts</p></header>
+    <h1>The Marconi–Sykes microphone outdoors</h1><p class="basis">Nightingale broadcasts</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Detect a quiet, unpredictable outdoor source while keeping the musician intelligible.</p></div>
     <div><h2>Drawback</h2><p>The same sensitivity captures insects, wind and other nearby sounds. More gain cannot separate them.</p></div>
     <a class="under" href="../stories/magnavox-park.html">Compare · 1915 · Jensen and Pridham’s outdoor loudspeaker →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="nightingale" data-study="108" data-kind="route" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · The Marconi–Sykes microphone outdoors</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Bird</button><button type="button" aria-pressed="false"><span>02</span>Distance</button><button type="button" aria-pressed="false"><span>03</span>Relay</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of nightingale. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-nightingale.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Bird.</b> The outdoor microphone receives a nearby performance.</li><li><b>Distance.</b> A more distant source reaches the same microphone at a lower level.</li><li><b>Relay.</b> The line carries the mixture. Moving the microphone changes the balance before transmission.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Source<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Receiver<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">The BBC’s garden broadcasts paired Beatrice Harrison’s cello with birdsong. A microphone usually associated with studio work had to operate outside.</p>
         <h2>How do you pick up a bird beside a cello?</h2><p>A moving conductor in a magnetic field develops a voltage. Attach the conductor to a diaphragm and sound supplies that motion. This reverses the energy conversion in a moving-coil loudspeaker.</p>
         <p>Place the microphone closer to the cello and the player gains level relative to the garden. Move it away and the balance shifts towards the surrounding space. There is no separate channel for the bird.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The Science Museum connects this type of microphone to the 1924 broadcasts. Its object history does not authenticate every later recording of the event.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-nightingale.jpg" class="magnify" data-zoom aria-label="Enlarge image — A Marconi–Reisz microphone, another approach to microphone construction in early broadcasting. The outdoor experiment used a moving coil.">
+      <img src="../media/photo-nightingale.jpg" alt="A Marconi–Reisz microphone, another approach to microphone construction in early broadcasting. The outdoor experiment used a moving coil." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A Marconi–Reisz microphone, another approach to microphone construction in early broadcasting. The outdoor experiment used a moving coil.<small>Jan Kameníček · CC BY-SA 4.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-nightingale.svg" class="magnify" data-zoom aria-label="Enlarge image — Garden → Moving coil → Line. How do you pick up a bird beside a cello?">
-      <img src="../media/path-nightingale.svg" alt="Garden → Moving coil → Line. How do you pick up a bird beside a cello?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-nightingale.svg" alt="Garden → Moving coil → Line. How do you pick up a bird beside a cello?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Garden → Moving coil → Line. How do you pick up a bird beside a cello?<small>ylv laboratories · explanatory diagram · 1924</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co8355868/marconi-sykes-magnetophone-microphone-microphone" rel="noopener noreferrer" target="_blank">Marconi-Sykes Magnetophone microphone ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li></ul></section>
+  <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co8355868/marconi-sykes-magnetophone-microphone-microphone" rel="noopener noreferrer" target="_blank">Marconi-Sykes Magnetophone microphone ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Marconi_Reisz_microphone.jpg" rel="noopener noreferrer" target="_blank">Photograph · Jan Kameníček · Marconi Reisz microphone.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/phonofilm.html"><small>← Previous</small>De Forest Phonofilm</a><a href="../stories/orthophonic.html"><small>Next →</small>Victor Orthophonic Credenza</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

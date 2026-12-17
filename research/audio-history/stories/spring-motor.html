@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1895 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
-    <h1>Edison Spring Motor phonograph</h1><p class="basis">Appearance 1895 · announcement 1896</p></header>
+    <h1>Edison Spring Motor phonograph</h1><p class="basis">Appearance 1895 · announcement 1896</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a cylinder play in a home without an electrical supply?</p><p>Stored spring energy could turn a cylinder without an electrical supply.</p></div>
     <div><h2>Drawback</h2><p>Playing time still depended on the wind. How did the drive fit into a household machine?</p></div>
     <a class="under" href="../stories/edison-home.html">Compare · 1896 · Edison Home phonograph →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="spring-motor" data-study="42" data-kind="cyl" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Edison Spring Motor phonograph</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Wind</button><button type="button" aria-pressed="false"><span>02</span>Store</button><button type="button" aria-pressed="false"><span>03</span>Run</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of spring motor. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-spring-motor.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Wind.</b> Wind the spring with the handle.</li><li><b>Store.</b> The barrel holds the stored energy while the mechanism waits.</li><li><b>Run.</b> Release the drive. The cylinder can now turn without a battery or continuous cranking.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">A wound spring supplied the energy to turn the cylinder. This helped bring a self-contained machine into homes without the electrical arrangements used by some earlier models.</p>
         <h2>What winding changed</h2><p>A hand crank can supply motion directly, but the hand then has to follow the music for the whole performance. In a spring drive the work is stored before playback. The gear train releases it, and a governor limits the speed as the spring unwinds.</p>
         <p>That separation gave the operator time to manage a record and a listening horn. It also made the winding key part of the working equipment. In the later dealer illustration, locate the winding handle on the side and compare its position with the feed mechanism above. This drawing illustrates the layout of a later outfit.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Keep the physical appearance of the machine distinct from the commercial announcement. Compare cabinet, motor and reproducer with evidence from the same period.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-spring-motor.jpg" class="magnify" data-zoom aria-label="Enlarge image — A speed governor from a later Victrola. The player still needs a way to regulate speed after winding.">
+      <img src="../media/photo-spring-motor.jpg" alt="A speed governor from a later Victrola. The player still needs a way to regulate speed after winding." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A speed governor from a later Victrola. The player still needs a way to regulate speed after winding.<small>Infrogmation of New Orleans · modification by Wiki LIC · CC BY-SA 4.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/1898-12-19.jpg" class="magnify" data-zoom aria-label="Enlarge image — A New York dealer advertises machines alongside originals and duplicates.">
-      <img src="../media/1898-12-19.jpg" alt="A New York dealer advertises machines alongside originals and duplicates." ><span aria-hidden="true">+</span>
+      <img src="../media/1898-12-19.jpg" alt="A New York dealer advertises machines alongside originals and duplicates." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>A New York dealer advertises machines alongside originals and duplicates.<small>The Phonoscope · December 1898, p. 19 · Library of Congress</small></figcaption>
   </figure>
@@ -62,6 +100,7 @@
   <ul><li><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" rel="noopener noreferrer" target="_blank">History of the Cylinder Phonograph ↗</a> <small>loc.gov</small></li>
 <li><a href="https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/north-american-phonograph-company/" rel="noopener noreferrer" target="_blank">North American Phonograph Company ↗</a> <small>loc.gov</small></li>
 <li><a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1898-12/phonoscope13hunt-1898-12.pdf#page=19" rel="noopener noreferrer" target="_blank">The Phonoscope · December 1898, p. 19 ↗</a> <small>tile.loc.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Victor-Victrola_wind_up_phonograph_parts_01_modified.jpg" rel="noopener noreferrer" target="_blank">Photograph · Infrogmation of New Orleans · modification by Wiki LIC · Victor-Victrola wind up phonograph parts 01 modified.jpg ↗</a> <small>commons.wikimedia.org</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/type-m.html"><small>← Previous</small>Edison Type M listening set</a><a href="../stories/perfected-graphophone.html"><small>Next →</small>Columbia Type F Perfected Graphophone</a></nav>
@@ -70,4 +109,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

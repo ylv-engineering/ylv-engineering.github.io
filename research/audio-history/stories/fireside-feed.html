@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1909">1909 catalogue</a><span>/</span>92
+  <a href="../">History</a><span>/</span><a href="../#y1909">1909 catalogue</a><span>/</span>93
 </nav>
   <article>
     <header class="story-title"><p class="label">1909 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
-    <h1>Edison Fireside combination phonograph</h1><p class="basis">Museum example · circa 1909</p></header>
+    <h1>Edison Fireside combination phonograph</h1><p class="basis">Museum example · circa 1909</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep an existing two-minute collection playable while adding the new four-minute records.</p></div>
     <div><h2>Drawback</h2><p>The user must match both the feed and the reproducing point to the record. A machine set for the wrong pitch can push the stylus sideways.</p></div>
     <a class="under" href="../stories/wax-amberol.html">Compare · 1908 · Edison’s four-minute wax Amberol →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="fireside-feed" data-study="92" data-kind="cyl" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Edison Fireside combination phonograph</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Turn</button><button type="button" aria-pressed="false"><span>02</span>Shift</button><button type="button" aria-pressed="false"><span>03</span>Feed</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of fireside feed. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-fireside-feed.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Turn.</b> The mandrel establishes the rotation rate.</li><li><b>Shift.</b> Change the feed ratio without slowing the mandrel.</li><li><b>Feed.</b> The carriage now travels half as far per turn for the finer groove.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">The Fireside offered two playing times in a single cylinder machine. A change in gear ratio solved only part of the problem.</p>
         <h2>How can two record standards share a drive?</h2><p>Count the mandrel turns needed to carry the head an inch. A two-minute cylinder needs roughly 100. A four-minute cylinder needs roughly 200. The feed mechanism sets that relationship.</p>
         <p>A compatible reproducer must also fit the narrower groove. A selector changes how fast the carriage walks along the bed. It cannot make a large stylus tip smaller.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The Science Museum describes a complete example capable of either duration. Reproducer fittings differ between surviving machines.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-fireside-feed.jpg" class="magnify" data-zoom aria-label="Enlarge image — Edison Standard phonograph. Compare the mandrel and long feed mechanism on another Edison player.">
+      <img src="../media/photo-fireside-feed.jpg" alt="Edison Standard phonograph. Compare the mandrel and long feed mechanism on another Edison player." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Edison Standard phonograph. Compare the mandrel and long feed mechanism on another Edison player.<small>Thomas Edison National Historical Park · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-fireside-feed.svg" class="magnify" data-zoom aria-label="Enlarge image — Mandrel → Gear ratio → Carriage. How can two record standards share a drive?">
-      <img src="../media/path-fireside-feed.svg" alt="Mandrel → Gear ratio → Carriage. How can two record standards share a drive?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-fireside-feed.svg" alt="Mandrel → Gear ratio → Carriage. How can two record standards share a drive?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Mandrel → Gear ratio → Carriage. How can two record standards share a drive?<small>ylv laboratories · explanatory diagram · 1909</small></figcaption>
   </figure>
@@ -54,7 +92,8 @@
 
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co117114/edison-fireside-phonograph-c-1909" rel="noopener noreferrer" target="_blank">Edison 'Fireside' phonograph, c.1909 ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
-<li><a href="https://npgallery.nps.gov/GetAsset/d4def728-c57e-44f7-a47f-46fe8b2375b6/original#page=129" rel="noopener noreferrer" target="_blank">Edison Phonograph Monthly, Dec., 1908 ↗</a> <small>npgallery.nps.gov</small></li></ul></section>
+<li><a href="https://npgallery.nps.gov/GetAsset/d4def728-c57e-44f7-a47f-46fe8b2375b6/original#page=129" rel="noopener noreferrer" target="_blank">Edison Phonograph Monthly, Dec., 1908 ↗</a> <small>npgallery.nps.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Phonograph-standart_edison.jpg" rel="noopener noreferrer" target="_blank">Photograph · Thomas Edison National Historical Park · Phonograph-standart edison.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/wax-amberol.html"><small>← Previous</small>Edison’s four-minute wax Amberol</a><a href="../stories/met-opera.html"><small>Next →</small>Opera over the Metropolitan’s rooftop aerial</a></nav>
 </main>
@@ -62,4 +101,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

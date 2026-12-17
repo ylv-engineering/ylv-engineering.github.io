@@ -6,7 +6,7 @@ const sources = [
 ]
 // One demonstration per mechanism. Later uses link to its original story.
 const lab=require('./_studies.cjs')
-const references = {...lab.references,'exhibition-phonograph':'edison-tinfoil'}
+const references = lab.references
 const cases = {
   ...lab.studies,
   'hughes-carbon': {
@@ -100,6 +100,7 @@ const viewer = (slug,item) => `<div class="cros-view" hidden>
       <div class="cros-cue" aria-live="polite"></div>
     </div>`
 const experiments={
+ 'dt48':['How does a gap under the pad change a voice?','Pad seal','360:Loose|130:Small gap|25:Close fit','Play the original, then listen for the loss of low notes as you loosen the seal. A simple high-pass filter models air escaping from the cavity. The cutoff values illustrate the effect and do not measure a DT 48.'],
  'abbey-recording':['How do reflections blur speech?','Reflection delay','80:80 ms|170:170 ms|320:320 ms','The model adds three fading copies of the same words. Listen to the ends of “two” and “three” as the delay increases. The delays are illustrative, independent of the actual abbey acoustics.'],
  'blumlein':['Where is the voice between the speakers?','Level balance','sweep:Left to right|left:Left|centre:Centre|right:Right','On headphones, follow the count from left to right. Equal contributions place a voice in the middle. This level demonstration isolates one stereo cue.'],
  'rca-ribbon':['What does a side null sound like?','Angle to the front','75:75°|0:Front · 0°|45:45°|90:Side · 90°|180:Rear · 180°','The ideal figure of eight scales pressure by the cosine of the angle. The front and rear sound equally loud in isolation despite reversed polarity. At 90° the model cancels the direct signal completely.'],

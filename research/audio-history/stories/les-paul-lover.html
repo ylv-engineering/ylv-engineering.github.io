@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
 <link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
@@ -25,21 +26,51 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1948">1948 catalogue</a><span>/</span>144
+  <a href="../">History</a><span>/</span><a href="../#y1948">1948 catalogue</a><span>/</span>156
 </nav>
   <article>
     <header class="story-title"><p class="label">1948 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Recording</p>
-    <h1>Les Paul layers guitar on Lover</h1><p class="basis">Release · 1948</p></header>
+    <h1>Les Paul layers guitar on Lover</h1><p class="basis">Release · 1948</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Combine separately played parts and alter their apparent pitch by changing recording and replay speed.</p></div>
     <div><h2>Drawback</h2><p>Each transfer carries earlier noise and distortion forward. Once combined, the parts cannot be independently rebalanced.</p></div>
     <a class="under" href="../stories/volta-dubbing.html">Compare · 1882 · Tainter’s mechanical copying trial →</a>
   </div>
-    <div id="speech" class="speech" data-experiment="les-paul-lover"><h3>What happens on another pass?</h3><p>A second copy enters a quarter of a second late. Changing its speed alters both register and rhythm. The voice illustrates layering without reproducing the guitar arrangement.</p>
+    <section id="mechanism" class="study" data-model="les-paul-lover" data-study="140" data-kind="signal" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Les Paul layers guitar on Lover</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>First</button><button type="button" aria-pressed="false"><span>02</span>Layer</button><button type="button" aria-pressed="false"><span>03</span>Mix</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of les paul lover. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-les-paul-lover.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>First.</b> Replay a previous part as the timing reference.</li><li><b>Layer.</b> A new part joins it at a different pitch.</li><li><b>Mix.</b> The sum goes to a fresh master. Another pass would copy the earlier noise too.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  <div id="speech" class="speech" data-experiment="les-paul-lover"><h3>What happens on another pass?</h3><p>A second copy enters a quarter of a second late. Changing its speed alters both register and rhythm. The voice illustrates layering without reproducing the guitar arrangement.</p>
    <div class="demo-listen"><label>Second part <select><option value="2">Double speed</option><option value="1.5">One and a half times</option><option value="0.5">Half speed</option></select></label>
    <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
    <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div><div class="spread">
+ </div></section><div class="spread">
       <div class="copy"><p class="lead">Lover made overdubbing audible as an arrangement technique. The earlier disc work is easy to confuse with Les Paul’s later tape experiments.</p>
         <h2>Can one player perform an ensemble?</h2><p>Play a recorded guitar part while adding a new one to a fresh recording. The next pass contains both. Repeat the operation and the earliest part passes through the chain more often than the last.</p>
         <p>A part played at half the final speed comes back twice as fast and an octave higher. To make the notes land together, the performer has to plan the slower rhythm as well as the pitch.</p>
@@ -47,9 +78,15 @@
         <h3>Reading the evidence</h3><p>The Les Paul Foundation’s chronology dates the hit to 1948. Sound-on-sound combines parts on each pass. Multitrack recording later allowed separate parts to survive until the mix.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-les-paul-lover.jpg" class="magnify" data-zoom aria-label="Enlarge image — Les Paul with guitar, photographed by William P. Gottlieb around January 1947.">
+      <img src="../media/photo-les-paul-lover.jpg" alt="Les Paul with guitar, photographed by William P. Gottlieb around January 1947." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Les Paul with guitar, photographed by William P. Gottlieb around January 1947.<small>William P. Gottlieb · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-les-paul-lover.svg" class="magnify" data-zoom aria-label="Enlarge image — First part → New part → New master. Can one player perform an ensemble?">
-      <img src="../media/path-les-paul-lover.svg" alt="First part → New part → New master. Can one player perform an ensemble?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-les-paul-lover.svg" alt="First part → New part → New master. Can one player perform an ensemble?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>First part → New part → New master. Can one player perform an ensemble?<small>ylv laboratories · explanatory diagram · 1948</small></figcaption>
   </figure>
@@ -60,7 +97,8 @@
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://www.les-paul.com/wp-content/uploads/2021/05/Les-Pauls-Living-Timeline.pdf#page=4" rel="noopener noreferrer" target="_blank">Les Paul Foundation · Recording timeline ↗</a> <small>les-paul.com</small></li>
 <li><a href="https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf#page=3" rel="noopener noreferrer" target="_blank">How High the Moon ↗</a> <small>loc.gov</small></li>
-<li><a href="https://blogs.loc.gov/loc/2019/12/les-paul-inventing-modern-sound/" rel="noopener noreferrer" target="_blank">Library of Congress · Les Paul’s recording process ↗</a> <small>blogs.loc.gov</small></li></ul></section>
+<li><a href="https://blogs.loc.gov/loc/2019/12/les-paul-inventing-modern-sound/" rel="noopener noreferrer" target="_blank">Library of Congress · Les Paul’s recording process ↗</a> <small>blogs.loc.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Les_Paul%2C_ca._Jan._1947_(William_P._Gottlieb_07001).jpg" rel="noopener noreferrer" target="_blank">Photograph · William P. Gottlieb · Les Paul, ca. Jan. 1947 (William P. Gottlieb 07001).jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/columbia-lp.html"><small>← Previous</small>Columbia’s long-playing microgroove disc</a><a href="../stories/rca-45.html"><small>Next →</small>RCA Victor’s 45 rpm changer</a></nav>
 </main>
@@ -69,4 +107,5 @@
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
 <script src="../voice.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

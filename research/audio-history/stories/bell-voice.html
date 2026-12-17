@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1885 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
-    <h1>Bell’s voice on a wax disc</h1><p class="basis">Recording · 15 April</p></header>
+    <h1>Bell’s voice on a wax disc</h1><p class="basis">Recording · 15 April</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-28">Listen ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a listener recover a sequence of unexpected numbers?</p><p>Unpredictable numbers put the intelligibility of a wax groove to a demanding test.</p></div>
     <div><h2>Drawback</h2><p>One missed digit changes the message. Compare how the green wax disc carries those fine changes in depth.</p></div>
     <a class="under" href="../stories/green-wax.html">Compare · 1884 · A green wax disc on brass →</a>
   </div>
-    <div id="mechanism" class="related"><span class="label">Reading a vertical groove · 1884</span><a href="green-wax.html#mechanism">Explore A green wax disc on brass in 3D →</a></div><figure class="study-still"><img src="../media/model-bell-voice.jpg" alt="Bell’s voice on a wax disc"><figcaption>ylv laboratories · interpretive study of Bell’s voice on a wax disc</figcaption></figure><section class="sound-block"><h2>Listen to the optical transfer</h2>
+    <section id="mechanism" class="study" data-model="bell-voice" data-study="18" data-kind="disc" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Bell’s voice on a wax disc</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Turn</button><button type="button" aria-pressed="false"><span>02</span>Trace</button><button type="button" aria-pressed="false"><span>03</span>Read</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of bell voice. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/NMAH-RWS2012-05158.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Turn.</b> Follow one turn of the recorded voice inward.</li><li><b>Trace.</b> A narrow optical reading spot can follow the groove without loading the surface.</li><li><b>Read.</b> Successive height samples recover changes of pressure. Listen for Bell’s numbers below.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><section class="sound-block"><h2>Listen to the optical transfer</h2>
     <p>Wax on binder’s board · full filtered transfer · Smithsonian, Berkeley Lab and Library of Congress · MP3 listening copy</p>
 
     <div class="takes"><div class="take" id="take-28">
@@ -54,13 +86,13 @@
         <h3>Reading the evidence</h3><p>This is Smithsonian 287881, once labelled 287881-A. Listen first to a counting passage and then to the final half minute. The player uses the filtered transfer released in 2013. The recording date is 15 April 1885.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
     <a href="../media/NMAH-RWS2012-05158.jpg" class="magnify" data-zoom aria-label="Enlarge image — Bell’s voice disc, 15 April 1885. Wax on a backing of binder’s board.">
       <img src="../media/NMAH-RWS2012-05158.jpg" alt="Bell’s voice disc, 15 April 1885. Wax on a backing of binder’s board." ><span aria-hidden="true">+</span>
     </a>
     <figcaption>Bell’s voice disc, 15 April 1885. Wax on a backing of binder’s board.<small>Smithsonian National Museum of American History · NMAH-RWS2012-05158 · CC0</small></figcaption>
   </figure>
-      </aside>
+      <p class="model-link"><a class="under" href="green-wax.html#mechanism">▶ 3D · Follow a groove in depth →</a></p></aside>
     </div>
 
 
@@ -77,4 +109,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1887 &nbsp; / &nbsp; Australia &nbsp; / &nbsp; Cylinder</p>
-    <h1>Howson weight-driven phonograph</h1><p class="basis">Melbourne · built before 1887</p></header>
+    <h1>Howson weight-driven phonograph</h1><p class="basis">Melbourne · built before 1887</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could the crank turn evenly without a steady hand?</p><p>A falling weight takes the work of turning the machine out of the operator’s hand.</p></div>
     <div><h2>Drawback</h2><p>The available drop limits the run. Compare a later design that uses three weights.</p></div>
     <a class="under" href="../stories/lioret-weights.html">Compare · 1898 · Lioret three-weight phonograph →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="howson" data-study="22" data-kind="cyl" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Howson weight-driven phonograph</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Weight</button><button type="button" aria-pressed="false"><span>02</span>Cord</button><button type="button" aria-pressed="false"><span>03</span>Drive</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of howson. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-howson.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Weight.</b> The falling mass pulls on the cord round the axle.</li><li><b>Cord.</b> Watch how far the drum turns for a short drop.</li><li><b>Drive.</b> The available drop limits the run. Lift the weight to store energy again.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Edward Slee Howson made an Edison-type working model with a weight drive in Melbourne. Museums Victoria dates the work from his employment history.</p>
         <h2>How an Australian copy acquired a date</h2><p>Howson’s work history supplies a boundary. He made this model while employed by an electrical company in Melbourne. In 1887 he went to the Victorian Postmaster-General’s department, so the museum places construction before that change of job.</p>
         <p>The comparison drawing shows a hand-operated Edison arrangement. Howson substituted a falling weight as its energy source. A weight can deliver motion until it reaches the end of its travel, whereas a hand can continue turning. The specimen tells a local story about copying a technical idea and adapting its drive.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>ST 22091 is catalogued as a replica. Record Howson as maker of this object and Edison as originator of the design. The index uses the upper date boundary.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-howson.jpg" class="magnify" data-zoom aria-label="Enlarge image — Edison and a tinfoil phonograph, for comparison with Howson’s subsequent machine.">
+      <img src="../media/photo-howson.jpg" alt="Edison and a tinfoil phonograph, for comparison with Howson’s subsequent machine." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Edison and a tinfoil phonograph, for comparison with Howson’s subsequent machine.<small>Photographer unknown · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/illo284.jpg" class="magnify" data-zoom aria-label="Enlarge image — An early Edison apparatus. The crank drives the recording surface past the point.">
-      <img src="../media/illo284.jpg" alt="An early Edison apparatus. The crank drives the recording surface past the point." ><span aria-hidden="true">+</span>
+      <img src="../media/illo284.jpg" alt="An early Edison apparatus. The crank drives the recording surface past the point." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>An early Edison apparatus. The crank drives the recording surface past the point.<small>E. W. Byrn · 1900 · fig. 189 · Project Gutenberg</small></figcaption>
   </figure>
@@ -55,6 +93,7 @@
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://collections.museumsvictoria.com.au/items/409362" rel="noopener noreferrer" target="_blank">Phonograph - Replica, Edison Howson, Original 1878-1887 ↗</a> <small>collections.museumsvictoria.com.au</small></li>
 <li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co117130/lioret-weight-driven-phonograph" rel="noopener noreferrer" target="_blank">&quot;Lioret&quot; weight driven phonograph ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Thomas_Edison_with_Tin-Foil_Phonograph_at_the_studio_of_Mathew_Brady._Edison_demonstrated_his_Tin-Foil_Phonograph_to_the_(ccb5bd96430e424cbe03c49e2b6e8cb8).jpg" rel="noopener noreferrer" target="_blank">Photograph · Photographer unknown · Thomas Edison with Tin-Foil Phonograph at the studio of Mathew Brady. Edison demonstrated his Tin-Foil Phonograph to the (ccb5bd96430e424cbe03c49e2b6e8cb8).jpg ↗</a> <small>commons.wikimedia.org</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/travelling-table.html"><small>← Previous</small>Tainter moving-turntable graphophone</a><a href="../stories/berliner.html"><small>Next →</small>Berliner gramophone</a></nav>
@@ -63,4 +102,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

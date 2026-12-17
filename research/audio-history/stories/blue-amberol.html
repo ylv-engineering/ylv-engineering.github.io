@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1912">1912 catalogue</a><span>/</span>95
+  <a href="../">History</a><span>/</span><a href="../#y1912">1912 catalogue</a><span>/</span>97
 </nav>
   <article>
     <header class="story-title"><p class="label">1912 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
-    <h1>Blue Amberol cylinders</h1><p class="basis">Introduction · October</p></header>
+    <h1>Blue Amberol cylinders</h1><p class="basis">Introduction · October</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Preserve four-minute playing time while reducing the rapid wear of fine wax grooves.</p></div>
     <div><h2>Drawback</h2><p>The outer skin and its plaster support age differently. Shrinkage, a swollen bore or a split surface can defeat an otherwise intact groove.</p></div>
     <a class="under" href="../stories/wax-amberol.html">Compare · 1908 · Edison’s four-minute wax Amberol →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="blue-amberol" data-study="95" data-kind="cyl" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Blue Amberol cylinders</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Core</button><button type="button" aria-pressed="false"><span>02</span>Skin</button><button type="button" aria-pressed="false"><span>03</span>Read</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of blue amberol. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-blue-amberol.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Core.</b> The inner support keeps the cylinder round.</li><li><b>Skin.</b> A thin blue playing surface carries the modulation.</li><li><b>Read.</b> The stylus meets the outer layer while the core takes the load.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Edison retained a fine vertical track and changed the material beneath the reproducing point.</p>
         <h2>What if the fine track had a tougher skin?</h2><p>A moulded celluloid surface carries the modulation. An inner plaster support gives the thin shell its shape. A diamond stylus can follow repeated changes in depth without cutting a fresh path on every pass.</p>
         <p>A strong outer surface does not guarantee an accurate cylinder. If the support loses its circular shape, even steady rotation can give the head a distracting rise and fall once per turn.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The October 1912 introduction dates the format. Many later issues were dubbed from discs, so a cylinder release date alone cannot date the original performance.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-blue-amberol.jpg" class="magnify" data-zoom aria-label="Enlarge image — A Blue Amberol container with its characteristic blue label.">
+      <img src="../media/photo-blue-amberol.jpg" alt="A Blue Amberol container with its characteristic blue label." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A Blue Amberol container with its characteristic blue label.<small>Adrian Preston · CC BY-SA 3.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by-sa/3.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-blue-amberol.svg" class="magnify" data-zoom aria-label="Enlarge image — Plaster core → Celluloid → Point. What if the fine track had a tougher skin?">
-      <img src="../media/path-blue-amberol.svg" alt="Plaster core → Celluloid → Point. What if the fine track had a tougher skin?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-blue-amberol.svg" alt="Plaster core → Celluloid → Point. What if the fine track had a tougher skin?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Plaster core → Celluloid → Point. What if the fine track had a tougher skin?<small>ylv laboratories · explanatory diagram · 1912</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.loc.gov/static/programs/national-recording-preservation-board/documents/klinger.pdf#page=5" rel="noopener noreferrer" target="_blank">Bill Klinger · Cylinder records and preservation ↗</a> <small>loc.gov</small></li></ul></section>
+  <ul><li><a href="https://www.loc.gov/static/programs/national-recording-preservation-board/documents/klinger.pdf#page=5" rel="noopener noreferrer" target="_blank">Bill Klinger · Cylinder records and preservation ↗</a> <small>loc.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Blue_amberol_package_front.jpg" rel="noopener noreferrer" target="_blank">Photograph · Adrian Preston · Blue amberol package front.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/dictation-cylinder.html"><small>← Previous</small>The Dictaphone at the typist’s desk</a><a href="../stories/diamond-disc.html"><small>Next →</small>Edison Diamond Disc</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

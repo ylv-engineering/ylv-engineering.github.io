@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
 <link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
@@ -25,21 +26,51 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1931">1931 catalogue</a><span>/</span>121
+  <a href="../">History</a><span>/</span><a href="../#y1931">1931 catalogue</a><span>/</span>127
 </nav>
   <article>
     <header class="story-title"><p class="label">1931 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Stereo</p>
-    <h1>Blumlein’s two-channel sound patent</h1><p class="basis">Filing · 14 December</p></header>
+    <h1>Blumlein’s two-channel sound patent</h1><p class="basis">Filing · 14 December</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep a screen voice near its apparent source as a performer moves across the picture.</p></div>
     <div><h2>Drawback</h2><p>Two channels require matched paths. An error in polarity or mechanical alignment can move or weaken the centre image.</p></div>
     <a class="under" href="../stories/ader-opera.html">Compare · 1881 · Ader’s two-ear opera transmission →</a>
   </div>
-    <div id="speech" class="speech" data-experiment="blumlein"><h3>Where is the voice between the speakers?</h3><p>On headphones, follow the count from left to right. Equal contributions place a voice in the middle. This level demonstration isolates one stereo cue.</p>
+    <section id="mechanism" class="study" data-model="blumlein" data-study="118" data-kind="stereo" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Blumlein’s two-channel sound patent</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Left</button><button type="button" aria-pressed="false"><span>02</span>Right</button><button type="button" aria-pressed="false"><span>03</span>Combine</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of blumlein. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-blumlein.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Left.</b> The first channel moves the point along one diagonal.</li><li><b>Right.</b> The other channel has a perpendicular motion.</li><li><b>Combine.</b> Their sum and difference become lateral and vertical motion in one groove.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Left<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Right<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  <div id="speech" class="speech" data-experiment="blumlein"><h3>Where is the voice between the speakers?</h3><p>On headphones, follow the count from left to right. Equal contributions place a voice in the middle. This level demonstration isolates one stereo cue.</p>
    <div class="demo-listen"><label>Level balance <select><option value="sweep">Left to right</option><option value="left">Left</option><option value="centre">Centre</option><option value="right">Right</option></select></label>
    <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
    <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div><div class="spread">
+ </div></section><div class="spread">
       <div class="copy"><p class="lead">Alan Blumlein described ways to preserve directional information from pickup through recording to two loudspeakers.</p>
         <h2>How can a single stylus carry two signals?</h2><p>A stylus has two independent directions of travel in the plane across the groove. In a diagonal system each channel acts along its own tilted axis. Equal in-phase channels combine into sideways motion and opposing channels into vertical motion.</p>
         <p>An ideal lateral pickup hears the common component. A two-axis pickup can recover the differences as well. Excessive low-frequency difference demands deep vertical travel and can compromise tracking.</p>
@@ -47,9 +78,15 @@
         <h3>Reading the evidence</h3><p>British patent 394,325 was filed in 1931 and published in 1933. The groove example illustrates one part of a much broader proposal.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-blumlein.jpg" class="magnify" data-zoom aria-label="Enlarge image — Close-up of record grooves. A stereo pickup must resolve the motions encoded in the two walls of one groove.">
+      <img src="../media/photo-blumlein.jpg" alt="Close-up of record grooves. A stereo pickup must resolve the motions encoded in the two walls of one groove." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Close-up of record grooves. A stereo pickup must resolve the motions encoded in the two walls of one groove.<small>Evan-Amos · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-blumlein.svg" class="magnify" data-zoom aria-label="Enlarge image — Left and right → Two axes → One groove. How can a single stylus carry two signals?">
-      <img src="../media/path-blumlein.svg" alt="Left and right → Two axes → One groove. How can a single stylus carry two signals?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-blumlein.svg" alt="Left and right → Two axes → One groove. How can a single stylus carry two signals?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Left and right → Two axes → One groove. How can a single stylus carry two signals?<small>ylv laboratories · explanatory diagram · 1931</small></figcaption>
   </figure>
@@ -59,13 +96,15 @@
 
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://patents.google.com/patent/GB394325A/en" rel="noopener noreferrer" target="_blank">Improvements in and relating to sound-transmission, sound-recording and sound-reproducing systems ↗</a> <small>patents.google.com</small></li>
-<li><a href="https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Inventor-of-Stereo-Blumlein-Alexander-1999.pdf#page=86" rel="noopener noreferrer" target="_blank">68  The Inventor of Stereo · The Life and Works of Alan Dower Blumlein ↗</a> <small>worldradiohistory.com</small></li></ul></section>
+<li><a href="https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Inventor-of-Stereo-Blumlein-Alexander-1999.pdf#page=86" rel="noopener noreferrer" target="_blank">68  The Inventor of Stereo · The Life and Works of Alan Dower Blumlein ↗</a> <small>worldradiohistory.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:12in-LP-Vinyl-Record-Macro-Grooves.jpg" rel="noopener noreferrer" target="_blank">Photograph · Evan-Amos · 12in-LP-Vinyl-Record-Macro-Grooves.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
-  <nav class="pager" aria-label="Read in sequence"><a href="../stories/blattnerphone.html"><small>← Previous</small>The BBC trials the Blattnerphone</a><a href="../stories/program-transcription.html"><small>Next →</small>RCA Victor Program Transcription</a></nav>
+  <nav class="pager" aria-label="Read in sequence"><a href="../stories/thuras-reflex.html"><small>← Previous</small>Thuras’s vented loudspeaker enclosure</a><a href="../stories/program-transcription.html"><small>Next →</small>RCA Victor Program Transcription</a></nav>
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
 <script src="../voice.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1889 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Mechanical music</p>
-    <h1>Symphonion twin-disc musical box</h1><p class="basis">Leipzig specimen</p></header>
+    <h1>Symphonion twin-disc musical box</h1><p class="basis">Leipzig specimen</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a listener change a musical programme without changing the instrument?</p><p>Paired discs could direct a musical mechanism through a repeatable performance.</p></div>
     <div><h2>Drawback</h2><p>The instrument supplies the timbre. A recorded groove can also preserve the particular sound of a voice.</p></div>
     <a class="under" href="../stories/toy-gramophone.html">Compare · 1890 · Kämmer &amp; Reinhardt toy gramophone →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="symphonion" data-study="30" data-kind="music" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Symphonion twin-disc musical box</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Disc</button><button type="button" aria-pressed="false"><span>02</span>Star wheel</button><button type="button" aria-pressed="false"><span>03</span>Comb</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of symphonion. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-symphonion.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Disc.</b> A rotating pattern carries instructions for individual notes.</li><li><b>Star wheel.</b> A raised lug turns a small wheel as it passes the reading line.</li><li><b>Comb.</b> The wheel plucks a tooth. Its free vibration sets the pitch.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Rotation<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Plucked note<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">The Science Museum describes an instrument with a winding handle, key, storage base and sixty pairs of discs. The two discs work as a set.</p>
         <h2>A disc that gives instructions</h2><p>A mechanical music disc determines which notes the instrument should sound and when. The sounding parts inside the box supply their own tone. A gramophone groove, by comparison, carries the small fluctuations of a particular performance, including a singer’s pronunciation or a noisy room.</p>
         <p>For a twin-disc mechanism, pairing and alignment are musical information. A mismatch can change which notes sound together even when the drive works perfectly. Sixty pairs therefore represent sixty coordinated sets in the museum inventory. The comparison image is a sound recorder, included to show the very different role of its disc.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Catalogue the pairs together and match them to the mechanism. Count the winding hardware and storage fittings. This example is included as a comparison with recorded music.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-symphonion.jpg" class="magnify" data-zoom aria-label="Enlarge image — Symphonion Eroica disc music box, circa 1893. A larger example of the disc principle.">
+      <img src="../media/photo-symphonion.jpg" alt="Symphonion Eroica disc music box, circa 1893. A larger example of the disc principle." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Symphonion Eroica disc music box, circa 1893. A larger example of the disc principle.<small>Daderot · CC0 1.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/publicdomain/zero/1.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/illo291.jpg" class="magnify" data-zoom aria-label="Enlarge image — A Berliner recording machine. The horn feeds a head suspended above the disc.">
-      <img src="../media/illo291.jpg" alt="A Berliner recording machine. The horn feeds a head suspended above the disc." ><span aria-hidden="true">+</span>
+      <img src="../media/illo291.jpg" alt="A Berliner recording machine. The horn feeds a head suspended above the disc." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>A Berliner recording machine. The horn feeds a head suspended above the disc.<small>E. W. Byrn · 1900 · fig. 193 · Project Gutenberg</small></figcaption>
   </figure>
@@ -54,7 +92,8 @@
 
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co5909" rel="noopener noreferrer" target="_blank">Symphonion twin-disc musical box with key and winding handle ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
-<li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li></ul></section>
+<li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Symphonion_'Eroica'_Disc_Music_Box%2C_Symphonion_Musikwerke%2C_Leipzig%2C_c._1893_-_Nethercutt_Collection_-_Los_Angeles%2C_CA_-_DSC02305.jpg" rel="noopener noreferrer" target="_blank">Photograph · Daderot · Symphonion 'Eroica' Disc Music Box, Symphonion Musikwerke, Leipzig, c. 1893 - Nethercutt Collection - Los Angeles, CA - DSC02305.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/paid-listening.html"><small>← Previous</small>Coin-operated phonograph stations</a><a href="../stories/talking-doll.html"><small>Next →</small>Edison Talking Doll</a></nav>
 </main>
@@ -62,4 +101,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

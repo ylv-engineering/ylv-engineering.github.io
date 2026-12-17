@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,23 +30,59 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1895 &nbsp; / &nbsp; USA &nbsp; / &nbsp; System</p>
-    <h1>Edison Kinetophone</h1><p class="basis">Offered by spring 1895</p></header>
+    <h1>Edison Kinetophone</h1><p class="basis">Offered by spring 1895</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#film-clip">Film ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a single viewer watch and listen at one station?</p><p>One cabinet put moving pictures and cylinder sound within reach of the same viewer.</p></div>
     <div><h2>Drawback</h2><p>Starting both together cannot guarantee that a bow stroke will stay aligned with its note.</p></div>
     <a class="under" href="../stories/dickson.html">Compare · 1895 · Dickson experimental sound film →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="kinetophone" data-study="40" data-kind="sync" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Edison Kinetophone</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Picture</button><button type="button" aria-pressed="false"><span>02</span>Tubes</button><button type="button" aria-pressed="false"><span>03</span>Listener</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of kinetophone. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-kinetophone.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Picture.</b> One viewer watches a strip of pictures.</li><li><b>Tubes.</b> A cylinder runs nearby while tubes bring the sound to the same viewer.</li><li><b>Listener.</b> Starting together gives an impression of unity even if exact alignment drifts.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Picture progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Sound progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">A Kinetoscope cabinet combined moving pictures with a phonograph. A viewer looked into the cabinet and heard a cylinder through paired rubber tubes.</p>
         <h2>Where the audience stood</h2><p>An individual viewer leaned into the cabinet to see the moving image. A pair of acoustic tubes delivered the accompanying cylinder. The cabinet fixed both the position of the eyes and the distance from the reproducing head to the ears.</p>
         <p>A picture could have an appropriate accompaniment without every gesture lining up with a sound. The related Black Maria experiment lets us ask a more demanding question. Can a listener follow the violin bow from one change of direction to the next? The later synchronized excerpt is a comparison, not a recreation of the 1895 viewer’s programme.</p>
         <h3>Historical context</h3><p>This arrangement offered an individual audiovisual experience. Matching the general character of a scene and a tune was easier than keeping a speaking mouth synchronized with a voice.</p>
         <h3>Reading the evidence</h3><p>Distinguish the 1895 peep-viewer from the later projection system carrying the same name. Verify the presence of phonograph hardware and acoustic tubing.</p>
       </div>
-      <aside aria-label="Story media"><div class="film-take"><video controls playsinline width="800" height="576" preload="none" poster="../media/frame.jpg" src="../media/dickson.mp4" aria-label="Violinist playing into a horn as two men dance"></video>
+      <aside aria-label="Story media"><div class="film-take" id="film-clip"><video controls playsinline width="800" height="576" preload="none" poster="../media/frame.jpg" src="../media/dickson.mp4" aria-label="Violinist playing into a horn as two men dance"></video>
 <p>Violin and surface noise · 16 seconds · No dialogue</p>
 <small>W. K. L. Dickson and William Heise, 1894–95. Cropped excerpt from the later synchronized presentation, 1:17.2–1:33.2. Synchronization by Walter Murch. Library of Congress, Motion Picture, Broadcasting, and Recorded Sound Division.</small>
 <a class="under" href="../media/black-maria.mp4">View the silent excerpt</a></div>
+      <figure id="photograph">
+    <a href="../media/photo-kinetophone.jpg" class="magnify" data-zoom aria-label="Enlarge image — Kinetoscope parlour. Each cabinet provides one viewing position.">
+      <img src="../media/photo-kinetophone.jpg" alt="Kinetoscope parlour. Each cabinet provides one viewing position." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Kinetoscope parlour. Each cabinet provides one viewing position.<small>Photographer unknown · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
 
 <figure>
     <a href="../media/illo290.jpg" class="magnify" data-zoom aria-label="Enlarge image — An illustration of a cylinder phonograph with a paired listening tube.">
@@ -60,6 +98,7 @@
   <ul><li><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/early-edison-experiments-with-sight-and-sound/" rel="noopener noreferrer" target="_blank">Edison’s experiments with sight and sound ↗</a> <small>loc.gov</small></li>
 <li><a href="https://www.loc.gov/item/00694117" rel="noopener noreferrer" target="_blank">[Dickson experimental sound film] ↗</a> <small>loc.gov</small></li>
 <li><a href="https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00016765/00016765.mp4" rel="noopener noreferrer" target="_blank">Dickson film · Library of Congress synchronized presentation (MP4, 113 MB) ↗</a> <small>tile.loc.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:KinetoscopeParlorbis.jpg" rel="noopener noreferrer" target="_blank">Photograph · Photographer unknown · KinetoscopeParlorbis.jpg ↗</a> <small>commons.wikimedia.org</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/dickson.html"><small>← Previous</small>Dickson experimental sound film</a><a href="../stories/type-m.html"><small>Next →</small>Edison Type M listening set</a></nav>
@@ -68,4 +107,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

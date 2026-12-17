@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1904 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Radio</p>
-    <h1>Fleming’s thermionic valve</h1><p class="basis">Experimental valve</p></header>
+    <h1>Fleming’s thermionic valve</h1><p class="basis">Experimental valve</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Extract a detectable change from radio oscillations too rapid to follow with an earpiece.</p></div>
     <div><h2>Drawback</h2><p>The filament needs heating power. The two electrodes rectify a signal but supply no independent means of controlling gain.</p></div>
     <a class="under" href="../stories/edison-effect.html">Compare · 1883 · The Edison effect lamp →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="fleming-valve" data-study="85" data-kind="signal" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Fleming’s thermionic valve</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Carrier</button><button type="button" aria-pressed="false"><span>02</span>Rectify</button><button type="button" aria-pressed="false"><span>03</span>Smooth</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of fleming valve. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-fleming-valve.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Carrier.</b> The blue trace alternates around zero.</li><li><b>Rectify.</b> A hot cathode supplies electrons. The cold plate passes current chiefly in one direction.</li><li><b>Smooth.</b> Average the pulses to follow the slower message.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Fleming put the one-way conduction observed in hot lamps to work in a radio receiver.</p>
         <h2>What can current in one direction reveal?</h2><p>Heat a filament in an evacuated envelope. Electrons can escape its surface. A positive collecting plate attracts them. Reverse the voltage and the cold plate supplies very few electrons for a return journey.</p>
         <p>The resulting current pulses all point the same way. A following circuit can smooth over individual radio cycles while retaining slower variations in their strength.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The museum dates its experimental example to 1904. Compare the extra electrode in de Forest’s later Audion.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-fleming-valve.jpg" class="magnify" data-zoom aria-label="Enlarge image — Fleming’s prototype valves. The outer glass encloses the filament and collecting electrode.">
+      <img src="../media/photo-fleming-valve.jpg" alt="Fleming’s prototype valves. The outer glass encloses the filament and collecting electrode." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Fleming’s prototype valves. The outer glass encloses the filament and collecting electrode.<small>John Ambrose Fleming · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-fleming-valve.svg" class="magnify" data-zoom aria-label="Enlarge image — Filament → Plate → Detector. What can current in one direction reveal?">
-      <img src="../media/path-fleming-valve.svg" alt="Filament → Plate → Detector. What can current in one direction reveal?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-fleming-valve.svg" alt="Filament → Plate → Detector. What can current in one direction reveal?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Filament → Plate → Detector. What can current in one direction reveal?<small>ylv laboratories · explanatory diagram · 1904</small></figcaption>
   </figure>
@@ -60,7 +98,8 @@
 
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co467863/one-of-flemings-first-thermionic-diode-valves-1889" rel="noopener noreferrer" target="_blank">Science Museum Group · Fleming experimental valve ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
-<li><a href="https://patents.google.com/patent/US803684A/en" rel="noopener noreferrer" target="_blank">Fleming · Rectification of alternating current ↗</a> <small>patents.google.com</small></li></ul></section>
+<li><a href="https://patents.google.com/patent/US803684A/en" rel="noopener noreferrer" target="_blank">Fleming · Rectification of alternating current ↗</a> <small>patents.google.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Fleming_valves.jpg" rel="noopener noreferrer" target="_blank">Photograph · John Ambrose Fleming · Fleming valves.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/magnetic-detector.html"><small>← Previous</small>Marconi’s magnetic detector</a><a href="../stories/pathe-sapphire.html"><small>Next →</small>Pathé’s sapphire discs</a></nav>
 </main>
@@ -68,4 +107,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
-    <h1>Edison exhibition phonograph</h1><p class="basis">St. Louis · envelope dated 22 June 1878</p></header>
+    <h1>Edison exhibition phonograph</h1><p class="basis">St. Louis · envelope dated 22 June 1878</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-21">Listen ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could an audience verify that the machine had really recorded a visitor?</p><p>In 1877 Edison showed that dents in foil could reproduce speech. The 1878 exhibition put that method to a public test. A visitor could supply an unexpected phrase and hear it back.</p></div>
     <div><h2>Drawback</h2><p>A souvenir was harder to play twice. Once removed, creased foil could no longer sit precisely over the original spiral.</p></div>
     <a class="under" href="../stories/edison-tinfoil.html">Compare · 1877 · Edison tinfoil phonograph →</a>
   </div>
-    <div id="mechanism" class="related"><span class="label">How it works · 1877</span><a href="edison-tinfoil.html#mechanism">Explore Edison tinfoil phonograph in 3D →</a></div><section class="sound-block"><h2>Listen to the surviving foil</h2>
+    <section id="mechanism" class="study" data-model="exhibition-phonograph" data-study="4" data-kind="cyl" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Edison exhibition phonograph</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Foil</button><button type="button" aria-pressed="false"><span>02</span>Return</button><button type="button" aria-pressed="false"><span>03</span>Replay</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of exhibition phonograph. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/stlouis-foil.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Foil.</b> A fresh strip takes a line of dents as the drum advances.</li><li><b>Return.</b> Lift the point before winding back or the return trip cuts across the message.</li><li><b>Replay.</b> Lower the follower. The same dents now drive the diaphragm. Compare the recording below.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><section class="sound-block"><h2>Listen to the surviving foil</h2>
     <p>miSci collection · Optical recovery by Berkeley Lab and the Library of Congress, 2012.</p>
     <div class="foil-guide"><h3>What is making that sound?</h3>
       <p><button data-seek="0">0:00 · Lead-in</button> Listen before the music starts. A fold crosses successive turns of the spiral. Each crossing can make a tick. A flattened dent loses part of the original vibration, even in an optical scan.</p>
@@ -60,7 +92,7 @@
         <h3>Reading the evidence</h3><p>Compare the long folds in the photograph with the much finer rows of dents. In 2012 a team at Berkeley Lab and the Library of Congress recovered the sound by measuring the surface optically. The scan spared the foil another pass under a needle.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
     <a href="../media/stlouis-foil.jpg" class="magnify" data-zoom aria-label="Enlarge image — The St. Louis foil after unfolding. Large creases cross the much finer sound tracks.">
       <img src="../media/stlouis-foil.jpg" alt="The St. Louis foil after unfolding. Large creases cross the much finer sound tracks." ><span aria-hidden="true">+</span>
     </a>
@@ -78,7 +110,7 @@
     </a>
     <figcaption>Thomas Edison beside his phonograph, circa 1878. Notice the small space occupied by the entire apparatus.<small>Library of Congress · 3b44216</small></figcaption>
   </figure>
-      </aside>
+      <p class="model-link"><a class="under" href="edison-tinfoil.html#mechanism">▶ 3D · Compare the original foil mechanism →</a></p></aside>
     </div>
 
 
@@ -95,4 +127,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

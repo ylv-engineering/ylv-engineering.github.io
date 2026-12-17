@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1927">1927 catalogue</a><span>/</span>114
+  <a href="../">History</a><span>/</span><a href="../#y1927">1927 catalogue</a><span>/</span>118
 </nav>
   <article>
     <header class="story-title"><p class="label">1927 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Amplifier</p>
-    <h1>Harold Black’s feedback amplifier</h1><p class="basis">Concept · August</p></header>
+    <h1>Harold Black’s feedback amplifier</h1><p class="basis">Concept · August</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep repeated telephone amplifiers stable in gain as components age or change temperature.</p></div>
     <div><h2>Drawback</h2><p>A loop with enough delay can reinforce the very error it should reduce. Stability limits how much correction is safe.</p></div>
     <a class="under" href="../stories/transcontinental.html">Compare · 1914 · The transcontinental telephone line →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="negative-feedback" data-study="113" data-kind="signal" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Harold Black’s feedback amplifier</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Error</button><button type="button" aria-pressed="false"><span>02</span>Gain</button><button type="button" aria-pressed="false"><span>03</span>Return</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of negative feedback. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-negative-feedback.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Error.</b> Subtract a fraction of the output from the command.</li><li><b>Gain.</b> A high gain stage amplifies the small remaining error.</li><li><b>Return.</b> Close the loop. Increasing the returned fraction reduces the effect of forward gain variation.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Black proposed sending a fraction of an amplifier’s output back to subtract from its input. A smaller error then drives the amplifier.</p>
         <h2>Why give up some amplification?</h2><p>Suppose the forward gain is 100 and the return fraction is 0.09. Closed-loop gain is 100 divided by the sum of 1 and 9, or 10. Double the forward gain and the result only rises to about 10.53.</p>
         <p>The circuit trades spare gain for consistency. It can also reduce distortion introduced inside the loop when adequate gain remains. It cannot repair distortion already present in the source.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The date refers to Black’s insight at Bell Labs. His published treatment and the commercial engineering of stable repeaters came later.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-negative-feedback.jpg" class="magnify" data-zoom aria-label="Enlarge image — A 1924 push-pull valve amplifier. It illustrates the kind of powered gain stage around which a feedback path can be built.">
+      <img src="../media/photo-negative-feedback.jpg" alt="A 1924 push-pull valve amplifier. It illustrates the kind of powered gain stage around which a feedback path can be built." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A 1924 push-pull valve amplifier. It illustrates the kind of powered gain stage around which a feedback path can be built.<small>Photographer unknown · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-negative-feedback.svg" class="magnify" data-zoom aria-label="Enlarge image — Input difference → Gain → Return path. Why give up some amplification?">
-      <img src="../media/path-negative-feedback.svg" alt="Input difference → Gain → Return path. Why give up some amplification?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-negative-feedback.svg" alt="Input difference → Gain → Return path. Why give up some amplification?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Input difference → Gain → Return path. Why give up some amplification?<small>ylv laboratories · explanatory diagram · 1927</small></figcaption>
   </figure>
@@ -61,12 +99,14 @@
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://www.vanderheem.info/Negative-Feedback_Harold-S-Black_1937.pdf#page=1" rel="noopener noreferrer" target="_blank">Harold Black and the negative-feedback amplifier - IEEE Control Systems Magazine ↗</a> <small>vanderheem.info</small></li>
 <li><a href="https://technav.ieee.org/topic/feedback-amplifier/" rel="noopener noreferrer" target="_blank">Feedback amplifier ↗</a> <small>technav.ieee.org</small></li>
-<li><a href="https://patents.google.com/patent/US2102671A/en" rel="noopener noreferrer" target="_blank">Black · Wave translation system ↗</a> <small>patents.google.com</small></li></ul></section>
+<li><a href="https://patents.google.com/patent/US2102671A/en" rel="noopener noreferrer" target="_blank">Black · Wave translation system ↗</a> <small>patents.google.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Vacuum_tube_push-pull_amplifier_1924.jpg" rel="noopener noreferrer" target="_blank">Photograph · Photographer unknown · Vacuum tube push-pull amplifier 1924.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
-  <nav class="pager" aria-label="Read in sequence"><a href="../stories/vitaphone.html"><small>← Previous</small>Vitaphone and Don Juan</a><a href="../stories/jazz-singer.html"><small>Next →</small>The Jazz Singer and synchronized speech</a></nav>
+  <nav class="pager" aria-label="Read in sequence"><a href="../stories/western-555.html"><small>← Previous</small>Western Electric 555-W</a><a href="../stories/jazz-singer.html"><small>Next →</small>The Jazz Singer and synchronized speech</a></nav>
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

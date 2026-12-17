@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1923">1923 catalogue</a><span>/</span>108
+  <a href="../">History</a><span>/</span><a href="../#y1923">1923 catalogue</a><span>/</span>110
 </nav>
   <article>
     <header class="story-title"><p class="label">1923 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Film sound</p>
-    <h1>De Forest Phonofilm</h1><p class="basis">Public presentation · April</p></header>
+    <h1>De Forest Phonofilm</h1><p class="basis">Public presentation · April</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep picture and sound on one strip so a separate phonograph cannot drift out of step.</p></div>
     <div><h2>Drawback</h2><p>Exposure, development and print contrast can all change the sound. Dirt in the track interrupts the reading light.</p></div>
     <a class="under" href="../stories/photographic-speech.html">Compare · 1885 · Photographic speech disc →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="phonofilm" data-study="107" data-kind="optical" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · De Forest Phonofilm</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Expose</button><button type="button" aria-pressed="false"><span>02</span>Develop</button><button type="button" aria-pressed="false"><span>03</span>Read</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of phonofilm. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-phonofilm.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Expose.</b> Brightness changes while the exposed band keeps its width.</li><li><b>Develop.</b> Darker areas of developed film absorb more of the scanning beam.</li><li><b>Read.</b> The cell sees less light through a denser part of the track.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Recorded variation<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Transmission<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Phonofilm put a narrow photographic record beside the pictures. A changing shade of grey stood for a changing audio signal.</p>
         <h2>How can film carry the voice as well as the face?</h2><p>A microphone and electrical circuit vary the exposing light. As film moves, successive instants occupy successive short lengths of the track. A dark patch later passes less reading light than a pale one.</p>
         <p>A narrow slit isolates a short interval. A photocell converts the transmitted light to current. A wide slit averages several rapid changes together and loses high frequencies.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The 1923 presentation dates a public demonstration. Photographic sound experiments on other carriers precede the motion-picture system.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-phonofilm.jpg" class="magnify" data-zoom aria-label="Enlarge image — Lee de Forest, who developed the Phonofilm system.">
+      <img src="../media/photo-phonofilm.jpg" alt="Lee de Forest, who developed the Phonofilm system." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Lee de Forest, who developed the Phonofilm system.<small>Thbusch and Neutrality, English Wikipedia · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-phonofilm.svg" class="magnify" data-zoom aria-label="Enlarge image — Light level → Film density → Photocell. How can film carry the voice as well as the face?">
-      <img src="../media/path-phonofilm.svg" alt="Light level → Film density → Photocell. How can film carry the voice as well as the face?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-phonofilm.svg" alt="Light level → Film density → Photocell. How can film carry the voice as well as the face?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Light level → Film density → Photocell. How can film carry the voice as well as the face?<small>ylv laboratories · explanatory diagram · 1923</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.fiafnet.org/images/tinyUpload/2022/07/English-COMPLETO_1.pdf#page=141" rel="noopener noreferrer" target="_blank">FIAF Technical Commission · Optical recording and Phonofilm ↗</a> <small>fiafnet.org</small></li></ul></section>
+  <ul><li><a href="https://www.fiafnet.org/images/tinyUpload/2022/07/English-COMPLETO_1.pdf#page=141" rel="noopener noreferrer" target="_blank">FIAF Technical Commission · Optical recording and Phonofilm ↗</a> <small>fiafnet.org</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Lee_De_Forest.jpg" rel="noopener noreferrer" target="_blank">Photograph · Thbusch and Neutrality, English Wikipedia · Lee De Forest.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/london-2lo.html"><small>← Previous</small>London station 2LO</a><a href="../stories/nightingale.html"><small>Next →</small>The Marconi–Sykes microphone outdoors</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

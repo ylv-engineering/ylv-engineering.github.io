@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1922">1922 catalogue</a><span>/</span>107
+  <a href="../">History</a><span>/</span><a href="../#y1922">1922 catalogue</a><span>/</span>109
 </nav>
   <article>
     <header class="story-title"><p class="label">1922 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Broadcast</p>
-    <h1>London station 2LO</h1><p class="basis">BBC service begins</p></header>
+    <h1>London station 2LO</h1><p class="basis">BBC service begins</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Distribute a programme to many homes through a common transmitter.</p></div>
     <div><h2>Drawback</h2><p>Every listener shares failures before transmission. Local aerials and interference still make reception vary from house to house.</p></div>
     <a class="under" href="../stories/brant-rock.html">Compare · 1906 · Fessenden’s Brant Rock radiotelephone →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="london-2lo" data-study="106" data-kind="route" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · London station 2LO</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Studio</button><button type="button" aria-pressed="false"><span>02</span>Feed</button><button type="button" aria-pressed="false"><span>03</span>Air</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of london 2lo. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-london-2lo.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Studio.</b> A studio provides one continuous source.</li><li><b>Feed.</b> A fixed connection delivers the signal to the transmitter.</li><li><b>Air.</b> The outgoing wave reaches several listening positions at different distances.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Source<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Receiver<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">A Marconi transmitter put the BBC’s London service on the air. The Science Museum preserves part of the 1.5 kW apparatus.</p>
         <h2>How can one studio serve thousands of receivers?</h2><p>Audio from the studio controls the amplitude of a much faster oscillation. The aerial radiates a wave whose envelope carries the music. Each home receiver selects that carrier and detects the slower variation.</p>
         <p>Doubling the number of listeners does not require twice the transmitter output. A telephone exchange, in contrast, has to establish a path for each conversation.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The collection record identifies use from 1922 to 1925 and later reconstruction. The missing central rack matters when interpreting the object as a complete station.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-london-2lo.jpg" class="magnify" data-zoom aria-label="Enlarge image — BBC transmitter 2LO, preserved at the Science Museum, London.">
+      <img src="../media/photo-london-2lo.jpg" alt="BBC transmitter 2LO, preserved at the Science Museum, London." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>BBC transmitter 2LO, preserved at the Science Museum, London.<small>Matt Brown · CC BY 2.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by/2.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-london-2lo.svg" class="magnify" data-zoom aria-label="Enlarge image — Studio → Transmitter → Listeners. How can one studio serve thousands of receivers?">
-      <img src="../media/path-london-2lo.svg" alt="Studio → Transmitter → Listeners. How can one studio serve thousands of receivers?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-london-2lo.svg" alt="Studio → Transmitter → Listeners. How can one studio serve thousands of receivers?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Studio → Transmitter → Listeners. How can one studio serve thousands of receivers?<small>ylv laboratories · explanatory diagram · 1922</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co8229226/main-part-of-marconi-15kw-transmitter-from-2lo" rel="noopener noreferrer" target="_blank">Main part of Marconi 1.5KW transmitter from 2LO ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li></ul></section>
+  <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co8229226/main-part-of-marconi-15kw-transmitter-from-2lo" rel="noopener noreferrer" target="_blank">Main part of Marconi 1.5KW transmitter from 2LO ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:BBC_transmitter_2LO_Science_Museum%2C_London.jpg" rel="noopener noreferrer" target="_blank">Photograph · Matt Brown · BBC transmitter 2LO Science Museum, London.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/kdka-baseball.html"><small>← Previous</small>A telephone at Forbes Field</a><a href="../stories/phonofilm.html"><small>Next →</small>De Forest Phonofilm</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

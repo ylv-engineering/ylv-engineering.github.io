@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1931">1931 catalogue</a><span>/</span>122
+  <a href="../">History</a><span>/</span><a href="../#y1931">1931 catalogue</a><span>/</span>128
 </nav>
   <article>
     <header class="story-title"><p class="label">1931 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
-    <h1>RCA Victor Program Transcription</h1><p class="basis">Consumer introduction</p></header>
+    <h1>RCA Victor Program Transcription</h1><p class="basis">Consumer introduction</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Reduce interruptions during a long movement with a 33⅓ rpm home record.</p></div>
     <div><h2>Drawback</h2><p>Customers need a suitable turntable and pickup. Slower travel also squeezes high notes into shorter lengths of groove.</p></div>
     <a class="under" href="../stories/vitaphone.html">Compare · 1926 · Vitaphone and Don Juan →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="program-transcription" data-study="119" data-kind="disc" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · RCA Victor Program Transcription</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Speed</button><button type="button" aria-pressed="false"><span>02</span>Pitch</button><button type="button" aria-pressed="false"><span>03</span>Length</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of program transcription. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-program-transcription.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Speed.</b> Slow the turntable and each revolution lasts longer.</li><li><b>Pitch.</b> Narrow the space between turns to fit more revolutions.</li><li><b>Length.</b> The last turn moves least groove per second. Short wavelengths become difficult to trace.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">RCA Victor offered long sides well before Columbia’s postwar LP. The shared speed disguises important differences in playback requirements.</p>
         <h2>Why did slow discs reach homes twice?</h2><p>At the same radius, a 33⅓ rpm groove travels about 43 percent as fast as a 78 rpm groove. A given note has the same number of cycles per second. Each cycle must therefore fit into less than half the length.</p>
         <p>The inner turns pose the hardest test because the circumference is smallest there. Groove geometry, stylus shape and surface quality all matter alongside the nominal speed.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The RCA discography identifies a 1931 series. A label that says 33⅓ alone cannot establish compatibility with a later microgroove player.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-program-transcription.jpg" class="magnify" data-zoom aria-label="Enlarge image — RCA Victor manufacturing premises. Long-playing transcription required both new records and compatible players.">
+      <img src="../media/photo-program-transcription.jpg" alt="RCA Victor manufacturing premises. Long-playing transcription required both new records and compatible players." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>RCA Victor manufacturing premises. Long-playing transcription required both new records and compatible players.<small>Anonymous Unknown author · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-program-transcription.svg" class="magnify" data-zoom aria-label="Enlarge image — Slow turn → Fine spacing → Long side. Why did slow discs reach homes twice?">
-      <img src="../media/path-program-transcription.svg" alt="Slow turn → Fine spacing → Long side. Why did slow discs reach homes twice?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-program-transcription.svg" alt="Slow turn → Fine spacing → Long side. Why did slow discs reach homes twice?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Slow turn → Fine spacing → Long side. Why did slow discs reach homes twice?<small>ylv laboratories · explanatory diagram · 1931</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.bsnpubs.com/stereoproject/rca33.html" rel="noopener noreferrer" target="_blank">Part 2 - RCA Program Transcription Album Discs (1931-33) ↗</a> <small>bsnpubs.com</small></li></ul></section>
+  <ul><li><a href="https://www.bsnpubs.com/stereoproject/rca33.html" rel="noopener noreferrer" target="_blank">Part 2 - RCA Program Transcription Album Discs (1931-33) ↗</a> <small>bsnpubs.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:RCA_Victor_factory.jpg" rel="noopener noreferrer" target="_blank">Photograph · Anonymous Unknown author · RCA Victor factory.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/blumlein.html"><small>← Previous</small>Blumlein’s two-channel sound patent</a><a href="../stories/rca-ribbon.html"><small>Next →</small>RCA Type 44-A ribbon microphone</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

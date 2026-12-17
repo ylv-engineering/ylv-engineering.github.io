@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1928">1928 catalogue</a><span>/</span>116
+  <a href="../">History</a><span>/</span><a href="../#y1928">1928 catalogue</a><span>/</span>120
 </nav>
   <article>
     <header class="story-title"><p class="label">1928 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Microphone</p>
-    <h1>Neumann CMV 3</h1><p class="basis">Series production</p></header>
+    <h1>Neumann CMV 3</h1><p class="basis">Series production</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Get a delicate condenser signal into a cable without letting cable capacitance dominate the capsule.</p></div>
     <div><h2>Drawback</h2><p>Local electronics need power and space. The large housing and supply make a portable setup cumbersome.</p></div>
     <a class="under" href="../stories/wente-condenser.html">Compare · 1916 · Wente’s condenser transmitter →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="neumann-bottle" data-study="114" data-kind="signal" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Neumann CMV 3</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Capsule</button><button type="button" aria-pressed="false"><span>02</span>Buffer</button><button type="button" aria-pressed="false"><span>03</span>Line</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of neumann bottle. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-neumann-bottle.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Capsule.</b> A condenser capsule supplies voltage at high impedance.</li><li><b>Buffer.</b> A nearby valve senses the signal with little loading.</li><li><b>Line.</b> The buffered signal can drive a cable with less high-frequency loss.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">The bottle-shaped CMV 3 brought a condenser capsule and its first electrical stage together in a manufactured microphone.</p>
         <h2>Why put a valve in the microphone?</h2><p>A tiny change in charge on a small capacitance can produce a useful voltage. Put a long cable directly across that capacitance and the same charge change produces a smaller voltage.</p>
         <p>The nearby valve presents a light electrical load to the capsule. The following circuit can drive the cable more effectively. The conspicuous bottle houses more than the part exposed to sound.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Neumann dates the CMV 3 to 1928. Its later interchangeable heads should not all be attributed to that first configuration.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-neumann-bottle.jpg" class="magnify" data-zoom aria-label="Enlarge image — Neumann microphones on display. Compare the bodies needed to house a capsule and its associated electronics.">
+      <img src="../media/photo-neumann-bottle.jpg" alt="Neumann microphones on display. Compare the bodies needed to house a capsule and its associated electronics." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Neumann microphones on display. Compare the bodies needed to house a capsule and its associated electronics.<small>Hens Zimmerman from Zeist, The Netherlands · CC BY 2.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by/2.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-neumann-bottle.svg" class="magnify" data-zoom aria-label="Enlarge image — Capsule → Valve → Cable. Why put a valve in the microphone?">
-      <img src="../media/path-neumann-bottle.svg" alt="Capsule → Valve → Cable. Why put a valve in the microphone?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-neumann-bottle.svg" alt="Capsule → Valve → Cable. Why put a valve in the microphone?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Capsule → Valve → Cable. Why put a valve in the microphone?<small>ylv laboratories · explanatory diagram · 1928</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.neumann.com/en-gb/history-products/" rel="noopener noreferrer" target="_blank">Neumann Product History ↗</a> <small>neumann.com</small></li></ul></section>
+  <ul><li><a href="https://www.neumann.com/en-gb/history-products/" rel="noopener noreferrer" target="_blank">Neumann Product History ↗</a> <small>neumann.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Neumann_mics.jpg" rel="noopener noreferrer" target="_blank">Photograph · Hens Zimmerman from Zeist, The Netherlands · Neumann mics.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/jazz-singer.html"><small>← Previous</small>The Jazz Singer and synchronized speech</a><a href="../stories/radio-transcription.html"><small>Next →</small>Recorded programmes for radio stations</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1888 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
-    <h1>Edison Improved and Perfected phonographs</h1><p class="basis">Introduction sequence · by May and after</p></header>
+    <h1>Edison Improved and Perfected phonographs</h1><p class="basis">Introduction sequence · by May and after</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-15">Listen ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a record keep its shape after leaving the machine?</p><p>Solid wax let a record leave the machine as a complete cylinder, ready to mount elsewhere.</p></div>
     <div><h2>Drawback</h2><p>Taking a recording session on the road also meant transporting a drive, blanks and a sensitive recording head.</p></div>
     <a class="under" href="../stories/wangemann.html">Compare · 1889 · Wangemann’s travelling recording equipment →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="perfected" data-study="25" data-kind="cyl" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Edison Improved and Perfected phonographs</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Feed</button><button type="button" aria-pressed="false"><span>02</span>Wax</button><button type="button" aria-pressed="false"><span>03</span>Return</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of perfected. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-perfected.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Feed.</b> The rotating mandrel carries wax under the head.</li><li><b>Wax.</b> A feed advances the point by a small distance each turn.</li><li><b>Return.</b> Lift and reset the carriage so the follower can start at the outer end.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">The Improved appeared by May and the Perfected followed. Edison used solid wax cylinders. Early light-coloured formulations included ceresin, beeswax and stearic wax.</p>
         <h2>The same year in music and speech</h2><p>In London, George Gouraud recorded a large chorus at the Crystal Palace, a cornet and piano performance, and a toast by the composer Arthur Sullivan. An Edison message from New Jersey gives a contrasting example of a single speaker.</p>
         <p>Try the chorus first. Its distant sound makes the shape of the music easier to follow than the words. Then play the cornet. A sustained note makes changes in pitch easier to notice. Finally compare the two speakers. These are different occasions and distances from the horn, so their differences cannot be attributed to a single machine setting.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Record the drive, feed, recording head and reproducer individually. The two names mark a sequence. They do not identify every early wax machine from a photograph.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-perfected.jpg" class="magnify" data-zoom aria-label="Enlarge image — Edison with the perfected phonograph group in 1888.">
+      <img src="../media/photo-perfected.jpg" alt="Edison with the perfected phonograph group in 1888." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Edison with the perfected phonograph group in 1888.<small>Photographer unknown · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/illo290.jpg" class="magnify" data-zoom aria-label="Enlarge image — An illustration of a cylinder phonograph with a paired listening tube.">
-      <img src="../media/illo290.jpg" alt="An illustration of a cylinder phonograph with a paired listening tube." ><span aria-hidden="true">+</span>
+      <img src="../media/illo290.jpg" alt="An illustration of a cylinder phonograph with a paired listening tube." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>An illustration of a cylinder phonograph with a paired listening tube.<small>E. W. Byrn · 1900 · fig. 192 · Project Gutenberg</small></figcaption>
   </figure>
@@ -105,6 +143,7 @@
 <li><a href="https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/" rel="noopener noreferrer" target="_blank">National Recording Preservation Plan · timeline ↗</a> <small>loc.gov</small></li>
 <li><a href="https://www.nps.gov/edis/learn/photosmultimedia/theo-wangemann-1889-1890-european-recordings.htm" rel="noopener noreferrer" target="_blank">Theo Wangemann’s 1889-90 European Recordings - Thomas Edison National Historical Park (U.S. National Park Service) ↗</a> <small>nps.gov</small></li>
 <li><a href="https://www.nps.gov/edis/learn/photosmultimedia/very-early-recorded-sound.htm" rel="noopener noreferrer" target="_blank">Very Early Recorded Sound · Thomas Edison National Historical Park ↗</a> <small>nps.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Thomas_Edison_and_the_perfected-phonograph-group_in_1888.jpg" rel="noopener noreferrer" target="_blank">Photograph · Photographer unknown · Thomas Edison and the perfected-phonograph-group in 1888.jpg ↗</a> <small>commons.wikimedia.org</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/engraver.html"><small>← Previous</small>Berliner engraver and reproducer</a><a href="../stories/doll-prototype.html"><small>Next →</small>Edison metal doll cylinder · EDIS 1279</a></nav>
@@ -113,4 +152,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

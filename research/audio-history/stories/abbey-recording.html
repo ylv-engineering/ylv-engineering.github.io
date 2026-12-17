@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
 <link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
@@ -25,21 +26,51 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1920">1920 catalogue</a><span>/</span>104
+  <a href="../">History</a><span>/</span><a href="../#y1920">1920 catalogue</a><span>/</span>106
 </nav>
   <article>
     <header class="story-title"><p class="label">1920 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Recording</p>
-    <h1>A microphone at Westminster Abbey</h1><p class="basis">Armistice Day · 11 November</p></header>
+    <h1>A microphone at Westminster Abbey</h1><p class="basis">Armistice Day · 11 November</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Record a public service without gathering its participants around the small throat of a studio horn.</p></div>
     <div><h2>Drawback</h2><p>A distant microphone receives reverberation along with speech. Amplifying the whole signal raises both.</p></div>
     <a class="under" href="../stories/wente-condenser.html">Compare · 1916 · Wente’s condenser transmitter →</a>
   </div>
-    <div id="speech" class="speech" data-experiment="abbey-recording"><h3>How do reflections blur speech?</h3><p>The model adds three fading copies of the same words. Listen to the ends of “two” and “three” as the delay increases. The delays are illustrative, independent of the actual abbey acoustics.</p>
+    <section id="mechanism" class="study" data-model="abbey-recording" data-study="104" data-kind="route" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · A microphone at Westminster Abbey</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Direct</button><button type="button" aria-pressed="false"><span>02</span>Reflect</button><button type="button" aria-pressed="false"><span>03</span>Combine</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of abbey recording. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-abbey-recording.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Direct.</b> The shortest path reaches the microphone first.</li><li><b>Reflect.</b> A longer route brings back a weaker copy of the same sound.</li><li><b>Combine.</b> At the receiver the delayed copy overlaps the next sound. Try the voice experiment below.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Source<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Receiver<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  <div id="speech" class="speech" data-experiment="abbey-recording"><h3>How do reflections blur speech?</h3><p>The model adds three fading copies of the same words. Listen to the ends of “two” and “three” as the delay increases. The delays are illustrative, independent of the actual abbey acoustics.</p>
    <div class="demo-listen"><label>Reflection delay <select><option value="80">80 ms</option><option value="170">170 ms</option><option value="320">320 ms</option></select></label>
    <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
    <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div><div class="spread">
+ </div></section><div class="spread">
       <div class="copy"><p class="lead">The burial service of the Unknown Warrior is an early commercial example of electrical recording, years before it became standard studio practice.</p>
         <h2>How could a ceremony reach a cutting lathe?</h2><p>With a microphone at the event, a cable can carry an electrical representation to the recording apparatus. The physical locations of pickup and cutting are no longer inseparable.</p>
         <p>Sound reflected from a long stone interior reaches the microphone after the direct voice. Delay and overlap soften the boundaries between syllables. Moving a microphone can do something a louder amplifier cannot.</p>
@@ -47,9 +78,15 @@
         <h3>Reading the evidence</h3><p>The Library of Congress timeline identifies the event and the commercial issue. The illustration follows the general signal path without assigning a particular capsule to the ceremony.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-abbey-recording.jpg" class="magnify" data-zoom aria-label="Enlarge image — A period microphone in an audition room. Compare the source distances possible here with a large reverberant abbey.">
+      <img src="../media/photo-abbey-recording.jpg" alt="A period microphone in an audition room. Compare the source distances possible here with a large reverberant abbey." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A period microphone in an audition room. Compare the source distances possible here with a large reverberant abbey.<small>Agence Rol. Agence photographique (commanditaire) · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-abbey-recording.svg" class="magnify" data-zoom aria-label="Enlarge image — Abbey → Microphone → Cutter. How could a ceremony reach a cutting lathe?">
-      <img src="../media/path-abbey-recording.svg" alt="Abbey → Microphone → Cutter. How could a ceremony reach a cutting lathe?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-abbey-recording.svg" alt="Abbey → Microphone → Cutter. How could a ceremony reach a cutting lathe?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Abbey → Microphone → Cutter. How could a ceremony reach a cutting lathe?<small>ylv laboratories · explanatory diagram · 1920</small></figcaption>
   </figure>
@@ -59,7 +96,8 @@
 
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf" rel="noopener noreferrer" target="_blank">Library of Congress · Recorded sound timeline ↗</a> <small>loc.gov</small></li>
-<li><a href="https://benbeck.co.uk/firsts/1_Technology/sound1t.htm" rel="noopener noreferrer" target="_blank">First sound recording - the technology ↗</a> <small>benbeck.co.uk</small></li></ul></section>
+<li><a href="https://benbeck.co.uk/firsts/1_Technology/sound1t.htm" rel="noopener noreferrer" target="_blank">First sound recording - the technology ↗</a> <small>benbeck.co.uk</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Microphone_dans_une_salle_d'audition_-_btv1b531606855.jpg" rel="noopener noreferrer" target="_blank">Photograph · Agence Rol. Agence photographique (commanditaire) · Microphone dans une salle d'audition - btv1b531606855.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/gennett-lateral.html"><small>← Previous</small>Gennett’s lateral records</a><a href="../stories/kdka-election.html"><small>Next →</small>KDKA reads the election returns</a></nav>
 </main>
@@ -68,4 +106,5 @@
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
 <script src="../voice.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

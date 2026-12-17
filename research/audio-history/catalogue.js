@@ -166,7 +166,131 @@ const DATA = {
     "path-kdka-election": "media/path-kdka-election.svg",
     "path-jazz-singer": "media/path-jazz-singer.svg",
     "path-pfleumer-paper": "media/path-pfleumer-paper.svg",
-    "path-lacquer-disc": "media/path-lacquer-disc.svg"
+    "path-lacquer-disc": "media/path-lacquer-disc.svg",
+    "archive1": "media/photo-cros.jpg",
+    "archive2b": "media/photo-edison-paper.jpg",
+    "archive5": "media/photo-hughes-carbon.jpg",
+    "archive6b": "media/photo-hughes-nails.jpg",
+    "archive55": "media/photo-smith-magnetism.jpg",
+    "archive201b": "media/photo-photophone.jpg",
+    "archive19": "media/photo-volta-air.jpg",
+    "archive250": "media/photo-howson.jpg",
+    "archive24": "media/photo-berliner.jpg",
+    "archive36": "media/photo-engraver.jpg",
+    "archive25": "media/photo-perfected.jpg",
+    "archive29": "media/photo-paid-listening.jpg",
+    "archive30": "media/photo-symphonion.jpg",
+    "archive23": "media/photo-toy-gramophone.jpg",
+    "archive33b": "media/photo-fewkes.jpg",
+    "archive220b": "media/photo-columbia-reproducers.jpg",
+    "archive35b": "media/photo-brown-wax.jpg",
+    "archive23b": "media/photo-berliner-listening-set.jpg",
+    "archive45": "media/photo-jumeau.jpg",
+    "archive47b": "media/photo-us-gramophone.jpg",
+    "archive204b": "media/photo-kinetophone.jpg",
+    "archive41": "media/photo-type-m.jpg",
+    "archive185": "media/photo-spring-motor.jpg",
+    "archive44": "media/photo-bijou.jpg",
+    "archive216": "media/photo-six-inch.jpg",
+    "archive82": "media/photo-johnson.jpg",
+    "archive205": "media/photo-eagle.jpg",
+    "archive52b": "media/photo-english-soundbox.jpg",
+    "archive53b": "media/photo-edison-standard.jpg",
+    "archive228": "media/photo-grand-gg.jpg",
+    "archive207": "media/photo-edison-gem.jpg",
+    "archive35": "media/photo-edison-concert.jpg",
+    "archive66b": "media/photo-berliner-contact.jpg",
+    "archive67b": "media/photo-carbon-button.jpg",
+    "archive68b": "media/photo-hunnings-granules.jpg",
+    "archive244c": "media/photo-blake-transmitter.jpg",
+    "archive70": "media/photo-chalk-receiver.jpg",
+    "archive73": "media/photo-ader-opera.jpg",
+    "archive76": "media/photo-pain-organ.jpg",
+    "archive206": "media/photo-edison-effect.jpg",
+    "archive98": "media/photo-metallic-line.jpg",
+    "archive81b": "media/photo-paris-wire.jpg",
+    "archive175": "media/photo-victor-company.jpg",
+    "archive83": "media/photo-gold-moulded.jpg",
+    "archive84b": "media/photo-magnetic-detector.jpg",
+    "archive85": "media/photo-fleming-valve.jpg",
+    "archive86": "media/photo-pathe-sapphire.jpg",
+    "archive87b": "media/photo-internal-horn.jpg",
+    "archive88b": "media/photo-brant-rock.jpg",
+    "archive89b": "media/photo-audion-grid.jpg",
+    "archive90": "media/photo-columbia-double.jpg",
+    "archive91": "media/photo-wax-amberol.png",
+    "archive53": "media/photo-fireside-feed.jpg",
+    "archive93": "media/photo-met-opera.jpg",
+    "archive94": "media/photo-dictation-cylinder.jpg",
+    "archive95": "media/photo-blue-amberol.jpg",
+    "archive96b": "media/photo-diamond-disc.jpg",
+    "archive97b": "media/photo-kinetophone-1913.jpg",
+    "archive113": "media/photo-transcontinental.jpg",
+    "archive99b": "media/photo-magnavox-park.jpg",
+    "archive100b": "media/photo-wente-condenser.jpg",
+    "archive101": "media/photo-livery-stable.jpg",
+    "archive102": "media/photo-superheterodyne.jpg",
+    "archive245": "media/photo-gennett-lateral.jpg",
+    "archive110": "media/photo-abbey-recording.jpg",
+    "archive105": "media/photo-kdka-baseball.jpg",
+    "archive106": "media/photo-london-2lo.jpg",
+    "archive107b": "media/photo-phonofilm.jpg",
+    "archive108": "media/photo-nightingale.jpg",
+    "archive247": "media/photo-orthophonic.jpg",
+    "archive114": "media/photo-electric-cut.jpg",
+    "archive111": "media/photo-rice-kellogg.jpg",
+    "archive112": "media/photo-vitaphone.jpg",
+    "archive184": "media/photo-negative-feedback.jpg",
+    "archive222b": "media/photo-neumann-bottle.jpg",
+    "archive115": "media/photo-radio-transcription.jpg",
+    "archive116": "media/photo-photophone-film.jpg",
+    "archive117b": "media/photo-blattnerphone.jpg",
+    "archive176": "media/photo-blumlein.jpg",
+    "archive119": "media/photo-program-transcription.jpg",
+    "archive120": "media/photo-rca-ribbon.jpg",
+    "archive121": "media/photo-armstrong-fm.jpg",
+    "archive122": "media/photo-orchestra-lines.jpg",
+    "archive123": "media/photo-talking-books.jpg",
+    "archive136": "media/photo-magnetophon.jpg",
+    "archive125b": "media/photo-beecham-tape.jpg",
+    "archive237b": "media/photo-reeves-pcm.jpg",
+    "archivedt48a": "media/photo-dt48.jpg",
+    "archive128": "media/photo-uniphase.jpg",
+    "archive129": "media/photo-unidyne-55.jpg",
+    "archive130b": "media/photo-fantasound.jpg",
+    "archive131b": "media/photo-ac-bias.jpg",
+    "archive132b": "media/photo-stereo-tape.jpg",
+    "archive133b": "media/photo-v-discs.jpg",
+    "archive134": "media/photo-rrg-r26.jpg",
+    "archive238c": "media/photo-altec-a4.jpg",
+    "archive124": "media/photo-mullin-demo.jpg",
+    "archive137": "media/photo-point-transistor.jpg",
+    "archive138": "media/photo-ampex-200a.jpg",
+    "archive195": "media/photo-columbia-lp.jpg",
+    "archive140": "media/photo-les-paul-lover.jpg",
+    "archive141": "media/photo-rca-45.jpg",
+    "archive142b": "media/photo-neumann-u47.jpg",
+    "archive143": "media/photo-sony-g-type.jpg",
+    "archive144b": "media/photo-rca-lp.jpg",
+    "archive145": "media/photo-kdka-election.jpg",
+    "archive146": "media/photo-jazz-singer.jpg",
+    "archive199b": "media/photo-pfleumer-paper.jpg",
+    "archive148b": "media/photo-lacquer-disc.jpg",
+    "archive233": "media/photo-baldwin-headset.jpg",
+    "archive214": "media/photo-pickard-detector.jpg",
+    "archive151b": "media/photo-rca-theremin.jpg",
+    "archive150b": "media/photo-frying-pan.jpg",
+    "archive152": "media/photo-hammond-organ.jpg",
+    "archive236": "media/photo-dudley-vocoder.jpg",
+    "archive157": "media/photo-wurlitzer-1015.jpg",
+    "archive238b": "media/photo-western-555.jpg",
+    "archive165b": "media/photo-webster-wire.jpg",
+    "archive154": "media/photo-maico-aid.jpg",
+    "archive153": "media/photo-armature-pickup.jpg",
+    "archive166b": "media/photo-thuras-reflex.jpg",
+    "archive229b": "media/photo-edison-home.jpg",
+    "archive231c": "media/photo-talking-doll.jpg",
+    "archive232c": "media/photo-hickory.jpg"
   },
   "records": [
     [
@@ -179,7 +303,7 @@ const DATA = {
       "Read this alongside Edison’s work on telegraph repetition. Both ask how a transient vibration could become a persistent physical trace.",
       "No working specimen is established by this evidence. A modern reconstruction would document an interpretation of the paper.",
       "a01 a11",
-      "illo284"
+      "archive1 illo284"
     ],
     [
       "1877",
@@ -191,7 +315,7 @@ const DATA = {
       "The paper carried the record lengthwise. Changing the support to a rotating drum gave the point a controlled path beneath it.",
       "Separate the experimental paper trace from the later Volta reel machine. The two used different ways to mark the surface.",
       "a01 nv",
-      "illo285"
+      "archive2b illo285"
     ],
     [
       "1877",
@@ -227,7 +351,7 @@ const DATA = {
       "Hughes described his experiments in 1878. The Science Museum Group gives a broader date range for the surviving carbon microphones. A second arrangement uses the narrow edges of two carbon pieces to concentrate the pressure.",
       "The museum qualifies the maker attribution. Record the support, contact tips and orientation before describing a loose pencil as an original part.",
       "e30 e32 byrn hughes",
-      "illo094"
+      "archive5 illo094"
     ],
     [
       "1878",
@@ -239,7 +363,7 @@ const DATA = {
       "In an account published in Scientific American in August 1878, Hughes singled out his three iron nails as a particularly sensitive arrangement. The Science Museum Group dates its example more broadly, to 1875–80.",
       "The date spans years before this guide begins. The index position groups related work and makes no claim for an 1878 launch. Attribution is probable.",
       "e37 e30 byrn hughes crossed",
-      "fig008"
+      "archive6b fig008"
     ],
     [
       "1878",
@@ -251,7 +375,7 @@ const DATA = {
       "Smith began investigating magnetic recording in Bridgeton, New Jersey, in 1878. Ten years later he published sketches and a description in The Electrical World. His account leaves open whether the recovered signal could drive a receiver loudly enough.",
       "The reels and coil in the animation interpret the 1888 description. The historical diagram below shows the later Telegraphone. Neither is evidence of a working Smith recorder in 1878.",
       "d00 smith88 aes78",
-      "illo360"
+      "archive55 illo360"
     ],
     [
       "1879",
@@ -275,7 +399,7 @@ const DATA = {
       "In the published account, Tainter operated the transmitter on the roof of the Franklin School in Washington. Bell received the signal at a laboratory window 213 metres away. The date of the letter records when Bell described his work.",
       "Follow figure 1 from light source to vibrating mirror. The receiving dish sits at the other end of the link. The mirror carries a live signal. Capturing the changes on a moving plate was a separate Volta experiment.",
       "f70 beam80 US235496",
-      "US235496"
+      "archive201b US235496"
     ],
     [
       "1881",
@@ -287,7 +411,7 @@ const DATA = {
       "This arrangement takes its power from the compressed air. The rotating carrier sets the timing. The 1886 patent shows several ways of listening to the fluctuating pressure, including a tube leading to an earpiece.",
       "The patent plate is a later disc arrangement. The July notebook describes a cylinder test. The close-up models the changing gap common to both.",
       "nv US341212",
-      "US341212"
+      "archive19 US341212"
     ],
     [
       "1881",
@@ -323,7 +447,7 @@ const DATA = {
       "On 19 May the experimenters directed sound at the support carrying the jet. A small disturbance at the nozzle could grow as the stream travelled, changing the force that reached the brass target. Gravity kept the cutting point engaged with the wax.",
       "The journal records a visible trace. It gives no listening result for this run. A line visible to the eye could contain a strong periodic movement and still lose the quick changes that distinguish speech.",
       "nv g00",
-      "i011"
+      "archive201b i011"
     ],
     [
       "1884",
@@ -407,7 +531,7 @@ const DATA = {
       "The operator could shift the head across the strip to use another track. The reels look familiar, yet the record here is a physical cut in wax.",
       "The Smithsonian account describes brittle tape and warped reels. Document the path, flanges and interchangeable heads without threading surviving material.",
       "nv",
-      "i013"
+      "archive19 i013"
     ],
     [
       "1886",
@@ -419,7 +543,7 @@ const DATA = {
       "The surviving machine duplicated one taken to Europe. Tainter received US 385886 on 10 July 1888. The date of the physical apparatus precedes the patent.",
       "Follow the lateral feed beneath the table in the two drawings. The museum number cited by Newville is 287665. A moving table does not by itself establish lateral sound modulation.",
       "nv",
-      "i017 i018"
+      "NMAH-RWS2011-03603 i017 i018"
     ],
     [
       "1887",
@@ -431,7 +555,7 @@ const DATA = {
       "This local reconstruction shows how a mechanism travelled through technical practice as well as factory sales. The museum places its construction before Howson changed jobs in 1887.",
       "ST 22091 is catalogued as a replica. Record Howson as maker of this object and Edison as originator of the design. The index uses the upper date boundary.",
       "j30 b81",
-      "illo284"
+      "archive250 illo284"
     ],
     [
       "1887",
@@ -443,7 +567,7 @@ const DATA = {
       "The advantage for a manufacturer was the potential to make a reverse metal form and press copies. The change from individually recorded performances to repeatable pressings took years of materials work.",
       "A disc-shaped carrier says little by itself about the direction of groove modulation or the intended playback speed.",
       "a19 a11 j11 electro",
-      "illo291 NMAH-RWS2011-03603"
+      "archive24 illo291 NMAH-RWS2011-03603"
     ],
     [
       "1888",
@@ -455,7 +579,7 @@ const DATA = {
       "Berliner's team tried celluloid and hard rubber. A master, its negative and the copy made from it occupy different places in the process.",
       "The engraver and the reproducer have different jobs. Record whether a surviving disc is a test, a matrix or a playable pressing.",
       "j11 a10 a11 byrn",
-      "illo291"
+      "archive36 illo291"
     ],
     [
       "1888",
@@ -467,7 +591,7 @@ const DATA = {
       "The North American Phonograph Company initially emphasized office dictation and leasing. Within a year, travelling operators were also recording singers, instrumentalists and public figures.",
       "Record the drive, feed, recording head and reproducer individually. The two names mark a sequence. They do not identify every early wax machine from a photograph.",
       "a01 a02 c410 early",
-      "illo290 wangemann"
+      "archive25 illo290 wangemann"
     ],
     [
       "1888",
@@ -491,7 +615,7 @@ const DATA = {
       "The earlier ring is smaller but has the same track density. The production wax specimen retains the three-inch diameter while packing more turns into each inch.",
       "Two markings are recorded inside the ring. Treat those markings as evidence in their own right, without inferring a speed or serial sequence from the numbers.",
       "doll3 doll1 doll5",
-      "workshop d5"
+      "archive232c workshop d5"
     ],
     [
       "1889",
@@ -515,7 +639,7 @@ const DATA = {
       "In February 1890 the Automatic Phonograph Exhibition Company formed to exploit a coin-slot attachment. Public amusement increasingly competed with office dictation for the same underlying technology.",
       "Look for a coin mechanism, its linkage to the phonograph, the cabinet and listening fittings. A loose slot plate is insufficient evidence for an intact original installation.",
       "e70 c30 p84",
-      "1898-12-4 3a136610"
+      "archive29 1898-12-4 3a136610"
     ],
     [
       "1889",
@@ -527,7 +651,7 @@ const DATA = {
       "Here the disc directs a musical mechanism to create notes. On a gramophone a groove follows the sound of an earlier performance. Two circular carriers can encode very different information.",
       "Catalogue the pairs together and match them to the mechanism. Count the winding hardware and storage fittings. This example is included as a comparison with recorded music.",
       "f20 byrn",
-      "illo291"
+      "archive30 illo291"
     ],
     [
       "1890",
@@ -539,7 +663,7 @@ const DATA = {
       "Unlike a player with a shelf of recordings, the mechanism and a single voice were sold together. The park identifies eight digitized recordings across five collections, including earlier experiments.",
       "EDIS 1263 was catalogued on mechanism 1262. The photograph shows the mechanism outside its doll. Check the body, crank, carrier and historical pairing separately.",
       "b61 doll5 c49 doll1 doll3",
-      "d5 workshop"
+      "archive231c d5 workshop"
     ],
     [
       "1890",
@@ -551,7 +675,7 @@ const DATA = {
       "The toy paired a low-complexity player with pressed recordings. The small German five-inch issues belong to an earlier commercial setting than the later American seven-inch discs.",
       "Check the hand drive, listening fittings and size of associated discs. The Science Museum’s example has ear tubes and a horn. Verify each accessory against the specimen record.",
       "e60 a11 a10 e62",
-      "illo291"
+      "archive23 illo291"
     ],
     [
       "1890",
@@ -563,7 +687,7 @@ const DATA = {
       "A cylinder could preserve a particular telling of a story. The catalogue and the community’s descriptions carry information the sound alone cannot supply.",
       "SR06 identifies the recording. The original recorder model remains uncertain. The Library associates the cylinder with manuscript 4408:9, page 8, at the National Anthropological Archives.",
       "e80",
-      "illo290"
+      "archive33b illo290"
     ],
     [
       "1891",
@@ -575,7 +699,7 @@ const DATA = {
       "The letter documents coexisting parts and the difficulty of filling an order. It is direct evidence of an installed base with different service needs.",
       "The letter names a reproducer style. Do not promote that letter designation to the model of the entire machine. Record the head and its mounting separately.",
       "j71 c30 byrn",
-      "illo287 1899-07-6"
+      "archive220b illo287 1899-07-6"
     ],
     [
       "1892",
@@ -587,7 +711,7 @@ const DATA = {
       "The Library describes a typical standard cylinder as roughly 4¼ inches long and 2 3/16 inches in diameter. Around 120 rpm was common in this context. The doll transfers in this guide illustrate why one speed cannot serve every carrier.",
       "Transcribe the opening announcement and compare it with the box. Keep possible later pairings visible. Colour is weak dating evidence. The term covers a family of records.",
       "a01 c42 p818 p819",
-      "1898-12-18 1898-12-19"
+      "archive35b 1898-12-18 1898-12-19"
     ],
     [
       "1893",
@@ -599,7 +723,7 @@ const DATA = {
       "The horn offered room listening. Tubes brought sound directly to individual listeners. The same source could therefore support private or shared listening.",
       "The museum title gives a range and the detailed entry gives 1893. A complete comparison includes the accessory boxes, not just the drive and turntable.",
       "e62 e60 e67",
-      "illo290"
+      "archive23b illo290"
     ],
     [
       "1893",
@@ -611,7 +735,7 @@ const DATA = {
       "Compare the winding key and moulded carrier with Edison’s hand-cranked wax doll. Materials choice affected both durability and the ability to duplicate the same performance.",
       "The Bibliothèque nationale de France illustrates doll No. 11 and a separate cylinder in the Charles Cros collection. Document the key, movement and language of the recording individually.",
       "g70 b61 doll5",
-      "d5 workshop"
+      "archive45 d5 workshop"
     ],
     [
       "1894",
@@ -623,7 +747,7 @@ const DATA = {
       "The early market depended on obtaining copies of performances. Berliner's zinc masters and metal negatives enabled pressing work to be separated from the recording session.",
       "Preserve handwritten centre inscriptions and catalogue numbers. Absence of an applied paper label is expected on many Berliner discs. Record machine and disc provenance separately.",
       "a10 a11 j20 byrn",
-      "illo291"
+      "archive47b illo291"
     ],
     [
       "1895",
@@ -647,7 +771,7 @@ const DATA = {
       "This arrangement offered an individual audiovisual experience. Matching the general character of a scene and a tune was easier than keeping a speaking mouth synchronized with a voice.",
       "Distinguish the 1895 peep-viewer from the later projection system carrying the same name. Verify the presence of phonograph hardware and acoustic tubing.",
       "d50 b70 film",
-      "frame illo290"
+      "archive204b frame illo290"
     ],
     [
       "1895",
@@ -659,7 +783,7 @@ const DATA = {
       "A working outfit included more than the motor and carriage. The multipart museum inventory identifies fittings that owners might later separate.",
       "Use the accession to compare individual components. A museum date around 1895 describes this set. It cannot determine the introduction year of every Type M.",
       "b810 p94",
-      "illo290 1899-07-4"
+      "archive41 illo290 1899-07-4"
     ],
     [
       "1895",
@@ -671,7 +795,7 @@ const DATA = {
       "The North American bankruptcy constrained sales. In January 1896 Edison established National Phonograph and subsequently announced the Spring Motor under the new company.",
       "Keep the physical appearance of the machine distinct from the commercial announcement. Compare cabinet, motor and reproducer with evidence from the same period.",
       "a01 c30 p819",
-      "1898-12-19 illo290"
+      "archive185 1898-12-19 illo290"
     ],
     [
       "1895",
@@ -683,7 +807,7 @@ const DATA = {
       "At this point competing cylinder families could share similar marketing vocabulary. A model letter and maker attribution narrow the identification considerably.",
       "Ask for the precise plate text and a clear view of the machine. Motor, horn and finish for a particular Type F still require a period illustration or manual.",
       "a25 a01",
-      "illo287"
+      "archive220b illo287"
     ],
     [
       "1895",
@@ -695,7 +819,7 @@ const DATA = {
       "Use it as a comparison point between office machines and the lower-priced Q family. A price is meaningful only with its date, market and included equipment.",
       "The production range and price await a contemporary catalogue. Record N exactly as marked, keeping hybrid motor and cabinet designations separate.",
       "a210 a25 p916",
-      "1899-07-16"
+      "archive44 1899-07-16"
     ],
     [
       "1895",
@@ -707,7 +831,7 @@ const DATA = {
       "A mechanism once hidden in a doll could now be sold as an object of interest in its own right. Look at the relationship between spring drive, record and miniature reproducer.",
       "The Science Museum holds an example catalogued around 1900. Its specimen date is distinct from the earlier product history documented by the BnF.",
       "g70 b85 doll5",
-      "d5"
+      "archive45 d5"
     ],
     [
       "1895",
@@ -719,7 +843,7 @@ const DATA = {
       "Compare its compact spring drive with Lioret’s weight-operated tripod machine. These are distinct mechanical solutions under the same maker’s name.",
       "Inventory each cylinder and case compartment. The museum’s original count is a reference for this set, not a guarantee that every No. 2 had eighteen records.",
       "b80 b81 p94",
-      "1899-07-4"
+      "archive45 1899-07-4"
     ],
     [
       "1895",
@@ -731,7 +855,7 @@ const DATA = {
       "Place this set between the five-inch German issues and the seven-inch discs in the Library of Congress. Disc diameter alone gives no reliable rotational speed.",
       "Measure the actual records rather than inferring size from the turntable. Preserve the museum’s approximate date and the identity of the associated set.",
       "e67 a11 c52",
-      "illo291"
+      "archive216 illo291"
     ],
     [
       "1896",
@@ -743,7 +867,7 @@ const DATA = {
       "The series continued into the next century. A later Home may share the basic name with an early machine while differing substantially in fittings and capability.",
       "Compare the cabinet, lid, transfer lettering and reproducer with dated examples. The Smithsonian comparison object is approximately 1898. The family photograph is evidence of presentation, not proof of original accessories.",
       "g41 a01 d93 a63 p919",
-      "3b362970 1899-07-19"
+      "archive229b 3b362970 1899-07-19"
     ],
     [
       "1896",
@@ -755,7 +879,7 @@ const DATA = {
       "Moving the work of rotation from a listener’s hand to a wound spring made it easier to sustain a performance. Speed still needs to be established for each record.",
       "Keep the name on a selling plate separate from the motor supplier and machine designer. Check whether the drive, winding access and case correspond.",
       "a10 a11 e62",
-      "illo291"
+      "archive82 illo291"
     ],
     [
       "1896",
@@ -767,7 +891,7 @@ const DATA = {
       "The catalogue spans a transition toward smaller domestic machines. A surviving head may have changed during years of use.",
       "Record cabinet, nameplate and motor together. A shared letter alone cannot identify a maker, region or exact year.",
       "a25 a28 p84",
-      "1898-12-4"
+      "archive44 1898-12-4"
     ],
     [
       "1897",
@@ -779,7 +903,7 @@ const DATA = {
       "The connection matters when searching advertisements or accessory lists in different countries. Search by the maker, letter and both trade names.",
       "Check the original territory and plate wording. The same letter can recur in earlier equipment families. A dated catalogue image is preferable to a seller’s nickname.",
       "a25 p84 p819",
-      "1898-12-4 1898-12-19"
+      "archive205 1898-12-4 1898-12-19"
     ],
     [
       "1897",
@@ -791,7 +915,7 @@ const DATA = {
       "The object illustrates the difference between a modern catalogue heading and period company history. The Library dates formation of the London Berliner company to 1898.",
       "Retain the institution’s heading when citing the item. Verify actual inscriptions before claiming that a later familiar trademark appeared on this machine in 1897.",
       "b811 a10 byrn",
-      "illo291"
+      "archive52b illo291"
     ],
     [
       "1898",
@@ -803,7 +927,7 @@ const DATA = {
       "The Library places manufacture before the press appearance. A specialist reference describes a 14-inch brass horn and a change to the Automatic Reproducer in 1899.",
       "A later replacement head can be mechanically compatible and still alter the date represented by the assembly. Record the lid fasteners, plate, head and horn separately.",
       "a01 a31 p919",
-      "91898sm 1899-07-19"
+      "archive53b 91898sm 1899-07-19"
     ],
     [
       "1898",
@@ -815,7 +939,7 @@ const DATA = {
       "The unusual drive and two carrier sizes make this a useful alternative to the tabletop spring machines. Its accessory group also records a historical maintenance practice.",
       "Use accession 1932-123 to compare the stand, weights and box. Retain the bottle as documentary evidence. Historical fluids should not be applied to surviving records.",
       "b81 b80 p94",
-      "1899-07-4"
+      "archive45 1899-07-4"
     ],
     [
       "1898",
@@ -827,7 +951,7 @@ const DATA = {
       "The record no longer needed a physical groove. The Computer History Museum places the experiment in Copenhagen in 1898 and describes a patent filing and business venture in 1899.",
       "Separate the experimental wire arrangement from later commercial Telegraphones. Label the date by event and jurisdiction before assigning a patent priority.",
       "d00 iles",
-      "illo360 illo361"
+      "archive55 illo360 illo361"
     ],
     [
       "1898",
@@ -839,7 +963,7 @@ const DATA = {
       "The index follows the year in the model table. A July 1899 offer survives, while the precise date of the earliest sale remains open.",
       "Rosenberg questions the long horn on its example and describes a ten-inch tin horn as usual. Document the horn separately and check for non-original pairings.",
       "a29 g30 a27 p916",
-      "1899-07-16"
+      "archive220b 1899-07-16"
     ],
     [
       "1898",
@@ -851,7 +975,7 @@ const DATA = {
       "At twice the $5 reference price of the Q, the cabinet treatment was part of the product distinction. A matching case matters to an identification.",
       "Copy the complete designation. Compare cabinet attachment points and contemporary illustrations before relabelling a Q in an added box.",
       "g30 a27 p916",
-      "1899-07-16"
+      "archive44 1899-07-16"
     ],
     [
       "1898",
@@ -863,7 +987,7 @@ const DATA = {
       "The larger diameter increased the distance passing the stylus in each turn. A household adopting the format also needed compatible records.",
       "Measure mandrel length separately from record diameter. The long horn is significant but easy to substitute. Compare the whole assembly against an illustrated catalogue.",
       "g30 a01 p820 p916",
-      "1898-12-20 1899-07-16"
+      "archive228 1898-12-20 1899-07-16"
     ],
     [
       "1899",
@@ -875,7 +999,7 @@ const DATA = {
       "The lowest price bought access to recorded entertainment at home. A later machine of the same name cannot establish what a buyer received in 1899.",
       "Use the name only as a starting point. Record the base, drive, reproducer, lid and original sales literature before assigning a variant. Accessory entitlement needs evidence.",
       "a01 p919",
-      "1899-07-19"
+      "archive207 1899-07-19"
     ],
     [
       "1899",
@@ -887,7 +1011,7 @@ const DATA = {
       "The larger carrier supported louder reproduction. Its length closely resembled a standard cylinder, but its diameter required different hardware. The market proved limited.",
       "Check the mandrel and record diameter together. A large external horn on a standard machine is insufficient evidence of a Concert. Identify any change parts separately.",
       "a01 g30 p919 p820",
-      "1899-07-19 1898-12-20"
+      "archive35 1899-07-19 1898-12-20"
     ],
     [
       "1899",
@@ -899,7 +1023,7 @@ const DATA = {
       "Compare the smaller body with the five-inch record it still had to accommodate. Cabinet scale and carrier scale answer separate questions.",
       "Keep the HG designation with the cabinet and mechanism photographs. Record the horn as a separate accession if its pairing is uncertain.",
       "g30 a01 p916 p820",
-      "1899-07-16 1898-12-20"
+      "archive228 1899-07-16 1898-12-20"
     ],
     [
       "1899",
@@ -911,7 +1035,7 @@ const DATA = {
       "The source also draws on a September 1900 advertisement. That later advertising evidence should not be used to assign either price to a specific month in 1899.",
       "Document construction and the full model letters. Exact introduction terms and the date of the reduction remain open until a dated price list is located.",
       "g30 p916",
-      "1899-07-16"
+      "archive44 1899-07-16"
     ],
     [
       "1899",
@@ -923,7 +1047,7 @@ const DATA = {
       "Recorded music in a public venue had a different business model from the sale of a home phonograph. The coin attachment and the large cylinder format were independent selling points.",
       "Check the payment linkage and case as a system. A coin attachment alone cannot establish a Slot Grand identification.",
       "g30 c30 p84 p820",
-      "1898-12-4 1898-12-20"
+      "3a136610 1898-12-4 1898-12-20"
     ],
     [
       "1899",
@@ -935,7 +1059,7 @@ const DATA = {
       "The Library traces a run of 73 Sousa Band selections to 6–10 June 1899, catalogue numbers 0175–0247. Number blocks broadly follow recording activity, with exceptions for overlapping sessions.",
       "Preserve leading zeros and letters. The Ossman item is dated only to the decade. Keep the speed evidence with each disc instead of assuming 78 rpm.",
       "c513 c52 j20 byrn",
-      "illo291"
+      "archive47b illo291"
     ],
     [
       "1882",
@@ -947,7 +1071,7 @@ const DATA = {
       "The archival finding aid places the eighth Home Journal in Series 2, box 3, folder 8. Its range ends on 11 December 1882. This is a guide to the surviving notes, independent of the later labels on laboratory objects.",
       "The April and May comparisons are documented in discography entries 287671–73. The drawing is an interpretation of a notebook beside a disc. The Smithsonian holds the original notes.",
       "g00 feaster",
-      "study-tainter-home-journal"
+      "NMAH-RWS2011-03603 study-tainter-home-journal"
     ],
     [
       "1877",
@@ -959,7 +1083,7 @@ const DATA = {
       "Berliner’s 1877 Washington experiments preceded his work on the gramophone by a decade. Edison was working on another pressure-sensitive transmitter at the same time. Their designs used different contacts.",
       "Figures 1 and 2 show the metal ball C on rod B. The heading on the patent gives the 1891 grant. The filing line dates the application to June 1877. The parts drawn in the issued document need not all have belonged to the earliest trial.",
       "berl US463569",
-      "US463569"
+      "archive66b US463569"
     ],
     [
       "1878",
@@ -971,7 +1095,7 @@ const DATA = {
       "Edison had a lampblack button by the end of 1877. The Menlo Park team settled the diaphragm arrangement in February 1878. The March filing and April grant document the circuit that followed.",
       "Look for two loops in the drawing. The battery, button and primary form the local loop. The other winding couples the signal to the line. The compressed button differs from both a loose pencil and a chamber of granules.",
       "carbon77 US203016",
-      "US203016"
+      "archive67b US203016"
     ],
     [
       "1878",
@@ -983,7 +1107,7 @@ const DATA = {
       "The British patent dates to September 1878. The later American specification gives that date and describes the construction in detail. Hunnings allowed several conducting materials, including fragments of coke.",
       "The diagram is a section through the chamber. Its narrow dimension determines how far the diaphragm can move before it compresses the filling. The individual grains in the model are enlarged.",
       "US246512",
-      "US246512"
+      "archive68b US246512"
     ],
     [
       "1879",
@@ -995,7 +1119,7 @@ const DATA = {
       "Blake developed the design in 1878. The 1881 American specification traces its ancestry to an earlier US filing in January 1879 and lists the British patent that month. This entry follows that documented patent date.",
       "Trace the two springs separately. The claim concerns the mount and its moving mass. The text allows several electrode materials, so a drawing of the mechanism cannot establish the material of a surviving contact.",
       "US250126",
-      "US250126"
+      "archive244c US250126"
     ],
     [
       "1879",
@@ -1007,7 +1131,7 @@ const DATA = {
       "Edison sent demonstration instruments to London in February 1879. The commercial telephone combined his carbon transmitter with this receiver. The Science Museum’s wall instrument preserves both functions in a single installation.",
       "Distinguish the two rotating cylinders in this history. Here the chalk continually passes under a contact and leaves no stored message. The foil cylinder in the phonograph carries a pattern that can be read again.",
       "london chalk79 US221957",
-      "US221957"
+      "archive70 US221957"
     ],
     [
       "1879",
@@ -1019,7 +1143,7 @@ const DATA = {
       "Richardson described a twenty-centimetre bar divided into two hundred parts. One fixed winding used a hundred metres of wire and the other six. The sliding pickup itself used a hundred metres.",
       "A division measures travel along the bar. It has no direct conversion into modern hearing levels. Coil geometry, the battery, the interrupter and the receiver all influence the sound. The model illustrates cancellation only.",
       "audio79 nature79",
-      "study-hughes-audiometer"
+      "archive6b study-hughes-audiometer"
     ],
     [
       "1880",
@@ -1031,7 +1155,7 @@ const DATA = {
       "Bell’s account describes bringing the sheet close to the ear and then mounting it as a diaphragm. A range of solids gave different results. These observations helped establish the phenomenon now called the photoacoustic effect.",
       "The illustrated experiment on page 322 still uses a selenium detector. The listening test appears in the surrounding text. In that test the illuminated material itself produced an audible response without the photophone’s electrical receiver.",
       "beam80",
-      "rubber1880"
+      "archive201b rubber1880"
     ],
     [
       "1881",
@@ -1043,7 +1167,7 @@ const DATA = {
       "The December 1881 account describes eight receivers per circuit and a striking impression of location. The apparatus carried a live performance from the opera house to the exhibition. No recording of that transmission accompanies the report.",
       "Follow the lines in figure 3. Ten pickup positions appear along the stage, but only two complete circuits are drawn. The listening example here uses a new tone and a changing level balance, with no claim to recreate the acoustics of the hall.",
       "paris81",
-      "opera1881"
+      "archive73 opera1881"
     ],
     [
       "1881",
@@ -1067,7 +1191,7 @@ const DATA = {
       "The museum numbers are 287671 and 287673. Both have a pitch near 1.3 mm per turn and are about fifteen centimetres across. The second is type metal. Tainter recorded the trials in volume six of his Home Notes.",
       "Read the dates on the two objects as stages of manufacture. The facing surfaces reverse the apparent direction of the spiral. The model illustrates transfer of relief and does not reconstruct the precise arrangement of Tainter’s drive.",
       "feaster g00",
-      "study-volta-dubbing"
+      "NMAH-RWS2012-05153 study-volta-dubbing"
     ],
     [
       "1882",
@@ -1079,7 +1203,7 @@ const DATA = {
       "Pain’s 1882 contribution concerned a removable air chest and flexible seals. Positive pressure helped push the edges into contact with the moving strip. A leak at that interface would waste air and weaken control over the notes.",
       "Figure 1 places the pressure chamber above the sheet. The plan and section help explain how the strip can slide while the joint stays closed. The tune in this demonstration is an original short example.",
       "US251727",
-      "US251727"
+      "archive76 US251727"
     ],
     [
       "1883",
@@ -1091,7 +1215,7 @@ const DATA = {
       "Edison proposed using the current as an indicator of the condition of a lighting circuit. The application dates to November 1883 and the patent to October 1884. The Smithsonian’s lamp record also describes the laboratory observation.",
       "The drawing connects a measuring instrument to the extra electrode. There is no microphone, control grid or audio output in this circuit. Moving dots in the model represent electron travel, opposite to conventional current.",
       "lamp83 US307031",
-      "US307031"
+      "archive206 US307031"
     ],
     [
       "1884",
@@ -1103,7 +1227,7 @@ const DATA = {
       "Emile Berliner supervised the New York end during the 27 March 1884 test. After about ninety minutes a cable failed at a river crossing. The telephone company’s chronology places the opening of commercial service on 4 September.",
       "Accounts differ on when construction began. The historical notes published by Johns Hopkins place the work in 1883. The telephone company’s chronology mentions 1884 in a November entry under 1883. The March test gives a firmer date. Bell’s 1881 drawing illustrates the paired wires in a cable, separate from this route.",
       "copper83 US244426 tel84",
-      "US244426"
+      "archive98 US244426"
     ],
     [
       "1884",
@@ -1127,7 +1251,7 @@ const DATA = {
       "The June application became US 341,214 on 4 May 1886. It covered several related designs, including cutting away material and supporting a reproducer so that the recorded path could guide it. The later cylinder entry follows the resulting instrument.",
       "Read claims 19 and 20 alongside the drawings. The freedom they describe is lateral adjustment of the playback head. It does not establish that the audio itself was recorded side to side.",
       "US341214 nv",
-      "US341214"
+      "i015 US341214"
     ],
     [
       "1900",
@@ -1139,7 +1263,7 @@ const DATA = {
       "",
       "Nature’s detailed report appeared in 1901. Its author distinguishes seeing the exhibit in Paris from later opportunities to test an instrument.",
       "hist0 d00",
-      "path-paris-wire"
+      "archive81b path-paris-wire"
     ],
     [
       "1901",
@@ -1151,7 +1275,7 @@ const DATA = {
       "",
       "October 1901 dates the company. Berliner’s sideways groove and Johnson’s work on spring motors both preceded incorporation.",
       "hist19 hist1",
-      "path-victor-company"
+      "archive175 path-victor-company"
     ],
     [
       "1902",
@@ -1163,7 +1287,7 @@ const DATA = {
       "",
       "The Library of Congress dates implementation to 1901 and the wider marketing of moulded cylinders to 1902. A Gold Moulded reissue can contain an older performance.",
       "hist66 hist19",
-      "path-gold-moulded"
+      "archive83 path-gold-moulded"
     ],
     [
       "1903",
@@ -1175,7 +1299,7 @@ const DATA = {
       "",
       "The Science Museum dates the early serial-number example within a production range beginning in 1903. The date anchors manufacture rather than a particular listening session.",
       "hist3",
-      "path-magnetic-detector"
+      "archive84b path-magnetic-detector"
     ],
     [
       "1904",
@@ -1187,7 +1311,7 @@ const DATA = {
       "",
       "The museum dates its experimental example to 1904. Compare the extra electrode in de Forest’s later Audion.",
       "hist4 histu4",
-      "path-fleming-valve US803684"
+      "archive85 path-fleming-valve US803684"
     ],
     [
       "1905",
@@ -1199,7 +1323,7 @@ const DATA = {
       "",
       "Australia’s National Film and Sound Archive dates Pathé disc production to 1905. Check individual labels and grooves before assuming that all Pathé discs share one specification.",
       "hist5x1",
-      "path-pathe-sapphire"
+      "archive86 path-pathe-sapphire"
     ],
     [
       "1906",
@@ -1211,7 +1335,7 @@ const DATA = {
       "",
       "The Victrola name here identifies the enclosed-horn line. Victor continued making outside-horn machines, so the brand alone cannot identify the acoustic path.",
       "hist6x1",
-      "path-internal-horn"
+      "archive87b path-internal-horn"
     ],
     [
       "1906",
@@ -1223,7 +1347,7 @@ const DATA = {
       "",
       "The December radiotelephone demonstration is distinct from the often repeated Christmas Eve programme story. This entry makes no claim about the audience for the latter.",
       "hist59",
-      "path-brant-rock"
+      "archive88b path-brant-rock"
     ],
     [
       "1907",
@@ -1235,7 +1359,7 @@ const DATA = {
       "",
       "US 879,532 was filed in 1907 and granted in 1908. The later high-vacuum amplifier required further development.",
       "hist67 hist7",
-      "path-audion-grid US879532"
+      "archive89b path-audion-grid US879532"
     ],
     [
       "1908",
@@ -1247,7 +1371,7 @@ const DATA = {
       "",
       "The announcement documents Columbia’s catalogue policy in 1908. Double-sided records existed earlier in other markets.",
       "hist8",
-      "path-columbia-double"
+      "archive90 path-columbia-double"
     ],
     [
       "1908",
@@ -1259,7 +1383,7 @@ const DATA = {
       "",
       "Edison’s December trade journal promoted the new Amberol repertoire. The original wax Amberol precedes the blue celluloid issue by four years.",
       "hist60",
-      "path-wax-amberol"
+      "archive91 path-wax-amberol"
     ],
     [
       "1909",
@@ -1271,7 +1395,7 @@ const DATA = {
       "",
       "The Science Museum describes a complete example capable of either duration. Reproducer fittings differ between surviving machines.",
       "hist9 hist60",
-      "path-fireside-feed"
+      "archive53 path-fireside-feed"
     ],
     [
       "1910",
@@ -1283,7 +1407,7 @@ const DATA = {
       "",
       "The Metropolitan’s chronology identifies the dates and venue. A list of singers on the stage cannot establish what each distant listener heard.",
       "hist10",
-      "path-met-opera"
+      "archive93 path-met-opera"
     ],
     [
       "1911",
@@ -1295,7 +1419,7 @@ const DATA = {
       "",
       "The year belongs to the illustration discussed by Sound & Science. It documents a use of the system rather than its invention.",
       "hist11",
-      "path-dictation-cylinder"
+      "archive94 path-dictation-cylinder"
     ],
     [
       "1912",
@@ -1307,7 +1431,7 @@ const DATA = {
       "",
       "The October 1912 introduction dates the format. Many later issues were dubbed from discs, so a cylinder release date alone cannot date the original performance.",
       "hist65",
-      "path-blue-amberol"
+      "archive95 path-blue-amberol"
     ],
     [
       "1912",
@@ -1319,7 +1443,7 @@ const DATA = {
       "",
       "The Library of Congress describes three basic player models developed by the end of 1912. This is a development date, distinct from the subsequent expansion of sales.",
       "hist73",
-      "path-diamond-disc"
+      "archive96b path-diamond-disc"
     ],
     [
       "1913",
@@ -1331,7 +1455,7 @@ const DATA = {
       "",
       "The 1913 system used a cylinder. The later Vitaphone faced the same synchronization problem with a disc.",
       "hist13",
-      "path-kinetophone-1913"
+      "archive97b path-kinetophone-1913"
     ],
     [
       "1914",
@@ -1343,7 +1467,7 @@ const DATA = {
       "",
       "Bell’s technical history distinguishes completion of the line from the better known ceremonial conversation of January 1915.",
       "hist14",
-      "path-transcontinental"
+      "archive113 path-transcontinental"
     ],
     [
       "1915",
@@ -1355,7 +1479,7 @@ const DATA = {
       "",
       "Contemporary public address and later domestic cone speakers share an actuator. Their acoustic loading and intended listening distances differ.",
       "hist15x1",
-      "path-magnavox-park"
+      "archive99b path-magnavox-park"
     ],
     [
       "1916",
@@ -1367,7 +1491,7 @@ const DATA = {
       "",
       "US 1,333,744 records a filing in 1916 and a grant in 1920. The telephone title conceals a design that would become a studio microphone principle.",
       "hist86 hist16 histu16",
-      "path-wente-condenser US1333744"
+      "archive100b path-wente-condenser US1333744"
     ],
     [
       "1917",
@@ -1379,7 +1503,7 @@ const DATA = {
       "",
       "The Library of Congress lists performers, instruments and the session date. The horn layout here explains the process. The catalogue does not specify exact chair positions.",
       "hist17x1 hista",
-      "path-livery-stable"
+      "archive101 path-livery-stable"
     ],
     [
       "1918",
@@ -1391,7 +1515,7 @@ const DATA = {
       "",
       "Columbia University preserves the 1918 notebook evidence. The example frequencies illustrate the arithmetic and are not settings from Armstrong’s prototype.",
       "hist89 hist68x1 histu18",
-      "path-superheterodyne US1342885"
+      "archive102 path-superheterodyne US1342885"
     ],
     [
       "1919",
@@ -1403,7 +1527,7 @@ const DATA = {
       "",
       "The Library of Congress separates the April issues, the October injunction decision and the later court ruling in 1922. These were distinct events.",
       "hist19",
-      "path-gennett-lateral"
+      "archive245 path-gennett-lateral"
     ],
     [
       "1920",
@@ -1415,7 +1539,7 @@ const DATA = {
       "",
       "The Library of Congress timeline identifies the event and the commercial issue. The illustration follows the general signal path without assigning a particular capsule to the ceremony.",
       "hist19 hist20",
-      "path-abbey-recording"
+      "archive110 path-abbey-recording"
     ],
     [
       "1921",
@@ -1427,7 +1551,7 @@ const DATA = {
       "",
       "The Baseball Hall of Fame describes the adapted telephone and the 1921 game. This account concerns the live programme. It does not presume a surviving off-air recording.",
       "hist64",
-      "path-kdka-baseball"
+      "archive105 path-kdka-baseball"
     ],
     [
       "1922",
@@ -1439,7 +1563,7 @@ const DATA = {
       "",
       "The collection record identifies use from 1922 to 1925 and later reconstruction. The missing central rack matters when interpreting the object as a complete station.",
       "hist22",
-      "path-london-2lo"
+      "archive106 path-london-2lo"
     ],
     [
       "1923",
@@ -1451,7 +1575,7 @@ const DATA = {
       "",
       "The 1923 presentation dates a public demonstration. Photographic sound experiments on other carriers precede the motion-picture system.",
       "hist23",
-      "path-phonofilm"
+      "archive107b path-phonofilm"
     ],
     [
       "1924",
@@ -1463,7 +1587,7 @@ const DATA = {
       "",
       "The Science Museum connects this type of microphone to the 1924 broadcasts. Its object history does not authenticate every later recording of the event.",
       "hist24x1",
-      "path-nightingale"
+      "archive108 path-nightingale"
     ],
     [
       "1925",
@@ -1475,7 +1599,7 @@ const DATA = {
       "",
       "The November dealer demonstrations publicized a family of players. Electrical recording describes the studio side of this pairing.",
       "hist25",
-      "path-orthophonic"
+      "archive247 path-orthophonic"
     ],
     [
       "1925",
@@ -1487,7 +1611,7 @@ const DATA = {
       "",
       "Commercial adoption by major labels followed isolated earlier electrical sessions. A record made electrically could still be played acoustically.",
       "hist19 hist52",
-      "path-electric-cut"
+      "archive114 path-electric-cut"
     ],
     [
       "1925",
@@ -1499,7 +1623,7 @@ const DATA = {
       "",
       "The 1925 engineering work and the later British Rice–Kellogg loudspeaker in the Science Museum are different milestones. The model isolates their common drive principle.",
       "hist53 hist95 histu53",
-      "path-rice-kellogg US1707570"
+      "archive111 path-rice-kellogg US1707570"
     ],
     [
       "1926",
@@ -1511,7 +1635,7 @@ const DATA = {
       "",
       "Don Juan in 1926 featured recorded music and effects. The attention given to spoken passages in later films can obscure that earlier use.",
       "hist26 hist19",
-      "path-vitaphone"
+      "archive112 path-vitaphone"
     ],
     [
       "1927",
@@ -1523,7 +1647,7 @@ const DATA = {
       "",
       "The date refers to Black’s insight at Bell Labs. His published treatment and the commercial engineering of stable repeaters came later.",
       "hist27 hist97 histu27",
-      "path-negative-feedback US2102671"
+      "archive184 path-negative-feedback US2102671"
     ],
     [
       "1928",
@@ -1535,7 +1659,7 @@ const DATA = {
       "",
       "Neumann dates the CMV 3 to 1928. Its later interchangeable heads should not all be attributed to that first configuration.",
       "hist28",
-      "path-neumann-bottle"
+      "archive222b path-neumann-bottle"
     ],
     [
       "1928",
@@ -1547,7 +1671,7 @@ const DATA = {
       "",
       "The Library of Congress timeline places the rise of radio transcriptions in 1928. Disc sizes and speeds varied over the life of the practice.",
       "hist19 hist90",
-      "path-radio-transcription"
+      "archive115 path-radio-transcription"
     ],
     [
       "1929",
@@ -1559,7 +1683,7 @@ const DATA = {
       "",
       "A 1929 equipment advertisement documents the system in circulation. Compare the variable-density track, where the width can stay fixed.",
       "hist29x1 hist29",
-      "path-photophone-film"
+      "archive116 path-photophone-film"
     ],
     [
       "1930",
@@ -1571,7 +1695,7 @@ const DATA = {
       "",
       "The BBC trial began in 1930. Contemporary accounts distinguish acceptable speech from the more demanding test of steady musical pitch.",
       "hist30 hist74",
-      "path-blattnerphone"
+      "archive117b path-blattnerphone"
     ],
     [
       "1931",
@@ -1583,7 +1707,7 @@ const DATA = {
       "",
       "British patent 394,325 was filed in 1931 and published in 1933. The groove example illustrates one part of a much broader proposal.",
       "hist88 hist31",
-      "path-blumlein"
+      "archive176 path-blumlein"
     ],
     [
       "1931",
@@ -1595,7 +1719,7 @@ const DATA = {
       "",
       "The RCA discography identifies a 1931 series. A label that says 33⅓ alone cannot establish compatibility with a later microgroove player.",
       "hist55",
-      "path-program-transcription"
+      "archive119 path-program-transcription"
     ],
     [
       "1932",
@@ -1607,7 +1731,7 @@ const DATA = {
       "",
       "The entry dates the Type 44-A. Later members of the 44 series differ in detail. The directional argument applies to a symmetric open ribbon.",
       "hist93 hist32",
-      "path-rca-ribbon"
+      "archive120 path-rca-ribbon"
     ],
     [
       "1933",
@@ -1619,7 +1743,7 @@ const DATA = {
       "",
       "The 1933 patents concern radio signalling. The later allocation of broadcast frequencies and adoption of FM by listeners followed on different schedules.",
       "hist33 hist96x4",
-      "path-armstrong-fm US1941069"
+      "archive121 path-armstrong-fm US1941069"
     ],
     [
       "1933",
@@ -1631,7 +1755,7 @@ const DATA = {
       "",
       "The contemporary engineering report describes a live transmission. A commercial stereo record was a separate challenge involving storage and a compatible pickup.",
       "hist56",
-      "path-orchestra-lines"
+      "archive122 path-orchestra-lines"
     ],
     [
       "1934",
@@ -1643,7 +1767,7 @@ const DATA = {
       "",
       "The date marks a library purchase. These prewar talking books belong to a different playback era from the later vinyl LP, despite the shared speed.",
       "hist34",
-      "path-talking-books"
+      "archive123 path-talking-books"
     ],
     [
       "1935",
@@ -1655,7 +1779,7 @@ const DATA = {
       "",
       "The Berlin exhibit dates to 1935. Early tape and electronics still had far to go before the later high-frequency bias machines.",
       "hist35 hist19",
-      "path-magnetophon"
+      "archive136 path-magnetophon"
     ],
     [
       "1936",
@@ -1667,7 +1791,7 @@ const DATA = {
       "",
       "Engel and Hammar identify the Type C test and venue. The concert preceded the German wartime adoption of high-frequency bias.",
       "hist61",
-      "path-beecham-tape"
+      "archive125b path-beecham-tape"
     ],
     [
       "1937",
@@ -1679,7 +1803,7 @@ const DATA = {
       "",
       "The IEEE Communications Society dates the concept to 1937 in Paris. The binary example is an explanation of PCM, independent of the exact pulse notation in a particular patent.",
       "hist37 histu37",
-      "path-reeves-pcm US2272070"
+      "archive237b path-reeves-pcm US2272070"
     ],
     [
       "1937",
@@ -1691,7 +1815,7 @@ const DATA = {
       "",
       "Beyerdynamic’s retrospective dates the launch to 1937. Later cushions, impedances and studio variants should be identified individually.",
       "hist78",
-      "path-dt48"
+      "archivedt48a path-dt48"
     ],
     [
       "1938",
@@ -1703,7 +1827,7 @@ const DATA = {
       "",
       "The 1938 filing became US 2,237,298 in 1941. Its illustrations cover more than one construction. The commercial Model 55 makes a useful comparison.",
       "hist72 hist38",
-      "path-uniphase US2237298"
+      "archive128 path-uniphase US2237298"
     ],
     [
       "1939",
@@ -1715,7 +1839,7 @@ const DATA = {
       "",
       "The manufacturer dates the single-element Unidyne introduction to 1939. The familiar housing has seen later revisions with different internal hardware.",
       "hist39x1 hist39",
-      "path-unidyne-55"
+      "archive129 path-unidyne-55"
     ],
     [
       "1940",
@@ -1727,7 +1851,7 @@ const DATA = {
       "",
       "The 1940 roadshow used specialized installations. Later releases and surviving mixes do not necessarily reproduce the original channel routing.",
       "hist40 hist19",
-      "path-fantasound"
+      "archive130b path-fantasound"
     ],
     [
       "1941",
@@ -1739,7 +1863,7 @@ const DATA = {
       "",
       "The demonstration marks a practical application in Germany. Earlier work and independent rediscoveries make a single worldwide invention date misleading.",
       "hist87 hist81",
-      "path-ac-bias"
+      "archive131b path-ac-bias"
     ],
     [
       "1942",
@@ -1751,7 +1875,7 @@ const DATA = {
       "",
       "The AES account identifies the equipment in 1942. This engineering date does not place every surviving wartime stereo performance in that year.",
       "hist70",
-      "path-stereo-tape"
+      "archive132b path-stereo-tape"
     ],
     [
       "1943",
@@ -1763,7 +1887,7 @@ const DATA = {
       "",
       "The programme began in 1943. Material and repertoire vary between issues. The programme date cannot identify the compound used in a particular pressing.",
       "hist63 hist43",
-      "path-v-discs"
+      "archive133b path-v-discs"
     ],
     [
       "1944",
@@ -1775,7 +1899,7 @@ const DATA = {
       "",
       "The quoted speed describes the R 26 in a retrospective engineering account. The wavelength calculations illustrate geometry and make no claim about its measured bandwidth.",
       "hist70",
-      "path-rrg-r26"
+      "archive134 path-rrg-r26"
     ],
     [
       "1945",
@@ -1787,7 +1911,7 @@ const DATA = {
       "",
       "The historical account identifies the original A-4 and John Hilliard’s collaboration with James Lansing. Later Voice of the Theatre cabinets include much smaller models.",
       "hist45",
-      "path-altec-a4"
+      "archive238c path-altec-a4"
     ],
     [
       "1946",
@@ -1799,7 +1923,7 @@ const DATA = {
       "",
       "Mullin recalled the May 1946 meeting in his own account. His demonstration preceded the delivery of production Ampex machines.",
       "hist46",
-      "path-mullin-demo"
+      "archive124 path-mullin-demo"
     ],
     [
       "1947",
@@ -1811,7 +1935,7 @@ const DATA = {
       "",
       "The Computer History Museum places the laboratory demonstration in December 1947 and the public announcement in 1948. This device differs physically from later junction transistors.",
       "hist47",
-      "path-point-transistor"
+      "archive137 path-point-transistor"
     ],
     [
       "1948",
@@ -1823,7 +1947,7 @@ const DATA = {
       "",
       "The company history dates production deliveries to April 1948. The numerical example explains monitoring geometry and is not a measurement of the pictured machine.",
       "hist48",
-      "path-ampex-200a"
+      "archive138 path-ampex-200a"
     ],
     [
       "1948",
@@ -1835,7 +1959,7 @@ const DATA = {
       "",
       "The Library of Congress reproduces the launch claims. Duration depends on the actual cut. A nominal twenty-three minutes is a useful example rather than a fixed capacity.",
       "hist51",
-      "path-columbia-lp"
+      "archive195 path-columbia-lp"
     ],
     [
       "1948",
@@ -1847,7 +1971,7 @@ const DATA = {
       "",
       "The Les Paul Foundation’s chronology dates the hit to 1948. Sound-on-sound combines parts on each pass. Multitrack recording later allowed separate parts to survive until the mix.",
       "hist84 hist69 more103",
-      "path-les-paul-lover"
+      "archive140 path-les-paul-lover"
     ],
     [
       "1949",
@@ -1859,7 +1983,7 @@ const DATA = {
       "",
       "The Henry Ford dates its surviving 6-JY-1C to 1949–51. The story year identifies the format introduction rather than a precise manufacturing date for that example.",
       "hist49 hist19",
-      "path-rca-45"
+      "archive141 path-rca-45"
     ],
     [
       "1949",
@@ -1871,7 +1995,7 @@ const DATA = {
       "",
       "Neumann dates the introduction to 1949. The two ideal patterns simplify a response that in practice varies with frequency and the microphone body.",
       "hist57",
-      "path-neumann-u47"
+      "archive142b path-neumann-u47"
     ],
     [
       "1950",
@@ -1883,7 +2007,7 @@ const DATA = {
       "",
       "Sony explains the G as Government. Its lighter home and personal successors are separate models. The current company name helps identify the source of the retrospective.",
       "hist50 more102",
-      "path-sony-g-type"
+      "archive143 path-sony-g-type"
     ],
     [
       "1950",
@@ -1895,7 +2019,7 @@ const DATA = {
       "",
       "The RCA album discography separates early classical releases from later catalogue additions. The format transition was a period of overlap, not a single replacement date.",
       "hist85",
-      "path-rca-lp"
+      "archive144b path-rca-lp"
     ],
     [
       "1920",
@@ -1907,7 +2031,7 @@ const DATA = {
       "",
       "The Library of Congress describes the audience and the date. Earlier experimental transmissions make any broad claim about the first broadcast dependent on definitions.",
       "more100",
-      "path-kdka-election"
+      "archive145 path-kdka-election"
     ],
     [
       "1927",
@@ -1919,7 +2043,7 @@ const DATA = {
       "",
       "The Library of Congress describes the synchronized dialogue. The film also includes blackface performance, a racist stage tradition that shaped its presentation of popular entertainment.",
       "more99",
-      "path-jazz-singer"
+      "archive146 path-jazz-singer"
     ],
     [
       "1928",
@@ -1931,7 +2055,7 @@ const DATA = {
       "",
       "The Computer History Museum records earlier proposals as well as Pfleumer’s 1928 patent and licensing to AEG. The commercial Magnetophon followed years later.",
       "more98",
-      "path-pfleumer-paper"
+      "archive199b path-pfleumer-paper"
     ],
     [
       "1934",
@@ -1943,7 +2067,151 @@ const DATA = {
       "",
       "The Library of Congress dates the introduction of lacquer blanks to 1934 and documents their later use in field recording. Surviving discs can have aluminium or glass bases.",
       "more101 hist19",
-      "path-lacquer-disc"
+      "archive148b path-lacquer-disc"
+    ],
+    [
+      "1910",
+      "Nathaniel Baldwin’s headset",
+      "USA",
+      "Headphones",
+      "Receivers completed",
+      "A radio operator trying to catch a faint call needed both hands free for tuning and writing. Baldwin mounted a sensitive receiver at each ear.",
+      "",
+      "The Utah history dates the receivers to 1910 and describes subsequent Navy testing. The cutaway isolates magnetic attraction. It omits Baldwin’s particular pole and suspension geometry.",
+      "article149",
+      "archive233"
+    ],
+    [
+      "1906",
+      "Pickard’s silicon detector",
+      "USA",
+      "Radio",
+      "US patent",
+      "A radio wave can reverse direction thousands of times during a single audible vibration. Pickard’s silicon contact offered a way to get at the slower variation.",
+      "",
+      "The Computer History Museum identifies silicon in Pickard’s 1906 patent. Galena was another detector material. Finding a sensitive spot was part of operating many early crystal sets.",
+      "article150",
+      "archive214"
+    ],
+    [
+      "1929",
+      "RCA Theremin",
+      "USA",
+      "Electronic instrument",
+      "Commercial instrument",
+      "The player can slide between pitches without touching the instrument. A hand and a metal rod form part of a capacitor, with air between them.",
+      "",
+      "The Met distinguishes Lev Termen’s invention around 1920 from RCA’s 1929 production. The frequencies here illustrate the arithmetic. They are independent of the tuning of any surviving instrument.",
+      "article151",
+      "archive151b"
+    ],
+    [
+      "1932",
+      "Rickenbacker A-22 “Frying Pan”",
+      "USA",
+      "Electric guitar",
+      "Early production",
+      "A steel string can generate an electrical signal even when the body beneath it is a poor acoustic radiator. The cast body of this lap steel makes that change particularly easy to see.",
+      "",
+      "The Met dates production of the A-22 to 1932–39. The instrument is played horizontally with a steel bar. The model isolates one string near its pickup.",
+      "article152",
+      "archive150b"
+    ],
+    [
+      "1935",
+      "Hammond tonewheel organ",
+      "USA",
+      "Electric organ",
+      "Commercial introduction",
+      "In a Hammond organ the tone generators run even when nobody is playing. Pressing a key connects selected signals to the amplifier.",
+      "",
+      "Hammond applied for his patent in 1934. The commercial organ followed in 1935. The two wheels here illustrate the frequency relationship within a much larger geared generator.",
+      "article153",
+      "archive152"
+    ],
+    [
+      "1939",
+      "Homer Dudley’s Vocoder",
+      "USA",
+      "Speech synthesis",
+      "Bell Laboratories publication",
+      "A vowel can stay recognizable even if a different source supplies its buzz. Dudley used that separation between excitation and vocal tract to analyse and rebuild speech.",
+      "",
+      "Dudley’s December article distinguishes his automatic analyser from the Voder demonstrated at the fairs. A trained Voder operator supplied controls by hand and foot. The three bands here stand in for a larger bank.",
+      "article154",
+      "archive236"
+    ],
+    [
+      "1946",
+      "Wurlitzer 1015 jukebox",
+      "USA",
+      "Automatic player",
+      "Model introduction",
+      "A listener could choose one of 24 records, pay and walk away. The jukebox had to remember which selection to play and return the disc before starting the next.",
+      "",
+      "The Henry Ford dates its example to 1946–47 and documents 24 choices. The study uses three carriers to show clearance and sequence. The indexing linkage is omitted.",
+      "article155",
+      "archive157"
+    ],
+    [
+      "1926",
+      "Western Electric 555-W",
+      "USA",
+      "Compression driver",
+      "Cinema sound",
+      "A large audience needed intelligible sound from limited amplifier power. Western Electric placed a light dome very close to a shaped plug feeding a horn.",
+      "",
+      "The technical retrospective identifies a thin aluminium diaphragm and phase plug. The sectional model shows two representative paths. The number and profile of passages are illustrative.",
+      "article156",
+      "archive238b"
+    ],
+    [
+      "1947",
+      "Webster-Chicago Model 80",
+      "USA",
+      "Wire recorder",
+      "Museum dating, circa 1947",
+      "A long recording could fit on a small spool of steel. The challenge for a domestic recorder was to wind thousands of turns of thin wire without building a mound in one spot.",
+      "",
+      "The Henry Ford dates its Model 80 to about 1947. The study separates the guide from the recording gap to expose the winding motion.",
+      "article157",
+      "archive165b"
+    ],
+    [
+      "1938",
+      "Maico body-worn hearing aid",
+      "USA",
+      "Hearing aid",
+      "Museum object",
+      "A hearing aid put a microphone, an amplifier and an earpiece within a short distance of each other. In a body-worn design they could still be separated by a cord.",
+      "",
+      "The Becker collection documents a 1938 Maico unit with three valves and cords to the battery and earmould. The loop illustrates acoustic feedback in hearing aids generally.",
+      "article158",
+      "archive154"
+    ],
+    [
+      "1925",
+      "An electrical pickup for an acoustic arm",
+      "USA",
+      "Disc playback",
+      "US patent application",
+      "A record player could borrow the amplifier and speaker already in a radio. A pickup at the end of the tonearm connected the two systems.",
+      "",
+      "US 1,760,647 was filed in November 1925 and granted in 1930. Its drawings show a replacement for the sound box on an existing tonearm. The date here marks the filing.",
+      "article159",
+      "archive153"
+    ],
+    [
+      "1930",
+      "Thuras’s vented loudspeaker enclosure",
+      "USA",
+      "Loudspeaker",
+      "Bell Laboratories patent filing",
+      "The back of a cone pushes when its front pulls. A carefully sized cabinet opening gives that rear radiation a different timing at low frequencies.",
+      "",
+      "Thuras filed in August 1930. His 1932 patent describes the diaphragm, enclosure and opening as a coupled system. The study compares three operating regions qualitatively.",
+      "article160",
+      "archive166b"
     ]
   ],
   "years": [
@@ -2094,8 +2362,8 @@ const DATA = {
     ],
     [
       "Sound leaves the horn and the wire",
-      "Victor moved the conspicuous horn of a talking machine inside a cabinet. Two doors faced the listener. A sustained radio oscillation gave Fessenden a carrier whose amplitude could follow speech.",
-      "hist6x1 hist59"
+      "Victor moved the conspicuous horn of a talking machine inside a cabinet. Two doors faced the listener. A sustained radio oscillation gave Fessenden a carrier whose amplitude could follow speech. A radio wave can reverse direction thousands of times during a single audible vibration. Pickard’s silicon contact offered a way to get at the slower variation.",
+      "hist6x1 hist59 article150"
     ],
     [
       "A grid controls an electron stream",
@@ -2114,8 +2382,8 @@ const DATA = {
     ],
     [
       "Opera crosses the footlights",
-      "Lee de Forest used a makeshift antenna on the roof of the Metropolitan Opera House during two January performances.",
-      "hist10"
+      "Lee de Forest used a makeshift antenna on the roof of the Metropolitan Opera House during two January performances. A radio operator trying to catch a faint call needed both hands free for tuning and writing. Baldwin mounted a sensitive receiver at each ear.",
+      "hist10 article149"
     ],
     [
       "The office voice becomes a working document",
@@ -2189,13 +2457,13 @@ const DATA = {
     ],
     [
       "The electrical studio meets the acoustic home",
-      "The Credenza made a long acoustic passage change direction inside a piece of furniture. A new recording method could still meet a mechanical player. Victor and Columbia adopted electrical recording in 1925. Engineers could now choose microphone position and cutting level separately. Chester Rice and Edward Kellogg developed a direct-radiating moving-coil loudspeaker. The cone itself faces the room.",
-      "hist25 hist19 hist53"
+      "The Credenza made a long acoustic passage change direction inside a piece of furniture. A new recording method could still meet a mechanical player. Victor and Columbia adopted electrical recording in 1925. Engineers could now choose microphone position and cutting level separately. Chester Rice and Edward Kellogg developed a direct-radiating moving-coil loudspeaker. The cone itself faces the room. A record player could borrow the amplifier and speaker already in a radio. A pickup at the end of the tonearm connected the two systems.",
+      "hist25 hist19 hist53 article159"
     ],
     [
       "A disc lasts a whole reel",
-      "A large disc turning at 33⅓ rpm carried the score and effects for a reel of Don Juan. Projector and turntable had to share a time base.",
-      "hist26"
+      "A large disc turning at 33⅓ rpm carried the score and effects for a reel of Don Juan. Projector and turntable had to share a time base. A large audience needed intelligible sound from limited amplifier power. Western Electric placed a light dome very close to a shaped plug feeding a horn.",
+      "hist26 article156"
     ],
     [
       "Keeping speech clear and in time",
@@ -2209,13 +2477,13 @@ const DATA = {
     ],
     [
       "A soundtrack changes width",
-      "Photophone used a photographic soundtrack whose transparent width changed along the film. The playback cell measured total passing light.",
-      "hist29x1"
+      "Photophone used a photographic soundtrack whose transparent width changed along the film. The playback cell measured total passing light. The player can slide between pitches without touching the instrument. A hand and a metal rod form part of a capacitor, with air between them.",
+      "hist29x1 article151"
     ],
     [
       "Steel tape enters the studio",
-      "The BBC tried recording on a moving ribbon of steel. A broadcaster could rewind a speech and give a later audience the same performance.",
-      "hist30"
+      "The BBC tried recording on a moving ribbon of steel. A broadcaster could rewind a speech and give a later audience the same performance. The back of a cone pushes when its front pulls. A carefully sized cabinet opening gives that rear radiation a different timing at low frequencies.",
+      "hist30 article160"
     ],
     [
       "Two signals in a groove and more time on a side",
@@ -2224,8 +2492,8 @@ const DATA = {
     ],
     [
       "The microphone with a silent side",
-      "The ribbon occupies a narrow magnetic gap. Both faces are exposed to the room. A difference in pressure across them drives its motion.",
-      "hist93"
+      "The ribbon occupies a narrow magnetic gap. Both faces are exposed to the room. A difference in pressure across them drives its motion. A steel string can generate an electrical signal even when the body beneath it is a poor acoustic radiator. The cast body of this lap steel makes that change particularly easy to see.",
+      "hist93 article152"
     ],
     [
       "Frequency and position carry information",
@@ -2239,8 +2507,8 @@ const DATA = {
     ],
     [
       "Coated tape replaces solid steel",
-      "The Magnetophon combined a tape transport and magnetic heads with a coated flexible strip. The supporting material and the part that retained the sound could now be engineered separately.",
-      "hist35"
+      "The Magnetophon combined a tape transport and magnetic heads with a coated flexible strip. The supporting material and the part that retained the sound could now be engineered separately. In a Hammond organ the tone generators run even when nobody is playing. Pressing a key connects selected signals to the amplifier.",
+      "hist35 article153"
     ],
     [
       "An orchestra tests the tape",
@@ -2254,13 +2522,13 @@ const DATA = {
     ],
     [
       "A delay inside a microphone",
-      "Benjamin Bauer gave a single diaphragm two routes to the surrounding air. The timing of the rear route is the critical detail.",
-      "hist72"
+      "Benjamin Bauer gave a single diaphragm two routes to the surrounding air. The timing of the rear route is the critical detail. A hearing aid put a microphone, an amplifier and an earpiece within a short distance of each other. In a body-worn design they could still be separated by a cord.",
+      "hist72 article158"
     ],
     [
       "A directional microphone takes the stage",
-      "Shure’s Model 55 packaged a directional moving-coil system in a single microphone. The grille was part of an acoustic route to both sides of the diaphragm.",
-      "hist39x1"
+      "Shure’s Model 55 packaged a directional moving-coil system in a single microphone. The grille was part of an acoustic route to both sides of the diaphragm. A vowel can stay recognizable even if a different source supplies its buzz. Dudley used that separation between excitation and vocal tract to analyse and rebuild speech.",
+      "hist39x1 article154"
     ],
     [
       "Film carries instructions for playback",
@@ -2294,13 +2562,13 @@ const DATA = {
     ],
     [
       "Magnetic recording crosses the Atlantic",
-      "Mullin showed engineers what a high-quality magnetic recording could deliver after wartime German development. An American broadcast industry organized around live shows and discs now had another option.",
-      "hist46"
+      "Mullin showed engineers what a high-quality magnetic recording could deliver after wartime German development. An American broadcast industry organized around live shows and discs now had another option. A listener could choose one of 24 records, pay and walk away. The jukebox had to remember which selection to play and return the disc before starting the next.",
+      "hist46 article155"
     ],
     [
       "Amplification without a heater",
-      "John Bardeen and Walter Brattain placed two closely spaced contacts against germanium. A signal at one contact changed the current at the other.",
-      "hist47"
+      "John Bardeen and Walter Brattain placed two closely spaced contacts against germanium. A signal at one contact changed the current at the other. A long recording could fit on a small spool of steel. The challenge for a domestic recorder was to wind thousands of turns of thin wire without building a mound in one spot.",
+      "hist47 article157"
     ],
     [
       "The long side, the tape machine and the layered guitar",
@@ -10170,6 +10438,874 @@ const DATA = {
       "Blank → Cutter → Playback. How soon could a broadcaster hear a fresh disc?",
       "more101",
       "ylv laboratories · explanatory diagram · 1934"
+    ],
+    [
+      "archive1",
+      "Charles Cros. His proposal describes a way to reproduce sound. No completed machine is shown.",
+      "archive1",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive2b",
+      "Thomas Edison in 1878, shortly after the early strip experiments.",
+      "archive2b",
+      "Library of Congress · photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive5",
+      "A carbon pencil held between contacts on a board. Look for the narrow vertical element.",
+      "archive5",
+      "Thomas Elway · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive6b",
+      "David Edward Hughes, whose experiments ranged from loose contacts to measuring hearing.",
+      "archive6b",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive55",
+      "Poulsen’s later Telegraphone shows one solution to the problem of moving steel past a magnetic head.",
+      "archive55",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive201b",
+      "Alexander Graham Bell, a participant in the Volta experiments.",
+      "archive201b",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive19",
+      "A Volta graphophone for comparison. Look for the supported recording surface and the mechanical head above it.",
+      "archive19",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive250",
+      "Edison and a tinfoil phonograph, for comparison with Howson’s subsequent machine.",
+      "archive250",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive24",
+      "Emile Berliner with an early gramophone. Notice the flat record and separate horn.",
+      "archive24",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive36",
+      "A hand-turned Berliner gramophone. Compare the drive with the distinct recording and playback machines described here.",
+      "archive36",
+      "Coleccion FB · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive25",
+      "Edison with the perfected phonograph group in 1888.",
+      "archive25",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive29",
+      "A later coin-operated phonograph in Kanazawa. The cabinet gives the payment mechanism and drive a shared enclosure.",
+      "archive29",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive30",
+      "Symphonion Eroica disc music box, circa 1893. A larger example of the disc principle.",
+      "archive30",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive23",
+      "A Kämmer & Reinhardt toy gramophone. The handle turns a small disc beneath the horn.",
+      "archive23",
+      "Dr. Nipper · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive33b",
+      "Jesse Walter Fewkes, photographed by Harris & Ewing.",
+      "archive33b",
+      "Harris & Ewing, photographer · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive220b",
+      "The head and mandrel of a later Columbia BK Jewel with an Edison cylinder mounted. Compare the clearances.",
+      "archive220b",
+      "AlejandroLinaresGarcia · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive35b",
+      "A blank Edison recording cylinder with its packaging, for comparison with the earlier brown wax.",
+      "archive35b",
+      "Norman Bruderhofer · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive23b",
+      "A Kämmer & Reinhardt gramophone for comparison. This example has a horn fitted to the pickup.",
+      "archive23b",
+      "Science Museum · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive45",
+      "Lioretgraph No. 2 and its cylinders, dated 1895–1904 by the Milan museum. Compare the compact removable records with Lioret’s other machines.",
+      "archive45",
+      "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milan · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive47b",
+      "A Berliner disc. The central inscription leaves the outer band for the groove.",
+      "archive47b",
+      "Conehead at English Wikipedia · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive204b",
+      "Kinetoscope parlour. Each cabinet provides one viewing position.",
+      "archive204b",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive41",
+      "Edison cylinder player in the Phono Museum, Paris. This comparison view shows the head and cylinder together.",
+      "archive41",
+      "DiscoA340 · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive185",
+      "A speed governor from a later Victrola. The player still needs a way to regulate speed after winding.",
+      "archive185",
+      "Infrogmation of New Orleans · modification by Wiki LIC · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive44",
+      "A Columbia graphophone catalogued as 1897. Compare the supports and the cabinet across the Columbia family.",
+      "archive44",
+      "Jane023 · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive216",
+      "Gramophone needles in a supply tin. Wear affected the choice and replacement of a point between sides.",
+      "archive216",
+      "Alf van Beem · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive82",
+      "A later Victor V. The platter and drive sit below the tonearm and horn.",
+      "archive82",
+      "Norman Bruderhofer · CC BY-SA 2.5 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/2.5/"
+    ],
+    [
+      "archive205",
+      "The Columbia studio in September 1898. These musicians supplied the kind of recording a player owner could buy.",
+      "archive205",
+      "Columbia Phonograph Company · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive52b",
+      "Gramophone sound boxes at the Kanazawa Phonograph Museum. Compare the rims, diaphragm sizes and needle mounts.",
+      "archive52b",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive53b",
+      "Edison Standard at the Nethercutt Collection, circa 1903. The museum example postdates the introductory offer.",
+      "archive53b",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive228",
+      "A cylinder player and a group of records, for scale comparison with the larger Grand format.",
+      "archive228",
+      "Petit louis · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive207",
+      "Edison cylinder player for comparison. The space required by the cylinder limits how small a player can become.",
+      "archive207",
+      "Norman Bruderhofer, www.cylinder.de · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive35",
+      "A cylinder player with a large horn. Compare the diameter of the horn with the playing surface.",
+      "archive35",
+      "DanielPenfield · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive66b",
+      "A Berliner double-contact carbon transmitter in Milan. This later arrangement gives a physical comparison for the contact principle.",
+      "archive66b",
+      "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milan · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive67b",
+      "A carbon-resistance telephone transmitter dated 1878, National Museum of American History.",
+      "archive67b",
+      "Daderot · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive68b",
+      "A later carbon microphone from Ellis Electrical Laboratories. The element hangs inside the outer ring.",
+      "archive68b",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive244c",
+      "Bell’s early box telephone. The enclosure illustrates the acoustic and electrical setting in which alternative transmitters were tested.",
+      "archive244c",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive70",
+      "An Edison telephone. Compare the layout of its components with the receiver drawing.",
+      "archive70",
+      "Runner1616 · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive73",
+      "Operators at a later Théâtrophone switchboard, 1925. Each connection extends the theatre service to another listener.",
+      "archive73",
+      "Frederic M. Delano · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive76",
+      "Paper roll inside a barrel organ. Notes occupy separate positions across the width.",
+      "archive76",
+      "Immanuel Giel · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive206",
+      "Carbon-filament lamps from Edison’s workshop. The additional collector in the experiment is shown in the patent.",
+      "archive206",
+      "English Wikipedia · uploaded by Ye Efrem · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive98",
+      "Bell at the first formal transcontinental telephone call, January 1915. A later use of long metallic circuits.",
+      "archive98",
+      "Irving Underhill · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive81b",
+      "A wire recorder illustrated in 1922. Compare its cabinet and wire path with the earlier demonstration.",
+      "archive81b",
+      "Julius Weinberger · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive175",
+      "A Victor talking machine and discs. A library of selections could use the same player.",
+      "archive175",
+      "Royalbroil · crop by Pittigrilli · CC BY-SA 2.5 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/2.5/"
+    ],
+    [
+      "archive83",
+      "An Edison Gold Moulded cylinder and box.",
+      "archive83",
+      "Phonatic at English Wikipedia · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive84b",
+      "Marconi magnetic detector in Milan. Look for the travelling band running between pulleys.",
+      "archive84b",
+      "Alessandro Nassiri for Museo nazionale scienza e tecnologia L. da Vinci · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive85",
+      "Fleming’s prototype valves. The outer glass encloses the filament and collecting electrode.",
+      "archive85",
+      "John Ambrose Fleming · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive86",
+      "A Pathé disc label. The inscription identifies a pressing, while a close inspection of the groove identifies its modulation.",
+      "archive86",
+      "Pathé Records · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive87b",
+      "A Victor VV-XVI at Kanazawa. The horn fits behind doors in the upright cabinet.",
+      "archive87b",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive88b",
+      "Alternator transmitter at Brant Rock. The generating machinery takes up much of the room.",
+      "archive88b",
+      "Uncredited magazine article illustration · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive89b",
+      "De Forest Audion valve. Several connections pass through the glass to the internal electrodes.",
+      "archive89b",
+      "Paul Thompson · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive90",
+      "A later Columbia pressing, 1933. Each face has its own label area.",
+      "archive90",
+      "Mihai Barbulescu · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive91",
+      "An Edison Amberol cylinder. The change in playing time is difficult to see at the scale of the whole record.",
+      "archive91",
+      "Jason Curtis · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive53",
+      "Edison Standard phonograph. Compare the mandrel and long feed mechanism on another Edison player.",
+      "archive53",
+      "Thomas Edison National Historical Park · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive93",
+      "The Metropolitan Opera House. A venue photograph gives the scale of the stage and audience.",
+      "archive93",
+      "Bain News Service, publisher · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive94",
+      "A wax cylinder in a later Dictaphone, pictured in the 1920s. Look above the cylinder for the head.",
+      "archive94",
+      "Columbia Phonograph Co. · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive95",
+      "A Blue Amberol container with its characteristic blue label.",
+      "archive95",
+      "Adrian Preston · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive96b",
+      "Edison Diamond Disc phonograph, circa 1920, at the Nethercutt Collection.",
+      "archive96b",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive97b",
+      "Edison projecting Kinetoscope and rheostat. The picture drive was one side of the synchronization problem.",
+      "archive97b",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive113",
+      "Early telephone repeater racks. The repeated units show how amplification became part of line infrastructure.",
+      "archive113",
+      "Bancroft Gherardi · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive99b",
+      "Magnavox PX-4 horn loudspeaker, a later example of the company’s acoustic loading.",
+      "archive99b",
+      "Badseed · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive100b",
+      "A later condenser microphone capsule. Compare its protected surface with the cutaway.",
+      "archive100b",
+      "Guam · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive101",
+      "The Original Dixieland Jazz Band, pictured in Talking Machine World in 1921.",
+      "archive101",
+      "Strand studio, New York · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive102",
+      "Armstrong superheterodyne prototype, 1920. Tuning controls and electrical stages share a single panel.",
+      "archive102",
+      "H. W. Houck · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive245",
+      "Gramophone diaphragms in Kanazawa. A lateral groove needs a mechanical path from the moving needle to the membrane.",
+      "archive245",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive110",
+      "A period microphone in an audition room. Compare the source distances possible here with a large reverberant abbey.",
+      "archive110",
+      "Agence Rol. Agence photographique (commanditaire) · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive105",
+      "Forbes Field, Pittsburgh. The ballpark was the source end of the commentary circuit.",
+      "archive105",
+      "Miscellaneous Items in High Demand, PPOC, Library of Congress · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive106",
+      "BBC transmitter 2LO, preserved at the Science Museum, London.",
+      "archive106",
+      "Matt Brown · CC BY 2.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ],
+    [
+      "archive107b",
+      "Lee de Forest, who developed the Phonofilm system.",
+      "archive107b",
+      "Thbusch and Neutrality, English Wikipedia · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive108",
+      "A Marconi–Reisz microphone, another approach to microphone construction in early broadcasting. The outdoor experiment used a moving coil.",
+      "archive108",
+      "Jan Kameníček · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive247",
+      "A 1925 Victrola Credenza VE 8-30X in Kanazawa. A folded horn occupies the cabinet beneath the platter.",
+      "archive247",
+      "Daderot · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive114",
+      "A later Neumann cutting machine. Compare the cutting head and platter with the electrical recording chain.",
+      "archive114",
+      "JacoTen · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive111",
+      "Rice and Kellogg’s experimental loudspeaker, seen with its large baffle.",
+      "archive111",
+      "Chester W. Rice, Edward W. Kellogg · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive112",
+      "A Vitaphone demonstration. The record and projector have to maintain a common time base.",
+      "archive112",
+      "Unnamed photographer for Vitaphone / ATT · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive184",
+      "A 1924 push-pull valve amplifier. It illustrates the kind of powered gain stage around which a feedback path can be built.",
+      "archive184",
+      "Photographer unknown · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive222b",
+      "Neumann microphones on display. Compare the bodies needed to house a capsule and its associated electronics.",
+      "archive222b",
+      "Hens Zimmerman from Zeist, The Netherlands · CC BY 2.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ],
+    [
+      "archive115",
+      "NBC Thesaurus transcription disc, a later sixteen-inch example of recorded radio programming.",
+      "archive115",
+      "Uncle Milty · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive116",
+      "The optical track on a later 35 mm print. Look for the analogue stripe next to the picture, alongside later digital formats.",
+      "archive116",
+      "Jay Holben and John Hawkinson · CC BY 2.5 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by/2.5/"
+    ],
+    [
+      "archive117b",
+      "Blattnerphone steel tape recorder pictured in 1937. Note the size of the reel housing.",
+      "archive117b",
+      "Douglas Hallam, Jr. · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive176",
+      "Close-up of record grooves. A stereo pickup must resolve the motions encoded in the two walls of one groove.",
+      "archive176",
+      "Evan-Amos · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive119",
+      "RCA Victor manufacturing premises. Long-playing transcription required both new records and compatible players.",
+      "archive119",
+      "Anonymous Unknown author · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive120",
+      "Restored RCA 44-A velocity microphone. Sound can reach both sides of the ribbon through the grille.",
+      "archive120",
+      "Roadside Guitars · CC BY-SA 2.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ],
+    [
+      "archive121",
+      "Armstrong’s FM station W2XMN at Alpine, New Jersey, in 1940.",
+      "archive121",
+      "E. W. Murtfeldt · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive122",
+      "Leopold Stokowski, a collaborator in the orchestral transmission experiments.",
+      "archive122",
+      "Bain News Service, publisher · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive123",
+      "A later talking-book studio illustrates the working relationship between reader and recording operator.",
+      "archive123",
+      "Movierain · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive136",
+      "AEG Magnetophon K4, 1939. Follow the path from the left reel to the right through the head assembly.",
+      "archive136",
+      "Friedrich Engel · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive125b",
+      "Thomas Beecham, photographed in the 1940s.",
+      "archive125b",
+      "Unknown employee(s) of RCO · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive237b",
+      "A telegraph perforator of the 1930s. Discrete marks on tape offer a physical analogy for coding a sequence of numbers.",
+      "archive237b",
+      "Mitch Altman from Berlin, Germany · CC BY-SA 2.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ],
+    [
+      "archivedt48a",
+      "Beyer DT 48, Milan museum inventory 10600. The museum dates this pair to 1950–74. The design entered production in 1937.",
+      "archivedt48a",
+      "Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milan · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive128",
+      "A Shure Unidyne-family grille. The acoustic passages inside the body are as important as the visible front opening.",
+      "archive128",
+      "Intel Free Press · CC BY-SA 2.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ],
+    [
+      "archive129",
+      "Shure 55S, a later, smaller member of the Model 55 family.",
+      "archive129",
+      "Holger.Ellgaard · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive130b",
+      "Operators and optical recording machines at Philadelphia’s Academy of Music during the Fantasound sessions.",
+      "archive130b",
+      "William E. Garity, John N. A. Hawkins · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive131b",
+      "A later cassette head assembly. The magnetic gap sits where the tape passes the polished face.",
+      "archive131b",
+      "Orion 8 · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive132b",
+      "Later Revox B215 head assembly. The two channels share one transport and a common passage over the heads.",
+      "archive132b",
+      "Retired electrician · CC0 1.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    [
+      "archive133b",
+      "A V-Disc pressing of Rhapsody in Blue. The label identifies the military distribution programme.",
+      "archive133b",
+      "Remirus · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive134",
+      "A later Telefunken Magnetophon KL75. Compact reels and closely spaced heads illustrate the packaging problem.",
+      "archive134",
+      "Rodhullandemu · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive238c",
+      "A cinema loudspeaker from the 1930s in Britain. Compare the earlier theatre installation with Altec’s postwar system.",
+      "archive238c",
+      "YellowFratello · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive124",
+      "A later AEG Magnetophon. The portable case houses both the transport and the electronics.",
+      "archive124",
+      "Sven · CC BY 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    [
+      "archive137",
+      "Replica of the point-contact transistor. Look for the two fine contacts at the tip of the support.",
+      "archive137",
+      "Federal employee · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive138",
+      "A portable Ampex recorder from the later product family. Compare its reel and head layout with the early studio transport.",
+      "archive138",
+      "Badseed · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive195",
+      "A 1948 Columbia seven-inch microgroove record. The small example provides a comparison with the full-size LP.",
+      "archive195",
+      "DigbyDalton · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive140",
+      "Les Paul with guitar, photographed by William P. Gottlieb around January 1947.",
+      "archive140",
+      "William P. Gottlieb · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive141",
+      "RCA Victor 9Y510 radio-phonograph with a dedicated automatic 45 changer.",
+      "archive141",
+      "Mlsra · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive142b",
+      "Neumann U 47 from Radio Belgrade. The grille protects the capsule above the cylindrical amplifier body.",
+      "archive142b",
+      "Goldfinger at Serbian Wikipedia · CC BY-SA 3.0 RS · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/rs/"
+    ],
+    [
+      "archive143",
+      "Replica of a Sony G-1 tape recorder. The controls are grouped below the transport.",
+      "archive143",
+      "ブルーノ・プラス · CC BY 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    [
+      "archive144b",
+      "Record production at RCA Victor, photographed by Conrad Poirier. The factory had to support a changing range of formats.",
+      "archive144b",
+      "Conrad Poirier · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive145",
+      "An early KDKA studio, circa 1921, shortly after the election broadcast.",
+      "archive145",
+      "Austin C. Lescarboura · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive146",
+      "May McAvoy and Al Jolson in a publicity still for The Jazz Singer. Visible speech gave the audience a precise timing cue.",
+      "archive146",
+      "Warner Bros. · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive199b",
+      "A later open reel of magnetic tape. The thin backing carries a separate magnetic coating.",
+      "archive199b",
+      "Toki-ho · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive148b",
+      "A Presto 8N disc cutter dated 1950. Look for the carriage that feeds the head across the blank.",
+      "archive148b",
+      "oaktree_brian_1976 from Canada · CC BY-SA 2.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ],
+    [
+      "archive233",
+      "An early radio listener wearing a pair of receivers. The headband leaves both hands available for tuning.",
+      "archive233",
+      "Uncredited photographer for Bain News Service. · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive214",
+      "A Pickard silicon point-contact detector. The small contact on the crystal is the active part.",
+      "archive214",
+      "Walter Wentworth Massie and Charles Reginald Underhill · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive151b",
+      "Léon Theremin with his instrument. The upright antenna controls pitch.",
+      "archive151b",
+      "The New York Times · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive150b",
+      "Cast aluminium Rickenbacker Frying Pan, 1934. The pickup arches over the strings near the bridge.",
+      "archive150b",
+      "doryfour · CC BY-SA 2.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/2.0/"
+    ],
+    [
+      "archive152",
+      "Hammond B-3, 1958. This later tonewheel instrument retains the drawbars above the manuals.",
+      "archive152",
+      "bobistraveling · CC BY 2.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ],
+    [
+      "archive236",
+      "A 1939 demonstration of the related Voder. A human operator provides the control signals that the Vocoder derives from speech.",
+      "archive236",
+      "Internet Archive Book Images · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive157",
+      "A reproduction of the 1015 in Havana. The selection controls sit above the display.",
+      "archive157",
+      "Jongleur100 · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive238b",
+      "A 1928 theatre horn installation. The compression driver feeds the narrow end of the flare.",
+      "archive238b",
+      "G. C. B. Rowe · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive165b",
+      "Webster-Chicago Electronic Memory wire recorder in Belgrade. Compare this model with the Model 80 layout.",
+      "archive165b",
+      "Miloš Jurišić · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive154",
+      "A 1933 valve hearing aid, five years before the Maico example. The components include a separate receiver and cord.",
+      "archive154",
+      "S. Gordon Taylor · Public domain · Wikimedia Commons · resized",
+      ""
+    ],
+    [
+      "archive153",
+      "A later magnetic pickup on a tonearm. Follow the cantilever from the groove into the cartridge body.",
+      "archive153",
+      "Xeper at German Wikipedia · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive166b",
+      "Port on a Tannoy Little Gold Monitor. The circular vent and the cone share a cabinet.",
+      "archive166b",
+      "Pittigrilli · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive229b",
+      "Edison Home phonograph preserved at the Technical Museum in Nizhny Novgorod.",
+      "archive229b",
+      "Runner1616 · CC BY-SA 3.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    [
+      "archive231c",
+      "Back panel and phonograph mechanism from an Edison doll of 1890.",
+      "archive231c",
+      "Mabalu · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    [
+      "archive232c",
+      "Edison wax cylinder and its box for comparison with the much shorter toy carrier.",
+      "archive232c",
+      "SunOfErat · CC BY-SA 4.0 · Wikimedia Commons · resized",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
     ]
   ],
   "refs": {
@@ -10988,6 +12124,550 @@ const DATA = {
     "more103": [
       "Library of Congress · Les Paul’s recording process",
       "https://blogs.loc.gov/loc/2019/12/les-paul-inventing-modern-sound/"
+    ],
+    "article149": [
+      "Utah Historical Quarterly · Nathaniel Baldwin and radio",
+      "https://collections.lib.utah.edu/dl_files/78/49/78499517b0bfdbe5c97d7e639888f8d1083597a4.pdf#page=7"
+    ],
+    "article150": [
+      "Computer History Museum · Semiconductor rectifiers",
+      "https://www.computerhistory.org/siliconengine/semiconductor-rectifiers-patented-as-cats-whisker-detectors/"
+    ],
+    "article151": [
+      "The Metropolitan Museum of Art · RCA Theremin",
+      "https://www.metmuseum.org/art/collection/search/739621"
+    ],
+    "article152": [
+      "The Metropolitan Museum of Art · A-22 Electro Hawaiian guitar",
+      "https://www.metmuseum.org/art/collection/search/729575"
+    ],
+    "article153": [
+      "Smithsonian Music · Hammond electric organ",
+      "https://music.si.edu/object-day/hammond-electric-organ"
+    ],
+    "article154": [
+      "Homer Dudley · The Vocoder · Bell Laboratories Record, December 1939",
+      "https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/30s/Bell-Laboratories-Record-1939-12.pdf#page=26"
+    ],
+    "article155": [
+      "The Henry Ford · Wurlitzer 1015, 1946–47",
+      "https://www.thehenryford.org/collections/explore/artifact/175866"
+    ],
+    "article156": [
+      "TECnology Hall of Fame · Western Electric 555-W",
+      "https://www.worldradiohistory.com/Archive-All-Audio/Mix-Magazine/10s/Mix-2011-01.pdf#page=20"
+    ],
+    "article157": [
+      "The Henry Ford · Webster-Chicago Model 80",
+      "https://www.thehenryford.org/collections/explore/artifact/42924"
+    ],
+    "article158": [
+      "Becker Medical Library · Maico vacuum tube hearing aid",
+      "https://beckerexhibits.wustl.edu/s/how-did-we-get-hear/item/3086"
+    ],
+    "article159": [
+      "US 1,760,647 · Electrical pick-up",
+      "https://patents.google.com/patent/US1760647A/en"
+    ],
+    "article160": [
+      "Albert L. Thuras · US 1,869,178 · Sound translating device",
+      "https://patents.google.com/patent/US1869178A/en"
+    ],
+    "archive1": [
+      "Photograph · Photographer unknown · Charles Cros, portrait.jpg",
+      "https://commons.wikimedia.org/wiki/File:Charles_Cros%2C_portrait.jpg"
+    ],
+    "archive2b": [
+      "Photograph · Library of Congress · photographer unknown · Thomas Edison, 1878.jpg",
+      "https://commons.wikimedia.org/wiki/File:Thomas_Edison%2C_1878.jpg"
+    ],
+    "archive5": [
+      "Photograph · Thomas Elway · Hughes carbon microphone.jpg",
+      "https://commons.wikimedia.org/wiki/File:Hughes_carbon_microphone.jpg"
+    ],
+    "archive6b": [
+      "Photograph · Photographer unknown · David Edward Hughes.jpg",
+      "https://commons.wikimedia.org/wiki/File:David_Edward_Hughes.jpg"
+    ],
+    "archive55": [
+      "Photograph · Photographer unknown · Telegraphon.jpg",
+      "https://commons.wikimedia.org/wiki/File:Telegraphon.jpg"
+    ],
+    "archive201b": [
+      "Photograph · Photographer unknown · Photo of Alexander Graham Bell.jpg",
+      "https://commons.wikimedia.org/wiki/File:Photo_of_Alexander_Graham_Bell.jpg"
+    ],
+    "archive19": [
+      "Photograph · Daderot · Graphophone with wax recording of Alexander Melville Bell, Alexander Graham Bell, deposited in October 1881 - National Museum of American History - DSC00104.jpg",
+      "https://commons.wikimedia.org/wiki/File:Graphophone_with_wax_recording_of_Alexander_Melville_Bell%2C_Alexander_Graham_Bell%2C_deposited_in_October_1881_-_National_Museum_of_American_History_-_DSC00104.jpg"
+    ],
+    "archive250": [
+      "Photograph · Photographer unknown · Thomas Edison with Tin-Foil Phonograph at the studio of Mathew Brady. Edison demonstrated his Tin-Foil Phonograph to the (ccb5bd96430e424cbe03c49e2b6e8cb8).jpg",
+      "https://commons.wikimedia.org/wiki/File:Thomas_Edison_with_Tin-Foil_Phonograph_at_the_studio_of_Mathew_Brady._Edison_demonstrated_his_Tin-Foil_Phonograph_to_the_(ccb5bd96430e424cbe03c49e2b6e8cb8).jpg"
+    ],
+    "archive24": [
+      "Photograph · Photographer unknown · Emile Berliner with phonograph.jpg",
+      "https://commons.wikimedia.org/wiki/File:Emile_Berliner_with_phonograph.jpg"
+    ],
+    "archive36": [
+      "Photograph · Coleccion FB · Berliner1889.jpg",
+      "https://commons.wikimedia.org/wiki/File:Berliner1889.jpg"
+    ],
+    "archive25": [
+      "Photograph · Photographer unknown · Thomas Edison and the perfected-phonograph-group in 1888.jpg",
+      "https://commons.wikimedia.org/wiki/File:Thomas_Edison_and_the_perfected-phonograph-group_in_1888.jpg"
+    ],
+    "archive29": [
+      "Photograph · Daderot · Le Concert Automatique Francais, undated - Kanazawa Phonograph Museum - Kanazawa, Japan - DSC00985.jpg",
+      "https://commons.wikimedia.org/wiki/File:Le_Concert_Automatique_Francais%2C_undated_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC00985.jpg"
+    ],
+    "archive30": [
+      "Photograph · Daderot · Symphonion 'Eroica' Disc Music Box, Symphonion Musikwerke, Leipzig, c. 1893 - Nethercutt Collection - Los Angeles, CA - DSC02305.jpg",
+      "https://commons.wikimedia.org/wiki/File:Symphonion_'Eroica'_Disc_Music_Box%2C_Symphonion_Musikwerke%2C_Leipzig%2C_c._1893_-_Nethercutt_Collection_-_Los_Angeles%2C_CA_-_DSC02305.jpg"
+    ],
+    "archive23": [
+      "Photograph · Dr. Nipper · Toy Gramophone Kaemmer und Reinhardt.jpg",
+      "https://commons.wikimedia.org/wiki/File:Toy_Gramophone_Kaemmer_und_Reinhardt.jpg"
+    ],
+    "archive33b": [
+      "Photograph · Harris & Ewing, photographer · FEWKES, J. WALTER DOCTOR LCCN2016859703 (crop).jpg",
+      "https://commons.wikimedia.org/wiki/File:FEWKES%2C_J._WALTER_DOCTOR_LCCN2016859703_(crop).jpg"
+    ],
+    "archive220b": [
+      "Photograph · AlejandroLinaresGarcia · CylinderBKJewel.jpg",
+      "https://commons.wikimedia.org/wiki/File:CylinderBKJewel.jpg"
+    ],
+    "archive35b": [
+      "Photograph · Norman Bruderhofer · Edisonblank.jpg",
+      "https://commons.wikimedia.org/wiki/File:Edisonblank.jpg"
+    ],
+    "archive23b": [
+      "Photograph · Science Museum · Kämmer and Reinhardt Gramophone.jpg",
+      "https://commons.wikimedia.org/wiki/File:K%C3%A4mmer_and_Reinhardt_Gramophone.jpg"
+    ],
+    "archive45": [
+      "Photograph · Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milan · Fonografo - Museo scienza tecnologia Milano 08866 02.jpg",
+      "https://commons.wikimedia.org/wiki/File:Fonografo_-_Museo_scienza_tecnologia_Milano_08866_02.jpg"
+    ],
+    "archive47b": [
+      "Photograph · Conehead at English Wikipedia · Berliner record.jpg",
+      "https://commons.wikimedia.org/wiki/File:Berliner_record.jpg"
+    ],
+    "archive204b": [
+      "Photograph · Photographer unknown · KinetoscopeParlorbis.jpg",
+      "https://commons.wikimedia.org/wiki/File:KinetoscopeParlorbis.jpg"
+    ],
+    "archive41": [
+      "Photograph · DiscoA340 · Edison Phonograph in the Phono Museum.jpg",
+      "https://commons.wikimedia.org/wiki/File:Edison_Phonograph_in_the_Phono_Museum.jpg"
+    ],
+    "archive185": [
+      "Photograph · Infrogmation of New Orleans · modification by Wiki LIC · Victor-Victrola wind up phonograph parts 01 modified.jpg",
+      "https://commons.wikimedia.org/wiki/File:Victor-Victrola_wind_up_phonograph_parts_01_modified.jpg"
+    ],
+    "archive44": [
+      "Photograph · Jane023 · Graphophone by Columbia Phonograph Company 1897.jpg",
+      "https://commons.wikimedia.org/wiki/File:Graphophone_by_Columbia_Phonograph_Company_1897.jpg"
+    ],
+    "archive216": [
+      "Photograph · Alf van Beem · 200 highly refined Steel Needles gramophone needles tin.JPG",
+      "https://commons.wikimedia.org/wiki/File:200_highly_refined_Steel_Needles_gramophone_needles_tin.JPG"
+    ],
+    "archive82": [
+      "Photograph · Norman Bruderhofer · VictorVPhonograph.jpg",
+      "https://commons.wikimedia.org/wiki/File:VictorVPhonograph.jpg"
+    ],
+    "archive205": [
+      "Photograph · Columbia Phonograph Company · Columbia 1898.jpg",
+      "https://commons.wikimedia.org/wiki/File:Columbia_1898.jpg"
+    ],
+    "archive52b": [
+      "Photograph · Daderot · Gramophone soundboxes - Kanazawa Phonograph Museum - Kanazawa, Japan - DSC01029.jpg",
+      "https://commons.wikimedia.org/wiki/File:Gramophone_soundboxes_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC01029.jpg"
+    ],
+    "archive53b": [
+      "Photograph · Daderot · Edison Standard Cylinder Phonograph Player, Thomas A. Edison Inc., c. 1903 - Nethercutt Collection - Los Angeles, CA - DSC02270.jpg",
+      "https://commons.wikimedia.org/wiki/File:Edison_Standard_Cylinder_Phonograph_Player%2C_Thomas_A._Edison_Inc.%2C_c._1903_-_Nethercutt_Collection_-_Los_Angeles%2C_CA_-_DSC02270.jpg"
+    ],
+    "archive228": [
+      "Photograph · Petit louis · Phonographs.JPG",
+      "https://commons.wikimedia.org/wiki/File:Phonographs.JPG"
+    ],
+    "archive207": [
+      "Photograph · Norman Bruderhofer, www.cylinder.de · EdisonPhonograph.jpg",
+      "https://commons.wikimedia.org/wiki/File:EdisonPhonograph.jpg"
+    ],
+    "archive35": [
+      "Photograph · DanielPenfield · EdisonWaxCylinderPhonograph.jpg",
+      "https://commons.wikimedia.org/wiki/File:EdisonWaxCylinderPhonograph.jpg"
+    ],
+    "archive66b": [
+      "Photograph · Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milan · Microfono a doppio contatto in carbone Berliner - Museo scienza tecnologia Milano 08281 01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Microfono_a_doppio_contatto_in_carbone_Berliner_-_Museo_scienza_tecnologia_Milano_08281_01.jpg"
+    ],
+    "archive67b": [
+      "Photograph · Daderot · Carbon-resistance telephone transmitter, 1878.jpg",
+      "https://commons.wikimedia.org/wiki/File:Carbon-resistance_telephone_transmitter%2C_1878.jpg"
+    ],
+    "archive68b": [
+      "Photograph · Daderot · Carbon microphone, c. 1920s, Ellis Electrical Laboratories - Museum of Science and Industry (Chicago) - DSC06626.JPG",
+      "https://commons.wikimedia.org/wiki/File:Carbon_microphone%2C_c._1920s%2C_Ellis_Electrical_Laboratories_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06626.JPG"
+    ],
+    "archive244c": [
+      "Photograph · Daderot · Alexander Graham Bell's big box telephone, 1876, one of the first commercially available telephones - National Museum of American History - DSC06223.JPG",
+      "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell's_big_box_telephone%2C_1876%2C_one_of_the_first_commercially_available_telephones_-_National_Museum_of_American_History_-_DSC06223.JPG"
+    ],
+    "archive70": [
+      "Photograph · Runner1616 · Edison telephone.JPG",
+      "https://commons.wikimedia.org/wiki/File:Edison_telephone.JPG"
+    ],
+    "archive73": [
+      "Photograph · Frederic M. Delano · Theatrophone central switchboard (1925).jpg",
+      "https://commons.wikimedia.org/wiki/File:Theatrophone_central_switchboard_(1925).jpg"
+    ],
+    "archive76": [
+      "Photograph · Immanuel Giel · DrehorgelLochkarte.jpg",
+      "https://commons.wikimedia.org/wiki/File:DrehorgelLochkarte.jpg"
+    ],
+    "archive206": [
+      "Photograph · English Wikipedia · uploaded by Ye Efrem · Edison carbon filament lamps.jpg",
+      "https://commons.wikimedia.org/wiki/File:Edison_carbon_filament_lamps.jpg"
+    ],
+    "archive98": [
+      "Photograph · Irving Underhill · Alexander Graham Bell, first transcontinental phone call, 25 Jan 1915.jpg",
+      "https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell%2C_first_transcontinental_phone_call%2C_25_Jan_1915.jpg"
+    ],
+    "archive81b": [
+      "Photograph · Julius Weinberger · Telegraphone wire recorder 1922.jpg",
+      "https://commons.wikimedia.org/wiki/File:Telegraphone_wire_recorder_1922.jpg"
+    ],
+    "archive175": [
+      "Photograph · Royalbroil · crop by Pittigrilli · VictorTalkingMachine2008.jpg",
+      "https://commons.wikimedia.org/wiki/File:VictorTalkingMachine2008.jpg"
+    ],
+    "archive83": [
+      "Photograph · Phonatic at English Wikipedia · Edisongoldmoulded.jpg",
+      "https://commons.wikimedia.org/wiki/File:Edisongoldmoulded.jpg"
+    ],
+    "archive84b": [
+      "Photograph · Alessandro Nassiri for Museo nazionale scienza e tecnologia L. da Vinci · Detector magnetico Marconi 1902 - Museo scienza e tecnologia Milano.jpg",
+      "https://commons.wikimedia.org/wiki/File:Detector_magnetico_Marconi_1902_-_Museo_scienza_e_tecnologia_Milano.jpg"
+    ],
+    "archive85": [
+      "Photograph · John Ambrose Fleming · Fleming valves.jpg",
+      "https://commons.wikimedia.org/wiki/File:Fleming_valves.jpg"
+    ],
+    "archive86": [
+      "Photograph · Pathé Records · PatheLabel.jpg",
+      "https://commons.wikimedia.org/wiki/File:PatheLabel.jpg"
+    ],
+    "archive87b": [
+      "Photograph · Daderot · Victrola VV-XVI, Victor Talking Machine Co., USA, 1907 - Kanazawa Phonograph Museum - Kanazawa, Japan - DSC01080.jpg",
+      "https://commons.wikimedia.org/wiki/File:Victrola_VV-XVI%2C_Victor_Talking_Machine_Co.%2C_USA%2C_1907_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC01080.jpg"
+    ],
+    "archive88b": [
+      "Photograph · Uncredited magazine article illustration · Fessenden alternator transmitter (1906).jpg",
+      "https://commons.wikimedia.org/wiki/File:Fessenden_alternator_transmitter_(1906).jpg"
+    ],
+    "archive89b": [
+      "Photograph · Paul Thompson · Audion tube.jpg",
+      "https://commons.wikimedia.org/wiki/File:Audion_tube.jpg"
+    ],
+    "archive90": [
+      "Photograph · Mihai Barbulescu · Disc Columbia 1933.jpg",
+      "https://commons.wikimedia.org/wiki/File:Disc_Columbia_1933.jpg"
+    ],
+    "archive91": [
+      "Photograph · Jason Curtis · Edison Amberol Record.png",
+      "https://commons.wikimedia.org/wiki/File:Edison_Amberol_Record.png"
+    ],
+    "archive53": [
+      "Photograph · Thomas Edison National Historical Park · Phonograph-standart edison.jpg",
+      "https://commons.wikimedia.org/wiki/File:Phonograph-standart_edison.jpg"
+    ],
+    "archive93": [
+      "Photograph · Bain News Service, publisher · Met. Opera House LCCN2014712882.jpg",
+      "https://commons.wikimedia.org/wiki/File:Met._Opera_House_LCCN2014712882.jpg"
+    ],
+    "archive94": [
+      "Photograph · Columbia Phonograph Co. · Wax cylinder in Dictaphone.jpg",
+      "https://commons.wikimedia.org/wiki/File:Wax_cylinder_in_Dictaphone.jpg"
+    ],
+    "archive95": [
+      "Photograph · Adrian Preston · Blue amberol package front.jpg",
+      "https://commons.wikimedia.org/wiki/File:Blue_amberol_package_front.jpg"
+    ],
+    "archive96b": [
+      "Photograph · Daderot · Edison Diamond Disc Phonograph Player, Thomas A. Edison Inc., c. 1920 - Nethercutt Collection - Los Angeles, CA - DSC02274.jpg",
+      "https://commons.wikimedia.org/wiki/File:Edison_Diamond_Disc_Phonograph_Player%2C_Thomas_A._Edison_Inc.%2C_c._1920_-_Nethercutt_Collection_-_Los_Angeles%2C_CA_-_DSC02274.jpg"
+    ],
+    "archive97b": [
+      "Photograph · Photographer unknown · Edison projecting kinetoscope with rheostat. (599db1f4-b063-4814-b038-553279d1a83e).jpg",
+      "https://commons.wikimedia.org/wiki/File:Edison_projecting_kinetoscope_with_rheostat._(599db1f4-b063-4814-b038-553279d1a83e).jpg"
+    ],
+    "archive113": [
+      "Photograph · Bancroft Gherardi · Early Audion telephone repeaters.jpg",
+      "https://commons.wikimedia.org/wiki/File:Early_Audion_telephone_repeaters.jpg"
+    ],
+    "archive99b": [
+      "Photograph · Badseed · Magnavox PX-4 loudspeaker.JPG",
+      "https://commons.wikimedia.org/wiki/File:Magnavox_PX-4_loudspeaker.JPG"
+    ],
+    "archive100b": [
+      "Photograph · Guam · Microfono a condensatore1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Microfono_a_condensatore1.jpg"
+    ],
+    "archive101": [
+      "Photograph · Strand studio, New York · Original Dixieland Jazz Band from Talking Machine World, January 15, 1921.jpg",
+      "https://commons.wikimedia.org/wiki/File:Original_Dixieland_Jazz_Band_from_Talking_Machine_World%2C_January_15%2C_1921.jpg"
+    ],
+    "archive102": [
+      "Photograph · H. W. Houck · Prototype Armstrong superheterodyne receiver 1920.jpg",
+      "https://commons.wikimedia.org/wiki/File:Prototype_Armstrong_superheterodyne_receiver_1920.jpg"
+    ],
+    "archive245": [
+      "Photograph · Daderot · Gramophone diaphragms - Kanazawa Phonograph Museum - Kanazawa, Japan - DSC01026.jpg",
+      "https://commons.wikimedia.org/wiki/File:Gramophone_diaphragms_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC01026.jpg"
+    ],
+    "archive110": [
+      "Photograph · Agence Rol. Agence photographique (commanditaire) · Microphone dans une salle d'audition - btv1b531606855.jpg",
+      "https://commons.wikimedia.org/wiki/File:Microphone_dans_une_salle_d'audition_-_btv1b531606855.jpg"
+    ],
+    "archive105": [
+      "Photograph · Miscellaneous Items in High Demand, PPOC, Library of Congress · Exterior of Forbes Field, a baseball stadium, Pittsburgh, Pennsylvania LCCN95503573.jpg",
+      "https://commons.wikimedia.org/wiki/File:Exterior_of_Forbes_Field%2C_a_baseball_stadium%2C_Pittsburgh%2C_Pennsylvania_LCCN95503573.jpg"
+    ],
+    "archive106": [
+      "Photograph · Matt Brown · BBC transmitter 2LO Science Museum, London.jpg",
+      "https://commons.wikimedia.org/wiki/File:BBC_transmitter_2LO_Science_Museum%2C_London.jpg"
+    ],
+    "archive107b": [
+      "Photograph · Thbusch and Neutrality, English Wikipedia · Lee De Forest.jpg",
+      "https://commons.wikimedia.org/wiki/File:Lee_De_Forest.jpg"
+    ],
+    "archive108": [
+      "Photograph · Jan Kameníček · Marconi Reisz microphone.jpg",
+      "https://commons.wikimedia.org/wiki/File:Marconi_Reisz_microphone.jpg"
+    ],
+    "archive247": [
+      "Photograph · Daderot · Victrola Credenza VE 8-30X, Victor Talking Machine Co., USA, 1925 - Kanazawa Phonograph Museum - Kanazawa, Japan - DSC00912.jpg",
+      "https://commons.wikimedia.org/wiki/File:Victrola_Credenza_VE_8-30X%2C_Victor_Talking_Machine_Co.%2C_USA%2C_1925_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC00912.jpg"
+    ],
+    "archive114": [
+      "Photograph · JacoTen · Neumann Cutting Machine 03.jpg",
+      "https://commons.wikimedia.org/wiki/File:Neumann_Cutting_Machine_03.jpg"
+    ],
+    "archive111": [
+      "Photograph · Chester W. Rice, Edward W. Kellogg · Rice Kellogg loudspeaker 1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Rice_Kellogg_loudspeaker_1.jpg"
+    ],
+    "archive112": [
+      "Photograph · Unnamed photographer for Vitaphone / ATT · VitaphoneDemo.jpg",
+      "https://commons.wikimedia.org/wiki/File:VitaphoneDemo.jpg"
+    ],
+    "archive184": [
+      "Photograph · Photographer unknown · Vacuum tube push-pull amplifier 1924.jpg",
+      "https://commons.wikimedia.org/wiki/File:Vacuum_tube_push-pull_amplifier_1924.jpg"
+    ],
+    "archive222b": [
+      "Photograph · Hens Zimmerman from Zeist, The Netherlands · Neumann mics.jpg",
+      "https://commons.wikimedia.org/wiki/File:Neumann_mics.jpg"
+    ],
+    "archive115": [
+      "Photograph · Uncle Milty · NBC Thesaurus Transcription Disk.jpg",
+      "https://commons.wikimedia.org/wiki/File:NBC_Thesaurus_Transcription_Disk.jpg"
+    ],
+    "archive116": [
+      "Photograph · Jay Holben and John Hawkinson · Anamorphic-digital sound+cue.jpg",
+      "https://commons.wikimedia.org/wiki/File:Anamorphic-digital_sound%2Bcue.jpg"
+    ],
+    "archive117b": [
+      "Photograph · Douglas Hallam, Jr. · Blattnerphone recorder 1937.jpg",
+      "https://commons.wikimedia.org/wiki/File:Blattnerphone_recorder_1937.jpg"
+    ],
+    "archive176": [
+      "Photograph · Evan-Amos · 12in-LP-Vinyl-Record-Macro-Grooves.jpg",
+      "https://commons.wikimedia.org/wiki/File:12in-LP-Vinyl-Record-Macro-Grooves.jpg"
+    ],
+    "archive119": [
+      "Photograph · Anonymous Unknown author · RCA Victor factory.jpg",
+      "https://commons.wikimedia.org/wiki/File:RCA_Victor_factory.jpg"
+    ],
+    "archive120": [
+      "Photograph · Roadside Guitars · RCA 44-A Velocity Microphone.jpg",
+      "https://commons.wikimedia.org/wiki/File:RCA_44-A_Velocity_Microphone.jpg"
+    ],
+    "archive121": [
+      "Photograph · E. W. Murtfeldt · Armstrong FM radio station W2XMN Alpine NJ 1940.jpg",
+      "https://commons.wikimedia.org/wiki/File:Armstrong_FM_radio_station_W2XMN_Alpine_NJ_1940.jpg"
+    ],
+    "archive122": [
+      "Photograph · Bain News Service, publisher · Leopold Stokowski.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leopold_Stokowski.jpg"
+    ],
+    "archive123": [
+      "Photograph · Movierain · BTBL recording studio.jpg",
+      "https://commons.wikimedia.org/wiki/File:BTBL_recording_studio.jpg"
+    ],
+    "archive136": [
+      "Photograph · Friedrich Engel · AEG Magnetophon K4 1939.jpg",
+      "https://commons.wikimedia.org/wiki/File:AEG_Magnetophon_K4_1939.jpg"
+    ],
+    "archive125b": [
+      "Photograph · Unknown employee(s) of RCO · Sir Thomas Beecham 1940s.jpg",
+      "https://commons.wikimedia.org/wiki/File:Sir_Thomas_Beecham_1940s.jpg"
+    ],
+    "archive237b": [
+      "Photograph · Mitch Altman from Berlin, Germany · Telegraph perforator keyboard (c.1930s) by Creed and Co. Ltd., London - Museum für Kommunikation Berlin (2023-03-18 16.17.40 by Mitch Altman @Flickr 52930403470).jpg",
+      "https://commons.wikimedia.org/wiki/File:Telegraph_perforator_keyboard_(c.1930s)_by_Creed_and_Co._Ltd.%2C_London_-_Museum_f%C3%BCr_Kommunikation_Berlin_(2023-03-18_16.17.40_by_Mitch_Altman_%40Flickr_52930403470).jpg"
+    ],
+    "archivedt48a": [
+      "Photograph · Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Milan · Cuffia dinamica - Museo scienza tecnologia Milano 10600.jpg",
+      "https://commons.wikimedia.org/wiki/File:Cuffia_dinamica_-_Museo_scienza_tecnologia_Milano_10600.jpg"
+    ],
+    "archive128": [
+      "Photograph · Intel Free Press · Unidyne.jpg",
+      "https://commons.wikimedia.org/wiki/File:Unidyne.jpg"
+    ],
+    "archive129": [
+      "Photograph · Holger.Ellgaard · Shure mikrofon 55S.jpg",
+      "https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg"
+    ],
+    "archive130b": [
+      "Photograph · William E. Garity, John N. A. Hawkins · Fantasound tracks.jpg",
+      "https://commons.wikimedia.org/wiki/File:Fantasound_tracks.jpg"
+    ],
+    "archive131b": [
+      "Photograph · Orion 8 · Audio cassette recorder heads 1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Audio_cassette_recorder_heads_1.jpg"
+    ],
+    "archive132b": [
+      "Photograph · Retired electrician · Revox B215 - heads, capstans, rollers.jpg",
+      "https://commons.wikimedia.org/wiki/File:Revox_B215_-_heads%2C_capstans%2C_rollers.jpg"
+    ],
+    "archive133b": [
+      "Photograph · Remirus · Record Label Vdisc, Rhapsody In Blue.jpg",
+      "https://commons.wikimedia.org/wiki/File:Record_Label_Vdisc%2C_Rhapsody_In_Blue.jpg"
+    ],
+    "archive134": [
+      "Photograph · Rodhullandemu · Telefunken Magnetophon KL75 tape recorder.jpg",
+      "https://commons.wikimedia.org/wiki/File:Telefunken_Magnetophon_KL75_tape_recorder.jpg"
+    ],
+    "archive238c": [
+      "Photograph · YellowFratello · 1930's loudspeaker from a cinema in the UK.jpg",
+      "https://commons.wikimedia.org/wiki/File:1930's_loudspeaker_from_a_cinema_in_the_UK.jpg"
+    ],
+    "archive124": [
+      "Photograph · Sven · AEG Magnetophon.jpg",
+      "https://commons.wikimedia.org/wiki/File:AEG_Magnetophon.jpg"
+    ],
+    "archive137": [
+      "Photograph · Federal employee · Replica-of-first-transistor.jpg",
+      "https://commons.wikimedia.org/wiki/File:Replica-of-first-transistor.jpg"
+    ],
+    "archive138": [
+      "Photograph · Badseed · Ampex portable reel tape recorder.JPG",
+      "https://commons.wikimedia.org/wiki/File:Ampex_portable_reel_tape_recorder.JPG"
+    ],
+    "archive195": [
+      "Photograph · DigbyDalton · Columbia7inch 001.jpg",
+      "https://commons.wikimedia.org/wiki/File:Columbia7inch_001.jpg"
+    ],
+    "archive140": [
+      "Photograph · William P. Gottlieb · Les Paul, ca. Jan. 1947 (William P. Gottlieb 07001).jpg",
+      "https://commons.wikimedia.org/wiki/File:Les_Paul%2C_ca._Jan._1947_(William_P._Gottlieb_07001).jpg"
+    ],
+    "archive141": [
+      "Photograph · Mlsra · RCA Victor 9Y510 Radio-Phonograph.jpg",
+      "https://commons.wikimedia.org/wiki/File:RCA_Victor_9Y510_Radio-Phonograph.jpg"
+    ],
+    "archive142b": [
+      "Photograph · Goldfinger at Serbian Wikipedia · Microphone Neumann U-47 (1949).jpg",
+      "https://commons.wikimedia.org/wiki/File:Microphone_Neumann_U-47_(1949).jpg"
+    ],
+    "archive143": [
+      "Photograph · ブルーノ・プラス · Sony G1 type tapecorder.jpg",
+      "https://commons.wikimedia.org/wiki/File:Sony_G1_type_tapecorder.jpg"
+    ],
+    "archive144b": [
+      "Photograph · Conrad Poirier · Feature. The Recording Machine - R.C.A. Victor Company BAnQ P48S1P10517.jpg",
+      "https://commons.wikimedia.org/wiki/File:Feature._The_Recording_Machine_-_R.C.A._Victor_Company_BAnQ_P48S1P10517.jpg"
+    ],
+    "archive145": [
+      "Photograph · Austin C. Lescarboura · KDKA - Early studio - circa 1921.jpg",
+      "https://commons.wikimedia.org/wiki/File:KDKA_-_Early_studio_-_circa_1921.jpg"
+    ],
+    "archive146": [
+      "Photograph · Warner Bros. · McAvoyJolsonJazzSinger.jpg",
+      "https://commons.wikimedia.org/wiki/File:McAvoyJolsonJazzSinger.jpg"
+    ],
+    "archive199b": [
+      "Photograph · Toki-ho · Open reel audio tape.jpg",
+      "https://commons.wikimedia.org/wiki/File:Open_reel_audio_tape.jpg"
+    ],
+    "archive148b": [
+      "Photograph · oaktree_brian_1976 from Canada · Presto 8N Acetate engraver, 1950 (24639289438).jpg",
+      "https://commons.wikimedia.org/wiki/File:Presto_8N_Acetate_engraver%2C_1950_(24639289438).jpg"
+    ],
+    "archive233": [
+      "Photograph · Uncredited photographer for Bain News Service. · ErnestHareRadioSip.jpg",
+      "https://commons.wikimedia.org/wiki/File:ErnestHareRadioSip.jpg"
+    ],
+    "archive214": [
+      "Photograph · Walter Wentworth Massie and Charles Reginald Underhill · Silicon crystal detector.jpg",
+      "https://commons.wikimedia.org/wiki/File:Silicon_crystal_detector.jpg"
+    ],
+    "archive151b": [
+      "Photograph · The New York Times · Leon Theremin and his etherphone.jpg",
+      "https://commons.wikimedia.org/wiki/File:Leon_Theremin_and_his_etherphone.jpg"
+    ],
+    "archive150b": [
+      "Photograph · doryfour · Rickenback Frying Pan aluminum-cast guitar (1934).jpg",
+      "https://commons.wikimedia.org/wiki/File:Rickenback_Frying_Pan_aluminum-cast_guitar_(1934).jpg"
+    ],
+    "archive152": [
+      "Photograph · bobistraveling · Hammond B-3 (1958) tone-wheel organ - MIM Phoenix AZ (2017-12-04 14.14.22 by bobistraveling 141422).jpg",
+      "https://commons.wikimedia.org/wiki/File:Hammond_B-3_(1958)_tone-wheel_organ_-_MIM_Phoenix_AZ_(2017-12-04_14.14.22_by_bobistraveling_141422).jpg"
+    ],
+    "archive236": [
+      "Photograph · Internet Archive Book Images · VODER demonstrated on 1939 New York World Fair - The VODER fascinates the crowds - Bell Telephone Quarterly (January 1940).jpg",
+      "https://commons.wikimedia.org/wiki/File:VODER_demonstrated_on_1939_New_York_World_Fair_-_The_VODER_fascinates_the_crowds_-_Bell_Telephone_Quarterly_(January_1940).jpg"
+    ],
+    "archive157": [
+      "Photograph · Jongleur100 · Wurlitzer 1015.jpg",
+      "https://commons.wikimedia.org/wiki/File:Wurlitzer_1015.jpg"
+    ],
+    "archive238b": [
+      "Photograph · G. C. B. Rowe · Theater horn loudspeaker 1928.jpg",
+      "https://commons.wikimedia.org/wiki/File:Theater_horn_loudspeaker_1928.jpg"
+    ],
+    "archive165b": [
+      "Photograph · Miloš Jurišić · Electronic Memory wire recorder Webster Chicago.jpg",
+      "https://commons.wikimedia.org/wiki/File:Electronic_Memory_wire_recorder_Webster_Chicago.jpg"
+    ],
+    "archive154": [
+      "Photograph · S. Gordon Taylor · Early vacuum tube hearing aid.jpg",
+      "https://commons.wikimedia.org/wiki/File:Early_vacuum_tube_hearing_aid.jpg"
+    ],
+    "archive153": [
+      "Photograph · Xeper at German Wikipedia · Tonabnehmer.jpg",
+      "https://commons.wikimedia.org/wiki/File:Tonabnehmer.jpg"
+    ],
+    "archive166b": [
+      "Photograph · Pittigrilli · Bass reflex opening of professional studio loudspeaker box Tannoy Little Gold Monitor.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bass_reflex_opening_of_professional_studio_loudspeaker_box_Tannoy_Little_Gold_Monitor.jpg"
+    ],
+    "archive229b": [
+      "Photograph · Runner1616 · Phonograph NN2.jpg",
+      "https://commons.wikimedia.org/wiki/File:Phonograph_NN2.jpg"
+    ],
+    "archive231c": [
+      "Photograph · Mabalu · Edison Phonograph Doll mechanism.jpg",
+      "https://commons.wikimedia.org/wiki/File:Edison_Phonograph_Doll_mechanism.jpg"
+    ],
+    "archive232c": [
+      "Photograph · SunOfErat · Filmmuseum Berlin - Edison Sound Cylinder.jpg",
+      "https://commons.wikimedia.org/wiki/File:Filmmuseum_Berlin_-_Edison_Sound_Cylinder.jpg"
     ]
   },
   "stories": [
@@ -10998,7 +12678,9 @@ const DATA = {
         "A drawn trace of a voice preserves a sequence of movements. To hear it, a second device has to follow that line at the right pace and move enough air for the ear to detect. In April 1877, Charles Cros put that second operation at the centre of his proposal.",
         "Consider a curve drawn on paper. One person can inspect the entire curve at once. A listener has to experience it in order, one instant after another. The physical problem was to turn the distance along the line back into elapsed time. The crank on Edison’s cylinder machine illustrates that link between motion and time. Cros proposed tracing the sound sideways on a disc and transferring the line to a durable surface before replay."
       ],
-      "related": 3
+      "related": 3,
+      "photo": "archive1",
+      "preview": true
     },
     {
       "slug": "edison-paper",
@@ -11007,7 +12689,9 @@ const DATA = {
         "A telegraph repeater could store a sequence of marks and send it again. A speech recorder had to do something subtler. The marks had to follow the changing displacement of a vibrating surface, including the small fluctuations within a syllable.",
         "A strip gives the recording point a fresh surface for as long as the paper keeps moving. The drum in the illustration solves the same problem more compactly. Rotation carries the surface past the point while a thread shifts the drum along its axis. Together those motions stop the second turn overwriting the first."
       ],
-      "related": 20
+      "related": 20,
+      "photo": "archive2b",
+      "preview": true
     },
     {
       "slug": "edison-tinfoil",
@@ -11016,7 +12700,9 @@ const DATA = {
         "A visitor could watch the entire conversion from a voice to a physical mark and back. The speaker supplied the vibration. The operator supplied the motion. Once the sheet carried a trace, another person could try to bring the voice back by turning the same crank.",
         "Count the two motions in the illustration. The shaft rotates, but it also advances through a threaded support. On playback the thread guides the point back over its previous path. If the second pass takes only half as long, repeated features arrive twice as often. The pitch rises even though the foil has not changed."
       ],
-      "related": 4
+      "related": 4,
+      "photo": "foil",
+      "preview": true
     },
     {
       "slug": "exhibition-phonograph",
@@ -11025,7 +12711,9 @@ const DATA = {
         "A prepared performance could leave a crowd wondering whether the sound had been hidden inside the cabinet. An audience member’s unexpected phrase made a stronger demonstration. The words had just been spoken, and the operator could return them before the speaker left the room.",
         "What could the visitor take home? Once the operator removed the foil, the spiral opened into a series of nearly parallel tracks. Folding the sheet to fit an envelope damaged those tracks in the same places on successive turns. The marks from packing and the vibrations of the performance are now mixed together in the transfer."
       ],
-      "related": 3
+      "related": 3,
+      "photo": "stlouis-foil",
+      "preview": true
     },
     {
       "slug": "hughes-carbon",
@@ -11034,7 +12722,9 @@ const DATA = {
         "Imagine a piece of charcoal resting on another. Even apparently smooth surfaces meet at tiny high points. A small increase in force can bring more of those points into electrical contact. The resistance falls and the battery sends more current through the series circuit. As pressure eases, the current falls again.",
         "A telephone receiver turns that changing current into a changing magnetic pull on a thin diaphragm. Try the fixed-contact setting. Current can still flow, but the diaphragm loses its repeated motion. The energy that makes a faint vibration audible at the far end comes from the battery."
       ],
-      "related": 6
+      "related": 6,
+      "photo": "archive5",
+      "preview": true
     },
     {
       "slug": "hughes-nails",
@@ -11043,7 +12733,9 @@ const DATA = {
         "Lay two nails parallel without letting them touch. A third nail resting across both completes a path from the first nail to the second. The current must pass through two tiny junctions in succession. Watch the highlights at the crossings as the bridge bears down and relaxes.",
         "Lift one end of the bridge and the path breaks. A receiver might click as the circuit opens, then fall quiet. With the bridge resting lightly, a vibration can vary the current while the path stays connected. Compare the carbon pencil, where a single junction does the same job."
       ],
-      "related": 5
+      "related": 5,
+      "photo": "archive6b",
+      "preview": true
     },
     {
       "slug": "smith-magnetism",
@@ -11052,7 +12744,9 @@ const DATA = {
         "Picture a thread spun with fragments of hardened steel. As it passes through a small coil, each fragment briefly encounters the magnetic field made by the microphone current. A fragment can retain some magnetization after it leaves. A louder or quieter part of the sound can therefore leave a different magnetic pattern along the thread.",
         "On a second pass, the changing magnetic flux through the coil induces a voltage. Stop the thread and the pattern stays in place, but the induced voltage disappears. The model uses colour to make that invisible pattern visible. Look for the fastest change between adjacent colours. That is where the idealized pickup gives a large signal."
       ],
-      "related": 55
+      "related": 55,
+      "photo": "archive55",
+      "preview": true
     },
     {
       "slug": "parlor-1586",
@@ -11061,7 +12755,9 @@ const DATA = {
         "A visitor spoke into a diaphragm while an operator turned a handle. The shaft both rotated and advanced. Each new turn of foil met the point a little farther along the cylinder. If the shaft had simply spun in place, the next revolution would have crushed the last one.",
         "To hear the message again the operator had to clear the recording point, wind back and engage the reproducer. Turning the crank faster during playback would shorten the words and raise their pitch. A crease or a second misplaced pass could damage the only copy."
       ],
-      "related": 3
+      "related": 3,
+      "photo": "tinfoilsm",
+      "preview": true
     },
     {
       "slug": "photophone",
@@ -11070,7 +12766,9 @@ const DATA = {
         "Bell described a silvered mica diaphragm in a June letter to Mabel. The speaker’s breath and voice flexed the mirror. As its curvature changed, the reflected light spread out or concentrated. The distant receiver intercepted a changing fraction of that light.",
         "A parabolic reflector gathered the beam on a selenium cell. Brighter light made it conduct more readily. Connected to a battery and telephone receiver, that changing resistance drove a second diaphragm. Put a screen across the beam and the voice would stop."
       ],
-      "related": 72
+      "related": 72,
+      "photo": "archive201b",
+      "preview": true
     },
     {
       "slug": "volta-air",
@@ -11079,7 +12777,9 @@ const DATA = {
         "Hold the nozzle very near a turning record. As the floor rises, the space for air to escape narrows. A deeper part of the cut opens the passage. A steady air supply becomes a train of pressure changes controlled by the old recording.",
         "Tainter’s 7 July note reports opening a valve until the gauge read about 100 pounds and hearing intelligible speech from at least eight feet away. A jet broad enough to span several turns would mix different instants of the recording."
       ],
-      "related": 11
+      "related": 11,
+      "photo": "archive19",
+      "preview": true
     },
     {
       "slug": "volta-graphophone",
@@ -11088,7 +12788,9 @@ const DATA = {
         "The Volta team widened the spiral channel in an Edison cylinder and filled it with wax. The metal drum controlled the path. A vibrating cutter removed wax at different depths, leaving a vertical record inside the channel.",
         "The speaker rolls a consonant, quotes Hamlet and gives the machine a family history. The trills make a repeated vibration easy to recognize. The longer sentence asks more of the machine. It must preserve changes of consonant and vowel fast enough for a listener to follow words."
       ],
-      "related": 10
+      "related": 10,
+      "photo": "NMAH-RWS2012-05693",
+      "preview": true
     },
     {
       "slug": "composite-disc",
@@ -11097,7 +12799,9 @@ const DATA = {
         "On 29 December 1881 Tainter’s group recorded a description of a copying experiment. An electrotype preserved the relief of the original wax in copper. The voice described the route through which the words themselves were meant to travel.",
         "Now inspect the surviving composite. A cardboard backing supports plaster and a thin skin of foil. Even if the recording surface changes material, the timing of the words can survive. An uneven support can also make the whole track rise and fall slowly as the disc turns."
       ],
-      "related": 75
+      "related": 75,
+      "photo": "NMAH-RWS2012-05153",
+      "preview": true
     },
     {
       "slug": "water-jet",
@@ -11106,7 +12810,9 @@ const DATA = {
         "Tainter’s May notebook sketch places a small disc above the cutting point. A thin stream strikes the disc. The stream responds to disturbance, the lever turns about its pivot and the point marks the wax. The weight of the assembly supplies the cutting pressure.",
         "Follow the letters on the page. A marks the cutting assembly, B the lever and C and D the pivot. The record surface is E. That chain of parts explains how a moving fluid could write a trace. In the earlier air experiment the direction was reversed. A trace controlled a stream that produced sound."
       ],
-      "related": 10
+      "related": 10,
+      "photo": "archive201b",
+      "preview": true
     },
     {
       "slug": "volta-bench",
@@ -11115,7 +12821,9 @@ const DATA = {
         "A photograph usually fixes a whole scene at one instant. This bench used a narrow opening and a moving surface to spread a sequence of changes across one plate. Each small part of the record corresponds to a different instant in the performance.",
         "The coloured liquid intercepted some light on its way through the slit. As a disturbance travelled down the jet, the amount reaching the emulsion changed. Let the surface stand still and successive flashes expose the same patch. Move it steadily and their order is preserved along a track."
       ],
-      "related": 15
+      "related": 15,
+      "photo": "i009",
+      "preview": true
     },
     {
       "slug": "glass-disc-1884",
@@ -11124,7 +12832,9 @@ const DATA = {
         "The inscription on experiment III names a word, a date and a speed. It also mentions stylus vibrations. On the plate, one edge of the photographic trace wanders so that the exposed strip grows wider and narrower.",
         "Imagine holding a thin slit across the band. At any instant a wide transparent part passes more light than a narrow one. As the plate advances, the light through the slit follows the changes of width. A reader can measure them without touching the emulsion."
       ],
-      "related": 17
+      "related": 17,
+      "photo": "NMAH-RWS2011-03627",
+      "preview": true
     },
     {
       "slug": "upright-graphophones",
@@ -11133,7 +12843,9 @@ const DATA = {
         "Start at the centre of each disc. The shaft fixes the axis of rotation. Next trace the bracket supporting the head in front of the disc. Its position determines where the instrument can reach the recording surface.",
         "Follow a single radius. A fixed drive wheel contacting the back of the disc near the rim carries it round slowly. Move the contact closer to the axis and the same wheel speed turns the disc more rapidly. If the recording point sits opposite that drive contact, the surface speed there stays nearly constant."
       ],
-      "related": 15
+      "related": 15,
+      "photo": "i015",
+      "preview": true
     },
     {
       "slug": "photographic-speech",
@@ -11142,7 +12854,9 @@ const DATA = {
         "The March plate begins near its centre and winds outward. Its variable-density track records changes in exposure. An unidentified speaker gives the date, repeats a nursery rhyme, rolls an R and produces a tone. That mixture of repeated and unexpected sounds makes this an unusually useful test.",
         "The disc is about 345 mm across. Its two bands are separated by a gap. In each band the optical density changes within the track. A scanning system can follow the spiral and measure brightness at successive positions. In a uniform passage, changes in transport speed can sound like a wavering pitch."
       ],
-      "related": 15
+      "related": 15,
+      "photo": "NMAH-RWS2011-03613",
+      "preview": true
     },
     {
       "slug": "bell-voice",
@@ -11151,7 +12865,9 @@ const DATA = {
         "Bell begins with sequences a listener can predict. He moves from simple counting to much larger values, irregular strings of digits and sums of money. A listener can supply a missing number in a sequence. An unexpected price is harder to guess.",
         "The disc has a backing of binder’s board about 243 mm across. Wax forms an annulus around the centre. The changing depth of a single groove band holds more than four minutes of speech. Cracks make a contactless transfer particularly valuable."
       ],
-      "related": 79
+      "related": 79,
+      "photo": "NMAH-RWS2012-05158",
+      "preview": true
     },
     {
       "slug": "wax-graphophone",
@@ -11160,7 +12876,8 @@ const DATA = {
         "Byrn’s diagram puts the two heads side by side. On the left, a sharp point removes wax as the diaphragm moves. On the right, a following point moves in the existing track and drives a diaphragm connected to the listener’s tubes.",
         "A sharp recording point can alter an existing trace. A reproducing point has to follow that trace while disturbing it as little as possible. The distinction becomes tangible in Columbia’s 1891 letter to Bell, where obtaining just the right reproducer was a separate transaction from acquiring the machine."
       ],
-      "related": 34
+      "related": 34,
+      "photo": "NMAH-RWS2012-05693"
     },
     {
       "slug": "wax-paper-tape",
@@ -11169,7 +12886,8 @@ const DATA = {
         "The paper strip ran from a supply reel round a flanged pulley and onto a second reel. At the pulley the recording head had a firm backing against which to cut the wax coating. Moving the head across the narrow strip provided room for more than one track.",
         "Look for the shared mounting points in the patent drawing. A mica diaphragm and cutter occupied the position during recording. A different assembly with a tracing point, rubber diaphragm and ear tube served during playback. The mechanism stores a groove along the length of a strip. There is no magnetic head in that path."
       ],
-      "related": 7
+      "related": 7,
+      "photo": "archive19"
     },
     {
       "slug": "travelling-table",
@@ -11178,7 +12896,8 @@ const DATA = {
         "The seven-inch table turns while sliding sideways. The point can therefore stay in one lateral position on the frame and still approach a different radius on each revolution. At 150 turns per inch, the feed shifts the contact by about 0.17 millimetres per turn.",
         "Two kinds of motion are easy to confuse in the drawings. The slow feed makes room for the next turn of the spiral. The much faster vibration carries the recorded sound. Measuring the feed tells us how closely the turns are packed. It cannot establish whether the recording vibration is lateral or vertical."
       ],
-      "related": 16
+      "related": 16,
+      "photo": "NMAH-RWS2011-03603"
     },
     {
       "slug": "howson",
@@ -11187,7 +12906,8 @@ const DATA = {
         "Howson’s work history supplies a boundary. He made this model while employed by an electrical company in Melbourne. In 1887 he went to the Victorian Postmaster-General’s department, so the museum places construction before that change of job.",
         "The comparison drawing shows a hand-operated Edison arrangement. Howson substituted a falling weight as its energy source. A weight can deliver motion until it reaches the end of its travel, whereas a hand can continue turning. The specimen tells a local story about copying a technical idea and adapting its drive."
       ],
-      "related": 54
+      "related": 54,
+      "photo": "archive250"
     },
     {
       "slug": "berliner",
@@ -11196,7 +12916,8 @@ const DATA = {
         "A thin, protected surface on a zinc disc received the trace. The exposed path could be etched, then copied into a metal negative. That intermediate object allowed a factory to press a series of records without asking the original performer to repeat each take.",
         "The drawing is a retrospective view of the recording apparatus. The horn points toward the head over the table. Compare that with a tracing point on a finished disc. The first machine prepares the pattern. The second has to recover it many times in different homes."
       ],
-      "related": 24
+      "related": 24,
+      "photo": "archive24"
     },
     {
       "slug": "engraver",
@@ -11205,7 +12926,8 @@ const DATA = {
         "The Library of Congress keeps two photographs under one catalogue number. A note on the back connects the reproducing machine to Berliner’s May lecture in Philadelphia. The distinction between the two machines is essential to understanding his demonstration.",
         "In the later drawing, a small reservoir beside the table supplies liquid during tracing. The engraver makes a pattern for subsequent processing. A household listener needs none of that equipment. The finished groove guides the reproducing point as the record revolves. Separating those jobs made standardized playback equipment practical."
       ],
-      "related": 38
+      "related": 38,
+      "photo": "archive36"
     },
     {
       "slug": "perfected",
@@ -11214,7 +12936,8 @@ const DATA = {
         "In London, George Gouraud recorded a large chorus at the Crystal Palace, a cornet and piano performance, and a toast by the composer Arthur Sullivan. An Edison message from New Jersey gives a contrasting example of a single speaker.",
         "Try the chorus first. Its distant sound makes the shape of the music easier to follow than the words. Then play the cornet. A sustained note makes changes in pitch easier to notice. Finally compare the two speakers. These are different occasions and distances from the horn, so their differences cannot be attributed to a single machine setting."
       ],
-      "related": 28
+      "related": 28,
+      "photo": "archive25"
     },
     {
       "slug": "doll-prototype",
@@ -11223,7 +12946,8 @@ const DATA = {
         "The outside of this experimental ring is misshapen. The park’s measurements describe an estimated original diameter, while both listening files use the same nominal replay speed. The two versions let us hold the performance constant while changing the treatment of its recorded surface.",
         "Start with the stronger syllables to find your place in both versions. Next follow what happens just before each vowel. Some of the noise overlaps the consonants. The transfers have different lead-ins and lengths, so compare corresponding words instead of matching timestamps. The photograph below shows the later production mechanism."
       ],
-      "related": 27
+      "related": 27,
+      "photo": "d5"
     },
     {
       "slug": "hickory",
@@ -11232,7 +12956,8 @@ const DATA = {
         "The metal ring is half an inch wide. At 50 turns per inch that gives room for about 25 turns if the whole width is used. At 95 revolutions per minute those turns take about 15.8 seconds. Margins and lead-in space change the usable total.",
         "The same calculation for the earlier 0.4-inch prototype gives about 20 turns. Changing the width and the speed together kept both recordings on the scale of a short nursery rhyme. The mechanism shown here is the later wax version. Its similar shape conceals a different track density."
       ],
-      "related": 26
+      "related": 26,
+      "photo": "archive232c"
     },
     {
       "slug": "wangemann",
@@ -11241,7 +12966,8 @@ const DATA = {
         "Wangemann appears on both sides of the recording horn. In West Orange he accompanied Effie Stewart on piano. In Paris he recorded a quartet. By the following January his own voice was among those sending a message to a relative in Chicago.",
         "The park numbers let us compare two takes made at Kreisau on 21 October. Follow Moltke’s delivery across the pair, then compare the piano performances from Vienna and Cologne. A single speaker on the same day gives a closer comparison than two instruments recorded in different rooms. One undated English letter remains outside the firm itinerary."
       ],
-      "related": 25
+      "related": 25,
+      "photo": "wangemann"
     },
     {
       "slug": "paid-listening",
@@ -11250,7 +12976,8 @@ const DATA = {
         "A public machine had to collect payment, begin a performance and become available to the next listener. The owner could keep the apparatus and its record while selling access to each play. That arrangement made the condition of the carrier and the reliability of the reset central to the business.",
         "A later Columbia advertisement makes the cost of conversion visible. It offered a clockwork Eagle for $10 and a coin-operated Eagle for $20. The open and closed views show where the extra mechanism went. The advertisement dates from 1898, nine years after the early installations described here."
       ],
-      "related": 63
+      "related": 63,
+      "photo": "archive29"
     },
     {
       "slug": "symphonion",
@@ -11259,7 +12986,8 @@ const DATA = {
         "A mechanical music disc determines which notes the instrument should sound and when. The sounding parts inside the box supply their own tone. A gramophone groove, by comparison, carries the small fluctuations of a particular performance, including a singer’s pronunciation or a noisy room.",
         "For a twin-disc mechanism, pairing and alignment are musical information. A mismatch can change which notes sound together even when the drive works perfectly. Sixty pairs therefore represent sixty coordinated sets in the museum inventory. The comparison image is a sound recorder, included to show the very different role of its disc."
       ],
-      "related": 32
+      "related": 32,
+      "photo": "archive30"
     },
     {
       "slug": "talking-doll",
@@ -11268,7 +12996,8 @@ const DATA = {
         "A child turned the handle while a small ring moved directly beneath the reproducer. The hand was part of the sound system. Turning faster shortened the recitation and raised its pitch. An uneven turn could make the voice wobble even when the recorded groove was intact.",
         "The park catalogued the wax ring on a mechanism found in an office at the laboratory in 1967. In 2014 a conservation centre scanned the surface in three dimensions. That history explains why the modern photograph, the original manufacture and the sound recovery have different dates. The two metal trials here predate this production version."
       ],
-      "related": 37
+      "related": 37,
+      "photo": "archive231c"
     },
     {
       "slug": "toy-gramophone",
@@ -11277,7 +13006,8 @@ const DATA = {
         "The German toy business let Berliner try out the pairing of a hand-operated machine and a stock of pressed records. A five-inch disc left little room for a long spiral. How much music fitted depended on the usable radii, the spacing of the turns and the speed of rotation.",
         "A child turning the handle controlled the pace of the performance. The drive was simple, but the industrial process that put a repeatable track on the disc was already complex. The recorder illustrated here belongs to the production side of that system. It shows why the toy itself did not need a cutting apparatus."
       ],
-      "related": 36
+      "related": 36,
+      "photo": "archive23"
     },
     {
       "slug": "fewkes",
@@ -11286,7 +13016,8 @@ const DATA = {
         "On 15 March 1890 in Calais, Maine, Noel Joseph performed the first part of History of the Swamp Woman. The catalogue identifies Jesse Walter Fewkes as recordist and speaker. An English introduction precedes the narrative in Passamaquoddy. The cylinder runs for two minutes and twenty-three seconds.",
         "The Library made a preservation transfer in 2015 and derived a separate restoration. Those two processes answer different needs. One documents the object as it survives. The other tries to make the words more audible. The Passamaquoddy community retains cultural authority over this material. This account describes the recording without redistributing the performance. The drawing illustrates period listening equipment only."
       ],
-      "related": 28
+      "related": 28,
+      "photo": "archive33b"
     },
     {
       "slug": "columbia-reproducers",
@@ -11295,7 +13026,8 @@ const DATA = {
         "On 25 April 1891 the Columbia office in Washington had one Style C reproducer available and one from an earlier design. It sent both to Alexander Graham Bell and asked for the older part back if he could not use it. The letter even offered to order additional pieces by telephone.",
         "In the drawing, trace the right-hand assembly from the tip through the linkage to the diaphragm. The whole assembly can be distinguished from the motor that drives the record. The drawing explains the function of the part in the letter. It does not tell us which geometry belonged to Style C."
       ],
-      "related": 19
+      "related": 19,
+      "photo": "archive220b"
     },
     {
       "slug": "brown-wax",
@@ -11304,7 +13036,8 @@ const DATA = {
         "Imagine a box of loose cylinders and a second box of loose lids. A name written on a lid may describe a previous occupant. A spoken title at the start of the performance travels with the groove, even after the record has become separated from its box.",
         "For an idea of how these records were sold, compare the later dealer advertisements here. Lyric promotes individual singers and combinations of voices, while the Greater New York dealer quotes separate prices for originals and duplicates. The distinction mattered to buyers before the widespread adoption of moulded wax copies. The tour tracks illustrate brown-wax sound from earlier sessions."
       ],
-      "related": 28
+      "related": 28,
+      "photo": "archive35b"
     },
     {
       "slug": "berliner-listening-set",
@@ -11313,7 +13046,8 @@ const DATA = {
         "A cardboard horn and three sets of earpieces offered different ways of sharing a disc. With tubes, several listeners could sit close to the table and hear the sound box directly. A horn sent the output into the room and let other people stand further back.",
         "The hand drive still required an operator. Imagine coordinating the turning hand, the needle and several listeners leaning toward one machine. Four needle boxes in the museum set record a less conspicuous part of the routine. The illustration shows how tubes were used on a cylinder machine for comparison with the disc outfit."
       ],
-      "related": 47
+      "related": 47,
+      "photo": "archive23b"
     },
     {
       "slug": "jumeau",
@@ -11322,7 +13056,9 @@ const DATA = {
         "The French doll had to leave the workshop in time for Christmas. Lioret’s clockmaking experience offered an answer to uneven hand motion. The child could wind a spring first and let the mechanism turn the cylinder during the recitation.",
         "The BnF describes a French recording in which the doll addresses its mother and looks forward to a puppet show. Another cylinder could give it a nursery tune. That repertoire makes sense of the decision to mould copies. The American comparison below uses a crank and a different carrier. Its voice belongs to Edison’s experiments, not to Jumeau."
       ],
-      "related": 31
+      "related": 31,
+      "photo": "archive45",
+      "preview": true
     },
     {
       "slug": "us-gramophone",
@@ -11331,7 +13067,8 @@ const DATA = {
         "A player could be sold once. Each new selection gave the owner another reason to buy a disc. For that arrangement to work, the maker needed a practical way to supply the same performance to listeners in different places.",
         "Byrn’s drawing shows the recording end of that business. One prepared master could lead to a pressing tool and then to many copies. A later disc may bear handwriting reproduced in the material itself. An inscription present on several pressings can be evidence of their common ancestry rather than the signature of an individual buyer."
       ],
-      "related": 23
+      "related": 23,
+      "photo": "archive47b"
     },
     {
       "slug": "dickson",
@@ -11340,7 +13077,8 @@ const DATA = {
         "Watch the distance between the violin and the mouth of the horn. The player stays within a narrow working area while the two dancers cross the picture. The musicians’ recording space and the camera’s field of view overlap, but they have different boundaries.",
         "The cylinder and film were separate physical records. To reunite them, restorers had to choose which stretch of sound belonged with the short surviving image and how fast the two should run together. The excerpt here uses the synchronization in the Library presentation. Replay it muted and follow the bow, then restore the volume and compare the accents."
       ],
-      "related": 40
+      "related": 40,
+      "photo": "frame"
     },
     {
       "slug": "kinetophone",
@@ -11349,7 +13087,8 @@ const DATA = {
         "An individual viewer leaned into the cabinet to see the moving image. A pair of acoustic tubes delivered the accompanying cylinder. The cabinet fixed both the position of the eyes and the distance from the reproducing head to the ears.",
         "A picture could have an appropriate accompaniment without every gesture lining up with a sound. The related Black Maria experiment lets us ask a more demanding question. Can a listener follow the violin bow from one change of direction to the next? The later synchronized excerpt is a comparison, not a recreation of the 1895 viewer’s programme."
       ],
-      "related": 39
+      "related": 39,
+      "photo": "archive204b"
     },
     {
       "slug": "type-m",
@@ -11358,7 +13097,8 @@ const DATA = {
         "The museum record groups the machine with its listening devices and spares. There is a practical reason to keep that association. A turning cylinder does not explain whether an operator expected to address a room, supply a private listener or transcribe words at a desk.",
         "Compare the forked tubes in the illustration with the dealer display of horns, stands and carrying cases. Neither establishes the original contents of this particular Type M set. Together they show how a small group of detachable fittings could change the working arrangement without changing the machine’s name."
       ],
-      "related": 36
+      "related": 36,
+      "photo": "archive41"
     },
     {
       "slug": "spring-motor",
@@ -11367,7 +13107,8 @@ const DATA = {
         "A hand crank can supply motion directly, but the hand then has to follow the music for the whole performance. In a spring drive the work is stored before playback. The gear train releases it, and a governor limits the speed as the spring unwinds.",
         "That separation gave the operator time to manage a record and a listening horn. It also made the winding key part of the working equipment. In the later dealer illustration, locate the winding handle on the side and compare its position with the feed mechanism above. This drawing illustrates the layout of a later outfit."
       ],
-      "related": 48
+      "related": 48,
+      "photo": "archive185"
     },
     {
       "slug": "perfected-graphophone",
@@ -11376,7 +13117,9 @@ const DATA = {
         "A newspaper or sales list that says only Perfected leaves at least two plausible identifications. Edison used the term for a wax phonograph. A Columbia reference table uses it again for a Type F graphophone. The gap between those records is seven years.",
         "A useful identification begins with the complete name, then asks who offered the equipment and which medium it took. The paired heads below explain the graphophone’s recording and playback functions. They are a period technical illustration rather than an authenticated parts list for the F."
       ],
-      "related": 25
+      "related": 25,
+      "photo": "archive220b",
+      "preview": true
     },
     {
       "slug": "bijou",
@@ -11385,7 +13128,8 @@ const DATA = {
         "The specialist listing preserves a model and an introductory price, but the price alone does not identify the contents of a box. In a trade where a recorder could be sold separately, a playing machine and an outfit capable of recording were meaningfully different purchases.",
         "A later Columbia advertisement shows the distinction in unusually clear terms. The five-dollar offer rose to $7.50 when a recorder was included. That example illustrates the question to ask of the Bijou listing. It cannot establish which head, case or horn came with the earlier $40 machine."
       ],
-      "related": 56
+      "related": 56,
+      "photo": "archive44"
     },
     {
       "slug": "merveilleux",
@@ -11394,7 +13138,9 @@ const DATA = {
         "In the Jumeau doll, the mechanism supplied a character’s voice. Once the phonograph became a separate toy, the child could associate the sound with the little machine itself. The BnF places this shift two years after the talking doll appeared.",
         "A useful comparison is the American mechanism photographed outside its doll. The record and reproducer are immediately visible when the body is removed. Lioret used a different drive and carrier, so the photograph illustrates the change in presentation rather than the construction of Le Merveilleux."
       ],
-      "related": 37
+      "related": 37,
+      "photo": "archive45",
+      "preview": true
     },
     {
       "slug": "lioret-two",
@@ -11403,7 +13149,8 @@ const DATA = {
         "Eighteen records imply choices. An operator needed to recognize the selection, remove it from its compartment, seat it on the machine and return it safely. A case is evidence about that repeated sequence of actions as much as about storage.",
         "The period trade illustration shows American dealers selling records, horns and carrying cases alongside one another. Compare that modular approach with the French group preserved by the Science Museum. The inventory connects those records to this particular No. 2 even though it does not establish a universal factory bundle."
       ],
-      "related": 54
+      "related": 54,
+      "photo": "archive45"
     },
     {
       "slug": "six-inch",
@@ -11412,7 +13159,8 @@ const DATA = {
         "A single turn at the outer edge of a six-inch disc travels about 18.85 inches. A five-inch disc offers about 15.71 inches at its edge. Neither figure tells us the running time. The centre area, the spacing of the turns and the rotational speed all matter.",
         "The point travels a shorter distance per revolution as it approaches the centre. If the table keeps a steady number of revolutions per minute, the groove passes the point more slowly there. A minute of music therefore occupies a different length of groove depending on where it is recorded."
       ],
-      "related": 64
+      "related": 64,
+      "photo": "archive216"
     },
     {
       "slug": "edison-home",
@@ -11421,7 +13169,8 @@ const DATA = {
         "In the Christmas scene the manufacturer’s name hangs on the wall. People, presents and a decorated tree occupy as much of the image as the player. The photograph tells us whom the maker expected to listen together and how a phonograph could be presented as a household purchase.",
         "Compare the family scene with the July 1899 dealer list. The Home appears at $30, between the $20 Standard and more expensive equipment. The photograph and the price sheet answer different questions. One shows an imagined domestic setting. The other tells us what one seller asked two years later."
       ],
-      "related": 53
+      "related": 53,
+      "photo": "archive229b"
     },
     {
       "slug": "johnson",
@@ -11430,7 +13179,8 @@ const DATA = {
         "The person responsible for the design, the supplier of the motor, the shop assembling the player and the company selling it need not share a name. Johnson’s Camden operation sat between the supply of motors and the expanding business of disc distribution.",
         "A spring also changed the work expected of the listener. With a hand-driven player the operator had to sustain the tempo. A wound mechanism moved that task inside the cabinet. The illustration shows the other end of the system, where a steady feed and rotation were needed to make the recording in the first place."
       ],
-      "related": 36
+      "related": 36,
+      "photo": "archive82"
     },
     {
       "slug": "columbia-a",
@@ -11439,7 +13189,9 @@ const DATA = {
         "The letter A narrows the possibilities only when it travels with the maker’s name. A later advertisement puts three clockwork machines under one Columbia heading and offers them at different prices. The heading alone cannot distinguish which machine is shown.",
         "Read the price column before the illustrations. The Columbia machine is offered at $25, between the Eagle and Universal. The advertisement gives a commercial name but does not establish that every object sold under it was a Type A. A plate photograph and a close view of the drive would settle more than the heading."
       ],
-      "related": 51
+      "related": 51,
+      "photo": "archive44",
+      "preview": true
     },
     {
       "slug": "eagle",
@@ -11448,7 +13200,8 @@ const DATA = {
         "In December 1898 Columbia offered an Eagle at $10 and a coin-operated version at $20. The two small illustrations at the top of the page show the coin machine assembled and opened. The ordinary clockwork offer sits lower down in the price list.",
         "The British name Domestic can obscure the connection between the two markets. Record the name on the actual plate, then compare the way the case closes and how the mechanism is reached. A coin-operated outfit and a domestic player may share a basic mechanism while having very different service histories."
       ],
-      "related": 29
+      "related": 29,
+      "photo": "archive205"
     },
     {
       "slug": "english-soundbox",
@@ -11457,7 +13210,8 @@ const DATA = {
         "The sound box is where the mechanical motion of the point becomes an audible vibration. It can be detached and catalogued separately. The disc, sound box and player in this group therefore carry evidence at three different scales.",
         "The institutional title applies a familiar brand name to an early object. Compare that descriptive convenience with the 1898 London company date. Before dating the whole set from one name, distinguish a modern catalogue heading, a maker’s inscription and a later replacement part. The recorder illustration shows the reverse conversion, from sound into motion."
       ],
-      "related": 49
+      "related": 49,
+      "photo": "archive52b"
     },
     {
       "slug": "edison-standard",
@@ -11466,7 +13220,8 @@ const DATA = {
         "A September 1898 advertisement places the price next to the machine. A July 1899 dealer list still offers the Standard at $20 and the Gem at $7.50. The comparison is strongest within the second advertisement because both prices were available from the same seller.",
         "The original Standard specification included the means to record as well as reproduce sound. A change of reproducer the following year complicates surviving examples. The head may belong to the working history of the machine without being the head a purchaser received with it in 1898."
       ],
-      "related": 59
+      "related": 59,
+      "photo": "archive53b"
     },
     {
       "slug": "lioret-weights",
@@ -11475,7 +13230,9 @@ const DATA = {
         "A hanging weight requires room to fall. The tripod is therefore part of the drive arrangement as well as a support. A tabletop Spring Motor and a tall gravity-driven apparatus make different demands on the room before either produces a sound.",
         "The twenty records divide into thirteen large and seven small examples. Preserving that distinction is more informative than reporting the total alone. The trade illustration shows another reason that stands accompanied talking machines. A large horn could need its own support. The pictured American stand is unrelated to the French weight drive."
       ],
-      "related": 46
+      "related": 46,
+      "photo": "archive45",
+      "preview": true
     },
     {
       "slug": "poulsen",
@@ -11484,7 +13241,8 @@ const DATA = {
         "In the early experiment the electromagnet moved along a wire. In the later illustration two reels move the wire past the head. The difference is mechanical, but the essential quantity in both cases is the changing position of the steel relative to the magnetic field.",
         "In the lower drawings, follow the path first from transmitter to magnet and then from magnet to receiver. The two circuits explain why a continuous wire can carry a message even when there is nothing for a stylus to trace. The later photograph documents a developed instrument rather than the 1898 test bench."
       ],
-      "related": 7
+      "related": 7,
+      "photo": "archive55"
     },
     {
       "slug": "columbia-q",
@@ -11493,7 +13251,9 @@ const DATA = {
         "A Columbia advertisement in July 1899 places the small five-dollar Graphophone below the Home Grand. It specifies a reproducer and a ten-inch horn. Adding a recorder raises the listed amount to $7.50. The complete outfit with case is quoted separately.",
         "This fixes a public offer by July 1899. It cannot establish the first day of sale, and the advertisement itself calls it the five-dollar machine. The identification as Type Q rests on comparison with the model histories. The dates 1897, 1898 and 1899 should remain attached to their individual sources."
       ],
-      "related": 57
+      "related": 57,
+      "photo": "archive220b",
+      "preview": true
     },
     {
       "slug": "columbia-qq",
@@ -11502,7 +13262,9 @@ const DATA = {
         "The July advertisement gives a useful sequence of choices. A buyer could obtain the small player alone, add the ability to record, or pay $10 for an outfit that included a wood cabinet. Each step changed the contents a collector might now expect to find together.",
         "The model chronology gives QQ its own designation. The advertisement describes a package by price and fittings. Those two ways of describing a sale can overlap without being identical. A photograph of the original designation carries more weight than the mere presence of a wooden box."
       ],
-      "related": 56
+      "related": 56,
+      "photo": "archive44",
+      "preview": true
     },
     {
       "slug": "grand-gg",
@@ -11511,7 +13273,8 @@ const DATA = {
         "F. M. Prescott advertised the Grand in December 1898 at $300 with a recorder, reproducer, shaving knife and oak cabinet. The same page prices a 56-inch brass horn at $10, a horn stand at $1.50 and a case for twelve records at $7.50.",
         "The separate lines complicate the word complete. A buyer reading only the headline might imagine every pictured accessory included. The price list exposes the choices. It also gives $5 for a record and $2.50 for a blank. An operator planning to make recordings had a different shopping list from a listener."
       ],
-      "related": 61
+      "related": 61,
+      "photo": "archive228"
     },
     {
       "slug": "edison-gem",
@@ -11520,7 +13283,8 @@ const DATA = {
         "C. E. Stevens advertised the Gem for $7.50 in July 1899. On the same page the Standard was $20, the Home $30 and the Concert $125. The price of one Home was exactly four times the advertised price of a Gem.",
         "The page also lists records and blanks separately. At the advertised 50 cents each, fifteen ordinary recorded selections cost as much as the machine. That comparison puts the growing expense of a collection beside the initial purchase. It does not imply that fifteen selections came in the box."
       ],
-      "related": 53
+      "related": 53,
+      "photo": "archive207"
     },
     {
       "slug": "edison-concert",
@@ -11529,7 +13293,8 @@ const DATA = {
         "The Concert cylinder is almost the same length as the standard example, but five inches across instead of roughly 2 3/16. At equal rotational speed, a point at the outer surface of the larger cylinder travels about 2.29 times as far in each second.",
         "More surface passing the point gives the recording a greater linear distance in which to describe each vibration. The diameter alone does not give the playing time. Look at the July advertisement to see the scale of the associated horn and compare its support with the compact Gem printed below it."
       ],
-      "related": 58
+      "related": 58,
+      "photo": "archive35"
     },
     {
       "slug": "home-grand",
@@ -11538,7 +13303,9 @@ const DATA = {
         "Columbia’s July 1899 offer emphasizes compatibility with the Grand records already on sale. The illustration places the horn on a smaller machine. A listener could change the apparatus without abandoning a collection made for that diameter.",
         "The seller announced a new price of $2.50 for a recorded Grand cylinder and $1.50 for a blank. Compare Prescott’s December 1898 prices of $5 and $2.50 respectively. The recorded selection fell by half between these two offers. This is a comparison of dated advertisements from different sellers."
       ],
-      "related": 58
+      "related": 58,
+      "photo": "archive228",
+      "preview": true
     },
     {
       "slug": "grand-ag",
@@ -11547,7 +13314,9 @@ const DATA = {
         "The GG, HG and AG designations make more sense as a group. The first emphasized projection in a large setting. The Home Grand reduced the size and entry price. The AG continued the move toward less expensive construction within the same broad format.",
         "The surviving July advertisement illustrates the Home Grand. That distinction matters when using it to investigate the AG. The reference book supplies the AG identification and prices. The advertisement supplies a contemporary comparison, but its picture and its $100 figure belong to another model."
       ],
-      "related": 61
+      "related": 61,
+      "photo": "archive44",
+      "preview": true
     },
     {
       "slug": "slot-grand",
@@ -11556,7 +13325,8 @@ const DATA = {
         "The Slot Grand brought a large recording format into the pay-per-play business. A venue operator had to think about the number of paid plays, the cost of replacing records and how easily a new selection could be fitted.",
         "The earlier coin-operated Eagle advertisement shows the payment assembly open for inspection. The Grand advertisement shows the other half of the question, the size of the horn and the record. These two documents explain the requirements separately. Neither is a photograph of a surviving SG."
       ],
-      "related": 29
+      "related": 29,
+      "photo": "3a136610"
     },
     {
       "slug": "berliner-seven",
@@ -11565,7 +13335,9 @@ const DATA = {
         "The sequence 0175 through 0247 contains 73 numbers when both ends are counted. The Library associates the block with a short run of Sousa Band sessions. Another performer could record during the same week and receive numbers just outside that reserved block.",
         "The Library lists a range of speeds for Old Hundred and a single value for the Ossman recording. A 68 rpm disc played at 78 would run about 14.7 percent fast. A minute of the intended performance would finish in roughly 52 seconds. The calculation explains why even a convincing performance can sound unfamiliar at a later standard speed."
       ],
-      "related": 47
+      "related": 47,
+      "photo": "archive47b",
+      "preview": true
     },
     {
       "slug": "tainter-home-journal",
@@ -11574,7 +13346,9 @@ const DATA = {
         "The eighth volume begins on 17 June. That immediately rules it out as the contemporary log for Tainter’s April copying run. The dated April pair leads instead to volume six, pages 34–37 and 40–46. A notebook number can be as revealing as a date on a machine.",
         "Follow the sequence in the opposite direction. A May note describes a large wax disc, but one possible surviving candidate measures only about 149 mm. Feaster points out the difference. The shape of a brass or metal tray alone cannot close that gap."
       ],
-      "related": 75
+      "related": 75,
+      "photo": "NMAH-RWS2011-03603",
+      "preview": true
     },
     {
       "slug": "berliner-contact",
@@ -11583,7 +13357,9 @@ const DATA = {
         "Imagine two polished surfaces under a microscope. Only the tops of tiny irregularities meet. Pressing harder enlarges the conducting paths. As speech flexes the plate, the resistance at the meeting point rises and falls. A battery supplies the current and a receiver at the other end converts its fluctuations into sound.",
         "If the ball sits too far back, the plate breaks the circuit on each outward swing. Tighten the screw too far and the plate has little freedom to flex. The useful region lies between these extremes. That is why the screw is part of the signal path."
       ],
-      "related": 67
+      "related": 67,
+      "photo": "archive66b",
+      "preview": true
     },
     {
       "slug": "carbon-button",
@@ -11592,7 +13368,9 @@ const DATA = {
         "Start at the mouthpiece. The diaphragm moves a little farther inward during a compression of the air. Pressure on the carbon increases, its resistance falls and more current flows through the primary winding. During the opposite half of the vibration the pressure eases.",
         "The secondary winding responds to changes in the magnetic field. A steady squeeze can maintain a current in the battery circuit, but it cannot sustain a note in the receiver. Speech works because its pressure is continually changing."
       ],
-      "related": 5
+      "related": 5,
+      "photo": "archive67b",
+      "preview": true
     },
     {
       "slug": "hunnings-granules",
@@ -11601,7 +13379,9 @@ const DATA = {
         "Picture a current finding several routes from the diaphragm to a fixed metal plate. When the diaphragm moves inward, existing contacts tighten and new paths may open. As it moves back, the network relaxes. The total resistance follows the changing load.",
         "A single loose contact is especially sensitive to its setting. Many paths can keep current flowing when one junction opens. They also create a new problem. If the grains settle into a compact mass, they have less freedom to rearrange. Position and packing now matter."
       ],
-      "related": 67
+      "related": 67,
+      "photo": "archive68b",
+      "preview": true
     },
     {
       "slug": "blake-transmitter",
@@ -11610,7 +13390,9 @@ const DATA = {
         "The lighter part can follow a rapid change of pressure. The heavier contact tends to stay where it is over the same short interval. Their relative movement varies the force at the junction, so the battery current carries a pattern of speech.",
         "The spring gives the weight a resting position and lets it yield to a slow movement. Without that flexibility a small change in assembly could separate the electrodes. With too much pressure the diaphragm would be loaded down."
       ],
-      "related": 66
+      "related": 66,
+      "photo": "archive244c",
+      "preview": true
     },
     {
       "slug": "chalk-receiver",
@@ -11619,7 +13401,9 @@ const DATA = {
         "The turning surface drags the spring forward. When the electrical conditions at the contact reduce friction, the spring pulls back. A rapidly varying current alternately releases and grips the spring, making the diaphragm move with the speech.",
         "The hand supplies mechanical power throughout the call. Stop turning and the changing friction loses the steady motion it needs. The chalk also has to stay moist. The patent devotes part of its design to keeping the surface in usable condition."
       ],
-      "related": 67
+      "related": 67,
+      "photo": "archive70",
+      "preview": true
     },
     {
       "slug": "hughes-audiometer",
@@ -11628,7 +13412,9 @@ const DATA = {
         "A key varied the current in two fixed coils. A third coil between them picked up a voltage from each. The two contributions opposed each other. Near the place where they balanced, very little signal reached the telephone.",
         "Move the pickup away from the balance point and one contribution grows stronger. Richardson could approach a faint sound from either side and record where the listener first reported it. The coils were deliberately unequal, so the quiet point was displaced from the middle."
       ],
-      "related": 5
+      "related": 5,
+      "photo": "archive6b",
+      "preview": true
     },
     {
       "slug": "interrupted-light",
@@ -11637,7 +13423,9 @@ const DATA = {
         "A rotating wheel lets light through a succession of holes. Each flash deposits a little energy in the absorbing target. Repeated heating and cooling can make the material and nearby air expand and contract. The resulting pressure fluctuations can reach an ear through a listening tube.",
         "Count the interruptions. A wheel with twelve equally spaced openings turning ten times per second would produce 120 light pulses per second. Double its speed and the repetition rate doubles. These figures illustrate the relationship."
       ],
-      "related": 9
+      "related": 9,
+      "photo": "archive201b",
+      "preview": true
     },
     {
       "slug": "ader-opera",
@@ -11646,7 +13434,9 @@ const DATA = {
         "Clément Ader placed ten microphone assemblies near the footlights. The published diagram pairs transmitter 1 with 6 for one group of listeners. One line went to the left receivers, the other to the right. Each side had its own battery and induction coil.",
         "A singer’s voice reaches the nearer pickup earlier and usually more strongly. Reflections and the directivity of the voice complicate the result. The two channels preserve some of those differences. Feeding an identical mixture to both ears removes the electrical distinction between them."
       ],
-      "related": 5
+      "related": 5,
+      "photo": "archive73",
+      "preview": true
     },
     {
       "slug": "volta-electrotype",
@@ -11655,7 +13445,9 @@ const DATA = {
         "A conductive surface on the original allowed a metal layer to grow over it. When separated, the metal face carried the inverse relief. Every narrow valley in the original had become a narrow crest. The sideways excursions remained in the centreline.",
         "Look down on the ridge. Smoothly changing radius describes the spiral feed. Much quicker deviations to either side carry the sound. To recover a signal the reader has to distinguish the two motions. It also has to account for the reversal of the copied face."
       ],
-      "related": 12
+      "related": 12,
+      "photo": "NMAH-RWS2011-03603",
+      "preview": true
     },
     {
       "slug": "volta-dubbing",
@@ -11664,7 +13456,9 @@ const DATA = {
         "Imagine following a raised track with a feeler. Each small change of height moves it. Carry that movement through a linkage to a second point and the second point can cut a corresponding change of depth into another surface. Both carriers must advance together.",
         "The direction of the linkage matters. A peak on the copper negative must correspond to a depression on the new positive. A repeating error in the drive would alter timing. Play at the linkage could smooth out small, fast changes before they reached the cutter."
       ],
-      "related": 12
+      "related": 12,
+      "photo": "NMAH-RWS2012-05153",
+      "preview": true
     },
     {
       "slug": "pain-organ",
@@ -11673,7 +13467,9 @@ const DATA = {
         "Pressure from a bellows fills the chest above the paper. When a slot reaches the appropriate port, air can flow into the instrument. As the trailing edge passes, the paper covers the opening and cuts off the supply. Two slots abreast can sound together.",
         "Run the same strip faster. A given opening spends less time above the port and the notes follow one another sooner. The vibrating element that produces each note still has its own tuning. A phonograph running faster changes both the tempo and the pitch."
       ],
-      "related": 2
+      "related": 2,
+      "photo": "archive76",
+      "preview": true
     },
     {
       "slug": "edison-effect",
@@ -11682,7 +13478,9 @@ const DATA = {
         "Heat lets some electrons escape from the filament. Hold the collector positive relative to the emitting surface and it attracts them. A circuit outside the bulb completes the path. Reversing the field repels the emitted electrons and greatly reduces the collected current.",
         "The extra electrode stays comparatively cool and supplies few electrons of its own. This asymmetry is the basis of a thermionic rectifier. A later device would put a control grid in the path, allowing a small signal to control a larger plate current."
       ],
-      "related": 67
+      "related": 67,
+      "photo": "archive206",
+      "preview": true
     },
     {
       "slug": "metallic-line",
@@ -11691,7 +13489,9 @@ const DATA = {
         "In an earth-return circuit a single long wire carries the outgoing current and the ground completes the loop. A metallic circuit provides a second wire. If both wires encounter much the same disturbance, a receiver connected between them responds to much less of it.",
         "Imagine an unwanted voltage added equally to both terminals. Their difference remains unchanged. Unequal exposure leaves a residual buzz. Twisting conductors or periodically exchanging their positions helps to equalize the exposure along a route."
       ],
-      "related": 70
+      "related": 70,
+      "photo": "archive98",
+      "preview": true
     },
     {
       "slug": "green-wax",
@@ -11700,7 +13500,9 @@ const DATA = {
         "Move radially across the surface and the large repeated hollows tell you where the turns lie. Move along one hollow and a much finer variation appears at its bottom. It is that second profile that carries the vibration.",
         "The modern scan team reports a groove depth of about 135 micrometres and a signal amplitude around 35 micrometres. A scanner has to follow the large profile without mistaking the overall slope or wobble of the disc for the signal."
       ],
-      "related": 18
+      "related": 18,
+      "photo": "green",
+      "preview": true
     },
     {
       "slug": "floating-stylus",
@@ -11709,7 +13511,9 @@ const DATA = {
         "Imagine the spiral centre lying slightly away from the spindle. Once per revolution the groove wanders to one side and back. A rigid feed would try to push the point into a wall. A loose mounting allows a small correction while the carriage keeps moving.",
         "The recording has another direction of motion. In a vertical cut, rapid changes in the depth of the floor move the point and excite the diaphragm. The mounting has to accommodate slow sideways drift while still transmitting those quicker vertical movements."
       ],
-      "related": 19
+      "related": 19,
+      "photo": "i015",
+      "preview": true
     },
     {
       "slug": "paris-wire",
@@ -11723,7 +13527,8 @@ const DATA = {
         "Voice",
         "Wire",
         "Earpiece"
-      ]
+      ],
+      "photo": "archive81b"
     },
     {
       "slug": "victor-company",
@@ -11737,7 +13542,8 @@ const DATA = {
         "Master",
         "Stamper",
         "Pressing"
-      ]
+      ],
+      "photo": "archive175"
     },
     {
       "slug": "gold-moulded",
@@ -11751,7 +13557,8 @@ const DATA = {
         "Wax master",
         "Metal shell",
         "Black wax"
-      ]
+      ],
+      "photo": "archive83"
     },
     {
       "slug": "magnetic-detector",
@@ -11765,7 +13572,8 @@ const DATA = {
         "Aerial",
         "Iron band",
         "Headphones"
-      ]
+      ],
+      "photo": "archive84b"
     },
     {
       "slug": "fleming-valve",
@@ -11779,7 +13587,8 @@ const DATA = {
         "Filament",
         "Plate",
         "Detector"
-      ]
+      ],
+      "photo": "archive85"
     },
     {
       "slug": "pathe-sapphire",
@@ -11793,7 +13602,8 @@ const DATA = {
         "Deep cut",
         "Sapphire",
         "Diaphragm"
-      ]
+      ],
+      "photo": "archive86"
     },
     {
       "slug": "internal-horn",
@@ -11807,7 +13617,8 @@ const DATA = {
         "Sound box",
         "Tapered duct",
         "Doors"
-      ]
+      ],
+      "photo": "archive87b"
     },
     {
       "slug": "brant-rock",
@@ -11821,7 +13632,8 @@ const DATA = {
         "Alternator",
         "Voice level",
         "Aerial"
-      ]
+      ],
+      "photo": "archive88b"
     },
     {
       "slug": "audion-grid",
@@ -11835,7 +13647,9 @@ const DATA = {
         "Filament",
         "Grid",
         "Plate"
-      ]
+      ],
+      "photo": "archive89b",
+      "preview": true
     },
     {
       "slug": "columbia-double",
@@ -11849,7 +13663,8 @@ const DATA = {
         "Side A",
         "Press",
         "Side B"
-      ]
+      ],
+      "photo": "archive90"
     },
     {
       "slug": "wax-amberol",
@@ -11863,7 +13678,8 @@ const DATA = {
         "Two minutes",
         "Finer feed",
         "Four minutes"
-      ]
+      ],
+      "photo": "archive91"
     },
     {
       "slug": "fireside-feed",
@@ -11877,7 +13693,8 @@ const DATA = {
         "Mandrel",
         "Gear ratio",
         "Carriage"
-      ]
+      ],
+      "photo": "archive53"
     },
     {
       "slug": "met-opera",
@@ -11891,7 +13708,8 @@ const DATA = {
         "Stage",
         "Microphone",
         "Aerial"
-      ]
+      ],
+      "photo": "archive93"
     },
     {
       "slug": "dictation-cylinder",
@@ -11905,7 +13723,8 @@ const DATA = {
         "Dictation",
         "Wax groove",
         "Transcript"
-      ]
+      ],
+      "photo": "archive94"
     },
     {
       "slug": "blue-amberol",
@@ -11919,7 +13738,8 @@ const DATA = {
         "Plaster core",
         "Celluloid",
         "Point"
-      ]
+      ],
+      "photo": "archive95"
     },
     {
       "slug": "diamond-disc",
@@ -11933,7 +13753,8 @@ const DATA = {
         "Feed screw",
         "Diamond",
         "Vertical cut"
-      ]
+      ],
+      "photo": "archive96b"
     },
     {
       "slug": "kinetophone-1913",
@@ -11947,7 +13768,8 @@ const DATA = {
         "Projection",
         "Drive link",
         "Cylinder"
-      ]
+      ],
+      "photo": "archive97b"
     },
     {
       "slug": "transcontinental",
@@ -11961,7 +13783,8 @@ const DATA = {
         "Copper line",
         "Repeater",
         "Next span"
-      ]
+      ],
+      "photo": "archive113"
     },
     {
       "slug": "magnavox-park",
@@ -11975,7 +13798,8 @@ const DATA = {
         "Microphone",
         "Voice coil",
         "Horn"
-      ]
+      ],
+      "photo": "archive99b"
     },
     {
       "slug": "wente-condenser",
@@ -11989,7 +13813,9 @@ const DATA = {
         "Membrane",
         "Air gap",
         "Backplate"
-      ]
+      ],
+      "photo": "archive100b",
+      "preview": true
     },
     {
       "slug": "livery-stable",
@@ -12003,7 +13829,8 @@ const DATA = {
         "Ensemble",
         "Horn",
         "Wax master"
-      ]
+      ],
+      "photo": "archive101"
     },
     {
       "slug": "superheterodyne",
@@ -12017,7 +13844,8 @@ const DATA = {
         "Station",
         "Mixer",
         "Fixed filter"
-      ]
+      ],
+      "photo": "archive102"
     },
     {
       "slug": "gennett-lateral",
@@ -12031,7 +13859,8 @@ const DATA = {
         "Side cut",
         "Needle",
         "Sound box"
-      ]
+      ],
+      "photo": "archive245"
     },
     {
       "slug": "abbey-recording",
@@ -12046,7 +13875,8 @@ const DATA = {
         "Microphone",
         "Cutter"
       ],
-      "listening": true
+      "listening": true,
+      "photo": "archive110"
     },
     {
       "slug": "kdka-baseball",
@@ -12060,7 +13890,8 @@ const DATA = {
         "Commentator",
         "Telephone",
         "Station"
-      ]
+      ],
+      "photo": "archive105"
     },
     {
       "slug": "london-2lo",
@@ -12074,7 +13905,8 @@ const DATA = {
         "Studio",
         "Transmitter",
         "Listeners"
-      ]
+      ],
+      "photo": "archive106"
     },
     {
       "slug": "phonofilm",
@@ -12088,7 +13920,8 @@ const DATA = {
         "Light level",
         "Film density",
         "Photocell"
-      ]
+      ],
+      "photo": "archive107b"
     },
     {
       "slug": "nightingale",
@@ -12102,7 +13935,8 @@ const DATA = {
         "Garden",
         "Moving coil",
         "Line"
-      ]
+      ],
+      "photo": "archive108"
     },
     {
       "slug": "orthophonic",
@@ -12116,7 +13950,8 @@ const DATA = {
         "Sound box",
         "Folded path",
         "Mouth"
-      ]
+      ],
+      "photo": "archive247"
     },
     {
       "slug": "electric-cut",
@@ -12130,7 +13965,8 @@ const DATA = {
         "Microphone",
         "Amplifier",
         "Cutter"
-      ]
+      ],
+      "photo": "archive114"
     },
     {
       "slug": "rice-kellogg",
@@ -12144,7 +13980,9 @@ const DATA = {
         "Current",
         "Voice coil",
         "Cone"
-      ]
+      ],
+      "photo": "archive111",
+      "preview": true
     },
     {
       "slug": "vitaphone",
@@ -12158,7 +13996,8 @@ const DATA = {
         "Start mark",
         "Disc motor",
         "Projector"
-      ]
+      ],
+      "photo": "archive112"
     },
     {
       "slug": "negative-feedback",
@@ -12172,7 +14011,8 @@ const DATA = {
         "Input difference",
         "Gain",
         "Return path"
-      ]
+      ],
+      "photo": "archive184"
     },
     {
       "slug": "neumann-bottle",
@@ -12186,7 +14026,8 @@ const DATA = {
         "Capsule",
         "Valve",
         "Cable"
-      ]
+      ],
+      "photo": "archive222b"
     },
     {
       "slug": "radio-transcription",
@@ -12200,7 +14041,8 @@ const DATA = {
         "Studio master",
         "Local disc",
         "Airtime"
-      ]
+      ],
+      "photo": "archive115"
     },
     {
       "slug": "photophone-film",
@@ -12214,7 +14056,8 @@ const DATA = {
         "Mirror",
         "Clear width",
         "Photocell"
-      ]
+      ],
+      "photo": "archive116"
     },
     {
       "slug": "blattnerphone",
@@ -12228,7 +14071,8 @@ const DATA = {
         "Steel strip",
         "Head",
         "Reel"
-      ]
+      ],
+      "photo": "archive117b"
     },
     {
       "slug": "blumlein",
@@ -12243,7 +14087,8 @@ const DATA = {
         "Two axes",
         "One groove"
       ],
-      "listening": true
+      "listening": true,
+      "photo": "archive176"
     },
     {
       "slug": "program-transcription",
@@ -12257,7 +14102,8 @@ const DATA = {
         "Slow turn",
         "Fine spacing",
         "Long side"
-      ]
+      ],
+      "photo": "archive119"
     },
     {
       "slug": "rca-ribbon",
@@ -12272,7 +14118,9 @@ const DATA = {
         "Ribbon",
         "Rear pressure"
       ],
-      "listening": true
+      "listening": true,
+      "photo": "archive120",
+      "preview": true
     },
     {
       "slug": "armstrong-fm",
@@ -12286,7 +14134,8 @@ const DATA = {
         "Audio",
         "Deviation",
         "Detector"
-      ]
+      ],
+      "photo": "archive121"
     },
     {
       "slug": "orchestra-lines",
@@ -12300,7 +14149,8 @@ const DATA = {
         "Stage",
         "Three lines",
         "Hall"
-      ]
+      ],
+      "photo": "archive122"
     },
     {
       "slug": "talking-books",
@@ -12314,7 +14164,8 @@ const DATA = {
         "Narrator",
         "Long side",
         "Reader"
-      ]
+      ],
+      "photo": "archive123"
     },
     {
       "slug": "magnetophon",
@@ -12328,7 +14179,9 @@ const DATA = {
         "Oxide layer",
         "Head gap",
         "Take-up"
-      ]
+      ],
+      "photo": "archive136",
+      "preview": true
     },
     {
       "slug": "beecham-tape",
@@ -12342,7 +14195,8 @@ const DATA = {
         "Orchestra",
         "Tape",
         "Replay"
-      ]
+      ],
+      "photo": "archive125b"
     },
     {
       "slug": "reeves-pcm",
@@ -12357,7 +14211,9 @@ const DATA = {
         "Numbers",
         "Pulses"
       ],
-      "listening": true
+      "listening": true,
+      "photo": "archive237b",
+      "preview": true
     },
     {
       "slug": "dt48",
@@ -12371,7 +14227,9 @@ const DATA = {
         "Coil",
         "Diaphragm",
         "Ear cavity"
-      ]
+      ],
+      "listening": true,
+      "photo": "archivedt48a"
     },
     {
       "slug": "uniphase",
@@ -12385,7 +14243,8 @@ const DATA = {
         "Front inlet",
         "Rear delay",
         "Diaphragm"
-      ]
+      ],
+      "photo": "archive128"
     },
     {
       "slug": "unidyne-55",
@@ -12399,7 +14258,8 @@ const DATA = {
         "Talker",
         "Rear ports",
         "Monitor"
-      ]
+      ],
+      "photo": "archive129"
     },
     {
       "slug": "fantasound",
@@ -12413,7 +14273,8 @@ const DATA = {
         "Optical tracks",
         "Control tones",
         "Speakers"
-      ]
+      ],
+      "photo": "archive130b"
     },
     {
       "slug": "ac-bias",
@@ -12427,7 +14288,8 @@ const DATA = {
         "Speech plus bias",
         "Head",
         "Residual pattern"
-      ]
+      ],
+      "photo": "archive131b"
     },
     {
       "slug": "stereo-tape",
@@ -12441,7 +14303,8 @@ const DATA = {
         "Two inputs",
         "Parallel tracks",
         "Two outputs"
-      ]
+      ],
+      "photo": "archive132b"
     },
     {
       "slug": "v-discs",
@@ -12455,7 +14318,8 @@ const DATA = {
         "Session",
         "Pressing",
         "Shipment"
-      ]
+      ],
+      "photo": "archive133b"
     },
     {
       "slug": "rrg-r26",
@@ -12469,7 +14333,8 @@ const DATA = {
         "Reel",
         "Slower tape",
         "Head gap"
-      ]
+      ],
+      "photo": "archive134"
     },
     {
       "slug": "altec-a4",
@@ -12483,7 +14348,8 @@ const DATA = {
         "Crossover",
         "Bass and treble",
         "Hall"
-      ]
+      ],
+      "photo": "archive238c"
     },
     {
       "slug": "mullin-demo",
@@ -12497,7 +14363,8 @@ const DATA = {
         "Recording",
         "Rewind",
         "Replay"
-      ]
+      ],
+      "photo": "archive124"
     },
     {
       "slug": "point-transistor",
@@ -12511,7 +14378,8 @@ const DATA = {
         "Emitter",
         "Germanium",
         "Collector"
-      ]
+      ],
+      "photo": "archive137"
     },
     {
       "slug": "ampex-200a",
@@ -12525,7 +14393,8 @@ const DATA = {
         "Record head",
         "Playback head",
         "Monitor"
-      ]
+      ],
+      "photo": "archive138"
     },
     {
       "slug": "columbia-lp",
@@ -12539,7 +14408,9 @@ const DATA = {
         "Fine stylus",
         "Tight spiral",
         "Long side"
-      ]
+      ],
+      "photo": "archive195",
+      "preview": true
     },
     {
       "slug": "les-paul-lover",
@@ -12554,7 +14425,8 @@ const DATA = {
         "New part",
         "New master"
       ],
-      "listening": true
+      "listening": true,
+      "photo": "archive140"
     },
     {
       "slug": "rca-45",
@@ -12568,7 +14440,8 @@ const DATA = {
         "Stack",
         "Spindle",
         "Tonearm"
-      ]
+      ],
+      "photo": "archive141"
     },
     {
       "slug": "neumann-u47",
@@ -12582,7 +14455,8 @@ const DATA = {
         "Front capsule",
         "Rear response",
         "Pattern"
-      ]
+      ],
+      "photo": "archive142b"
     },
     {
       "slug": "sony-g-type",
@@ -12596,7 +14470,8 @@ const DATA = {
         "Microphone",
         "Paper tape",
         "Replay"
-      ]
+      ],
+      "photo": "archive143"
     },
     {
       "slug": "rca-lp",
@@ -12611,7 +14486,8 @@ const DATA = {
         "Stylus",
         "Programme"
       ],
-      "listening": true
+      "listening": true,
+      "photo": "archive144b"
     },
     {
       "slug": "kdka-election",
@@ -12625,7 +14501,8 @@ const DATA = {
         "Returns",
         "Announcer",
         "Aerial"
-      ]
+      ],
+      "photo": "archive145"
     },
     {
       "slug": "jazz-singer",
@@ -12639,7 +14516,8 @@ const DATA = {
         "Speech",
         "Disc",
         "Picture"
-      ]
+      ],
+      "photo": "archive146"
     },
     {
       "slug": "pfleumer-paper",
@@ -12653,7 +14531,8 @@ const DATA = {
         "Paper",
         "Coating",
         "Head"
-      ]
+      ],
+      "photo": "archive199b"
     },
     {
       "slug": "lacquer-disc",
@@ -12667,7 +14546,128 @@ const DATA = {
         "Blank",
         "Cutter",
         "Playback"
-      ]
+      ],
+      "photo": "archive148b"
+    },
+    {
+      "slug": "baldwin-headset",
+      "heading": "How can such a small current move iron?",
+      "body": [
+        "A permanent magnet already pulls on a thin iron diaphragm. Wind a coil around a pole and a signal can add to that field or subtract from it. A small change in pull is enough to set the diaphragm vibrating.",
+        "Imagine the pull as proportional to the square of field strength. Without a steady field, reversing the current would still attract the iron. The steady magnetic bias lets a small change in either direction become a corresponding change around the resting force."
+      ],
+      "related": 71,
+      "photo": "archive233"
+    },
+    {
+      "slug": "pickard-detector",
+      "heading": "Why does one contact reveal the modulation?",
+      "body": [
+        "A tuned circuit selects a carrier. With speech modulation, the height of successive cycles follows the speech waveform. The positive and negative halves largely cancel when averaged over several cycles.",
+        "A rectifying contact passes more current in one direction. Average the resulting unequal pulses and the slow envelope emerges. The earpiece responds to variation around that average. A keyed spark signal gives a train of clicks or a buzz."
+      ],
+      "related": 85,
+      "photo": "archive214"
+    },
+    {
+      "slug": "rca-theremin",
+      "heading": "How can two inaudible frequencies make a note?",
+      "body": [
+        "One oscillator runs at a reference frequency. The other includes the capacitance of the pitch antenna. Bringing a hand closer increases capacitance and lowers that oscillator’s frequency. A mixer produces a component at the difference between the two frequencies.",
+        "Take 200,000 and 199,560 cycles per second. Their difference gives 440 Hz. Lower the second oscillator by 60 Hz and the note rises to 500 Hz. The loop at the other side controls loudness through a separate circuit."
+      ],
+      "related": 102,
+      "photo": "archive151b"
+    },
+    {
+      "slug": "frying-pan",
+      "heading": "Why does the pickup need a moving string?",
+      "body": [
+        "Horseshoe magnets surround the strings at the pickup. A vibrating steel string changes the magnetic flux linked with a coil. The induced voltage depends on how quickly that flux changes.",
+        "At either extreme the string pauses before reversing. For small excursions the voltage then passes through zero. At the middle the string moves fastest. An amplifier supplies the power to put that motion into the room through a loudspeaker."
+      ],
+      "related": 159,
+      "photo": "archive150b"
+    },
+    {
+      "slug": "hammond-organ",
+      "heading": "Why does a toothed wheel have a pitch?",
+      "body": [
+        "As each steel tooth passes a magnet and coil, the magnetic path changes. The voltage completes one cycle for each tooth. A wheel with 16 teeth making 20 revolutions per second would give 320 Hz.",
+        "At the same shaft speed a second wheel with twice as many teeth contributes an octave above. Drawbars set the contributions of different pitches. Combining these voltages changes the shape of each cycle and the character of the note."
+      ],
+      "related": 30,
+      "photo": "archive152"
+    },
+    {
+      "slug": "dudley-vocoder",
+      "heading": "What can survive when the waveform is discarded?",
+      "body": [
+        "Divide the signal among filters covering different frequency bands. Measure how the energy in each band rises and falls. For a sustained vowel a few bands stay strong. A hiss puts much of its energy higher.",
+        "At the receiver a periodic source or noise feeds a matching set of filters. Each band is turned up or down according to the transmitted controls. Summing their outputs reconstructs an approximation of the speech."
+      ],
+      "related": 126,
+      "photo": "archive236"
+    },
+    {
+      "slug": "wurlitzer-1015",
+      "heading": "How does a choice become a needle in a groove?",
+      "body": [
+        "Think of a selection as a request for one shelf. The mechanism has to separate that carrier from the stack, align its centre with the turntable and lift the disc clear of the support before lowering the pickup.",
+        "At the runout, the order reverses. Lift the arm, lower the disc to its carrier and put that carrier away. The sequence protects the needle and leaves room for another selection."
+      ],
+      "related": 63,
+      "photo": "archive157"
+    },
+    {
+      "slug": "western-555",
+      "heading": "Why squeeze sound through narrow passages?",
+      "body": [
+        "Different parts of the diaphragm radiate at once. If the centre reaches the throat much earlier than the edge, short waves can arrive out of step. Passages in the phase plug bring contributions together with more nearly equal travel times.",
+        "The diaphragm displaces air through a smaller total opening, increasing particle velocity there. A gradually widening horn transforms the load at the throat into one that can radiate into the room."
+      ],
+      "related": 135,
+      "photo": "archive238b"
+    },
+    {
+      "slug": "webster-wire",
+      "heading": "Why does the guide travel up and down?",
+      "body": [
+        "The take-up spool rotates while a guide traverses its width. Each new turn lands a little farther along the hub. At the flange the traverse reverses and another layer starts.",
+        "The wire passes the magnetic head in a narrow groove. On playback a change of magnetization passing the head induces a voltage. A break can be joined with a small knot, but a loose loop can snarl before it ever reaches the head."
+      ],
+      "related": 81,
+      "photo": "archive165b"
+    },
+    {
+      "slug": "maico-aid",
+      "heading": "Why keep the receiver at the ear?",
+      "body": [
+        "The microphone converts a pressure fluctuation into a small electrical signal. The valves use power from batteries to increase the signal available to the receiver. A fitted mould directs sound into the ear canal.",
+        "If sound leaks back to the microphone, part of the output joins the next input. At a frequency where the returning signal reinforces itself strongly enough, the aid can whistle without any outside tone."
+      ],
+      "related": 149,
+      "photo": "archive154"
+    },
+    {
+      "slug": "armature-pickup",
+      "heading": "Which part of the generator moves?",
+      "body": [
+        "The groove rocks a needle attached to a small iron armature. As one air gap narrows, another widens. The changing balance of magnetic flux through a fixed winding induces a voltage.",
+        "If the needle holds still at an offset, the flux stops changing and the output falls to zero. Rubber parts centre the moving iron and damp its resonances. The following amplifier has to supply the energy for the loudspeaker."
+      ],
+      "related": 110,
+      "photo": "archive153"
+    },
+    {
+      "slug": "thuras-reflex",
+      "heading": "Why does a hole have a tuning frequency?",
+      "body": [
+        "Air trapped inside the box acts like a spring. Air in the vent moves roughly as a plug with mass. Together they form a resonator. Lengthening the passage adds moving mass and lowers its resonant frequency.",
+        "Near tuning, the port carries much of the useful output while the cone moves relatively little. Far below tuning the two outputs increasingly oppose each other. The cone loses much of the restoring load supplied by a sealed cabinet."
+      ],
+      "related": 111,
+      "photo": "archive166b"
     }
   ],
   "audioByStory": {
@@ -12876,11 +14876,13 @@ const DATA = {
     86,
     87,
     88,
+    150,
     89,
     90,
     91,
     92,
     93,
+    149,
     94,
     95,
     96,
@@ -12900,27 +14902,35 @@ const DATA = {
     109,
     110,
     111,
+    159,
     112,
+    156,
     113,
     146,
     114,
     115,
     147,
     116,
+    151,
     117,
+    160,
     118,
     119,
     120,
+    152,
     121,
     122,
     123,
     148,
     124,
+    153,
     125,
     126,
     127,
     128,
+    158,
     129,
+    154,
     130,
     131,
     132,
@@ -12928,7 +14938,9 @@ const DATA = {
     134,
     135,
     136,
+    155,
     137,
+    157,
     138,
     139,
     140,

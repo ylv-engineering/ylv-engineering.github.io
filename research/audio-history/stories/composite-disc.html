@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1881 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
-    <h1>Tainter composite copy disc</h1><p class="basis">Master dated 1881 · copy later</p></header>
+    <h1>Tainter composite copy disc</h1><p class="basis">Master dated 1881 · copy later</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-24">Listen ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a single performance supply multiple physical copies?</p><p>A metal negative could preserve a fragile wax pattern through several copying steps.</p></div>
     <div><h2>Drawback</h2><p>Each new surface risked losing fine detail. Could one point guide another cutter directly?</p></div>
     <a class="under" href="../stories/volta-dubbing.html">Compare · 1882 · Tainter’s mechanical copying trial →</a>
   </div>
-    <div id="mechanism" class="related"><span class="label">Making a negative · 1881</span><a href="volta-electrotype.html#mechanism">Explore A sideways groove in copper in 3D →</a></div><figure class="study-still"><img src="../media/model-composite-disc.jpg" alt="Tainter composite copy disc"><figcaption>ylv laboratories · interpretive study of Tainter composite copy disc</figcaption></figure><section class="sound-block"><h2>Listen to the optical transfer</h2>
+    <section id="mechanism" class="study" data-model="composite-disc" data-study="12" data-kind="press" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Tainter composite copy disc</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Relief</button><button type="button" aria-pressed="false"><span>02</span>Foil</button><button type="button" aria-pressed="false"><span>03</span>Backing</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of composite disc. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/NMAH-RWS2012-05153.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Relief.</b> The metal negative carries a ridge where the original had a groove.</li><li><b>Foil.</b> Push the relief against thin foil to give it a complementary profile.</li><li><b>Backing.</b> A rigid backing supports the fragile impression as the tooling lifts away.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Sequence<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Tool clearance<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><section class="sound-block"><h2>Listen to the optical transfer</h2>
     <p>Foil on plaster and board · copy possibly c. 1885 · Smithsonian, Berkeley Lab and Library of Congress · MP3 listening copy</p>
 
     <div class="takes"><div class="take" id="take-24">
@@ -54,13 +86,13 @@
         <h3>Reading the evidence</h3><p>The 1881 date belongs to the source. Neither the voice nor a transferred inscription dates the backing. This fragment is separate from the October lateral electrotype and the September wax cylinder.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
     <a href="../media/NMAH-RWS2012-05153.jpg" class="magnify" data-zoom aria-label="Enlarge image — Tainter’s composite disc. The inscription dates the source, while the date of this copy remains open.">
       <img src="../media/NMAH-RWS2012-05153.jpg" alt="Tainter’s composite disc. The inscription dates the source, while the date of this copy remains open." ><span aria-hidden="true">+</span>
     </a>
     <figcaption>Tainter’s composite disc. The inscription dates the source, while the date of this copy remains open.<small>Smithsonian National Museum of American History · NMAH-RWS2012-05153 · CC0</small></figcaption>
   </figure>
-      </aside>
+      <p class="model-link"><a class="under" href="volta-electrotype.html#mechanism">▶ 3D · Trace the original negative →</a></p></aside>
     </div>
 
 
@@ -75,4 +107,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

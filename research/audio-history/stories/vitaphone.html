@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1926">1926 catalogue</a><span>/</span>113
+  <a href="../">History</a><span>/</span><a href="../#y1926">1926 catalogue</a><span>/</span>116
 </nav>
   <article>
     <header class="story-title"><p class="label">1926 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Film sound</p>
-    <h1>Vitaphone and Don Juan</h1><p class="basis">Premiere · August</p></header>
+    <h1>Vitaphone and Don Juan</h1><p class="basis">Premiere · August</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Give a theatre a continuous orchestral score through a reel change interval.</p></div>
     <div><h2>Drawback</h2><p>A broken film splice or a skipped groove shifts every subsequent cue until the operator realigns the two carriers.</p></div>
     <a class="under" href="../stories/kinetophone-1913.html">Compare · 1913 · Edison’s projecting Kinetophone →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="vitaphone" data-study="112" data-kind="sync" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Vitaphone and Don Juan</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Marks</button><button type="button" aria-pressed="false"><span>02</span>Lock</button><button type="button" aria-pressed="false"><span>03</span>Slip</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of vitaphone. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-vitaphone.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Marks.</b> Line up the picture and the start of the groove.</li><li><b>Lock.</b> Coupled drives preserve the intended speed ratio.</li><li><b>Slip.</b> A simulated needle skip changes the offset even though both speeds remain right.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Picture progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Sound progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">A large disc turning at 33⅓ rpm carried the score and effects for a reel of Don Juan. Projector and turntable had to share a time base.</p>
         <h2>How can a disc last a whole reel?</h2><p>The operator lines up a frame and places the pickup at a specified start. Linked operation keeps the disc and film advancing at their intended ratio. The timing depends on both starting position and rate.</p>
         <p>At 33⅓ rpm one revolution lasts 1.8 seconds. Jumping a single groove can therefore move a sound nearly two seconds away from its picture even if both motors run perfectly.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Don Juan in 1926 featured recorded music and effects. The attention given to spoken passages in later films can obscure that earlier use.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-vitaphone.jpg" class="magnify" data-zoom aria-label="Enlarge image — A Vitaphone demonstration. The record and projector have to maintain a common time base.">
+      <img src="../media/photo-vitaphone.jpg" alt="A Vitaphone demonstration. The record and projector have to maintain a common time base." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A Vitaphone demonstration. The record and projector have to maintain a common time base.<small>Unnamed photographer for Vitaphone / ATT · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-vitaphone.svg" class="magnify" data-zoom aria-label="Enlarge image — Start mark → Disc motor → Projector. How can a disc last a whole reel?">
-      <img src="../media/path-vitaphone.svg" alt="Start mark → Disc motor → Projector. How can a disc last a whole reel?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-vitaphone.svg" alt="Start mark → Disc motor → Projector. How can a disc last a whole reel?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Start mark → Disc motor → Projector. How can a disc last a whole reel?<small>ylv laboratories · explanatory diagram · 1926</small></figcaption>
   </figure>
@@ -54,12 +92,14 @@
 
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://www.worldradiohistory.com/Archive-Talking-Machine/20s/Talking-Machine-1926-08.pdf#page=156" rel="noopener noreferrer" target="_blank">THE TALKING MACHINE WORLD — August 15, 1926 ↗</a> <small>worldradiohistory.com</small></li>
-<li><a href="https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf" rel="noopener noreferrer" target="_blank">Library of Congress · Recorded sound timeline ↗</a> <small>loc.gov</small></li></ul></section>
+<li><a href="https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf" rel="noopener noreferrer" target="_blank">Library of Congress · Recorded sound timeline ↗</a> <small>loc.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:VitaphoneDemo.jpg" rel="noopener noreferrer" target="_blank">Photograph · Unnamed photographer for Vitaphone / ATT · VitaphoneDemo.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
-  <nav class="pager" aria-label="Read in sequence"><a href="../stories/rice-kellogg.html"><small>← Previous</small>Rice and Kellogg’s cone loudspeaker</a><a href="../stories/negative-feedback.html"><small>Next →</small>Harold Black’s feedback amplifier</a></nav>
+  <nav class="pager" aria-label="Read in sequence"><a href="../stories/armature-pickup.html"><small>← Previous</small>An electrical pickup for an acoustic arm</a><a href="../stories/western-555.html"><small>Next →</small>Western Electric 555-W</a></nav>
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

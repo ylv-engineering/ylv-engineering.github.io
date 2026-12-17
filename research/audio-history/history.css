@@ -220,3 +220,7 @@ body:has(#reviews) .site-footer {padding-bottom:5rem}
 }
 
 .model-link {color:var(--accent);line-height:1.55;margin:-.65rem 0 1.8rem}
+
+.story-media {display:flex;flex-wrap:wrap;gap:.58rem 1.35rem;margin-top:.95rem;font-size:1rem}
+.story-media a {color:var(--accent)}
+#photograph,#film-clip,#mechanism,#speech,.take {scroll-margin-top:1.4rem}

@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1900 &nbsp; / &nbsp; France &nbsp; / &nbsp; Magnetic recording</p>
-    <h1>Poulsen’s Telegraphone in Paris</h1><p class="basis">Paris exhibition</p></header>
+    <h1>Poulsen’s Telegraphone in Paris</h1><p class="basis">Paris exhibition</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep a telephone message without cutting a fragile surface or fitting a new blank for the next caller.</p></div>
     <div><h2>Drawback</h2><p>The wire returns very little electrical energy. Listening through an earpiece is easier than filling a room.</p></div>
     <a class="under" href="../stories/poulsen.html">Compare · 1898 · Poulsen magnetic wire apparatus →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="paris-wire" data-study="81" data-kind="reel" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Poulsen’s Telegraphone in Paris</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Speak</button><button type="button" aria-pressed="false"><span>02</span>Magnetize</button><button type="button" aria-pressed="false"><span>03</span>Induce</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of paris wire. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-paris-wire.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Speak.</b> The voice controls current in a coil.</li><li><b>Magnetize.</b> A moving wire preserves a succession of fields.</li><li><b>Induce.</b> Move the pattern past a coil again. A changing flux induces the listening signal.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Poulsen took magnetic recording from the workshop to the Paris exhibition. A visitor could hear a voice retrieved from apparently unchanged steel.</p>
         <h2>How can a smooth wire remember a voice?</h2><p>Pass a varying telephone current through a coil on an iron core. The field near its tip follows the voice. Relative motion between that tip and the steel leaves a sequence of magnetized regions.</p>
         <p>Connect the winding to a receiver for the return pass. A rapid change of flux induces a larger voltage than a slow one. Stop halfway and the stored message stays put while the voltage falls away.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Nature’s detailed report appeared in 1901. Its author distinguishes seeing the exhibit in Paris from later opportunities to test an instrument.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-paris-wire.jpg" class="magnify" data-zoom aria-label="Enlarge image — A wire recorder illustrated in 1922. Compare its cabinet and wire path with the earlier demonstration.">
+      <img src="../media/photo-paris-wire.jpg" alt="A wire recorder illustrated in 1922. Compare its cabinet and wire path with the earlier demonstration." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A wire recorder illustrated in 1922. Compare its cabinet and wire path with the earlier demonstration.<small>Julius Weinberger · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-paris-wire.svg" class="magnify" data-zoom aria-label="Enlarge image — Voice → Wire → Earpiece. How can a smooth wire remember a voice?">
-      <img src="../media/path-paris-wire.svg" alt="Voice → Wire → Earpiece. How can a smooth wire remember a voice?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-paris-wire.svg" alt="Voice → Wire → Earpiece. How can a smooth wire remember a voice?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Voice → Wire → Earpiece. How can a smooth wire remember a voice?<small>ylv laboratories · explanatory diagram · 1900</small></figcaption>
   </figure>
@@ -54,7 +92,8 @@
 
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://www.nature.com/articles/064183a0" rel="noopener noreferrer" target="_blank">Nature · The Telegraphone, 1901 ↗</a> <small>nature.com</small></li>
-<li><a href="https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/" rel="noopener noreferrer" target="_blank">1898: Poulsen records voice on magnetic wire ↗</a> <small>computerhistory.org</small></li></ul></section>
+<li><a href="https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/" rel="noopener noreferrer" target="_blank">1898: Poulsen records voice on magnetic wire ↗</a> <small>computerhistory.org</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Telegraphone_wire_recorder_1922.jpg" rel="noopener noreferrer" target="_blank">Photograph · Julius Weinberger · Telegraphone wire recorder 1922.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/berliner-seven.html"><small>← Previous</small>Berliner seven-inch commercial records</a><a href="../stories/victor-company.html"><small>Next →</small>Victor’s disc and player business</a></nav>
 </main>
@@ -62,4 +101,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

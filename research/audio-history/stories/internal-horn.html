@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1906 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Reproducer</p>
-    <h1>Victor’s internal-horn Victrola</h1><p class="basis">Cabinet introduction</p></header>
+    <h1>Victor’s internal-horn Victrola</h1><p class="basis">Cabinet introduction</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Fit a flaring horn into a room as a piece of furniture and let a listener moderate its output.</p></div>
     <div><h2>Drawback</h2><p>Bends and restricted openings alter the balance of frequencies. Closing the doors changes tone as well as loudness.</p></div>
     <a class="under" href="../stories/victor-company.html">Compare · 1901 · Victor’s disc and player business →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="internal-horn" data-study="87" data-kind="horn" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Victor’s internal-horn Victrola</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Throat</button><button type="button" aria-pressed="false"><span>02</span>Taper</button><button type="button" aria-pressed="false"><span>03</span>Doors</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of internal horn. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-internal-horn.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Throat.</b> The sound box feeds a narrow entrance.</li><li><b>Taper.</b> Follow the expanding duct inside the cabinet.</li><li><b>Doors.</b> Doors at the mouth change how much sound escapes.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Input vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Outlet vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Victor moved the conspicuous horn of a talking machine inside a cabinet. Two doors faced the listener.</p>
         <h2>What did the cabinet doors control?</h2><p>The stylus moves a diaphragm in the sound box. The hollow arm conducts pressure changes towards a passage whose cross section increases on its way to the cabinet front.</p>
         <p>A larger exit helps transfer motion to the room air. Partly closing it reflects some energy back into the passage. Nothing about that adjustment changes how far the needle travels in its groove.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The Victrola name here identifies the enclosed-horn line. Victor continued making outside-horn machines, so the brand alone cannot identify the acoustic path.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-internal-horn.jpg" class="magnify" data-zoom aria-label="Enlarge image — A Victor VV-XVI at Kanazawa. The horn fits behind doors in the upright cabinet.">
+      <img src="../media/photo-internal-horn.jpg" alt="A Victor VV-XVI at Kanazawa. The horn fits behind doors in the upright cabinet." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A Victor VV-XVI at Kanazawa. The horn fits behind doors in the upright cabinet.<small>Daderot · CC0 1.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/publicdomain/zero/1.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-internal-horn.svg" class="magnify" data-zoom aria-label="Enlarge image — Sound box → Tapered duct → Doors. What did the cabinet doors control?">
-      <img src="../media/path-internal-horn.svg" alt="Sound box → Tapered duct → Doors. What did the cabinet doors control?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-internal-horn.svg" alt="Sound box → Tapered duct → Doors. What did the cabinet doors control?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Sound box → Tapered duct → Doors. What did the cabinet doors control?<small>ylv laboratories · explanatory diagram · 1906</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://victor-victrola.com/started3.htm" rel="noopener noreferrer" target="_blank">Section 3 · Dating your phonograph ↗</a> <small>victor-victrola.com</small></li></ul></section>
+  <ul><li><a href="https://victor-victrola.com/started3.htm" rel="noopener noreferrer" target="_blank">Section 3 · Dating your phonograph ↗</a> <small>victor-victrola.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Victrola_VV-XVI%2C_Victor_Talking_Machine_Co.%2C_USA%2C_1907_-_Kanazawa_Phonograph_Museum_-_Kanazawa%2C_Japan_-_DSC01080.jpg" rel="noopener noreferrer" target="_blank">Photograph · Daderot · Victrola VV-XVI, Victor Talking Machine Co., USA, 1907 - Kanazawa Phonograph Museum - Kanazawa, Japan - DSC01080.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/pathe-sapphire.html"><small>← Previous</small>Pathé’s sapphire discs</a><a href="../stories/brant-rock.html"><small>Next →</small>Fessenden’s Brant Rock radiotelephone</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

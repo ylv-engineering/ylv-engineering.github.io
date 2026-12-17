@@ -16,7 +16,7 @@ $('tracks').innerHTML=tracks.map(([id,d,t,p,n,s,secs],i)=>`
     <audio aria-label="${escapeHTML(t)}" controls preload="none" src="${media[id]}"></audio>
     <div class="refs"><a href="${recording(id)}">Open recording →</a><a href="${story(DATA.trackOwners[i])}">Related story →</a></div>
   </article>`).join('')
-$('gallery').innerHTML=plates.map(([id,cap,s,credit],i)=>{
+$('gallery').innerHTML=plates.map(([id,cap,s,credit,license],i)=>{
   const owner=records.findIndex(r=>opts(r[9])[0]===id)
   const fallback=records.findIndex(r=>opts(r[9]).includes(id))
   const item=(owner<0?fallback:owner)+1
@@ -26,7 +26,7 @@ $('gallery').innerHTML=plates.map(([id,cap,s,credit],i)=>{
     </a><small>Plate ${two(i+1)} / ${escapeHTML(credit)}</small>
     <figcaption>${escapeHTML(cap)}</figcaption>
     <div class="refs"><a href="${story(item)}">${escapeHTML(records[item-1][1])} →</a>
-    <a href="#source-${s}">Credit</a></div></figure>`
+    <a href="#source-${s}">Credit</a>${license?'<a href="'+escapeHTML(license)+'">Licence ↗</a>':''}</div></figure>`
 }).join('')
 const sequence=DATA.order
 // Keep stable recording identifiers while presenting the transfers in listening order.
@@ -41,7 +41,7 @@ function entry(r,i){
  const {slug}=DATA.stories[i], sound=DATA.audioByStory[id]
  const model=animated.has(slug)
  const lab=DATA.stories[i].listening
- const thumbnail=(model||stills.has(slug))?'media/model-'+slug+'.jpg':media[opts(images)[0]]
+ const thumbnail=(DATA.stories[i].preview||stills.has(slug))?'media/model-'+slug+'.jpg':media[DATA.stories[i].photo]
  return `<a class="record" id="r${id}" href="${story(id)}">
   <span class="num">${two(sequence.indexOf(id)+1)}</span>
   <img loading="lazy" width="116" height="84" src="${thumbnail}" alt="">

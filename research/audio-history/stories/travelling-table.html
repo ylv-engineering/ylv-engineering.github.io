@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1886 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
-    <h1>Tainter moving-turntable graphophone</h1><p class="basis">Surviving duplicate · patent in 1888</p></header>
+    <h1>Tainter moving-turntable graphophone</h1><p class="basis">Surviving duplicate · patent in 1888</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could the disc itself supply both motions needed for a spiral?</p><p>Feeding the table sideways lets the head stay in place as it traces a spiral.</p></div>
     <div><h2>Drawback</h2><p>The drive now has to move the whole rotating platform. Compare the upright disc supports.</p></div>
     <a class="under" href="../stories/upright-graphophones.html">Compare · 1884 · Volta experimental disc graphophones →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="travelling-table" data-study="21" data-kind="disc" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Tainter moving-turntable graphophone</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Table</button><button type="button" aria-pressed="false"><span>02</span>Slide</button><button type="button" aria-pressed="false"><span>03</span>Spiral</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of travelling table. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/NMAH-RWS2011-03603.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Table.</b> Follow the centre spindle as the plate turns.</li><li><b>Slide.</b> The entire table moves sideways under a stationary support.</li><li><b>Spiral.</b> The distance from point to spindle falls on every turn. The path is a spiral.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">A seven-inch horizontal table turns and travels sideways under an arm. Together these motions trace a spiral of about 150 grooves per inch.</p>
         <h2>A spiral without a swinging arm</h2><p>The seven-inch table turns while sliding sideways. The point can therefore stay in one lateral position on the frame and still approach a different radius on each revolution. At 150 turns per inch, the feed shifts the contact by about 0.17 millimetres per turn.</p>
         <p>Two kinds of motion are easy to confuse in the drawings. The slow feed makes room for the next turn of the spiral. The much faster vibration carries the recorded sound. Measuring the feed tells us how closely the turns are packed. It cannot establish whether the recording vibration is lateral or vertical.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>Follow the lateral feed beneath the table in the two drawings. The museum number cited by Newville is 287665. A moving table does not by itself establish lateral sound modulation.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/NMAH-RWS2011-03603.jpg" class="magnify" data-zoom aria-label="Enlarge image — An electrotype negative for making copies. The sound pattern runs sideways, October 1881.">
+      <img src="../media/NMAH-RWS2011-03603.jpg" alt="An electrotype negative for making copies. The sound pattern runs sideways, October 1881." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>An electrotype negative for making copies. The sound pattern runs sideways, October 1881.<small>Smithsonian National Museum of American History · NMAH-RWS2011-03603 · CC0</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/i017.jpg" class="magnify" data-zoom aria-label="Enlarge image — Tainter’s disc graphophone plans. The rotating table travels under the arm.">
-      <img src="../media/i017.jpg" alt="Tainter’s disc graphophone plans. The rotating table travels under the arm." ><span aria-hidden="true">+</span>
+      <img src="../media/i017.jpg" alt="Tainter’s disc graphophone plans. The rotating table travels under the arm." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Tainter’s disc graphophone plans. The rotating table travels under the arm.<small>US 385886 · fig. 7</small></figcaption>
   </figure>
@@ -59,7 +97,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" rel="noopener noreferrer" target="_blank">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a> <small>gutenberg.org</small></li></ul></section>
+  <ul><li><a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" rel="noopener noreferrer" target="_blank">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a> <small>gutenberg.org</small></li>
+<li><a href="https://americanhistory.si.edu/collections/object/nmah_852883" rel="noopener noreferrer" target="_blank">Volta laboratory · electrotype negative, October 1881 ↗</a> <small>americanhistory.si.edu</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/wax-paper-tape.html"><small>← Previous</small>Bell–Tainter wax-paper tape recorder</a><a href="../stories/howson.html"><small>Next →</small>Howson weight-driven phonograph</a></nav>
 </main>
@@ -67,4 +106,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

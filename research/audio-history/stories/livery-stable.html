@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1917">1917 catalogue</a><span>/</span>101
+  <a href="../">History</a><span>/</span><a href="../#y1917">1917 catalogue</a><span>/</span>103
 </nav>
   <article>
     <header class="story-title"><p class="label">1917 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Recording</p>
-    <h1>Victor’s acoustic jazz session</h1><p class="basis">New York · 26 February</p></header>
+    <h1>Victor’s acoustic jazz session</h1><p class="basis">New York · 26 February</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Fit an ensemble with sharply different volumes onto a single acoustic master.</p></div>
     <div><h2>Drawback</h2><p>Once the parts meet at the diaphragm, an engineer cannot lower one loud instrument independently on replay.</p></div>
     <a class="under" href="../stories/internal-horn.html">Compare · 1906 · Victor’s internal-horn Victrola →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="livery-stable" data-study="101" data-kind="horn" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Victor’s acoustic jazz session</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Balance</button><button type="button" aria-pressed="false"><span>02</span>Collect</button><button type="button" aria-pressed="false"><span>03</span>Cut</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of livery stable. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-livery-stable.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Balance.</b> Place the louder players farther from the mouth.</li><li><b>Collect.</b> Sound travels from the broad opening toward the small diaphragm.</li><li><b>Cut.</b> Their combined pressure drives one cutter. Individual parts cannot be adjusted later.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Input vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Outlet vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Victor recorded the Original Dixieland Jazz Band’s Livery Stable Blues in New York. Its instrumentation makes an acoustic balance problem unusually easy to picture.</p>
         <h2>Who mixed the instruments before a mixing desk?</h2><p>Cornet, clarinet, trombone, piano and percussion deliver different amounts of energy to a recording horn. Moving one musician changes the proportion of that instrument in the combined pressure at the throat.</p>
         <p>The diaphragm and cutter must respond to the sum. A transient that drives the cutter too far compromises everything sounding at that instant. Electrical microphones would later loosen the link between placement and available cutting power.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The Library of Congress lists performers, instruments and the session date. The horn layout here explains the process. The catalogue does not specify exact chair positions.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-livery-stable.jpg" class="magnify" data-zoom aria-label="Enlarge image — The Original Dixieland Jazz Band, pictured in Talking Machine World in 1921.">
+      <img src="../media/photo-livery-stable.jpg" alt="The Original Dixieland Jazz Band, pictured in Talking Machine World in 1921." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>The Original Dixieland Jazz Band, pictured in Talking Machine World in 1921.<small>Strand studio, New York · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-livery-stable.svg" class="magnify" data-zoom aria-label="Enlarge image — Ensemble → Horn → Wax master. Who mixed the instruments before a mixing desk?">
-      <img src="../media/path-livery-stable.svg" alt="Ensemble → Horn → Wax master. Who mixed the instruments before a mixing desk?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-livery-stable.svg" alt="Ensemble → Horn → Wax master. Who mixed the instruments before a mixing desk?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Ensemble → Horn → Wax master. Who mixed the instruments before a mixing desk?<small>ylv laboratories · explanatory diagram · 1917</small></figcaption>
   </figure>
@@ -54,7 +92,8 @@
 
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://www.loc.gov/item/jukebox-186254/" rel="noopener noreferrer" target="_blank">Livery stable blues ↗</a> <small>loc.gov</small></li>
-<li><a href="https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/" rel="noopener noreferrer" target="_blank">Library of Congress · Acoustical recording ↗</a> <small>loc.gov</small></li></ul></section>
+<li><a href="https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/" rel="noopener noreferrer" target="_blank">Library of Congress · Acoustical recording ↗</a> <small>loc.gov</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Original_Dixieland_Jazz_Band_from_Talking_Machine_World%2C_January_15%2C_1921.jpg" rel="noopener noreferrer" target="_blank">Photograph · Strand studio, New York · Original Dixieland Jazz Band from Talking Machine World, January 15, 1921.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/wente-condenser.html"><small>← Previous</small>Wente’s condenser transmitter</a><a href="../stories/superheterodyne.html"><small>Next →</small>Armstrong’s superheterodyne receiver</a></nav>
 </main>
@@ -62,4 +101,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

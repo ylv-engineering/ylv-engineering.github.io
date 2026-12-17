@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1908">1908 catalogue</a><span>/</span>90
+  <a href="../">History</a><span>/</span><a href="../#y1908">1908 catalogue</a><span>/</span>91
 </nav>
   <article>
     <header class="story-title"><p class="label">1908 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
-    <h1>Columbia double-disc records</h1><p class="basis">Trade announcement · September</p></header>
+    <h1>Columbia double-disc records</h1><p class="basis">Trade announcement · September</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Use the second face of a disc to offer another selection without adding another slab of record material.</p></div>
     <div><h2>Drawback</h2><p>Each side still stops at the label. Two selections can be sold together but cannot play continuously on a single turntable.</p></div>
     <a class="under" href="../stories/victor-company.html">Compare · 1901 · Victor’s disc and player business →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="columbia-double" data-study="90" data-kind="press" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Columbia double-disc records</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Face A</button><button type="button" aria-pressed="false"><span>02</span>Press</button><button type="button" aria-pressed="false"><span>03</span>Face B</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of columbia double. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-columbia-double.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Face A.</b> One tool carries the first selection.</li><li><b>Press.</b> Place the blank between opposing tools.</li><li><b>Face B.</b> The reverse face receives an independent selection in the same stroke.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Sequence<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Tool clearance<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Columbia announced a shift to double-faced discs in the American trade press. The reverse became a second playing surface.</p>
         <h2>Where could another performance fit?</h2><p>A press can close two different stampers around one charge of material. Both faces acquire an independent spiral. The two masters can carry different performers, dates and matrix numbers.</p>
         <p>The listener now turns the carrier over. In the factory a decision about which masters to pair determines what the purchaser takes home. A cracked disc can lose both selections at once.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The announcement documents Columbia’s catalogue policy in 1908. Double-sided records existed earlier in other markets.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-columbia-double.jpg" class="magnify" data-zoom aria-label="Enlarge image — A later Columbia pressing, 1933. Each face has its own label area.">
+      <img src="../media/photo-columbia-double.jpg" alt="A later Columbia pressing, 1933. Each face has its own label area." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A later Columbia pressing, 1933. Each face has its own label area.<small>Mihai Barbulescu · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-columbia-double.svg" class="magnify" data-zoom aria-label="Enlarge image — Side A → Press → Side B. Where could another performance fit?">
-      <img src="../media/path-columbia-double.svg" alt="Side A → Press → Side B. Where could another performance fit?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-columbia-double.svg" alt="Side A → Press → Side B. Where could another performance fit?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Side A → Press → Side B. Where could another performance fit?<small>ylv laboratories · explanatory diagram · 1908</small></figcaption>
   </figure>
@@ -53,7 +91,8 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.worldradiohistory.com/Archive-Talking-Machine/00s/Talking-Machine-1908-09.pdf#page=38" rel="noopener noreferrer" target="_blank">The Talking Machine World · Columbia announces double-faced discs ↗</a> <small>worldradiohistory.com</small></li></ul></section>
+  <ul><li><a href="https://www.worldradiohistory.com/Archive-Talking-Machine/00s/Talking-Machine-1908-09.pdf#page=38" rel="noopener noreferrer" target="_blank">The Talking Machine World · Columbia announces double-faced discs ↗</a> <small>worldradiohistory.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Disc_Columbia_1933.jpg" rel="noopener noreferrer" target="_blank">Photograph · Mihai Barbulescu · Disc Columbia 1933.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/audion-grid.html"><small>← Previous</small>De Forest’s grid Audion</a><a href="../stories/wax-amberol.html"><small>Next →</small>Edison’s four-minute wax Amberol</a></nav>
 </main>
@@ -61,4 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

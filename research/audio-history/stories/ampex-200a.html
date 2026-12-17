@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -24,17 +26,47 @@
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">History</a><span>/</span><a href="../#y1948">1948 catalogue</a><span>/</span>142
+  <a href="../">History</a><span>/</span><a href="../#y1948">1948 catalogue</a><span>/</span>154
 </nav>
   <article>
     <header class="story-title"><p class="label">1948 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Tape</p>
-    <h1>Ampex Model 200A</h1><p class="basis">First deliveries · April</p></header>
+    <h1>Ampex Model 200A</h1><p class="basis">First deliveries · April</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Turn a laboratory demonstration into a repeatable broadcast workflow with immediate checking of recorded sound.</p></div>
     <div><h2>Drawback</h2><p>Separate record and playback heads introduce monitoring delay. High tape speed also consumes a reel quickly.</p></div>
     <a class="under" href="../stories/mullin-demo.html">Compare · 1946 · Jack Mullin demonstrates tape in San Francisco →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="ampex-200a" data-study="138" data-kind="reel" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Ampex Model 200A</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Write</button><button type="button" aria-pressed="false"><span>02</span>Delay</button><button type="button" aria-pressed="false"><span>03</span>Check</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of ampex 200a. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-ampex-200a.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Write.</b> The first gap writes the incoming pattern.</li><li><b>Delay.</b> The recorded section must travel to the next gap.</li><li><b>Check.</b> The second head reads what was actually recorded with a delay set by distance over speed.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">The first production Ampex machines went to Jack Mullin for work associated with Bing Crosby’s programme. A performance could be assembled before transmission.</p>
         <h2>What can an engineer hear before a reel ends?</h2><p>A section of tape passes the record gap and travels a short distance to a separate playback head. The second signal contains the effects of the tape and recording electronics. A feed taken directly from the microphone cannot reveal a failed recording.</p>
         <p>Divide head spacing by tape speed to find the delay. With an illustrative gap of 7.6 centimetres and tape moving at 76 centimetres per second, the check arrives a tenth of a second late.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The company history dates production deliveries to April 1948. The numerical example explains monitoring geometry and is not a measurement of the pictured machine.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-ampex-200a.jpg" class="magnify" data-zoom aria-label="Enlarge image — A portable Ampex recorder from the later product family. Compare its reel and head layout with the early studio transport.">
+      <img src="../media/photo-ampex-200a.jpg" alt="A portable Ampex recorder from the later product family. Compare its reel and head layout with the early studio transport." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A portable Ampex recorder from the later product family. Compare its reel and head layout with the early studio transport.<small>Badseed · CC BY-SA 3.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by-sa/3.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-ampex-200a.svg" class="magnify" data-zoom aria-label="Enlarge image — Record head → Playback head → Monitor. What can an engineer hear before a reel ends?">
-      <img src="../media/path-ampex-200a.svg" alt="Record head → Playback head → Monitor. What can an engineer hear before a reel ends?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-ampex-200a.svg" alt="Record head → Playback head → Monitor. What can an engineer hear before a reel ends?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Record head → Playback head → Monitor. What can an engineer hear before a reel ends?<small>ylv laboratories · explanatory diagram · 1948</small></figcaption>
   </figure>
@@ -53,12 +91,14 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.ampex.com/wp-content/uploads/2023/08/History-of-the-Early-Days-of-Ampex.pdf#page=4" rel="noopener noreferrer" target="_blank">HISTORY OF THE EARLY DAYS OF AMPEX CORPORATION ↗</a> <small>ampex.com</small></li></ul></section>
+  <ul><li><a href="https://www.ampex.com/wp-content/uploads/2023/08/History-of-the-Early-Days-of-Ampex.pdf#page=4" rel="noopener noreferrer" target="_blank">HISTORY OF THE EARLY DAYS OF AMPEX CORPORATION ↗</a> <small>ampex.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Ampex_portable_reel_tape_recorder.JPG" rel="noopener noreferrer" target="_blank">Photograph · Badseed · Ampex portable reel tape recorder.JPG ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
-  <nav class="pager" aria-label="Read in sequence"><a href="../stories/point-transistor.html"><small>← Previous</small>The point-contact transistor</a><a href="../stories/columbia-lp.html"><small>Next →</small>Columbia’s long-playing microgroove disc</a></nav>
+  <nav class="pager" aria-label="Read in sequence"><a href="../stories/webster-wire.html"><small>← Previous</small>Webster-Chicago Model 80</a><a href="../stories/columbia-lp.html"><small>Next →</small>Columbia’s long-playing microgroove disc</a></nav>
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

@@ -147,5 +147,17 @@ module.exports={
  145:[93,"Give many households a running count as election results arrive, without waiting for a printed edition.","A missed figure disappears as soon as it is spoken. The listener has to wait for a repeat or a new total."],
  146:[112,"Make a filmed performer’s spoken words feel attached to the face the audience sees.","A round of applause can tolerate a small timing error. A close view of a mouth closing on a consonant reveals it immediately."],
  147:[81,"Replace a heavy continuous metal carrier with an inexpensive backing bearing magnetic particles.","A weak backing tears. A brittle coating sheds particles and leaves gaps in the recording."],
- 148:[115,"Play a newly cut performance without waiting for metal tooling and a factory pressing.","The soft cut is vulnerable to wear. As the coating ages it can shrink, crack or separate from its rigid base."]
+ 148:[115,"Play a newly cut performance without waiting for metal tooling and a factory pressing.","The soft cut is vulnerable to wear. As the coating ages it can shrink, crack or separate from its rigid base."],
+ 149:[71,"Hear weak wireless signals while working at the receiver controls.","A small gap increases sensitivity but gives the diaphragm less room before it strikes a pole."],
+ 150:[85,"Detect a weak signal without the heated filament and its battery in a valve receiver.","A passive crystal provides no power gain. The aerial, tuning circuit and earpiece share a very small energy budget."],
+ 151:[102,"Control continuous pitch and loudness with two free gestures.","There are no frets or keys to locate a note. Body movement and nearby conductive objects can shift the tuning."],
+ 152:[159,"Let a Hawaiian guitar carry over an ensemble without having to drive a larger resonant body.","An ordinary nylon string barely affects the magnetic field. Pickup position also changes which harmonics come through strongly."],
+ 153:[30,"Supply many sustained, adjustable tones from a compact instrument without ranks of organ pipes.","Motor speed sets tuning across the instrument. Gears, bearings and electrical contacts require maintenance."],
+ 154:[126,"Describe the changing shape of speech with slowly varying controls that could take less transmission bandwidth.","Coarse bands blur fine resonances. A mistaken decision between buzz and noise can make a consonant hard to identify."],
+ 155:[63,"Give customers control of a programme without needing an attendant to handle each disc.","A misaligned carrier can damage a record or stop every later selection. The mechanism needs regular adjustment."],
+ 156:[135,"Put more of the diaphragm’s motion into useful sound while keeping the high frequencies coherent.","Narrow passages demand tight clearances. The horn still needs a large mouth to work well at low frequencies."],
+ 157:[81,"Make a reusable household recorder with long playing time and compact reels.","Very thin steel is difficult to handle or edit. A tangle can obstruct the entire recording."],
+ 158:[149,"Bring amplified conversation to the wearer without requiring a fixed table unit.","Batteries and cables add bulk. Leakage limits how much gain the user can apply before feedback."],
+ 159:[110,"Use the groove to control an electrical signal so that playback volume can be adjusted at an amplifier.","Moving mass and suspension stiffness can cause a resonance. Insufficient damping lets the armature chatter."],
+ 160:[111,"Extend low-frequency output from a given cone without an enormous open baffle.","Below the tuning region bass falls rapidly and cone excursion can become excessive. A narrow port can also make wind noise."]
 }

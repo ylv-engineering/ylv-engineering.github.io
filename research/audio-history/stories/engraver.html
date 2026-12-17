@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1888 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
-    <h1>Berliner engraver and reproducer</h1><p class="basis">Franklin Institute · 16 May</p></header>
+    <h1>Berliner engraver and reproducer</h1><p class="basis">Franklin Institute · 16 May</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a delicate original become a track a player could follow?</p><p>Separate machines let the engraver make the original and a simpler player follow the finished track.</p></div>
     <div><h2>Drawback</h2><p>A player alone needs a supply of compatible discs. How were the two sold together?</p></div>
     <a class="under" href="../stories/us-gramophone.html">Compare · 1894 · United States Gramophone Company player →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="engraver" data-study="24" data-kind="disc" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Berliner engraver and reproducer</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Engrave</button><button type="button" aria-pressed="false"><span>02</span>Exchange</button><button type="button" aria-pressed="false"><span>03</span>Follow</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of engraver. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-engraver.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Engrave.</b> A recording point moves across the radius as it writes the wiggle.</li><li><b>Exchange.</b> Lift the point. The two operations shared a geometry but used different machines.</li><li><b>Follow.</b> A playback needle follows the sideways path. The groove now supplies the motion.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">The Library of Congress preserves paired photographs of the early recording and playback machines. A note on the reverse ties the reproducer to a Philadelphia demonstration.</p>
         <h2>Two machines at one demonstration</h2><p>The Library of Congress keeps two photographs under one catalogue number. A note on the back connects the reproducing machine to Berliner’s May lecture in Philadelphia. The distinction between the two machines is essential to understanding his demonstration.</p>
         <p>In the later drawing, a small reservoir beside the table supplies liquid during tracing. The engraver makes a pattern for subsequent processing. A household listener needs none of that equipment. The finished groove guides the reproducing point as the record revolves. Separating those jobs made standardized playback equipment practical.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The engraver and the reproducer have different jobs. Record whether a surviving disc is a test, a matrix or a playable pressing.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-engraver.jpg" class="magnify" data-zoom aria-label="Enlarge image — A hand-turned Berliner gramophone. Compare the drive with the distinct recording and playback machines described here.">
+      <img src="../media/photo-engraver.jpg" alt="A hand-turned Berliner gramophone. Compare the drive with the distinct recording and playback machines described here." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A hand-turned Berliner gramophone. Compare the drive with the distinct recording and playback machines described here.<small>Coleccion FB · CC BY-SA 3.0 · Wikimedia Commons · resized · <a class="under" href="https://creativecommons.org/licenses/by-sa/3.0/">Licence ↗</a></small></figcaption>
+  </figure>
+<figure>
     <a href="../media/illo291.jpg" class="magnify" data-zoom aria-label="Enlarge image — A Berliner recording machine. The horn feeds a head suspended above the disc.">
-      <img src="../media/illo291.jpg" alt="A Berliner recording machine. The horn feeds a head suspended above the disc." ><span aria-hidden="true">+</span>
+      <img src="../media/illo291.jpg" alt="A Berliner recording machine. The horn feeds a head suspended above the disc." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>A Berliner recording machine. The horn feeds a head suspended above the disc.<small>E. W. Byrn · 1900 · fig. 193 · Project Gutenberg</small></figcaption>
   </figure>
@@ -56,7 +94,8 @@
   <ul><li><a href="https://www.loc.gov/item/berlp0163/" rel="noopener noreferrer" target="_blank">Two photographs of early Berliner engraver and gramophone ↗</a> <small>loc.gov</small></li>
 <li><a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/timeline/" rel="noopener noreferrer" target="_blank">Emile Berliner · chronology ↗</a> <small>loc.gov</small></li>
 <li><a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/" rel="noopener noreferrer" target="_blank">The Gramophone ↗</a> <small>loc.gov</small></li>
-<li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li></ul></section>
+<li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Berliner1889.jpg" rel="noopener noreferrer" target="_blank">Photograph · Coleccion FB · Berliner1889.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/berliner.html"><small>← Previous</small>Berliner gramophone</a><a href="../stories/perfected.html"><small>Next →</small>Edison Improved and Perfected phonographs</a></nav>
 </main>
@@ -64,4 +103,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -28,13 +30,43 @@
 </nav>
   <article>
     <header class="story-title"><p class="label">1906 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Radio</p>
-    <h1>Fessenden’s Brant Rock radiotelephone</h1><p class="basis">December demonstration</p></header>
+    <h1>Fessenden’s Brant Rock radiotelephone</h1><p class="basis">December demonstration</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Transmit the shape of a spoken word over radio instead of asking an operator to spell it in code.</p></div>
     <div><h2>Drawback</h2><p>Producing a continuous high-frequency current required a demanding machine. Modulating substantial power put stress on the microphone.</p></div>
     <a class="under" href="../stories/fleming-valve.html">Compare · 1904 · Fleming’s thermionic valve →</a>
   </div>
-    <div class="spread">
+    <section id="mechanism" class="study" data-model="brant-rock" data-study="88" data-kind="signal" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Fessenden’s Brant Rock radiotelephone</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Generate</button><button type="button" aria-pressed="false"><span>02</span>Modulate</button><button type="button" aria-pressed="false"><span>03</span>Radiate</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of brant rock. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-brant-rock.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Generate.</b> The alternator supplies a fast periodic wave.</li><li><b>Modulate.</b> Speech varies its height while the spacing stays steady.</li><li><b>Radiate.</b> The aerial receives the changing envelope on a continuous carrier.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">A sustained radio oscillation gave Fessenden a carrier whose amplitude could follow speech.</p>
         <h2>Why replace a train of sparks?</h2><p>An alternator produced rapid, regular cycles. Changes at the microphone varied the size of successive cycles. The envelope connecting their peaks followed the much slower voice vibration.</p>
         <p>At the receiving end a detector converted that changing envelope back to an audio current. A strong carrier alone could occupy the receiver without producing an intelligible word.</p>
@@ -42,9 +74,15 @@
         <h3>Reading the evidence</h3><p>The December radiotelephone demonstration is distinct from the often repeated Christmas Eve programme story. This entry makes no claim about the audience for the latter.</p>
       </div>
       <aside aria-label="Story media">
-      <figure>
+      <figure id="photograph">
+    <a href="../media/photo-brant-rock.jpg" class="magnify" data-zoom aria-label="Enlarge image — Alternator transmitter at Brant Rock. The generating machinery takes up much of the room.">
+      <img src="../media/photo-brant-rock.jpg" alt="Alternator transmitter at Brant Rock. The generating machinery takes up much of the room." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Alternator transmitter at Brant Rock. The generating machinery takes up much of the room.<small>Uncredited magazine article illustration · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/path-brant-rock.svg" class="magnify" data-zoom aria-label="Enlarge image — Alternator → Voice level → Aerial. Why replace a train of sparks?">
-      <img src="../media/path-brant-rock.svg" alt="Alternator → Voice level → Aerial. Why replace a train of sparks?" ><span aria-hidden="true">+</span>
+      <img src="../media/path-brant-rock.svg" alt="Alternator → Voice level → Aerial. Why replace a train of sparks?" loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Alternator → Voice level → Aerial. Why replace a train of sparks?<small>ylv laboratories · explanatory diagram · 1906</small></figcaption>
   </figure>
@@ -53,12 +91,14 @@
 
 
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.worldradiohistory.com/BOOKSHELF-ARH/History/Radio%27s-First-Two-Decades-1987.pdf#page=34" rel="noopener noreferrer" target="_blank">Radio’s First Two Decades · Fessenden ↗</a> <small>worldradiohistory.com</small></li></ul></section>
+  <ul><li><a href="https://www.worldradiohistory.com/BOOKSHELF-ARH/History/Radio%27s-First-Two-Decades-1987.pdf#page=34" rel="noopener noreferrer" target="_blank">Radio’s First Two Decades · Fessenden ↗</a> <small>worldradiohistory.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Fessenden_alternator_transmitter_(1906).jpg" rel="noopener noreferrer" target="_blank">Photograph · Uncredited magazine article illustration · Fessenden alternator transmitter (1906).jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
   </article>
-  <nav class="pager" aria-label="Read in sequence"><a href="../stories/internal-horn.html"><small>← Previous</small>Victor’s internal-horn Victrola</a><a href="../stories/audion-grid.html"><small>Next →</small>De Forest’s grid Audion</a></nav>
+  <nav class="pager" aria-label="Read in sequence"><a href="../stories/internal-horn.html"><small>← Previous</small>Victor’s internal-horn Victrola</a><a href="../stories/pickard-detector.html"><small>Next →</small>Pickard’s silicon detector</a></nav>
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

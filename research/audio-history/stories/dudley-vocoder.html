@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="A vowel can stay recognizable even if a different source supplies its buzz. Dudley used that separation between excitation and vocal tract to analyse and rebuild speech.">
+<title>Homer Dudley’s Vocoder | ylv laboratories</title>
+<link rel="icon" type="image/png" href="../../../Logo/ylv_lab_logo.png">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../lab.css">
+<link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
+</head>
+<body class="story" id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="../../"><img src="../../../Logo/ylv_lab_logo.png" width="681" height="1101" alt=""><span>ylv laboratories</span></a>
+  <nav aria-label="Laboratories">
+    <a href="../../#research">Research</a>
+    <a href="../../#evaluation">Evaluation</a>
+    <a href="../">History</a>
+  </nav>
+  <a class="back" href="../../../" aria-label="Back to ylv.engineering">Back<span> to ylv.engineering</span></a>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="Breadcrumb">
+  <a href="../">History</a><span>/</span><a href="../#y1939">1939 catalogue</a><span>/</span>143
+</nav>
+  <article>
+    <header class="story-title"><p class="label">1939 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Speech synthesis</p>
+    <h1>Homer Dudley’s Vocoder</h1><p class="basis">Bell Laboratories publication</p>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="comparison">
+    <div><h2>Motivation</h2><p>Describe the changing shape of speech with slowly varying controls that could take less transmission bandwidth.</p></div>
+    <div><h2>Drawback</h2><p>Coarse bands blur fine resonances. A mistaken decision between buzz and noise can make a consonant hard to identify.</p></div>
+    <a class="under" href="../stories/reeves-pcm.html">Compare · 1937 · Alec Reeves and pulse-code modulation →</a>
+  </div>
+    <section id="mechanism" class="study" data-model="dudley-vocoder" data-study="154" data-kind="signal" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">How it works · Homer Dudley’s Vocoder</h2><span>Simplified model · motion exaggerated</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Analyse</button><button type="button" aria-pressed="false"><span>02</span>Control</button><button type="button" aria-pressed="false"><span>03</span>Rebuild</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Detail</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of dudley vocoder. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/photo-dudley-vocoder.jpg" alt="Story illustration"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Analyse.</b> Three illustrative bands divide the input.</li><li><b>Control.</b> The blue, gold and red bars follow the levels in the low, middle and high bands. The original phase is discarded.</li><li><b>Rebuild.</b> New oscillations weighted by those levels add to form the reconstructed waveform.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="spread">
+      <div class="copy"><p class="lead">A vowel can stay recognizable even if a different source supplies its buzz. Dudley used that separation between excitation and vocal tract to analyse and rebuild speech.</p>
+        <h2>What can survive when the waveform is discarded?</h2><p>Divide the signal among filters covering different frequency bands. Measure how the energy in each band rises and falls. For a sustained vowel a few bands stay strong. A hiss puts much of its energy higher.</p>
+        <p>At the receiver a periodic source or noise feeds a matching set of filters. Each band is turned up or down according to the transmitted controls. Summing their outputs reconstructs an approximation of the speech.</p>
+
+        <h3>Reading the evidence</h3><p>Dudley’s December article distinguishes his automatic analyser from the Voder demonstrated at the fairs. A trained Voder operator supplied controls by hand and foot. The three bands here stand in for a larger bank.</p>
+      </div>
+      <aside aria-label="Story media">
+      <figure id="photograph">
+    <a href="../media/photo-dudley-vocoder.jpg" class="magnify" data-zoom aria-label="Enlarge image — A 1939 demonstration of the related Voder. A human operator provides the control signals that the Vocoder derives from speech.">
+      <img src="../media/photo-dudley-vocoder.jpg" alt="A 1939 demonstration of the related Voder. A human operator provides the control signals that the Vocoder derives from speech." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>A 1939 demonstration of the related Voder. A human operator provides the control signals that the Vocoder derives from speech.<small>Internet Archive Book Images · Public domain · Wikimedia Commons · resized</small></figcaption>
+  </figure>
+      </aside>
+    </div>
+
+
+    <section class="credits"><h2>Sources and credits</h2>
+  <ul><li><a href="https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/30s/Bell-Laboratories-Record-1939-12.pdf#page=26" rel="noopener noreferrer" target="_blank">Homer Dudley · The Vocoder · Bell Laboratories Record, December 1939 ↗</a> <small>worldradiohistory.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:VODER_demonstrated_on_1939_New_York_World_Fair_-_The_VODER_fascinates_the_crowds_-_Bell_Telephone_Quarterly_(January_1940).jpg" rel="noopener noreferrer" target="_blank">Photograph · Internet Archive Book Images · VODER demonstrated on 1939 New York World Fair - The VODER fascinates the crowds - Bell Telephone Quarterly (January 1940).jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
+  </article>
+  <nav class="pager" aria-label="Read in sequence"><a href="../stories/unidyne-55.html"><small>← Previous</small>Shure Model 55 Unidyne</a><a href="../stories/fantasound.html"><small>Next →</small>Fantasound in the cinema</a></nav>
+</main>
+<footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
+<dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
+<script src="../../playback.js"></script>
+<script src="../reader.js"></script>
+<script type="module" src="../studies.js"></script>
+</body></html>
