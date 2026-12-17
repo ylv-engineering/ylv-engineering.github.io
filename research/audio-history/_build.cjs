@@ -3,7 +3,15 @@ const fs = require('node:fs')
 process.chdir(__dirname)
 const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners} = require('./catalogue.js')
 const models = require('./_mechanisms.cjs')
-const base = fs.readFileSync('index.html', 'utf8')
+const archive=fs.readFileSync('index.html','utf8')
+const base=archive.replace(/<div id="list"(?: data-models="[^"]*")?>/, `<div id="list" data-models="${Object.keys(models.cases).join(' ')}">`)
+if(base!==archive)fs.writeFileSync('index.html',base)
+for(const slug of Object.keys(models.cases)){
+  if(!fs.existsSync('media/model-'+slug+'.jpg'))throw Error('Missing model preview for '+slug)
+}
+for(const [slug,target] of Object.entries(models.references)){
+  if(models.cases[slug]||!models.cases[target]||!stories.some(s=>s.slug===target))throw Error('Invalid mechanism reference for '+slug)
+}
 const escape = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const number = n => String(n).padStart(2,'0')
 const storyPath = n => '../stories/' + stories[n-1].slug + '.html'
@@ -11,8 +19,10 @@ const trackPath = n => '../recordings/' + tracks[n-1][0] + '.html'
 const plate = key => plates.find(p => p[0] === key)
 const duration = t => Math.floor(t/60) + ':' + number(Math.floor(t%60))
 const sequence = records.map((r,i)=>i+1).sort((a,b)=>records[a-1][0]-records[b-1][0])
-const figure = (key,first=false) => {
-  const [id,caption,src,credit]=plate(key)
+const figure = (key,first=false,slug='') => {
+  const [id,description,src,credit]=plate(key)
+  const caption=slug==='cros'&&key==='illo284'?'For comparison, an Edison cylinder machine. Its crank drives the recording surface past the point.':
+    slug==='edison-paper'&&key==='illo285'?'For comparison, an Edison drum with a lengthwise feed and a head shown separately.':description
   return `<figure>
     <a href="../${media[id]}" class="magnify" data-zoom aria-label="Enlarge image — ${escape(caption)}">
       <img src="../${media[id]}" alt="${escape(caption)}" ${first?'':'loading="lazy"'}><span aria-hidden="true">+</span>
@@ -79,25 +89,29 @@ stories.forEach(({slug,heading,body,related},i)=>{
   if(hasFilm)evidence.push('film','b70')
   const more=records[related-1]
   const labels={4:'Listen to the surviving foil',25:'London and New Jersey · 1888',26:'Two transfers of one metal ring',27:'Two metal rings at different speeds',28:'The pianist and the European tour',29:'A contemporary march, recorded in 1889',31:'Earlier metal prototypes',35:'Earlier brown-wax examples from the tour',37:'For comparison · Edison’s American doll trials',41:'Earlier cylinder speech · 1888',48:'A performance recorded before the Home',53:'A musical cylinder recorded in 1889'}
+  const target=models.references[slug]
+  const original=target&&records[stories.findIndex(s=>s.slug===target)]
+  const reference=target?`<div id="mechanism" class="related"><span class="label">How it works · ${original[0]}</span><a href="${target}.html#mechanism">Explore the ${escape(original[1])} in 3D →</a></div>`:''
+  const listening=sounds.length?`<section class="sound-block"><h2>${labels[n]}</h2>
+    <p>${n===4?'miSci collection · Optical recovery by Berkeley Lab and the Library of Congress, 2012.':'Thomas Edison National Historical Park · National Park Service. Each waveform shows the peak level relative to its own recording.'}</p>
+    <div class="takes">${sounds.map(k=>audio(k)).join('\n')}</div></section>`:''
   const article=`${crumb(number(sequence.indexOf(n)+1),year+' catalogue','y'+year)}
   <article>
     <header class="story-title"><p class="label">${year} &nbsp; / &nbsp; ${escape(place)} &nbsp; / &nbsp; ${escape(category)}</p>
     <h1>${escape(title)}</h1><p class="basis">${escape(basis)}</p></header>
-    ${models.render(slug)}<div class="spread">
+    ${reference||models.render(slug)}${target?listening:''}<div class="spread">
       <div class="copy"><p class="lead">${escape(lead)}</p>
         <h2>${escape(heading)}</h2><p>${escape(body[0])}</p>
         <p>${escape(body[1])}</p>
-        <h3>Historical context</h3><p>${escape(context)}</p>
+        ${slug==='hughes-nails'?`<h3 id="hughes-letter">What Hughes compared</h3><p>In his <a class="under" href="${refs.hughes[1]}" target="_blank" rel="noopener noreferrer">August 1878 account ↗</a>, Hughes argued that ordinary conductors could detect very small vibrations. Edison’s telephone pressed a diaphragm against a carbon button. Hughes’s <a class="under" href="hughes-carbon.html#mechanism">carbon-pencil experiment</a> used a loose junction, as the nails did. A fair sensitivity test would apply the same sound pressure to each microphone and measure the output with the same battery and receiver. These animations illustrate the principle and have no calibrated gain.</p>`:''}<h3>Historical context</h3><p>${escape(context)}</p>
         <h3>Reading the evidence</h3><p>${escape(note)}</p>
       </div>
       <aside aria-label="Story media">${hasFilm?film:''}
-      ${pics.map((k,j)=>hasFilm&&k==='frame'?'':figure(k,j===0)).join('\n')}
+      ${pics.map((k,j)=>hasFilm&&k==='frame'?'':figure(k,j===0,slug)).join('\n')}
       </aside>
     </div>
-    ${sounds.length?`<section class="sound-block"><h2>${labels[n]}</h2>
-    <p>${n===4?'miSci collection · Optical recovery by Berkeley Lab and the Library of Congress, 2012.':'Thomas Edison National Historical Park · National Park Service. Each waveform shows the peak level relative to its own recording.'}</p>
-    <div class="takes">${sounds.map(k=>audio(k)).join('\n')}</div></section>`:''}
-    <div class="related"><span class="label">Related story · ${more[0]}</span><a href="${storyPath(related)}">${escape(more[1])} →</a></div>
+    ${target?'':listening}
+    ${target?'':`<div class="related"><span class="label">Related story · ${more[0]}</span><a href="${storyPath(related)}">${escape(more[1])} →</a></div>`}
     ${credits(evidence,models.cases[slug])}
   </article>
   ${pager(sequence.indexOf(n)+1,sequence,i=>storyPath(sequence[i-1]),i=>records[i-1][1],'catalogue')}`

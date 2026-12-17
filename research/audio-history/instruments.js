@@ -125,9 +125,26 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
   const mic=group(scene,-1.22,0,0)
   const board=group(mic)
   box(board,0,-.36,0,3.45,.185,2.72,wood)
+  // Blue wavefronts approach the board. The stationary rule makes the
+  // exaggerated vertical stroke legible even when viewed edge-on.
+  const blue=new T.MeshBasicMaterial({color:0x10638b})
+  const guide=new T.MeshBasicMaterial({color:0x736657})
+  box(board,0,-.31,1.366,3.45,.065,.018,blue)
+  box(board,-1.724,-.31,0,.012,.065,2.72,blue)
+  const scale=group(mic,-1.46,-.31,1.42)
+  box(scale,0,0,0,.03,.54,.03,guide)
+  for(const y of [-.18,0,.18])box(scale,-.055,y,0,y===0 ? .26 : .14,.026,.03,guide)
+  const input=group(mic,-.34,0,.87)
+  const fronts=Array.from({length:4},()=>{
+    const mat=new T.MeshBasicMaterial({color:0x10638b,transparent:true,depthWrite:false})
+    const arc=mesh(input,new T.TorusGeometry(1,.024,8,48,2.18),mat,0,0,0,false)
+    arc.rotation.z=-Math.PI/2-1.09
+    return arc
+  })
+  const springFeet=[]
   for(const x of [-1.34,1.34])for(const z of [-1,1]){
     const foot=group(mic,x,deck,z)
-    solid(foot,.141,.45,.223,bronze)
+    springFeet.push(solid(foot,.141,.45,.223,bronze))
   }
   const bridge=group(board), patches=[], cords=[]
   const hot=new T.MeshBasicMaterial({color:0xe34a28})
@@ -199,14 +216,27 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
     return arc
   })
   const contacts=nails?-.112:.862
-  return {labelCount:4,angles:[[.43,.44],[.31,.23],[0,1.54],[.56,.24]],update({phase,force,signal,setting,a},view,aspect){
-    const near=view===1, listening=view===3, open=setting==='open', live=setting==='light'
+  return {labelCount:5,angles:[[.43,.44],[.31,.23],[0,1.54],[.56,.24],[.2,.18]],update({phase,force,signal,setting,a,inputOn,motion},view,aspect){
+    const near=view===1, listening=view===3, open=setting==='open', live=setting==='light'&&inputOn
     const lift=open ? .305:0
     for(const cord of cords){
       cord.position.y=1.64+lift/2
       cord.scale.y=1-lift/1.28
     }
-    board.position.y=.022*Math.sin(tau*a)
+    const closeBoard=view===4
+    const offset=.145*motion
+    board.position.y=offset
+    for(const foot of springFeet){
+      foot.scale.y=1+offset/.45
+      foot.position.y=.223+offset/2
+    }
+    input.visible=inputOn&&!near&&!listening&&view!==2
+    fronts.forEach((arc,i)=>{
+      const f=(i+a%1)/4
+      arc.position.y=1.77-1.56*f
+      arc.scale.setScalar(.24+.49*f)
+      arc.material.opacity=.14+.85*Math.sin(Math.PI*f)
+    })
     bridge.position.y=contacts+(nails ? .078:.119)+lift
     for(const p of patches){
       p.position.y=contacts
@@ -223,18 +253,26 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
       arc.scale.setScalar(.34+.47*f)
       arc.material.opacity=.88*Math.sin(Math.PI*f)
     })
-    const detail=near||listening
-    const target=near?V(-1.22,nails ? .09:1.04,0):listening?V(2.38,.17,0):V(0,nails ? .02:.49,0)
-    const cue=open?'Open circuit. The receiver stops because current cannot cross the gap.':
-      !live?'Constant resistance gives a steady current. The receiver has no repeating motion.':
-      [nails?'The bridge conducts through two junctions. Both must touch.':'The hanging pencil rests on the upright carbon rod.',
+    const detail=near||listening||closeBoard
+    const target=closeBoard?V(-1.22,.32,.62):near?V(-1.22,nails ? .09:1.04,0):listening?V(2.38,.17,0):V(0,nails ? .02:.49,0)
+    const cue=!inputOn?'No incoming sound. The board rests and the receiver is quiet.':
+      closeBoard?'Incoming waves make the board vibrate. Track the blue edge against the fixed marks.':
+      open?'Open circuit. The receiver stops because current cannot cross the gap.':
+      !live?'The board still vibrates. Fixed resistance keeps the current steady and the receiver quiet.':
+      [nails?'The bridge conducts through two junctions. Both must touch.':'Sound waves reach the board. Its blue edge moves up and down with the air pressure.',
        'More pressure enlarges the red contact area and lowers resistance.',
        'Changing current moves the receiver diaphragm. The sound travels live.'][phase]
     return {target,span:detail?Math.max(2.9,4.42/aspect):Math.max(6.46,10.6/aspect),cue,labels(mark){
-      if(near){
-        mark(0,nails?'Bridge nail':'Hanging carbon',V(-1.22,bridge.position.y,0),.39,.13)
-        mark(1,open?'Air gap':'Contact',V(-1.22+(nails ? .875:.52),contacts+.5*lift,0),.72,.79)
-        mark(2,'Second contact',nails?V(-2.095,contacts,0):null,.25,.79)
+      mark(4,'Incoming sound',input.visible?V(-1.56,.67,.87):null,.165,.40)
+      if(closeBoard){
+        mark(0,'Fixed guide',V(-2.68,-.31,1.42),.16,.813)
+        mark(1,inputOn?'Moving board':'Board at rest',V(-.48,-.31+offset,1.36),.713,.78)
+        mark(2,'',null)
+        mark(3,'',null)
+      }else if(near){
+        mark(0,nails?'Bridge nail':'Hanging carbon',V(-1.22,bridge.position.y+offset,0),.39,.13)
+        mark(1,open?'Air gap':'Contact',V(-1.22+(nails ? .875:.52),contacts+offset+.5*lift,0),.72,.79)
+        mark(2,'Second contact',nails?V(-2.095,contacts+offset,0):null,.25,.79)
         mark(3,'',null)
       }else if(listening){
         mark(0,'Receiver coil',V(1.9,.42,0),.22,.125)
@@ -242,9 +280,9 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
         mark(2,'',null);mark(3,'',null)
       }else{
         mark(0,'Battery',V(-3.59,.54,-.44),.14,.125)
-        mark(1,nails?'Bridge nail':'Carbon rods',V(-1.22,bridge.position.y,0),.44,.1)
+        mark(1,nails?'Bridge nail':'Carbon rods',V(-1.22,bridge.position.y+offset,0),.44,.1)
         mark(2,'Receiver',V(2.62,.69,0),.795,.125)
-        mark(3,'Vibrating board',V(-1.4,-.36,1.22),.32,.824)
+        mark(3,inputOn?'Vibrating board':'Board at rest',V(-1.4,-.31+offset,1.36),.32,.824)
       }
     }}
   }}

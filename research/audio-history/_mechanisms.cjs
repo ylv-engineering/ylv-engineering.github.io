@@ -4,36 +4,27 @@ const sources = [
   ['Thomas A. Edison Papers, Rutgers University · Inventing Sound Recording','https://edison.rutgers.edu/life-of-edison/biographical-essays/tinfoil-phonograph/inventing-sound-recording'],
   ['T. A. Edison · US patent 200,521, 19 February 1878, description and drawings','https://patents.google.com/patent/US200521A/en']
 ]
+// One demonstration per mechanism. Later uses link to its original story.
+const references = {'exhibition-phonograph':'edison-tinfoil'}
 const cases = {
-  'exhibition-phonograph': {
-    heading:'Could the audience hear its own words again?',
-    scope:'1878 · Exhibition model',
-    views:['The operator’s crank','A slice through the foil'],
-    steps:[
-      ['Perform','A visitor speaks into the mouthpiece while the operator turns the crank. The diaphragm moves a point into soft foil. The screw shifts the cylinder so every turn has fresh foil to press against.'],
-      ['Rewind','The operator lifts the recording head before winding back. With the point raised, the dents survive the return trip. The head must line up with the beginning of the track again.'],
-      ['Replay','A light follower rides the dents and drives a second diaphragm. The flared opening helps the audience hear it. Try a faster crank speed, then compare the simulated tone with the surviving recording below.']
-    ],
-    note:'This model uses the tinfoil principle from the 1878 patent. It places the heads in turn above the same track. The cutaway straightens the spiral. The geometry is illustrative and the actual St. Louis machine is unidentified.',
-    credit:[1,2]
-  },
   'hughes-carbon': {
-    signal:'carbon',heading:'How can a touch change a current?',scope:'Hughes · Carbon contact',
-    views:['Pressure at the junction','Current through the receiver'],
+    signal:'carbon',heading:'How does sound set the board vibrating?',scope:'Hughes · Carbon contact',
+    views:['Sound, board and contact','Current through the receiver'],
     steps:[
-      ['Vibrate','Watch the suspended carbon rod bear on the upright one. Tiny changes in pressure change the area where the two surfaces conduct. The rods can remain touching throughout.'],
+      ['Sound','Air pressure rises and falls as sound reaches the board. Watch its blue edge move against the fixed guide. The upright carbon moves with the board. The hanging rod’s inertia changes how firmly the two rods press together.'],
       ['Conduct','As the contact tightens, resistance falls and the battery drives more current through the circuit. A larger red patch marks a firmer contact. Compare the current trace in 2D.'],
       ['Listen','Changing current varies the magnetic pull on the receiver diaphragm. The diaphragm moves the air. Try holding the contact fixed and listen for what disappears.']
     ],
-    note:'All three processes happen together. The model highlights each in turn. The crossing rods follow the museum description. The supports, scale and circuit are illustrative.',
+    note:'Toggle the incoming sound to compare motion with rest. All three processes happen together. The model highlights each in turn. The crossing rods follow the museum description. The supports, scale and circuit are illustrative.',
     credit:[]
   },
   'hughes-nails': {
-    signal:'nails',heading:'Why does the third nail matter?',scope:'Hughes · Two junctions',
+    signal:'nails',heading:'What did three nails demonstrate?',scope:'Hughes · Two junctions',
+    comparison:'Three ordinary nails made the principle easy to test. Hughes praised their sensitivity in 1878 when comparing them with Edison’s carbon-button telephone. He gave no measurements showing that they outperformed his own carbon-pencil microphone. Two contacts in series do not automatically double sensitivity.',
     views:['Across the two contacts','Current through the receiver'],
     steps:[
       ['Bridge','Two nails lie parallel on a board. The loose nail across them makes two junctions. Follow the path from one lead to the other through both red marks.'],
-      ['Vibrate','When the board vibrates, the weight on each junction changes slightly. The two contact resistances add together. Both affect the current in the same loop.'],
+      ['Vibrate','Sound makes the board vibrate under the loose nail. A change in contact pressure at either crossing changes the total resistance of the loop.'],
       ['Listen','A changing current drives the receiver. Choose Open to lift the bridge. Both contacts disappear and the receiver goes quiet. Choose Light to restore transmission.']
     ],
     note:'The three stages highlight simultaneous effects. The crossed nails illustrate the published contact arrangement. The museum dates its example to 1875–80 and qualifies its attribution.',
@@ -92,7 +83,7 @@ const viewer = (slug,item) => `<div class="cros-view" hidden>
         <button type="button" aria-pressed="true">Whole machine</button>
         <button type="button" aria-pressed="false">${item.signal==='smith'?'Coil close-up':item.signal?'Contacts':'Point close-up'}</button>
         <button type="button" aria-pressed="false">From above</button>
-        ${slug==='cros'?'':`<button type="button" aria-pressed="false">${item.signal==='smith'?'Thread':item.signal?'Receiver':'Cutaway'}</button>`}<button type="button" aria-pressed="false">2D</button>
+        ${slug==='cros'?'':`<button type="button" aria-pressed="false">${item.signal==='smith'?'Thread':item.signal?'Receiver':'Cutaway'}</button>`}${item.signal&&item.signal!=='smith'?'<button type="button" aria-pressed="false">Board</button>':''}<button type="button" aria-pressed="false">2D</button>
       </div>
       <div class="stage3">
         <canvas tabindex="0" role="img" aria-label="Rotatable model of ${slug==='cros'?'Cros’s sound reproducer':slug==='edison-paper'?'Edison’s paper strip':item.signal==='smith'?'Smith’s magnetic thread':item.signal?'Hughes’s microphone':'Edison’s tinfoil phonograph'}. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
@@ -112,15 +103,15 @@ function render(slug){
   if(!item)return ''
   const mic=item.signal && item.signal!=='smith'
   return `<section id="mechanism" aria-labelledby="how-title" data-model="${slug}">
-    ${slug==='exhibition-phonograph'?'<a href="#take-21" class="under">Listen to the original St. Louis foil ↓</a>':''}
+
     <div class="demo-heading"><h2 id="how-title">${item.heading}</h2><span>${item.scope}</span></div>
-    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
+    ${item.comparison?`<p class="comparison">${item.comparison} <a href="#hughes-letter">Read the source note ↓</a></p>`:''}<div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
       ${item.steps.map(([label],i)=>`<button type="button" aria-pressed="${i===0}"><span>0${i+1}</span> ${label}</button>`).join('')}
     </div>
     ${viewer(slug,item)}<div class="demo-drawings" hidden>${item.views.map((name,i)=>`<figure><figcaption>${name}</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="${name}" aria-describedby="step-copy"></svg></figure>`).join('')}</div>
     <div class="demo-bar" hidden>
       <button type="button" class="demo-start">▶ Animate</button>
-      <input type="range" min="0" max="1900" value="0" aria-label="Animation position">
+      ${mic?'<button type="button" class="sound-input" aria-pressed="true">Sound on</button>':''}<input type="range" min="0" max="1900" value="0" aria-label="Animation position">
       <button type="button" class="demo-reset" aria-label="Return to the start" title="Return to the start">↺</button>
     </div>
     <div class="demo-text">
@@ -130,9 +121,9 @@ function render(slug){
         ${mic?`<label>Contact <select><option value="light">Light</option><option value="fixed">Fixed</option><option value="open">Open</option></select></label>`:`<label>Playback speed <select><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>`}
         <button type="button">Hear example</button>
         <small class="pitch" aria-live="polite"></small>
-        <small>${mic?'Hear a synthesized input, then the receiver. Fixed and open contacts produce silence in the second interval.':'Choose 2× to hear the pitch rise. A synthesized tone plays once at normal speed, then at your chosen speed.'}</small>
+        <small>${mic?'Hear a synthesized input, then the receiver. A fixed or open contact silences the receiver. The example uses the selected contact even when the animation is paused.':'Choose 2× to hear the pitch rise. A synthesized tone plays once at normal speed, then at your chosen speed.'}</small>
       </div>
     </div>
   </section>`
 }
-module.exports={render,cases,sources}
+module.exports={render,cases,sources,references}

@@ -32,3 +32,13 @@
 }
 
 #mechanism > .under {display:inline-block;margin-bottom:1rem;color:var(--accent)}
+#mechanism .comparison {max-width:78ch;color:var(--fg);margin:0 0 1.45rem}
+#mechanism .sound-input {min-width:7rem;color:#115c7b;background:#faf9f6;border:1px solid #6290a4}
+#mechanism .sound-input[aria-pressed=true] {background:#105b79;color:white}
+.demo-listen button:disabled {opacity:.56;cursor:default}
+@media(max-width:670px){
+  #mechanism[data-model^="hughes"] .view-tools {display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  #mechanism[data-model^="hughes"] .view-tools button {max-width:none;min-height:40px;padding:.3rem .1rem;font-size:.81rem}
+  [data-model^="hughes"] .demo-bar {display:grid;grid-template-columns:1fr 1fr 46px}
+  [data-model^="hughes"] .demo-bar input {grid-row:2;grid-column:1/-1;width:100%;min-height:32px}
+}

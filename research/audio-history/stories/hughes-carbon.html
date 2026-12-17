@@ -33,16 +33,16 @@
     <h1>Hughes carbon-pencil microphones</h1><p class="basis">Objects dated 1878–90</p></header>
     <section id="mechanism" aria-labelledby="how-title" data-model="hughes-carbon">
 
-    <div class="demo-heading"><h2 id="how-title">How can a touch change a current?</h2><span>Hughes · Carbon contact</span></div>
+    <div class="demo-heading"><h2 id="how-title">How does sound set the board vibrating?</h2><span>Hughes · Carbon contact</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
-      <button type="button" aria-pressed="true"><span>01</span> Vibrate</button><button type="button" aria-pressed="false"><span>02</span> Conduct</button><button type="button" aria-pressed="false"><span>03</span> Listen</button>
+      <button type="button" aria-pressed="true"><span>01</span> Sound</button><button type="button" aria-pressed="false"><span>02</span> Conduct</button><button type="button" aria-pressed="false"><span>03</span> Listen</button>
     </div>
     <div class="cros-view" hidden>
       <div class="view-tools" role="group" aria-label="Viewing angle">
         <button type="button" aria-pressed="true">Whole machine</button>
         <button type="button" aria-pressed="false">Contacts</button>
         <button type="button" aria-pressed="false">From above</button>
-        <button type="button" aria-pressed="false">Receiver</button><button type="button" aria-pressed="false">2D</button>
+        <button type="button" aria-pressed="false">Receiver</button><button type="button" aria-pressed="false">Board</button><button type="button" aria-pressed="false">2D</button>
       </div>
       <div class="stage3">
         <canvas tabindex="0" role="img" aria-label="Rotatable model of Hughes’s microphone. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
@@ -56,20 +56,20 @@
         <span class="drag-tip">Drag to rotate</span>
       </div>
       <div class="cros-cue" aria-live="polite"></div>
-    </div><div class="demo-drawings" hidden><figure><figcaption>Pressure at the junction</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Pressure at the junction" aria-describedby="step-copy"></svg></figure><figure><figcaption>Current through the receiver</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Current through the receiver" aria-describedby="step-copy"></svg></figure></div>
+    </div><div class="demo-drawings" hidden><figure><figcaption>Sound, board and contact</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Sound, board and contact" aria-describedby="step-copy"></svg></figure><figure><figcaption>Current through the receiver</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Current through the receiver" aria-describedby="step-copy"></svg></figure></div>
     <div class="demo-bar" hidden>
       <button type="button" class="demo-start">▶ Animate</button>
-      <input type="range" min="0" max="1900" value="0" aria-label="Animation position">
+      <button type="button" class="sound-input" aria-pressed="true">Sound on</button><input type="range" min="0" max="1900" value="0" aria-label="Animation position">
       <button type="button" class="demo-reset" aria-label="Return to the start" title="Return to the start">↺</button>
     </div>
     <div class="demo-text">
-      <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Vibrate.</b> Watch the suspended carbon rod bear on the upright one. Tiny changes in pressure change the area where the two surfaces conduct. The rods can remain touching throughout.</li><li><b>Conduct.</b> As the contact tightens, resistance falls and the battery drives more current through the circuit. A larger red patch marks a firmer contact. Compare the current trace in 2D.</li><li><b>Listen.</b> Changing current varies the magnetic pull on the receiver diaphragm. The diaphragm moves the air. Try holding the contact fixed and listen for what disappears.</li></ol>
-      <small>All three processes happen together. The model highlights each in turn. The crossing rods follow the museum description. The supports, scale and circuit are illustrative. Motion is slowed and enlarged.</small></div>
+      <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Sound.</b> Air pressure rises and falls as sound reaches the board. Watch its blue edge move against the fixed guide. The upright carbon moves with the board. The hanging rod’s inertia changes how firmly the two rods press together.</li><li><b>Conduct.</b> As the contact tightens, resistance falls and the battery drives more current through the circuit. A larger red patch marks a firmer contact. Compare the current trace in 2D.</li><li><b>Listen.</b> Changing current varies the magnetic pull on the receiver diaphragm. The diaphragm moves the air. Try holding the contact fixed and listen for what disappears.</li></ol>
+      <small>Toggle the incoming sound to compare motion with rest. All three processes happen together. The model highlights each in turn. The crossing rods follow the museum description. The supports, scale and circuit are illustrative. Motion is slowed and enlarged.</small></div>
       <div class="demo-listen" hidden>
         <label>Contact <select><option value="light">Light</option><option value="fixed">Fixed</option><option value="open">Open</option></select></label>
         <button type="button">Hear example</button>
         <small class="pitch" aria-live="polite"></small>
-        <small>Hear a synthesized input, then the receiver. Fixed and open contacts produce silence in the second interval.</small>
+        <small>Hear a synthesized input, then the receiver. A fixed or open contact silences the receiver. The example uses the selected contact even when the animation is paused.</small>
       </div>
     </div>
   </section><div class="spread">
@@ -81,14 +81,8 @@
       </div>
       <aside aria-label="Story media">
       <figure>
-    <a href="../media/fig008.gif" class="magnify" data-zoom aria-label="Enlarge image — A loosely supported rod between two contacts in a Hughes microphone circuit.">
-      <img src="../media/fig008.gif" alt="A loosely supported rod between two contacts in a Hughes microphone circuit." ><span aria-hidden="true">+</span>
-    </a>
-    <figcaption>A loosely supported rod between two contacts in a Hughes microphone circuit.<small>Cyclopedia of Telephony and Telegraphy · fig. 8 · 1919 · Project Gutenberg</small></figcaption>
-  </figure>
-<figure>
     <a href="../media/illo094.png" class="magnify" data-zoom aria-label="Enlarge image — The Blake transmitter circuit, shown here as a comparison for contact microphones.">
-      <img src="../media/illo094.png" alt="The Blake transmitter circuit, shown here as a comparison for contact microphones." loading="lazy"><span aria-hidden="true">+</span>
+      <img src="../media/illo094.png" alt="The Blake transmitter circuit, shown here as a comparison for contact microphones." ><span aria-hidden="true">+</span>
     </a>
     <figcaption>The Blake transmitter circuit, shown here as a comparison for contact microphones.<small>E. W. Byrn · 1900 · fig. 60 · Project Gutenberg</small></figcaption>
   </figure>
@@ -100,8 +94,7 @@
   <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co33053/experimental-microphones-1878-1890-microphone" rel="noopener noreferrer" target="_blank">Experimental microphones, 1878-1890 ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
 <li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co33059/experimental-carbon-pencil-microphone-1878-1890-microphone" rel="noopener noreferrer" target="_blank">Experimental carbon pencil microphone, 1878-1890 ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li>
-<li><a href="https://www.gutenberg.org/files/43282/43282-h/43282-h.htm" rel="noopener noreferrer" target="_blank">D. E. Hughes on the microphone · Scientific American, 10 August 1878 ↗</a> <small>gutenberg.org</small></li>
-<li><a href="https://www.gutenberg.org/cache/epub/15617/pg15617-images.html#fig_008" rel="noopener noreferrer" target="_blank">Cyclopedia of Telephony and Telegraphy, vol. 1 · figure 8 ↗</a> <small>gutenberg.org</small></li></ul></section>
+<li><a href="https://www.gutenberg.org/files/43282/43282-h/43282-h.htm" rel="noopener noreferrer" target="_blank">D. E. Hughes on the microphone · Scientific American, 10 August 1878 ↗</a> <small>gutenberg.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/exhibition-phonograph.html"><small>← Previous</small>Edison exhibition phonograph</a><a href="../stories/hughes-nails.html"><small>Next →</small>Hughes three-nail microphone</a></nav>
 </main>

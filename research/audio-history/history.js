@@ -28,15 +28,18 @@ $('gallery').innerHTML=plates.map(([id,cap,s,credit],i)=>{
     <a href="#source-${s}">Credit</a></div></figure>`
 }).join('')
 const sequence=records.map((r,i)=>i+1).sort((a,b)=>records[a-1][0]-records[b-1][0])
+const animated=new Set(($('list').dataset.models||'').split(' '))
 function entry(r,i){
  const [y,title,place,type,d,desc,context,note,s,images]=r,id=i+1
- const im=opts(images)[0],sound=DATA.audioByStory[id]
+ const {slug}=DATA.stories[i], sound=DATA.audioByStory[id]
+ const model=animated.has(slug)
+ const thumbnail=model?'media/model-'+slug+'.jpg':media[opts(images)[0]]
  return `<a class="record" id="r${id}" href="${story(id)}">
   <span class="num">${two(sequence.indexOf(id)+1)}</span>
-  <img loading="lazy" width="116" height="84" src="${media[im]}" alt="">
+  <img loading="lazy" width="116" height="84" src="${thumbnail}" alt="">
   <span><span class="name">${escapeHTML(title)}</span>
     <small>${escapeHTML(place)} · ${escapeHTML(type)} · ${escapeHTML(d)}</small>
-    <span class="teaser">${escapeHTML(DATA.stories[i].heading)}${y==='1877'||y==='1878'?' · ▶ Animation':''}${sound?' · Audio':''}${id===39||id===40?' · Film':''}</span>
+    <span class="teaser">${escapeHTML(DATA.stories[i].heading)}${model?' · ▶ Animation':''}${sound?' · Audio':''}${id===39||id===40?' · Film':''}</span>
   </span><span class="arrow" aria-hidden="true">↗</span></a>`
 }
 $('list').innerHTML=years.map(([title,note,s],j)=>{

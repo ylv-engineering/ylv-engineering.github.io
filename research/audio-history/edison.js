@@ -24,14 +24,6 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
     const a=tau*i/12
     ball(lid,radius*Math.cos(a),.086,radius*Math.sin(a),.031,iron)
   }
-  const exhibit=host.dataset.model==='exhibition-phonograph'
-  if(exhibit){
-    const bell=group(lid)
-    const outline=[ [.65,.05],[.52,.18],[.48,.31],[.50,.45],[.64,.63],[.93,.79],[1.1,.84] ]
-    mesh(bell,new T.LatheGeometry(outline.map(([r,y])=>new T.Vector2(r,y)),80),brass)
-    ring(bell,1.1,.034,.84,rim)
-    ring(bell,.49,.36*.08,.31,bronze)
-  }
   const geo=new T.RingGeometry(.001,radius-.04,64,12)
   const membrane=mesh(lid,geo,finish(0xb08b5a,26))
   membrane.rotation.x=-Math.PI/2
@@ -274,7 +266,7 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
     waves.forEach((wave,i)=>{
       wave.visible=!returning&&!overhead&&!detail&&!cut
       const p=(i+16*u%1)/3
-      wave.position.y=(exhibit?1.92:1.24)+(read?p:1-p)*1.02
+      wave.position.y=1.24+(read?p:1-p)*1.02
       wave.scale.setScalar(.32+.52*(read?p:1-p))
       wave.material.opacity=.94*Math.sin(Math.PI*p)
     })
@@ -282,12 +274,8 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
     guide.rotation.y=detail?detailAngle:0
     const target=(detail||cut)?V(0,.21,0):V(paper?0:.31,paper?-.14:-.32,0)
     const span=cut?Math.max(1.55,3.06/aspect):detail?Math.max(2,3.24/aspect):
-      Math.max(paper?6.8:exhibit?8.1:7.27,(paper?10.05:12.58)/aspect)
-    const cue=exhibit&&!detail&&!cut&&!overhead?[
-      'The visitor supplies the sound. The operator supplies the motion.',
-      'Lift the head before turning back, or the point can crush the trace.',
-      'The dents move a diaphragm. The flared opening directs sound into the room.'
-    ][phase]:overhead?(paper?'With the diaphragm hidden, follow the single track along the strip.':
+      Math.max(paper?6.8:7.27,(paper?10.05:12.58)/aspect)
+    const cue=overhead?(paper?'With the diaphragm hidden, follow the single track along the strip.':
       'With the diaphragm hidden, watch the screw shift the cylinder as the point stays in place.'):
       detail&&!returning?(read?'Watch the point rise out of each dent, then drop into the next one.':'The red point presses into the moving surface. The line behind it holds the dents.'):
       cut&&!returning?(read?'A deeper dent lets the point drop farther. A shallower one pushes it up.':
@@ -302,7 +290,7 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
           paper?V(-.28,0,.31):V(-.26,-.04,.24),.27,lower)
         mark(2,'',null)
       }else{
-        mark(0,overhead?point:exhibit?'Mouthpiece':'Diaphragm',overhead?V(0,.6,0):V(.11,(exhibit?1.85:1.04)+.57*lift,.14),paper ? .29 : .46,upper)
+        mark(0,overhead?point:'Diaphragm',overhead?V(0,.6,0):V(.11,1.04+.57*lift,.14),paper ? .29 : .46,upper)
         mark(1,paper?'Waxed paper':'Tinfoil',V(paper?-1.9:-.66,paper?0:-.24,.69),.3,lower)
         const crank=tau*turns*u
         mark(2,paper?'Feed roller':'Crank',paper?V(2.95,-.58,1.08):

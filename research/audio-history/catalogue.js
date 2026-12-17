@@ -89,7 +89,7 @@ const DATA = {
       "The paper carried the record lengthwise. Changing the support to a rotating drum gave the point a controlled path beneath it.",
       "Separate the experimental paper trace from the later Volta reel machine. The two used different ways to mark the surface.",
       "a01 nv",
-      "illo284 illo285"
+      "illo285"
     ],
     [
       "1877",
@@ -101,7 +101,7 @@ const DATA = {
       "John Kruesi built the demonstration apparatus. Contemporary reporting places a working example in December. The often repeated August date is disputed. The patent followed on 19 February 1878.",
       "Look for the crank, threaded shaft and separate recording and playback assemblies. Distinguish an original from a demonstration copy by provenance. The museum photograph here shows an 1878 example.",
       "a01 a02 g61 byrn",
-      "foil tinfoilsm illo284"
+      "foil tinfoilsm"
     ],
     [
       "1878",
@@ -113,7 +113,7 @@ const DATA = {
       "The souvenir envelope bears the handwritten date 22 June 1878. That is strong evidence for the exhibition date. The identities of the people heard on the foil are less certain. The sheet entered the museum collection in Schenectady in 1978.",
       "Compare the long folds in the photograph with the much finer rows of dents. In 2012 a team at Berkeley Lab and the Library of Congress recovered the sound by measuring the surface optically. The scan spared the foil another pass under a needle.",
       "a01 g60 c90 irene registry",
-      "stlouis-foil stlouis-scan 3b442160 illo285"
+      "stlouis-foil stlouis-scan 3b442160"
     ],
     [
       "1878",
@@ -125,7 +125,7 @@ const DATA = {
       "Hughes described his experiments in 1878. The Science Museum Group gives a broader date range for the surviving carbon microphones. A second arrangement uses the narrow edges of two carbon pieces to concentrate the pressure.",
       "The museum qualifies the maker attribution. Record the support, contact tips and orientation before describing a loose pencil as an original part.",
       "e30 e32 byrn hughes",
-      "fig008 illo094"
+      "illo094"
     ],
     [
       "1878",
@@ -6848,7 +6848,7 @@ const DATA = {
       "heading": "How could a line speak again?",
       "body": [
         "A drawn trace of a voice preserves a sequence of movements. To hear it, a second device has to follow that line at the right pace and move enough air for the ear to detect. In April 1877, Charles Cros put that second operation at the centre of his proposal.",
-        "Consider a curve drawn on paper. One person can inspect the entire curve at once. A listener has to experience it in order, one instant after another. The physical problem was to turn the distance along the line back into elapsed time. The Edison machine pictured here offers a useful comparison because its crank makes that time base visible."
+        "Consider a curve drawn on paper. One person can inspect the entire curve at once. A listener has to experience it in order, one instant after another. The physical problem was to turn the distance along the line back into elapsed time. The crank on Edison’s cylinder machine illustrates that link between motion and time. Cros proposed tracing the sound sideways on a disc and transferring the line to a durable surface before replay."
       ],
       "related": 3
     },

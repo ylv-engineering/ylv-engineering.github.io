@@ -6,10 +6,12 @@
   const steps=[...host.querySelectorAll('.demo-steps button')], notes=[...host.querySelectorAll('#step-copy li')]
   const [left,right]=host.querySelectorAll('.demo-drawings svg')
   const range=q('input'), start=q('.demo-start'), mode=q('select'), hear=q('.demo-listen button')
+  const inputButton=q('.sound-input')
+  let inputOn=true
   const tau=2*Math.PI, pressure=a=>Math.sin(tau*a)
   // In illustrative units the fixed series resistance is 1. The combined
   // junction resistance falls as pressure increases. The two nails share it.
-  const current=(a,setting)=>setting==='open'?0:setting==='fixed' ? .5:1/(2-.62*pressure(a))
+  const current=(a,setting)=>setting==='open'?0:setting==='fixed'||!inputOn ? .5:1/(2-.62*pressure(a))
   const flux=a=>.5+.47*pressure(a)
   const voltage=a=>-Math.cos(tau*a)
   const starts=[0,8,11]
@@ -23,18 +25,26 @@
     <g fill="none" stroke="#ae5b2e" stroke-width="5">${Array.from({length:6},(_,i)=>`<ellipse cx="${194+i*10}" cy="132" rx="9" ry="43"/>`).join('')}</g>
     <text x="220" y="60" text-anchor="middle">Wire coil</text>
     <text id="transport" x="220" y="220" text-anchor="middle"></text>`:`
-    <path d="M74 150V220H182M202 220H365V150" stroke="#554b39" stroke-width="4" fill="none"/>
-    <path d="M182 199V241M202 209V231" stroke="#45352a" stroke-width="5"/>
+    <path d="M74 135V220H182M202 220H365V135" stroke="#554b39" stroke-width="4" fill="none"/>
+    <path d="M182 206V237M202 212V231" stroke="#45352a" stroke-width="5"/>
     <text x="168" y="262">Battery</text>
     <rect x="279" y="206" width="64" height="28" rx="4" fill="#f4ebd9" stroke="#493827"/>
     <path d="M286 220q6-21 12 0t12 0t12 0t12 0" stroke="#98402b" stroke-width="3" fill="none"/>
     <text x="281" y="255">Receiver</text>
+    <path d="M36 166H402" stroke="#897964" stroke-dasharray="4 4"/>
+    <g id="board-motion">
+    <rect x="44" y="160" width="352" height="10" fill="#10638b"/>
     <g fill="${nails?'#72736e':'#333'}">
     ${nails?'<rect x="65" y="104" width="18" height="60"/><rect x="356" y="104" width="18" height="60"/>':'<rect x="352" y="104" width="26" height="60"/><path d="M74 150V80" stroke="#9b713e" stroke-width="6"/>'}
     <g id="bridge"><rect x="44" y="82" width="352" height="22" rx="5"/>
-    <text x="220" y="58" text-anchor="middle">${nails?'Loose cross nail':'Suspended carbon rod'}</text></g></g>
+    <text x="220" y="62" text-anchor="middle">${nails?'Loose cross nail':'Suspended carbon rod'}</text></g></g>
     <g id="contacts" fill="#ab3022"><circle cx="365" cy="104" r="9"/>${nails?'<circle cx="74" cy="104" r="9"/>':''}</g>
-    <text id="condition" x="220" y="182" text-anchor="middle"></text>`
+    </g>
+    <g id="incident" fill="none" stroke="#10638b" stroke-width="3">
+      <path/><path/><path/>
+    </g>
+    <text id="air-in" x="161" y="143" text-anchor="middle"></text>
+    <text id="condition" x="220" y="199" style="font-size:15px" text-anchor="middle"></text>`
   right.innerHTML=`<g stroke="#bcb5aa" fill="none"><path d="M27 87H413M27 200H413"/></g>
     <text x="27" y="35">${smith?'Stored magnetization':'Contact pressure'}</text>
     <text x="27" y="150">${smith?'Induced voltage during reading':'Current through the circuit'}</text>
@@ -51,8 +61,9 @@
     const u=phase===1?1-(t-8)/3:(t-starts[phase])/8
     const a=smith?u*8:t, setting=mode.value
     const flow=current(a,setting), signal=(flow-.5)*4.4
-    const frame={phase,u,a,setting,flow,flux,voltage,signal:setting==='light'?signal:0,
-      force:setting==='open'?0:setting==='fixed' ? .5:flux(a)}
+    const motion=inputOn?-pressure(a):0
+    const frame={phase,u,a,setting,flow,flux,voltage,motion,inputOn,signal:setting==='light'?signal:0,
+      force:setting==='open'?0:setting==='fixed'||!inputOn ? .5:flux(a)}
     host.frame3D=frame
     host.render3D?.(frame)
     if(!q('.demo-drawings').hidden){
@@ -64,12 +75,18 @@
           c.setAttribute('fill',v<0||v>8||(phase===0&&v>a)?'#d7c8ad':`hsl(8 62% ${85-53*flux(v)}%)`)
         })
       }else{
+        q('#board-motion').setAttribute('transform',`translate(0 ${-10*motion})`)
+        q('#air-in').textContent=inputOn?'Sound ↓':'Sound off'
+        q('#incident').querySelectorAll('path').forEach((el,i)=>{
+          const f=(i+a%1)/3
+          el.setAttribute('d',inputOn?`M225 ${118+26*f}q32 10 64 0`:'')
+        })
         q('#bridge').setAttribute('transform',`translate(0 ${setting==='open'?-26:2.6*frame.force})`)
         q('#contacts').querySelectorAll('circle').forEach(el=>el.setAttribute('r',frame.force?5+frame.force*9:0))
-        q('#condition').textContent=setting==='light'?'Variable contact':setting==='fixed'?'Steady pressure':'Open circuit'
+        q('#condition').textContent=!inputOn?'Board at rest':setting==='light'?'Variable contact':setting==='fixed'?'Steady pressure':'Open circuit'
       }
       const x0=Math.floor(a/3)*3
-      q('#curve1').setAttribute('d',graph(f=>87-72*((smith?flux(x0+3*f):setting==='light'?flux(x0+3*f):frame.force)-.5),27,386))
+      q('#curve1').setAttribute('d',graph(f=>87-72*((smith?flux(x0+3*f):setting==='light'&&inputOn?flux(x0+3*f):frame.force)-.5),27,386))
       q('#curve2').setAttribute('d',graph(f=>smith?200-36*voltage(x0+3*f):237-92*current(x0+3*f,setting),27,386))
       q('#cursor').setAttribute('transform',`translate(${27+(a-x0)*386/3} 0)`)
     }
@@ -111,10 +128,18 @@
     bus=null
     hear.textContent='Hear example'
   }
+  if(inputButton)inputButton.onclick=()=>{
+    inputOn=!inputOn
+    inputButton.setAttribute('aria-pressed',inputOn)
+    inputButton.textContent=inputOn?'Sound on':'Sound off'
+    mode.onchange()
+    if(inputOn&&!running)play()
+  }
   mode.onchange=()=>{
     silence()
     q('.pitch').textContent=smith?`220 Hz → ${220*Number(mode.value)} Hz`:
-      ({light:'Variable current · audible signal',fixed:'Steady current · no vibration',open:'No current · no vibration'})[mode.value]
+      !inputOn?'Board at rest · switch sound on to compare':({light:'Variable current · audible signal',fixed:'Steady current · no vibration',open:'No current · no vibration'})[mode.value]
+    hear.disabled=!inputOn
     draw()
   }
   hear.onclick=async()=>{
