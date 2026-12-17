@@ -124,3 +124,68 @@ main section:not(.page-header) a.record {display:grid;grid-template-columns:2rem
 .story .study-still {max-width:36rem;margin:0 auto 2rem}
 .story .study-still img {display:block;width:100%}
 .story .study-still figcaption {color:var(--muted);font-size:.92rem;margin-top:.6rem}
+
+/* Review notebook. Non-modal so readers can keep using the player and model. */
+#reviews {
+  position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));
+  z-index:5;max-width:calc(100vw - 2rem);font-size:1rem;line-height:1.42
+}
+#reviews button {cursor:pointer;min-height:40px;line-height:1.2}
+#reviews button:disabled {cursor:default;opacity:.5}
+#reviews .notes-open {
+  display:flex;align-items:center;justify-content:center;gap:.5rem;background:var(--bg);
+  min-height:44px;padding:.66rem 1rem;box-shadow:0 3px 14px #211c1314
+}
+#reviews .notes-open svg {color:var(--accent)}
+.note-dot,#reviews .has-note::after {
+  content:"";display:inline-block;vertical-align:middle;width:.5rem;height:.5rem;
+  border-radius:50%;background:var(--accent);margin-left:.55rem
+}
+#reviews .has-note::after {margin-left:.1rem}
+#notebook {
+  width:27rem;max-width:calc(100vw - 2rem);max-height:calc(100vh - 3rem);
+  max-height:calc(100dvh - 3rem);overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere;
+  background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--accent);
+  box-shadow:0 8px 34px #211c1326;padding:.85rem 1.25rem 1.12rem
+}
+#notebook h2 {font-size:1.65rem;margin:0 auto 0 0;letter-spacing:-.035em}
+#notebook button:not(.notes-submit) {background:none;border:0;padding:.45rem .15rem;color:var(--muted);font-size:.92rem}
+#notebook button:not(:disabled):hover,#notebook a:hover {color:var(--accent)}
+#notebook .notes-head .notes-close {font-size:1.65rem;min-width:40px}
+.notes-head {gap:0}
+@media(min-width:800px){
+  #reviews.dock-left:has(#notebook:not([hidden])) {left:max(1rem,env(safe-area-inset-left));right:auto}
+  #notebook .notes-head .notes-move {min-width:40px;font-size:1.2rem}
+}
+@media(max-width:799px){.notes-move {display:none}}
+.notes-head,.notes-line,.notes-nav {display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.notes-nav {border-bottom:1px solid var(--line);margin:.26rem 0 .9rem}
+#notebook .notes-nav button[aria-pressed=true] {border-bottom:2px solid;color:var(--accent);margin-bottom:-1px}
+.notes-editor label {font-size:1.06rem;font-weight:500;display:block;margin-bottom:.6rem}
+#notebook textarea {
+  width:100%;font:inherit;font-size:1rem;line-height:1.5;display:block;resize:vertical;
+  background:#fffcf8;color:var(--fg);border:1px solid var(--line);padding:.75rem;min-height:6rem
+}
+#notebook .notes-line,#notebook p,.notes-results {font-size:.875rem;color:var(--muted)}
+#notebook .notes-line {min-height:42px;flex-wrap:wrap;gap:.1rem .5rem}
+#notebook .notes-submit {background:var(--fg);color:var(--bg);width:100%;min-height:44px;margin:.55rem 0 .65rem}
+#notebook .notes-submit:not(:disabled):hover {background:var(--accent);color:white}
+#notebook .notes-message:not(:empty),#notebook .notes-long {margin-top:.6rem}
+#notebook .notes-message {color:var(--accent)}
+#notebook .notes-long textarea {margin-top:.5rem}
+#notebook input[type=checkbox] {min-height:0;flex:none;width:1rem;height:1rem;accent-color:var(--accent);cursor:pointer;margin:0}
+#notebook label:has(input) {display:flex;gap:.55rem;align-items:center;cursor:pointer;min-height:40px}
+#notebook a {text-decoration:underline;text-underline-offset:.18em;color:var(--fg)}
+.notes-list,.notes-results {overflow:auto;max-height:38vh;max-height:38dvh}
+.notes-list>div {display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.15rem .62rem;align-items:center;border-top:1px solid var(--line);padding:.38rem 0 .7rem}
+.notes-list p {grid-column:2/-1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line}
+.notes-results a {display:block;border-top:1px solid var(--line);padding:.82rem 0;font-size:1rem}
+.notes-search {display:inline-block;margin-top:1rem;font-size:.93rem}
+body:has(#reviews) .site-footer {padding-bottom:5rem}
+@media(max-width:520px){
+  #reviews {right:.5rem;bottom:max(.5rem,env(safe-area-inset-bottom));max-width:calc(100vw - 1rem)}
+  #reviews .notes-open {padding:.48rem .7rem;font-size:.925rem}
+  #notebook {width:min(27rem,100vw - 1rem);max-width:calc(100vw - 1rem);padding:.55rem .85rem .9rem}
+  #notebook .notes-nav button {font-size:.86rem}
+}
+@media print {#reviews,.note-dot {display:none}}

@@ -39,3 +39,6 @@ for (const player of document.querySelectorAll('.take audio')) {
     }
   })
 }
+
+// Load after the catalogue and reader controls have initialized.
+import('./notes.js')
