@@ -64,7 +64,7 @@ const DATA = {
     "EDIS-SRP-0155-02": "media/EDIS-SRP-0155-02.mp3",
     "stlouis-foil": "media/stlouis-foil.jpg",
     "stlouis-scan": "media/stlouis-scan.jpg",
-    "stlouis": "media/stlouis.wav"
+    "stlouis": "media/stlouis.mp3"
   },
   "records": [
     [

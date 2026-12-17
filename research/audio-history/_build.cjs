@@ -37,7 +37,7 @@ function audio(n,solo=false){
       <span></span>
     </div>
     <audio controls preload="none" src="../${media[key]}" aria-label="${escape(title)} · ${escape(place)}"></audio>
-    <p>${escape(note)}</p>
+    ${key==='stlouis'?'<small>MP3 listening copy · <a class="under" href="../media/stlouis.wav" download>Download original filtered WAV (3.1 MB)</a></small>\n    ':''}<p>${escape(note)}</p>
   </div>`
 }
 function write(path,title,description,markup,demo=false){
@@ -111,7 +111,7 @@ tracks.forEach(([key,date,title,place,note,ref,secs],i)=>{
   write(trackPath(n),title+suffix,note,`${crumb(number(n),'Listening room','listen')}
   <article><header class="story-title"><p class="label">${escape(date)} / ${duration(secs)}</p><h1>${escape(title+suffix)}</h1><p class="basis">${carrier}</p></header>
   <div class="spread"><div class="copy">${audio(n,true)}
-    <small>Waveform normalized to this transfer’s peak. ${owner===4?'Filtered mono WAV from the IRENE project.':'The audio is the original park MP3.'}</small>
+    <small>Waveform normalized to this transfer’s peak. ${owner===4?'The waveform comes from the IRENE project’s filtered mono transfer.':'The audio is the original park MP3.'}</small>
     <h2>${escape(stories[owner-1].heading)}</h2><p>${escape(stories[owner-1].body[0])}</p>
     <p><a class="under" href="${storyPath(owner)}">${escape(r[1])} →</a></p>
     <p>${owner===4?'miSci · Lawrence Berkeley National Laboratory and Library of Congress':'Thomas Edison National Historical Park · National Park Service'}</p>
