@@ -1,9 +1,20 @@
 // The source and receiver share one local speech recording. Relative changes
 // only. No measured transfer functions survive for the devices modelled here.
 ;(()=>{
- const host=document.getElementById('mechanism')
- const slug=host.dataset.model
- const status=host.querySelector('.speech [role=status]')
+ const lab=document.querySelector('[data-experiment]')
+ const host=lab||document.getElementById('mechanism')
+ const slug=host.dataset.experiment||host.dataset.model
+ const status=host.querySelector('[role=status]')
+ const preview=host.querySelector('.play-setting')
+ const output=host.querySelector('[data-voice=model]')
+ function updatePreview(){
+   if(!preview)return
+   const off=setting.value!=='light'||host.querySelector('.sound-input[aria-pressed=false]')
+   preview.disabled=Boolean(off)
+   preview.textContent=off?'Receiver silent':active===output?'■ Stop voice':'▶ Hear this setting'
+   output.disabled=Boolean(off)
+ }
+ if(preview)preview.onclick=()=>output.click()
  const setting=host.querySelector('select:not(#carrier)')
  const smith=slug==='smith-magnetism', grains=slug==='hunnings-granules'
  let context,source,active,recording
@@ -12,6 +23,7 @@
    if(active)active.textContent=active.dataset.label
    status.textContent=''
    active=null
+   updatePreview()
  }
  // A fixed series load of one unit and a pressure-dependent junction.
  // Centre the output at the resting current. Model intermittent separation
@@ -34,6 +46,30 @@
    }
    return output
  }
+ function processSpeech(input,mode){
+   const rate=input.sampleRate, x=input.getChannelData(0)
+   const stereo=slug==='blumlein',echo=slug==='abbey-recording',layers=slug==='les-paul-lover'
+   const delay=Math.round(rate*(echo?Number(mode)/1000:.25))
+   const length=echo?x.length+3*delay:layers?Math.max(x.length,delay+Math.ceil(x.length/Number(mode))):x.length
+   const result=context.createBuffer(stereo?2:1,length,rate)
+   const y=result.getChannelData(0),z=stereo?result.getChannelData(1):null
+   for(let i=0;i<length;i++){
+     const p=x[i]||0
+     if(echo)y[i]=.62*p+.34*(x[i-delay]||0)+.22*(x[i-2*delay]||0)+.13*(x[i-3*delay]||0)
+     if(layers)y[i]=.64*p+.50*(x[Math.round((i-delay)*Number(mode))]||0)
+     if(slug==='rca-ribbon')y[i]=p*Math.cos(Number(mode)*Math.PI/180)
+     if(slug==='reeves-pcm'){
+       const levels=2**Number(mode)
+       y[i]=Math.max(-1,Math.min(1-2/levels,Math.round(p*levels/2)*2/levels))
+     }
+     if(stereo){
+       const fraction=mode==='sweep'?i/length:mode==='left'?0:mode==='centre'?.5:1
+       y[i]=p*Math.cos(Math.PI*fraction/2)
+       z[i]=p*Math.sin(Math.PI*fraction/2)
+     }
+   }
+   return result
+ }
  for(const button of host.querySelectorAll('[data-voice]')){
    button.dataset.label=button.textContent
    button.onclick=async()=>{
@@ -46,7 +82,12 @@
        status.textContent=mode==='open'?'Silent · circuit open':'Silent · no change in current'
        return
      }
+     if(model&&slug==='rca-ribbon'&&mode==='90'){
+       status.textContent='Side null · equal pressures cancel. Select another angle to hear the voice.'
+       return
+     }
      active=button
+     updatePreview()
      button.textContent='■ Stop'
      try{
        context ||= new (window.AudioContext||window.webkitAudioContext)()
@@ -55,11 +96,12 @@
        const input=await recording
        if(active!==button||source)return
        source=context.createBufferSource()
-       source.buffer=model?simulate(input,mode==='fixed'):input
+       source.buffer=!model?input:lab?(slug==='rca-lp'?input:processSpeech(input,mode)):simulate(input,mode==='fixed')
+       if(model&&slug==='rca-lp')source.playbackRate.value=Number(mode)*.03
        if(model&&smith)source.playbackRate.value=Number(mode)
        const gain=context.createGain()
        gain.gain.value=.58
-       if(model){
+       if(model&&!lab){
          const lo=context.createBiquadFilter(),hi=context.createBiquadFilter()
          lo.type='highpass';lo.frequency.value=340
          hi.type='lowpass';hi.frequency.value=2150
@@ -77,4 +119,5 @@
  document.addEventListener('play',stop,true)
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
  window.addEventListener('pagehide',stop)
+ updatePreview()
 })()

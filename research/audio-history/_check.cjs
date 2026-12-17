@@ -20,8 +20,11 @@ for(const [i,n] of order.entries()){
   years.add(year)
   const {slug} = stories[n-1]
   const html = content.get(storyPath(n))
-  const [other,gain,limit]=require('./_connections.cjs')[n]
-  assert(other!==n&&html.includes('../'+storyPath(other))&&gain&&limit&&html.includes('class="comparison"'),slug)
+  const [other,goal,...detail]=require('./_connections.cjs')[n]
+  const limit=detail.at(-1)
+  assert(html.includes('<h2>Motivation</h2>')&&html.includes('<h2>Drawback</h2>'),slug)
+  assert(!html.includes('audible signal'),slug)
+  assert(other!==n&&html.includes('../'+storyPath(other))&&goal&&limit&&html.includes('class="comparison"'),slug)
   assert(!html.includes('Hear example'),slug)
   if([5,6,7,66,67,68].includes(n)){
     assert(html.includes('data-voice="model"')&&html.includes('../voice.js')&&html.includes('../media/voice-study.wav'),slug)
@@ -34,7 +37,13 @@ for(const [i,n] of order.entries()){
   for(const j of [i-1,i+1]){
     if(order[j]) assert(pager.includes('../'+storyPath(order[j])),slug)
   }
-  if(+year<=1885){
+  if(+year>=1900){
+    const item=stories[n-1]
+    assert(item.stages?.length===3&&html.includes('media/path-'+slug+'.svg'),slug)
+    assert.equal(html.includes('<canvas'),Boolean(cases[slug]),slug)
+    if(item.listening)assert(html.includes('data-experiment=')&&html.includes('voice.js'),slug)
+  }
+  if(+year<=1885||cases[slug]){
     assert(cases[slug]||references[slug]||stills.includes(slug),slug)
     const photo = fs.readFileSync('media/model-'+slug+'.jpg')
     const hash = crypto.createHash('sha256').update(photo).digest('hex')
@@ -44,6 +53,8 @@ for(const [i,n] of order.entries()){
     if(references[slug]) assert(html.includes(references[slug]+'.html#mechanism'),slug)
   }
 }
+for(let i=1877;i<=1950;i++)assert(years.has(String(i))&&data.years[i-1877],i)
+assert.equal(years.size,data.years.length)
 for(const [file,html] of content){
   assert(!html.includes('undefined'),file)
   for(const [,attr,link] of html.matchAll(/(href|src)="([^"]+)"/g)){
@@ -70,4 +81,4 @@ for(const [i,[key,,,,,ref,seconds,peaks]] of tracks.entries()){
   assert(data.audioByStory[owner].includes(i+1),key)
   assert(content.get(storyPath(owner)).includes(media[key]),key)
 }
-console.log(years.size,'years,',stories.length,'stories,',hashes.size,'distinct early illustrations,',tracks.length,'tracks,',plates.length,'plates')
+console.log(years.size,'years,',stories.length,'stories,',hashes.size,'distinct model previews,',tracks.length,'tracks,',plates.length,'plates')

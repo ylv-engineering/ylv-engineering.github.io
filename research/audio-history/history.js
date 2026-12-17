@@ -40,13 +40,14 @@ function entry(r,i){
  const [y,title,place,type,d,desc,context,note,s,images]=r,id=i+1
  const {slug}=DATA.stories[i], sound=DATA.audioByStory[id]
  const model=animated.has(slug)
+ const lab=DATA.stories[i].listening
  const thumbnail=(model||stills.has(slug))?'media/model-'+slug+'.jpg':media[opts(images)[0]]
  return `<a class="record" id="r${id}" href="${story(id)}">
   <span class="num">${two(sequence.indexOf(id)+1)}</span>
   <img loading="lazy" width="116" height="84" src="${thumbnail}" alt="">
   <span><span class="name">${escapeHTML(title)}</span>
     <small>${escapeHTML(place)} · ${escapeHTML(type)} · ${escapeHTML(d)}</small>
-    <span class="teaser">${escapeHTML(DATA.stories[i].heading)}${model?' · ▶ Animation':''}${sound?' · Audio':''}${id===39||id===40?' · Film':''}</span>
+    <span class="teaser">${escapeHTML(DATA.stories[i].heading)}${model?' · ▶ Animation':''}${sound?' · Audio':lab?' · Voice study':''}${id===39||id===40?' · Film':''}</span>
   </span><span class="arrow" aria-hidden="true">↗</span></a>`
 }
 $('list').innerHTML=years.map(([title,note,s],j)=>{
@@ -62,7 +63,7 @@ $('prices').innerHTML=[[56,'$5','Q · retail year disputed'],[59,'$7.50','Gem ·
 $('bibliography').innerHTML=Object.keys(refs).sort((a,b)=>refs[a][1].localeCompare(refs[b][1])).map(k=>'<li id="source-'+k+'">'+ext(k)+'<small>'+new URL(refs[k][1]).hostname+'</small></li>').join('')
 let year=''
 const q=$('search'),kind=$('kind'),norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()
-const words=records.map((r,i)=>norm([...r.slice(0,8), DATA.stories[i].heading,...DATA.stories[i].body].join(' ')))
+const words=records.map((r,i)=>norm([...r.slice(0,8), DATA.stories[i].heading,...DATA.stories[i].body,...(DATA.stories[i].stages||[])].join(' ')))
 for(const k of [...new Set(records.map(r=>r[3]))].sort())kind.add(new Option(k,k))
 for(const y of ['',...years.map((_,i)=>String(1877+i))]){let b=document.createElement('button');b.textContent=y||'All';b.dataset.year=y;b.onclick=()=>selectYear(y);$('years').append(b)}
 function filter(){
@@ -87,7 +88,7 @@ function go(){
   const id=location.hash.slice(1)
   const el=$(id)
   if(!el)return
-  if(/^y18[0-9]{2}$/.test(id))selectYear(id.slice(1),false)
+  if(/^y(?:18|19)[0-9]{2}$/.test(id))selectYear(id.slice(1),false)
   if(el.classList.contains('record')){
     location.replace(story(Number(id.slice(1))))
     return

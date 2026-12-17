@@ -328,7 +328,7 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
       !live?'The board still vibrates. Fixed resistance keeps the current steady and the receiver quiet.':
       [nails?'The bridge conducts through two junctions. Both must touch.':'Sound waves reach the board. Its blue edge moves up and down with the air pressure.',
        'More pressure enlarges the red contact area and lowers resistance.',
-       'Changing current moves the receiver diaphragm. The sound travels live.'][phase]
+       'Changing current moves the receiver diaphragm. Watch the outgoing waves.'][phase]
     return {target,span:detail?Math.max(2.9,4.42/aspect):Math.max(6.46,10.6/aspect),cue,labels(mark){
       mark(4,'Incoming sound',input.visible?V(-1.56,.67,.87):null,.165,.40)
       if(closeBoard){

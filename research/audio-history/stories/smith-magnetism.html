@@ -31,7 +31,11 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Experiment</p>
     <h1>Oberlin Smith’s magnetic experiments</h1><p class="basis">Experiments in 1878 · published in 1888</p></header>
-    <div class="comparison"><p>A voice could leave a magnetic pattern without a stylus scratching the carrier. Smith wondered whether the returning signal could move an earpiece. Poulsen’s later wire machine makes that question concrete.</p><a class="under" href="../stories/poulsen.html">Compare · 1898 · Poulsen magnetic wire apparatus →</a></div>
+    <div class="comparison">
+    <div><h2>Motivation</h2><p>Could a moving carrier store sound without wearing away under a point?</p><p>A voice could leave a magnetic pattern without a stylus scratching the carrier.</p></div>
+    <div><h2>Drawback</h2><p>The moving thread may induce too little voltage to drive an earpiece at a useful level.</p></div>
+    <a class="under" href="../stories/poulsen.html">Compare · 1898 · Poulsen magnetic wire apparatus →</a>
+  </div>
     <section id="mechanism" aria-labelledby="how-title" data-model="smith-magnetism">
 
     <div class="demo-heading"><h2 id="how-title">Can a thread hold a sound without a groove?</h2><span>1878 experiments · 1888 proposal</span></div>
@@ -68,9 +72,10 @@
     <div class="demo-text">
       <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Voice in.</b> Sound moves the microphone diaphragm. Its motion changes the battery current, which changes the coil’s magnetic field. Steel moving through the field retains a magnetic pattern. Darker red means stronger magnetization.</li><li><b>Rewind.</b> Disconnect the writing current and wind back. The coloured pattern stays on the carrier. The surface has no dents for a needle to follow.</li><li><b>Voice out.</b> The coil now feeds an earpiece. Changing magnetic flux produces a voltage that can move its diaphragm. The induced voltage is strongest where the pattern changes fastest. Compare the two curves in 2D.</li></ol>
       <small>Two schematic interpretations of the published drawings. The colours reveal an invisible property. There is no known 1878 playback to hear. This simulation assumes the signal can be amplified. Motion is slowed and enlarged.</small></div>
-      <div class="demo-listen" hidden>
+      <div class="demo-listen condition" hidden>
         <label>Playback speed <select><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>
         <small class="pitch" aria-live="polite"></small>
+
       </div>
     </div>
     <div class="speech" id="speech"><h3>Listen to the same voice</h3>

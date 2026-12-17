@@ -6,7 +6,7 @@ const issues = 'https://github.com/' + repo + '/issues'
 const query = 'repo:' + repo + ' is:issue in:title "History review"'
 const root = new URL('./', import.meta.url)
 const here = location.pathname.replace(/\/index\.html$/, '/')
-const year = document.querySelector('.story-title .label')?.textContent.match(/18\d\d/)?.[0]
+const year = document.querySelector('.story-title .label')?.textContent.match(/(?:18|19)\d\d/)?.[0]
 const pageTitle = [year, here===root.pathname ? 'History catalogue' : document.querySelector('h1').textContent.trim()].filter(Boolean).join(' · ')
 const drafts = new Map()
 const unsaved = new Set()
@@ -47,7 +47,7 @@ function save(path, value) {
 }
 function pageURL(note) {
   const url = new URL(note.path,root)
-  if (/^#(mechanism|take-\d+|y18\d\d|listen|film|photos|catalogue|sources|field)$/.test(note.anchor)) url.hash = note.anchor
+  if (/^#(mechanism|take-\d+|y(?:18|19)\d\d|listen|film|photos|catalogue|sources|field)$/.test(note.anchor)) url.hash = note.anchor
   return url.href
 }
 function markdown(items) {

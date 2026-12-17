@@ -31,7 +31,11 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; England &nbsp; / &nbsp; Transmission</p>
     <h1>Hughes carbon-pencil microphones</h1><p class="basis">Objects dated 1878–90</p></header>
-    <div class="comparison"><p>A carbon rod resting lightly on another turns small board vibrations into changes in current. How much depends on carbon itself? Try the same experiment with three iron nails.</p><a class="under" href="../stories/hughes-nails.html">Compare · 1878 · Hughes three-nail microphone →</a></div>
+    <div class="comparison">
+    <div><h2>Motivation</h2><p>How could a faint vibration control enough electrical power to reach an ear?</p><p>A carbon rod resting lightly on another turns small board vibrations into changes in current.</p></div>
+    <div><h2>Drawback</h2><p>Too little contact pressure lets the rods part. Too much makes the junction unresponsive. A jolt can change the adjustment.</p></div>
+    <a class="under" href="../stories/hughes-nails.html">Compare · 1878 · Hughes three-nail microphone →</a>
+  </div>
     <section id="mechanism" aria-labelledby="how-title" data-model="hughes-carbon">
 
     <div class="demo-heading"><h2 id="how-title">How does sound set the board vibrating?</h2><span>Hughes · Carbon contact</span></div>
@@ -62,15 +66,16 @@
     </div><div class="demo-drawings" hidden><figure><figcaption>Sound, board and contact</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Sound, board and contact" aria-describedby="step-copy"></svg></figure><figure><figcaption>Current through the receiver</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Current through the receiver" aria-describedby="step-copy"></svg></figure></div>
     <div class="demo-bar" hidden>
       <button type="button" class="demo-start">▶ Animate</button>
-      <button type="button" class="sound-input" aria-pressed="true">Sound on</button><input type="range" min="0" max="1900" value="0" aria-label="Animation position">
+      <button type="button" class="sound-input" aria-pressed="true">Waves on</button><input type="range" min="0" max="1900" value="0" aria-label="Animation position">
       <button type="button" class="demo-reset" aria-label="Return to the start" title="Return to the start">↺</button>
     </div>
     <div class="demo-text">
-      <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Sound.</b> Air pressure rises and falls as sound reaches the board. Watch its blue edge move against the fixed guide. The upright carbon moves with the board. The hanging rod’s inertia changes how firmly the two rods press together.</li><li><b>Conduct.</b> As the contact tightens, resistance falls and the battery drives more current through the circuit. A larger red patch marks a firmer contact. Compare the current trace in 2D.</li><li><b>Listen.</b> Changing current varies the magnetic pull on the receiver diaphragm. The diaphragm moves the air. Try holding the contact fixed and listen for what disappears.</li></ol>
+      <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Sound.</b> Air pressure rises and falls as sound reaches the board. Watch its blue edge move against the fixed guide. The upright carbon moves with the board. The hanging rod’s inertia changes how firmly the two rods press together.</li><li><b>Conduct.</b> As the contact tightens, resistance falls and the battery drives more current through the circuit. A larger red patch marks a firmer contact. Compare the current trace in 2D.</li><li><b>Listen.</b> Changing current varies the magnetic pull on the receiver diaphragm. The diaphragm moves the air. Fix the contact and watch the receiver stop.</li></ol>
       <small>Toggle the incoming sound to compare motion with rest. All three processes happen together. The model highlights each in turn. The crossing rods follow the museum description. The supports, scale and circuit are illustrative. Motion is slowed and enlarged.</small></div>
-      <div class="demo-listen" hidden>
-        <label>Contact <select><option value="light">Light</option><option value="fixed">Fixed</option><option value="open">Open</option></select></label>
+      <div class="demo-listen condition" hidden>
+        <label>Contact pressure <select><option value="light">Light</option><option value="fixed">Fixed</option><option value="open">Open</option></select></label>
         <small class="pitch" aria-live="polite"></small>
+        <button class="play-setting" type="button">▶ Hear this setting</button>
       </div>
     </div>
     <div class="speech" id="speech"><h3>Listen to the same voice</h3>

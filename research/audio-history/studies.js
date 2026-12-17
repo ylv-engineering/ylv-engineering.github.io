@@ -1,4 +1,4 @@
-// Illustrated transfers, 1877–85. The same normalized time drives the
+// Illustrated transfers. The same normalized time drives the
 // moving geometry, the reading cursor and the two explanatory traces.
 import {display} from './viewer.js'
 const host=document.getElementById('mechanism')
@@ -17,6 +17,16 @@ function sample(t){
    return [pulse,current]
  }
  switch(slug){
+   case 'audion-grid':return [pulse,Math.pow(Math.max(0,1.2*pulse-.16),1.5)]
+   case 'wente-condenser':return [1-pulse,(1/(1.2-.52*pulse)-.81)*1.44]
+   case 'rice-kellogg':return [pulse,pulse]
+   case 'rca-ribbon':return [pulse,t<1/3?pulse:t<2/3?.5:1-pulse]
+   case 'magnetophon':return [.49/Math.sqrt(1.89-1.64*t),.49/Math.sqrt(.25+1.64*t)]
+   case 'columbia-lp':return [1-2.26*t/2.7,1-2.26*t/2.7]
+   case 'reeves-pcm':{
+     const value=x=>.5+.37*sin(3*x)+.09*cos(7*x)
+     return [value(t),Math.round(7*value(Math.floor(t*32)/32))/7]
+   }
    case 'hughes-audiometer':return [t,Math.abs(.78-t)/.78]
    case 'chalk-receiver':return [pulse,1-pulse]
    case 'interrupted-light':{const f=Number(cos(12*t)>-.24);return [f,f]}
@@ -87,7 +97,12 @@ play.onclick=()=>{
  raf=requestAnimationFrame(tick)
 }
 seek.oninput=()=>{stop();set(+seek.value)}
-steps.forEach((el,i)=>el.onclick=()=>{stop();set(600*i+(setting?0:i===2?300:120));if(setting){get('.view-tools button').click();play.click()}})
+const guided=setting||get('.demo-drawings img')?.src.endsWith('.svg')
+steps.forEach((el,i)=>el.onclick=()=>{
+ stop()
+ set(600*i+(guided?0:i===2?300:120))
+ if(guided){get('.view-tools button').click();play.click()}
+})
 get('.demo-reset').onclick=()=>{stop();set(0)}
 host.classList.add('ready')
 for(const el of host.querySelectorAll('.demo-steps,.demo-bar,.traces,.demo-drawings'))el.hidden=false
@@ -307,7 +322,155 @@ function build(api){
        }}
    }}
  }
- if(slug==='hughes-audiometer'){
+ if(slug==='wente-condenser'){
+   const waves=sound(-3,2),rimGroup=group(base,-1,2)
+   rimGroup.rotation.z=-Math.PI/2
+   ring(rimGroup,1.32,.085,0,brass)
+   const face=mesh(rimGroup,new T.CircleGeometry(1.32,96),tin)
+   face.rotation.x=-Math.PI/2
+   const vertices=face.geometry.attributes.position
+   stand(.04,2,1.36,brass)
+   for(let j=-3;j<=3;j++)for(let k=-3;k<=3;k++)if(j*j+k*k<12)drum(-.063,2+j*.34,k*.34,.071,.026,iron,'x')
+   const gap=shaft(base,-.55,2,1,.042,red)
+   const meter=group(base,2.58,1.75)
+   post(2.58,1.38)
+   drum(0,0,0,.97,.25,bronze,'z',meter)
+   drum(0,0,.14,.88,.04,paper,'z',meter)
+   const needle=group(meter,0,-.32,.21)
+   box(needle,0,.44,0,.048,.93,.04,red)
+   for(let i=-4;i<=4;i++)ball(meter,.77*Math.sin(i*.23),.77*Math.cos(i*.23)-.2,.18,.032,iron)
+   wire(base,[[.1,1,0],[.67,.36,.55],[1.63,.3,.35],[2.43,1,0]])
+   controls([['Membrane',-1,1.1,.51],['Air gap',-.55,2,0],['Capacitance',2.58,1.62,.18]],
+    ['The membrane flexes. Its edge stays fixed.','The red line becomes shorter as capacitance rises.','A wider gap gives a lower meter reading.'],
+    ({t,u,v})=>{
+      const dx=.52*(.5-u)
+      waves(t*2)
+      vertices.setZ(0,dx);vertices.needsUpdate=true
+      gap.scale.y=.94-dx;gap.position.x=-.53+dx/2
+      needle.rotation.z=(.5-v)*1.95
+    },[-.52,2,0],{az:-.22,el:.19,scale:3.75})
+ }else if(slug==='rice-kellogg'){
+   const driver=group(base),waves=sound(1.8,2)
+   post(-1.9,1.98)
+   box(base,-2,2,0,.42,2.53,1.16,iron)
+   for(const sign of [-1,1])box(base,-1.31,2+sign*.98,0,1.33,.52,1.16,bronze)
+   shaft(base,-1.16,2,1.47,.41,iron)
+   const former=drum(-.74,2,0,.48,1.28,ink,'x',driver)
+   for(let j=0;j<15;j++)ring(former,.52,.042,-.61+j*.063,copper)
+   const cone=group(driver,.57,2)
+   cone.rotation.z=-Math.PI/2
+   mesh(cone,new T.CylinderGeometry(1.6,.49,1.5,80,1,true),paper)
+   ring(cone,1.6,.09,.75,iron)
+   solid(cone,.49,.1,-.75,soot)
+   const force=new T.ArrowHelper(V(1,0,0),V(-.67,3.62,0),1,0xb12f1b,.24,.16)
+   base.add(force)
+   controls([['Magnet',-2,1.2,.46],['Voice coil',-.68,2,.53],['Paper cone',1.21,1.43,1]],
+    ['The magnet stays fixed as the current reverses.','The arrow shows the direction of force.','The cone and coil move together.'],
+    ({t,u})=>{driver.position.x=(u-.5)*.61;waves(t*2);force.setDirection(V(u>.5?1:-1,0,0));force.setLength(.14+2.9*Math.abs(u-.5))},
+    [-.68,2,0],{az:.31,el:.18,scale:3.59})
+ }else if(slug==='audion-grid'){
+   const bulb=group(base)
+   solid(bulb,1.68,.32,.23,bronze)
+   const envelope=solid(bulb,1.61,3.32,2.03,pane)
+   envelope.material.opacity=.12
+   ring(bulb,1.62,.06,3.69,rim)
+   wire(base,[[-1.2,.36,0],[-1.2,3.06,0],[-.94,3.05,0],[-.94,.36,0]],red,.062)
+   box(base,1.28,2,0,.12,2.72,1.36,iron)
+   for(let i=0;i<13;i++)box(base,-.16,.65+i*.215,0,.045,.045,2.41,blue)
+   const stream=Array.from({length:60},()=>ball(base,0,0,0,.054,honey))
+   controls([['Filament',-1.05,1.47,0],['Grid',-.16,2.87,.64],['Plate',1.26,1.48,.46]],
+    ['The filament supplies electrons.','Grid voltage changes how many get through.','The plate collects the transmitted electrons.'],
+    ({t,v})=>stream.forEach((o,i)=>{
+      const f=(i*.37+t*17)%1,pass=i%10<Math.round(10*v)
+      o.position.set(-.96+(pass?2.16*f:.74*Math.sin(f*Math.PI)),.89+i%8*.31,(i%3-1)*.38)
+      o.visible=pass||f<.5
+    }),[0,2,0],{az:.39,el:.26,scale:3.61})
+ }else if(slug==='rca-ribbon'){
+   for(const s of [-1,1]){
+     post(0,.87,s*.85)
+     box(base,0,2,s*.92,.77,2.33,1.21,s===1?pane:iron)
+   }
+   const foil=group(base)
+   for(let j=0;j<26;j++)box(foil,0,.7+j*.1,0,.044,.128,.49,blue).rotation.z=j%2?.52:-.52
+   const front=sound(-2.4,2),rear=sound(2.4,2,0,-1)
+   const side=group(base,0,2,0)
+   side.rotation.y=Math.PI/2
+   const arcs=Array.from({length:3},()=>drum(-3,0,0,.001,.001,blue,'x',side))
+   arcs.forEach(g=>ring(g,.65,.022,0,red))
+   controls([['Front',-1.63,2,0],['Ribbon',0,2,.2],['Rear',1.63,2,0]],
+    ['Pressure pushes the ribbon across the gap.','Equal pressure on both faces leaves the ribbon at rest.','The same wave from behind reverses the motion.'],
+    ({t,v,phase})=>{
+     foil.position.x=.56*(v-.5)
+     front(t*2,phase===0?1:0);rear(t*2,phase===2?1:0)
+     side.visible=phase===1;arcs.forEach((g,i)=>g.position.x=-3.6+1.9*((i+16*t)%3)/3)
+    },[0,2,0],{az:.98,el:.54,scale:4.2})
+ }else if(slug==='magnetophon'){
+   const reels=[-2.52,2.52].map(x=>{
+     const reel=group(base,x,1.27,0)
+     post(x,1.16)
+     solid(reel,1.53,.08,0,bronze)
+     const tape=solid(reel,1,.49,.28,ink)
+     solid(reel,.44,.62,.34,rim)
+     for(let i=0;i<3;i++)ball(reel,.28*cos(i/3),.65,.28*sin(i/3),.07,iron)
+     return {reel,tape}
+   })
+   for(const x of [-1.17,1.17]){const p=group(base,x,1.32,1.46);solid(p,.18,.57,.29,brass)}
+   const roller=group(base,1.17,1.32,1.99)
+   solid(roller,.34,.6,.3,soot)
+   ball(roller,.18,.62,0,.059,brass)
+   box(base,0,1.6,1.33,.69,.87,.54,tin)
+   box(base,0,1.6,1.59,.08,.86,.1,red)
+   box(base,0,1.55,1.65,2.34,.45,.024,copper)
+   const spans=reels.map(()=>box(base,0,1.55,0,1,.45,.027,copper))
+   const marks=Array.from({length:12},()=>box(base,0,1.55,1.67,.042,.42,.025,paper))
+   controls([['Supply',-2.52,1.8,.6],['Head gap',0,1.93,1.61],['Take-up',2.52,1.8,.6]],
+    ['A shrinking supply pack turns faster.','The capstan pulls the marked section past the head at a steady rate.','A growing take-up pack turns more slowly.'],
+    ({t})=>{
+      reels.forEach(({reel,tape},i)=>{
+       const r=Math.sqrt(.25+1.64*(i?t:1-t))
+       tape.scale.set(r,1,r);reel.rotation.y=(i?1:-1)*28*r
+       const a=Math.atan2(1.35,1.65)-Math.acos(r/Math.hypot(1.35,1.65))
+       const tx=(i?1:-1)*(2.52-r*Math.sin(a)),tz=r*Math.cos(a)
+       const x=i?1.17:-1.17
+       spans[i].position.set((x+tx)/2,1.55,(tz+1.65)/2)
+       spans[i].scale.x=Math.hypot(tx-x,1.65-tz)
+       spans[i].rotation.y=Math.atan2(1.65-tz,tx-x)
+      })
+      roller.rotation.y=-67.53*t
+      marks.forEach((o,i)=>o.position.x=-1.17+(i+117.75*t)%12*.195)
+    },[.36,1.63,1.58],{az:.06,el:.86,scale:3.2})
+ }else if(slug==='columbia-lp'){
+   const platter=disk(0,.89,0,2.82,ink)
+   spiral(platter,2.82,8,tin)
+   const head=group(base)
+   box(head,0,1.54,0,.49,.43,.71,bronze)
+   box(head,0,1.18,0,.056,.35,.064,red)
+   solid(platter,.40,.023,.105,red)
+   controls([['Outer groove',-2.57,.99,0],['Stylus',2.7,1.4,0],['Label',0,1.03,.37]],
+    ['The brass pickup starts on the long outer turns.','The stylus travels inward as the record turns.','Near the label each second occupies less vinyl.'],
+    ({t})=>{platter.rotation.y=t*8*tau;head.position.x=2.7-2.26*t;tags[1][1]=head.position.x},
+    [1.49,1.26,0],{az:.04,el:1.03,scale:3.61,y:1.1})
+ }else if(slug==='reeves-pcm'){
+   const h=u=>.32+u*3.06
+   for(let i=0;i<8;i++)box(base,-.57,h(i/7),-.6,6.75,.022,.042,tin)
+   const pts=Array.from({length:241},(_,i)=>[-3.8+6.4*i/240,h(sample(i/240)[0]),-.37])
+   wire(base,pts,red,.032)
+   const bars=Array.from({length:33},(_,i)=>{
+      const value=sample(i/32)[1]
+      return box(base,-3.8+.2*i,h(value)/2,.06,.135,h(value),.23,honey)
+   })
+   const dot=ball(base,0,0,0,.119,red)
+   box(base,3.5,1.79,0,.93,3.49,.44,iron)
+   const leds=[4,2,1].map((_,i)=>ball(base,3.5,2.85-i*.96,.31,.26,red))
+   controls([['Input',-3.8,2,-.37],['Rounded level',0,3,.12],['4 · 2 · 1',3.5,1.84,.24]],
+    ['The marker follows the original signal.','The columns can end only at one of eight heights.','Each lit lamp represents a binary weight.'],
+    ({t,u,v})=>{
+      dot.position.set(-3.8+6.4*t,h(u),-.37);tags[0][1]=dot.position.x;tags[0][2]=h(u)
+      bars.forEach((g,i)=>{g.material=i===Math.floor(t*32)?blue:honey})
+      leds.forEach((o,i)=>o.material=(Math.round(v*7)&(4>>i))?red:soot)
+      tags[2][0]='Code '+Math.round(v*7).toString(2).padStart(3,'0')
+    },[0,1.8,0],{az:.08,el:.14,scale:4.6})
+ }else if(slug==='hughes-audiometer'){
   for(const s of [-1,1]){post(s*3.3,1.57);coil(s*3.3,1.57,s===-1?1.17:.68,s===-1?1.12:.52)}
   shaft(base,0,1.57,7.7,.115,iron)
   const pickup=coil(0,1.57,.89,.92,brass)

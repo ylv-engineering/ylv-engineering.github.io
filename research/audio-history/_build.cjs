@@ -5,10 +5,41 @@ const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners,transfe
 const models = require('./_mechanisms.cjs')
 const connections=require('./_connections.cjs')
 function connection(n){
-  const [other,gain,limit]=connections[n]||[]
-  if(!gain||!limit||other===n||!stories[other-1])throw Error('Supply a linked gain and limitation for story '+n)
+  const [other,goal,...detail]=connections[n]||[]
+  const limit=detail.pop(),gain=detail[0]
+  if(!goal||!limit||other===n||!stories[other-1])throw Error('Supply a linked motivation and drawback for story '+n)
   const [year,title]=records[other-1]
-  return `<div class="comparison"><p>${escape(gain)} ${escape(limit)}</p><a class="under" href="${storyPath(other)}">Compare · ${year} · ${escape(title)} →</a></div>`
+  return `<div class="comparison">
+    <div><h2>Motivation</h2><p>${escape(goal)}</p>${gain?`<p>${escape(gain)}</p>`:''}</div>
+    <div><h2>Drawback</h2><p>${escape(limit)}</p></div>
+    <a class="under" href="${storyPath(other)}">Compare · ${year} · ${escape(title)} →</a>
+  </div>`
+}
+require('./_plates.cjs')()
+// Reuse a working model when a later story depends on the same principle.
+// The label names the shared part so that a comparison cannot be mistaken
+// for a reconstruction of a later instrument.
+const demonstrations=[
+  ['smith-magnetism','Follow a magnetic signal from microphone to wire to receiver','paris-wire'],
+  ['volta-electrotype','See how a groove becomes a metal ridge','victor-company gold-moulded columbia-double'],
+  ['edison-effect','Watch the collector current change in a hot lamp','fleming-valve'],
+  ['green-wax','Follow a vertical cut in section','pathe-sapphire diamond-disc'],
+  ['edison-tinfoil','Trace the screw feed around a cylinder','fireside-feed wax-amberol blue-amberol dictation-cylinder'],
+  ['audion-grid','Watch a small grid voltage control the plate current','transcontinental negative-feedback neumann-bottle point-transistor'],
+  ['rice-kellogg','See the coil and diaphragm move together','magnavox-park nightingale dt48 altec-a4 unidyne-55'],
+  ['wente-condenser','See why the first amplifier belongs near the capsule','electric-cut neumann-u47'],
+  ['photographic-speech','Compare a photographic sound trace on glass','phonofilm photophone-film'],
+  ['rca-ribbon','Compare the side null of a ribbon microphone','uniphase'],
+  ['ader-opera','Follow two sound paths from a stage','blumlein orchestra-lines fantasound'],
+  ['magnetophon','Follow the tape from supply reel to take-up','pfleumer-paper blattnerphone beecham-tape ac-bias stereo-tape rrg-r26 mullin-demo ampex-200a sony-g-type'],
+  ['columbia-lp','Compare surface travel at the edge and centre of a disc','program-transcription radio-transcription vitaphone talking-books rca-45 rca-lp lacquer-disc']
+]
+function seeInside(slug){
+ const demo=demonstrations.find(([, ,list])=>list.split(' ').includes(slug))
+ if(!demo)return ''
+ const [model,text]=demo
+ if(!models.cases[model])throw Error('No 3D model for '+model)
+ return `<p class="model-link"><a class="under" href="${model}.html#mechanism">▶ 3D · ${escape(text)} →</a></p>`
 }
 const archive=fs.readFileSync('index.html','utf8')
 const animated=Object.keys(models.cases)
@@ -70,7 +101,7 @@ function write(path,title,description,markup,demo=false){
     .replace('href="../../#audio-history"','href="../"')
   const viewer=demo?(demo.focus?'studies':demo.signal?'instruments':path==='../stories/cros.html'?'cros':'edison'):null
   const pageHead=viewer?head.replace('</head>','<link rel="stylesheet" href="../cros.css">\n</head>'):head
-  const html=(demo?pageHead.replace('</head>','<link rel="stylesheet" href="../mechanism.css">\n</head>'):head)+markup+`
+  const html=(demo||markup.includes('data-experiment=')?pageHead.replace('</head>','<link rel="stylesheet" href="../mechanism.css">\n</head>'):head)+markup+`
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
@@ -122,12 +153,12 @@ stories.forEach(({slug,heading,body,related},i)=>{
       <div class="copy"><p class="lead">${escape(lead)}</p>
         <h2>${escape(heading)}</h2><p>${escape(body[0])}</p>
         <p>${escape(body[1])}</p>
-        ${slug==='hughes-nails'?`<h3 id="hughes-letter">What Hughes compared</h3><p>In his <a class="under" href="${refs.hughes[1]}" target="_blank" rel="noopener noreferrer">August 1878 account ↗</a>, Hughes argued that ordinary conductors could detect very small vibrations. Edison’s telephone pressed a diaphragm against a carbon button. Hughes’s <a class="under" href="hughes-carbon.html#mechanism">carbon-pencil experiment</a> used a loose junction, as the nails did. A fair sensitivity test would apply the same sound pressure to each microphone and measure the output with the same battery and receiver. These animations illustrate the principle and have no calibrated gain.</p>`:''}<h3>Historical context</h3><p>${escape(context)}</p>
+        ${slug==='hughes-nails'?`<h3 id="hughes-letter">What Hughes compared</h3><p>In his <a class="under" href="${refs.hughes[1]}" target="_blank" rel="noopener noreferrer">August 1878 account ↗</a>, Hughes argued that ordinary conductors could detect very small vibrations. Edison’s telephone pressed a diaphragm against a carbon button. Hughes’s <a class="under" href="hughes-carbon.html#mechanism">carbon-pencil experiment</a> used a loose junction, as the nails did. A fair sensitivity test would apply the same sound pressure to each microphone and measure the output with the same battery and receiver. These animations illustrate the principle and have no calibrated gain.</p>`:''}${context?`<h3>Historical context</h3><p>${escape(context)}</p>`:''}
         <h3>Reading the evidence</h3><p>${escape(note)}</p>
       </div>
       <aside aria-label="Story media">${hasFilm?film:''}
       ${pics.map((k,j)=>hasFilm&&k==='frame'?'':figure(k,j===0,slug)).join('\n')}
-      </aside>
+      ${seeInside(slug)}</aside>
     </div>
     ${transfer||target?'':listening}
     ${related===connections[n][0]||target===stories[related-1].slug?'':`<div class="related"><span class="label">Related story · ${more[0]}</span><a href="${storyPath(related)}">${escape(more[1])} →</a></div>`}

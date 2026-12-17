@@ -202,3 +202,21 @@ body:has(#reviews) .site-footer {padding-bottom:5rem}
 .setting {display:flex;align-items:center;flex-wrap:wrap;gap:.5rem 1rem;padding:.65rem .45rem;font-size:.95rem}
 .setting select {padding:.25rem .4rem;margin-left:.35rem}
 .setting span,.speech [role=status] {color:var(--muted)}
+
+/* The same two questions open each catalogue story. */
+.story .comparison {max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.4rem;font-size:clamp(1rem,1.22vw,1.17rem);line-height:1.5}
+.comparison>div {border-top:3px solid #2d6265;background:#e7ede9;padding:1.1rem clamp(1rem,1.9vw,1.7rem) 1.3rem}
+.comparison>div+div {border-color:var(--accent);background:#f1e6df}
+.story .comparison h2 {font-size:1.05rem;letter-spacing:.035em;margin:0 0 .5rem;font-weight:600;color:#245354}
+.story .comparison>div+div h2 {color:var(--accent)}
+.comparison p+p {margin-top:.55rem}
+.story .comparison a {grid-column:1/-1;margin:0;justify-self:start}
+.record img[src$=".svg"] {object-fit:contain;background:#eee9df}
+#gallery img[src$=".svg"] {object-fit:contain}
+@media(max-width:670px){
+ .story .comparison {grid-template-columns:1fr;gap:.7rem}
+ .comparison>div {padding:.8rem 1rem}
+ .years {grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+
+.model-link {color:var(--accent);line-height:1.55;margin:-.65rem 0 1.8rem}

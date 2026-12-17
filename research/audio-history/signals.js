@@ -84,7 +84,7 @@
         })
       }else{
         q('#board-motion').setAttribute('transform',`translate(0 ${-10*motion})`)
-        q('#air-in').textContent=inputOn?'Sound ↓':'Sound off'
+        q('#air-in').textContent=inputOn?'Sound ↓':'No waves'
         q('#incident').querySelectorAll('path').forEach((el,i)=>{
           const f=(i+a%1)/3
           el.setAttribute('d',inputOn?`M225 ${118+26*f}q32 10 64 0`:'')
@@ -132,14 +132,14 @@
   if(inputButton)inputButton.onclick=()=>{
     inputOn=!inputOn
     inputButton.setAttribute('aria-pressed',inputOn)
-    inputButton.textContent=inputOn?'Sound on':'Sound off'
+    inputButton.textContent=inputOn?'Waves on':'Waves off'
     mode.onchange()
     if(inputOn&&!running)play()
   }
   if(carrier){carrier.closest('.setting').hidden=false;carrier.onchange=draw}
   mode.onchange=()=>{
     q('.pitch').textContent=smith?`Reading at ${mode.value}× recording speed`:
-      !inputOn?'Board at rest · switch sound on to compare':({light:'Variable current · audible signal',fixed:'Steady current · no vibration',open:'No current · no vibration'})[mode.value]
+      !inputOn?'Board at rest. Enable the waves to see the effect.':({light:'Changing current moves the receiver diaphragm.',fixed:'Steady current holds the receiver diaphragm still.',open:'The gap breaks the circuit. The receiver stays still.'})[mode.value]
     draw()
   }
   document.addEventListener('visibilitychange',()=>{if(document.hidden){pause()}})

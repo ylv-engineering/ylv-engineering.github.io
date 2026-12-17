@@ -59,3 +59,7 @@
   .demo-listen {gap:.4rem;font-size:.89rem}
   .demo-listen button {min-width:0}
 }
+
+.condition .play-setting {background:var(--fg);color:var(--bg)}
+.condition .play-setting:disabled {background:transparent;color:var(--muted);cursor:default}
+.condition .pitch {line-height:1.45}

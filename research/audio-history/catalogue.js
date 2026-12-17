@@ -89,7 +89,84 @@ const DATA = {
     "bell-numbers": "media/bell-numbers.mp3",
     "study-hughes-audiometer": "media/model-hughes-audiometer.jpg",
     "study-volta-dubbing": "media/model-volta-dubbing.jpg",
-    "study-tainter-home-journal": "media/model-tainter-home-journal.jpg"
+    "study-tainter-home-journal": "media/model-tainter-home-journal.jpg",
+    "path-paris-wire": "media/path-paris-wire.svg",
+    "path-victor-company": "media/path-victor-company.svg",
+    "path-gold-moulded": "media/path-gold-moulded.svg",
+    "path-magnetic-detector": "media/path-magnetic-detector.svg",
+    "path-fleming-valve": "media/path-fleming-valve.svg",
+    "US803684": "media/US803684.jpg",
+    "path-pathe-sapphire": "media/path-pathe-sapphire.svg",
+    "path-internal-horn": "media/path-internal-horn.svg",
+    "path-brant-rock": "media/path-brant-rock.svg",
+    "path-audion-grid": "media/path-audion-grid.svg",
+    "US879532": "media/US879532.jpg",
+    "path-columbia-double": "media/path-columbia-double.svg",
+    "path-wax-amberol": "media/path-wax-amberol.svg",
+    "path-fireside-feed": "media/path-fireside-feed.svg",
+    "path-met-opera": "media/path-met-opera.svg",
+    "path-dictation-cylinder": "media/path-dictation-cylinder.svg",
+    "path-blue-amberol": "media/path-blue-amberol.svg",
+    "path-diamond-disc": "media/path-diamond-disc.svg",
+    "path-kinetophone-1913": "media/path-kinetophone-1913.svg",
+    "path-transcontinental": "media/path-transcontinental.svg",
+    "path-magnavox-park": "media/path-magnavox-park.svg",
+    "path-wente-condenser": "media/path-wente-condenser.svg",
+    "US1333744": "media/US1333744.jpg",
+    "path-livery-stable": "media/path-livery-stable.svg",
+    "path-superheterodyne": "media/path-superheterodyne.svg",
+    "US1342885": "media/US1342885.jpg",
+    "path-gennett-lateral": "media/path-gennett-lateral.svg",
+    "path-abbey-recording": "media/path-abbey-recording.svg",
+    "path-kdka-baseball": "media/path-kdka-baseball.svg",
+    "path-london-2lo": "media/path-london-2lo.svg",
+    "path-phonofilm": "media/path-phonofilm.svg",
+    "path-nightingale": "media/path-nightingale.svg",
+    "path-orthophonic": "media/path-orthophonic.svg",
+    "path-electric-cut": "media/path-electric-cut.svg",
+    "path-rice-kellogg": "media/path-rice-kellogg.svg",
+    "US1707570": "media/US1707570.jpg",
+    "path-vitaphone": "media/path-vitaphone.svg",
+    "path-negative-feedback": "media/path-negative-feedback.svg",
+    "US2102671": "media/US2102671.jpg",
+    "path-neumann-bottle": "media/path-neumann-bottle.svg",
+    "path-radio-transcription": "media/path-radio-transcription.svg",
+    "path-photophone-film": "media/path-photophone-film.svg",
+    "path-blattnerphone": "media/path-blattnerphone.svg",
+    "path-blumlein": "media/path-blumlein.svg",
+    "path-program-transcription": "media/path-program-transcription.svg",
+    "path-rca-ribbon": "media/path-rca-ribbon.svg",
+    "path-armstrong-fm": "media/path-armstrong-fm.svg",
+    "US1941069": "media/US1941069.jpg",
+    "path-orchestra-lines": "media/path-orchestra-lines.svg",
+    "path-talking-books": "media/path-talking-books.svg",
+    "path-magnetophon": "media/path-magnetophon.svg",
+    "path-beecham-tape": "media/path-beecham-tape.svg",
+    "path-reeves-pcm": "media/path-reeves-pcm.svg",
+    "US2272070": "media/US2272070.jpg",
+    "path-dt48": "media/path-dt48.svg",
+    "path-uniphase": "media/path-uniphase.svg",
+    "US2237298": "media/US2237298.jpg",
+    "path-unidyne-55": "media/path-unidyne-55.svg",
+    "path-fantasound": "media/path-fantasound.svg",
+    "path-ac-bias": "media/path-ac-bias.svg",
+    "path-stereo-tape": "media/path-stereo-tape.svg",
+    "path-v-discs": "media/path-v-discs.svg",
+    "path-rrg-r26": "media/path-rrg-r26.svg",
+    "path-altec-a4": "media/path-altec-a4.svg",
+    "path-mullin-demo": "media/path-mullin-demo.svg",
+    "path-point-transistor": "media/path-point-transistor.svg",
+    "path-ampex-200a": "media/path-ampex-200a.svg",
+    "path-columbia-lp": "media/path-columbia-lp.svg",
+    "path-les-paul-lover": "media/path-les-paul-lover.svg",
+    "path-rca-45": "media/path-rca-45.svg",
+    "path-neumann-u47": "media/path-neumann-u47.svg",
+    "path-sony-g-type": "media/path-sony-g-type.svg",
+    "path-rca-lp": "media/path-rca-lp.svg",
+    "path-kdka-election": "media/path-kdka-election.svg",
+    "path-jazz-singer": "media/path-jazz-singer.svg",
+    "path-pfleumer-paper": "media/path-pfleumer-paper.svg",
+    "path-lacquer-disc": "media/path-lacquer-disc.svg"
   },
   "records": [
     [
@@ -1051,6 +1128,822 @@ const DATA = {
       "Read claims 19 and 20 alongside the drawings. The freedom they describe is lateral adjustment of the playback head. It does not establish that the audio itself was recorded side to side.",
       "US341214 nv",
       "US341214"
+    ],
+    [
+      "1900",
+      "Poulsen’s Telegraphone in Paris",
+      "France",
+      "Magnetic recording",
+      "Paris exhibition",
+      "Poulsen took magnetic recording from the workshop to the Paris exhibition. A visitor could hear a voice retrieved from apparently unchanged steel.",
+      "",
+      "Nature’s detailed report appeared in 1901. Its author distinguishes seeing the exhibit in Paris from later opportunities to test an instrument.",
+      "hist0 d00",
+      "path-paris-wire"
+    ],
+    [
+      "1901",
+      "Victor’s disc and player business",
+      "USA",
+      "Disc",
+      "Incorporation · October",
+      "Eldridge Johnson’s Victor Talking Machine Company joined a mechanical problem to a publishing problem. One successful take had to reach many parlours.",
+      "",
+      "October 1901 dates the company. Berliner’s sideways groove and Johnson’s work on spring motors both preceded incorporation.",
+      "hist19 hist1",
+      "path-victor-company"
+    ],
+    [
+      "1902",
+      "Edison Gold Moulded cylinders",
+      "USA",
+      "Cylinder",
+      "Commercial production",
+      "Gold belonged to the tooling. The record a listener slid onto the mandrel was hard black wax.",
+      "",
+      "The Library of Congress dates implementation to 1901 and the wider marketing of moulded cylinders to 1902. A Gold Moulded reissue can contain an older performance.",
+      "hist66 hist19",
+      "path-gold-moulded"
+    ],
+    [
+      "1903",
+      "Marconi’s magnetic detector",
+      "Britain",
+      "Radio",
+      "Production begins",
+      "A moving iron band appears here in a receiver. Its job is to present fresh magnetic material to each arriving signal.",
+      "",
+      "The Science Museum dates the early serial-number example within a production range beginning in 1903. The date anchors manufacture rather than a particular listening session.",
+      "hist3",
+      "path-magnetic-detector"
+    ],
+    [
+      "1904",
+      "Fleming’s thermionic valve",
+      "Britain",
+      "Radio",
+      "Experimental valve",
+      "Fleming put the one-way conduction observed in hot lamps to work in a radio receiver.",
+      "",
+      "The museum dates its experimental example to 1904. Compare the extra electrode in de Forest’s later Audion.",
+      "hist4 histu4",
+      "path-fleming-valve US803684"
+    ],
+    [
+      "1905",
+      "Pathé’s sapphire discs",
+      "France",
+      "Disc",
+      "Disc production begins",
+      "Pathé chose a rounded sapphire for a broad vertical groove. Some early sides even begin near the label and run outwards.",
+      "",
+      "Australia’s National Film and Sound Archive dates Pathé disc production to 1905. Check individual labels and grooves before assuming that all Pathé discs share one specification.",
+      "hist5x1",
+      "path-pathe-sapphire"
+    ],
+    [
+      "1906",
+      "Victor’s internal-horn Victrola",
+      "USA",
+      "Reproducer",
+      "Cabinet introduction",
+      "Victor moved the conspicuous horn of a talking machine inside a cabinet. Two doors faced the listener.",
+      "",
+      "The Victrola name here identifies the enclosed-horn line. Victor continued making outside-horn machines, so the brand alone cannot identify the acoustic path.",
+      "hist6x1",
+      "path-internal-horn"
+    ],
+    [
+      "1906",
+      "Fessenden’s Brant Rock radiotelephone",
+      "USA",
+      "Radio",
+      "December demonstration",
+      "A sustained radio oscillation gave Fessenden a carrier whose amplitude could follow speech.",
+      "",
+      "The December radiotelephone demonstration is distinct from the often repeated Christmas Eve programme story. This entry makes no claim about the audience for the latter.",
+      "hist59",
+      "path-brant-rock"
+    ],
+    [
+      "1907",
+      "De Forest’s grid Audion",
+      "USA",
+      "Valve",
+      "Patent application",
+      "A wire grid sits between the heated source of electrons and the collecting plate. Small electrical changes close to the source can affect many passing electrons.",
+      "",
+      "US 879,532 was filed in 1907 and granted in 1908. The later high-vacuum amplifier required further development.",
+      "hist67 hist7",
+      "path-audion-grid US879532"
+    ],
+    [
+      "1908",
+      "Columbia double-disc records",
+      "USA",
+      "Disc",
+      "Trade announcement · September",
+      "Columbia announced a shift to double-faced discs in the American trade press. The reverse became a second playing surface.",
+      "",
+      "The announcement documents Columbia’s catalogue policy in 1908. Double-sided records existed earlier in other markets.",
+      "hist8",
+      "path-columbia-double"
+    ],
+    [
+      "1908",
+      "Edison’s four-minute wax Amberol",
+      "USA",
+      "Cylinder",
+      "New repertoire",
+      "Edison packed about twice as many turns into each inch of usable cylinder. The motor could keep turning at the familiar rate.",
+      "",
+      "Edison’s December trade journal promoted the new Amberol repertoire. The original wax Amberol precedes the blue celluloid issue by four years.",
+      "hist60",
+      "path-wax-amberol"
+    ],
+    [
+      "1909",
+      "Edison Fireside combination phonograph",
+      "USA",
+      "Cylinder",
+      "Museum example · circa 1909",
+      "The Fireside offered two playing times in a single cylinder machine. A change in gear ratio solved only part of the problem.",
+      "",
+      "The Science Museum describes a complete example capable of either duration. Reproducer fittings differ between surviving machines.",
+      "hist9 hist60",
+      "path-fireside-feed"
+    ],
+    [
+      "1910",
+      "Opera over the Metropolitan’s rooftop aerial",
+      "USA",
+      "Radio",
+      "12–13 January",
+      "Lee de Forest used a makeshift antenna on the roof of the Metropolitan Opera House during two January performances.",
+      "",
+      "The Metropolitan’s chronology identifies the dates and venue. A list of singers on the stage cannot establish what each distant listener heard.",
+      "hist10",
+      "path-met-opera"
+    ],
+    [
+      "1911",
+      "The Dictaphone at the typist’s desk",
+      "USA",
+      "Dictation",
+      "Documented use · 1911",
+      "An office cylinder held working speech. A surviving illustration shows a typist using a Dictaphone in 1911.",
+      "",
+      "The year belongs to the illustration discussed by Sound & Science. It documents a use of the system rather than its invention.",
+      "hist11",
+      "path-dictation-cylinder"
+    ],
+    [
+      "1912",
+      "Blue Amberol cylinders",
+      "USA",
+      "Cylinder",
+      "Introduction · October",
+      "Edison retained a fine vertical track and changed the material beneath the reproducing point.",
+      "",
+      "The October 1912 introduction dates the format. Many later issues were dubbed from discs, so a cylinder release date alone cannot date the original performance.",
+      "hist65",
+      "path-blue-amberol"
+    ],
+    [
+      "1912",
+      "Edison Diamond Disc",
+      "USA",
+      "Disc",
+      "Player development",
+      "Edison transferred vertical recording to a thick flat disc. The machine took responsibility for advancing the reproducer.",
+      "",
+      "The Library of Congress describes three basic player models developed by the end of 1912. This is a development date, distinct from the subsequent expansion of sales.",
+      "hist73",
+      "path-diamond-disc"
+    ],
+    [
+      "1913",
+      "Edison’s projecting Kinetophone",
+      "USA",
+      "Film sound",
+      "Theatre system",
+      "Edison returned to the picture and phonograph combination with the audience now looking at a screen.",
+      "",
+      "The 1913 system used a cylinder. The later Vitaphone faced the same synchronization problem with a disc.",
+      "hist13",
+      "path-kinetophone-1913"
+    ],
+    [
+      "1914",
+      "The transcontinental telephone line",
+      "USA",
+      "Telephone",
+      "Line completed",
+      "A completed route linked the American coasts in 1914. Public service followed early the next year.",
+      "",
+      "Bell’s technical history distinguishes completion of the line from the better known ceremonial conversation of January 1915.",
+      "hist14",
+      "path-transcontinental"
+    ],
+    [
+      "1915",
+      "Jensen and Pridham’s outdoor loudspeaker",
+      "USA",
+      "Loudspeaker",
+      "Golden Gate Park · December",
+      "An outdoor demonstration in San Francisco put the moving coil to a practical test. A small motion at the microphone had to move a great deal of air at the far end.",
+      "",
+      "Contemporary public address and later domestic cone speakers share an actuator. Their acoustic loading and intended listening distances differ.",
+      "hist15x1",
+      "path-magnavox-park"
+    ],
+    [
+      "1916",
+      "Wente’s condenser transmitter",
+      "USA",
+      "Microphone",
+      "Patent filing · 20 December",
+      "Edward Wente used a thin tensioned diaphragm as one plate of a capacitor. The second plate stays still.",
+      "",
+      "US 1,333,744 records a filing in 1916 and a grant in 1920. The telephone title conceals a design that would become a studio microphone principle.",
+      "hist86 hist16 histu16",
+      "path-wente-condenser US1333744"
+    ],
+    [
+      "1917",
+      "Victor’s acoustic jazz session",
+      "USA",
+      "Recording",
+      "New York · 26 February",
+      "Victor recorded the Original Dixieland Jazz Band’s Livery Stable Blues in New York. Its instrumentation makes an acoustic balance problem unusually easy to picture.",
+      "",
+      "The Library of Congress lists performers, instruments and the session date. The horn layout here explains the process. The catalogue does not specify exact chair positions.",
+      "hist17x1 hista",
+      "path-livery-stable"
+    ],
+    [
+      "1918",
+      "Armstrong’s superheterodyne receiver",
+      "France",
+      "Radio",
+      "Notebook record · August",
+      "Edwin Armstrong described a receiver in wartime Paris that translated a selected signal to a convenient intermediate frequency.",
+      "",
+      "Columbia University preserves the 1918 notebook evidence. The example frequencies illustrate the arithmetic and are not settings from Armstrong’s prototype.",
+      "hist89 hist68x1 histu18",
+      "path-superheterodyne US1342885"
+    ],
+    [
+      "1919",
+      "Gennett’s lateral records",
+      "USA",
+      "Disc",
+      "April releases",
+      "Gennett entered the lateral market while Victor and Columbia held a formidable position in American disc recording.",
+      "",
+      "The Library of Congress separates the April issues, the October injunction decision and the later court ruling in 1922. These were distinct events.",
+      "hist19",
+      "path-gennett-lateral"
+    ],
+    [
+      "1920",
+      "A microphone at Westminster Abbey",
+      "Britain",
+      "Recording",
+      "Armistice Day · 11 November",
+      "The burial service of the Unknown Warrior is an early commercial example of electrical recording, years before it became standard studio practice.",
+      "",
+      "The Library of Congress timeline identifies the event and the commercial issue. The illustration follows the general signal path without assigning a particular capsule to the ceremony.",
+      "hist19 hist20",
+      "path-abbey-recording"
+    ],
+    [
+      "1921",
+      "A telephone at Forbes Field",
+      "USA",
+      "Broadcast",
+      "Pittsburgh · 5 August",
+      "Harold Arlin adapted a telephone to report a Pirates game for KDKA. The announcer became part of the recording chain even though the programme went out live.",
+      "",
+      "The Baseball Hall of Fame describes the adapted telephone and the 1921 game. This account concerns the live programme. It does not presume a surviving off-air recording.",
+      "hist64",
+      "path-kdka-baseball"
+    ],
+    [
+      "1922",
+      "London station 2LO",
+      "Britain",
+      "Broadcast",
+      "BBC service begins",
+      "A Marconi transmitter put the BBC’s London service on the air. The Science Museum preserves part of the 1.5 kW apparatus.",
+      "",
+      "The collection record identifies use from 1922 to 1925 and later reconstruction. The missing central rack matters when interpreting the object as a complete station.",
+      "hist22",
+      "path-london-2lo"
+    ],
+    [
+      "1923",
+      "De Forest Phonofilm",
+      "USA",
+      "Film sound",
+      "Public presentation · April",
+      "Phonofilm put a narrow photographic record beside the pictures. A changing shade of grey stood for a changing audio signal.",
+      "",
+      "The 1923 presentation dates a public demonstration. Photographic sound experiments on other carriers precede the motion-picture system.",
+      "hist23",
+      "path-phonofilm"
+    ],
+    [
+      "1924",
+      "The Marconi–Sykes microphone outdoors",
+      "Britain",
+      "Microphone",
+      "Nightingale broadcasts",
+      "The BBC’s garden broadcasts paired Beatrice Harrison’s cello with birdsong. A microphone usually associated with studio work had to operate outside.",
+      "",
+      "The Science Museum connects this type of microphone to the 1924 broadcasts. Its object history does not authenticate every later recording of the event.",
+      "hist24x1",
+      "path-nightingale"
+    ],
+    [
+      "1925",
+      "Victor Orthophonic Credenza",
+      "USA",
+      "Reproducer",
+      "Victor Day · 2 November",
+      "The Credenza made a long acoustic passage change direction inside a piece of furniture. A new recording method could still meet a mechanical player.",
+      "",
+      "The November dealer demonstrations publicized a family of players. Electrical recording describes the studio side of this pairing.",
+      "hist25",
+      "path-orthophonic"
+    ],
+    [
+      "1925",
+      "Western Electric recording reaches the studio",
+      "USA",
+      "Recording",
+      "Commercial adoption",
+      "Victor and Columbia adopted electrical recording in 1925. Engineers could now choose microphone position and cutting level separately.",
+      "",
+      "Commercial adoption by major labels followed isolated earlier electrical sessions. A record made electrically could still be played acoustically.",
+      "hist19 hist52",
+      "path-electric-cut"
+    ],
+    [
+      "1925",
+      "Rice and Kellogg’s cone loudspeaker",
+      "USA",
+      "Loudspeaker",
+      "Published research",
+      "Chester Rice and Edward Kellogg developed a direct-radiating moving-coil loudspeaker. The cone itself faces the room.",
+      "",
+      "The 1925 engineering work and the later British Rice–Kellogg loudspeaker in the Science Museum are different milestones. The model isolates their common drive principle.",
+      "hist53 hist95 histu53",
+      "path-rice-kellogg US1707570"
+    ],
+    [
+      "1926",
+      "Vitaphone and Don Juan",
+      "USA",
+      "Film sound",
+      "Premiere · August",
+      "A large disc turning at 33⅓ rpm carried the score and effects for a reel of Don Juan. Projector and turntable had to share a time base.",
+      "",
+      "Don Juan in 1926 featured recorded music and effects. The attention given to spoken passages in later films can obscure that earlier use.",
+      "hist26 hist19",
+      "path-vitaphone"
+    ],
+    [
+      "1927",
+      "Harold Black’s feedback amplifier",
+      "USA",
+      "Amplifier",
+      "Concept · August",
+      "Black proposed sending a fraction of an amplifier’s output back to subtract from its input. A smaller error then drives the amplifier.",
+      "",
+      "The date refers to Black’s insight at Bell Labs. His published treatment and the commercial engineering of stable repeaters came later.",
+      "hist27 hist97 histu27",
+      "path-negative-feedback US2102671"
+    ],
+    [
+      "1928",
+      "Neumann CMV 3",
+      "Germany",
+      "Microphone",
+      "Series production",
+      "The bottle-shaped CMV 3 brought a condenser capsule and its first electrical stage together in a manufactured microphone.",
+      "",
+      "Neumann dates the CMV 3 to 1928. Its later interchangeable heads should not all be attributed to that first configuration.",
+      "hist28",
+      "path-neumann-bottle"
+    ],
+    [
+      "1928",
+      "Recorded programmes for radio stations",
+      "USA",
+      "Broadcast",
+      "Transcription services",
+      "A transcription put the programme schedule partly in the hands of the local station.",
+      "",
+      "The Library of Congress timeline places the rise of radio transcriptions in 1928. Disc sizes and speeds varied over the life of the practice.",
+      "hist19 hist90",
+      "path-radio-transcription"
+    ],
+    [
+      "1929",
+      "RCA Photophone’s variable-area track",
+      "USA",
+      "Film sound",
+      "Theatre equipment · 1929",
+      "Photophone used a photographic soundtrack whose transparent width changed along the film. The playback cell measured total passing light.",
+      "",
+      "A 1929 equipment advertisement documents the system in circulation. Compare the variable-density track, where the width can stay fixed.",
+      "hist29x1 hist29",
+      "path-photophone-film"
+    ],
+    [
+      "1930",
+      "The BBC trials the Blattnerphone",
+      "Britain",
+      "Tape",
+      "Operational trial",
+      "The BBC tried recording on a moving ribbon of steel. A broadcaster could rewind a speech and give a later audience the same performance.",
+      "",
+      "The BBC trial began in 1930. Contemporary accounts distinguish acceptable speech from the more demanding test of steady musical pitch.",
+      "hist30 hist74",
+      "path-blattnerphone"
+    ],
+    [
+      "1931",
+      "Blumlein’s two-channel sound patent",
+      "Britain",
+      "Stereo",
+      "Filing · 14 December",
+      "Alan Blumlein described ways to preserve directional information from pickup through recording to two loudspeakers.",
+      "",
+      "British patent 394,325 was filed in 1931 and published in 1933. The groove example illustrates one part of a much broader proposal.",
+      "hist88 hist31",
+      "path-blumlein"
+    ],
+    [
+      "1931",
+      "RCA Victor Program Transcription",
+      "USA",
+      "Disc",
+      "Consumer introduction",
+      "RCA Victor offered long sides well before Columbia’s postwar LP. The shared speed disguises important differences in playback requirements.",
+      "",
+      "The RCA discography identifies a 1931 series. A label that says 33⅓ alone cannot establish compatibility with a later microgroove player.",
+      "hist55",
+      "path-program-transcription"
+    ],
+    [
+      "1932",
+      "RCA Type 44-A ribbon microphone",
+      "USA",
+      "Microphone",
+      "Early production",
+      "The ribbon occupies a narrow magnetic gap. Both faces are exposed to the room. A difference in pressure across them drives its motion.",
+      "",
+      "The entry dates the Type 44-A. Later members of the 44 series differ in detail. The directional argument applies to a symmetric open ribbon.",
+      "hist93 hist32",
+      "path-rca-ribbon"
+    ],
+    [
+      "1933",
+      "Armstrong’s wideband FM",
+      "USA",
+      "Radio",
+      "US patents · December",
+      "Armstrong described a system in which the programme shifts the instantaneous carrier frequency. The received amplitude can be limited before detection.",
+      "",
+      "The 1933 patents concern radio signalling. The later allocation of broadcast frequencies and adoption of FM by listeners followed on different schedules.",
+      "hist33 hist96x4",
+      "path-armstrong-fm US1941069"
+    ],
+    [
+      "1933",
+      "Philadelphia Orchestra over three lines",
+      "USA",
+      "Stereo",
+      "Washington demonstration · April",
+      "Bell Laboratories carried an orchestra from Philadelphia to an audience in Washington through three separate channels.",
+      "",
+      "The contemporary engineering report describes a live transmission. A commercial stereo record was a separate challenge involving storage and a compatible pickup.",
+      "hist56",
+      "path-orchestra-lines"
+    ],
+    [
+      "1934",
+      "Talking books on slow discs",
+      "USA",
+      "Disc",
+      "Library acquisitions",
+      "The Library of Congress purchased talking books made by the American Foundation for the Blind on twelve-inch discs at 33⅓ rpm.",
+      "",
+      "The date marks a library purchase. These prewar talking books belong to a different playback era from the later vinyl LP, despite the shared speed.",
+      "hist34",
+      "path-talking-books"
+    ],
+    [
+      "1935",
+      "AEG and BASF’s Magnetophon",
+      "Germany",
+      "Tape",
+      "Berlin radio exhibition",
+      "The Magnetophon combined a tape transport and magnetic heads with a coated flexible strip. The supporting material and the part that retained the sound could now be engineered separately.",
+      "",
+      "The Berlin exhibit dates to 1935. Early tape and electronics still had far to go before the later high-frequency bias machines.",
+      "hist35 hist19",
+      "path-magnetophon"
+    ],
+    [
+      "1936",
+      "Beecham’s orchestra on Type C tape",
+      "Germany",
+      "Recording",
+      "Ludwigshafen · 19 November",
+      "BASF technicians recorded Sir Thomas Beecham and the London Philharmonic in the company’s auditorium. The concert tested a whole recording chain under performance conditions.",
+      "",
+      "Engel and Hammar identify the Type C test and venue. The concert preceded the German wartime adoption of high-frequency bias.",
+      "hist61",
+      "path-beecham-tape"
+    ],
+    [
+      "1937",
+      "Alec Reeves and pulse-code modulation",
+      "France",
+      "Digital audio",
+      "Proposal",
+      "Reeves proposed describing successive speech amplitudes with numbers. A line could then carry a pattern of decisions.",
+      "",
+      "The IEEE Communications Society dates the concept to 1937 in Paris. The binary example is an explanation of PCM, independent of the exact pulse notation in a particular patent.",
+      "hist37 histu37",
+      "path-reeves-pcm US2272070"
+    ],
+    [
+      "1937",
+      "Beyer DT 48 headphones",
+      "Germany",
+      "Headphones",
+      "Model introduction",
+      "Eugen Beyer’s DT 48 brought moving-coil drive to a headphone that remained in production through many revisions.",
+      "",
+      "Beyerdynamic’s retrospective dates the launch to 1937. Later cushions, impedances and studio variants should be identified individually.",
+      "hist78",
+      "path-dt48"
+    ],
+    [
+      "1938",
+      "Bauer’s directional microphone patent",
+      "USA",
+      "Microphone",
+      "Application · September",
+      "Benjamin Bauer gave a single diaphragm two routes to the surrounding air. The timing of the rear route is the critical detail.",
+      "",
+      "The 1938 filing became US 2,237,298 in 1941. Its illustrations cover more than one construction. The commercial Model 55 makes a useful comparison.",
+      "hist72 hist38",
+      "path-uniphase US2237298"
+    ],
+    [
+      "1939",
+      "Shure Model 55 Unidyne",
+      "USA",
+      "Microphone",
+      "Commercial introduction",
+      "Shure’s Model 55 packaged a directional moving-coil system in a single microphone. The grille was part of an acoustic route to both sides of the diaphragm.",
+      "",
+      "The manufacturer dates the single-element Unidyne introduction to 1939. The familiar housing has seen later revisions with different internal hardware.",
+      "hist39x1 hist39",
+      "path-unidyne-55"
+    ],
+    [
+      "1940",
+      "Fantasound in the cinema",
+      "USA",
+      "Film sound",
+      "Roadshow presentations",
+      "Fantasound combined separate programme tracks with a control track. The audience heard the orchestra while the equipment also read instructions about gain.",
+      "",
+      "The 1940 roadshow used specialized installations. Later releases and surviving mixes do not necessarily reproduce the original channel routing.",
+      "hist40 hist19",
+      "path-fantasound"
+    ],
+    [
+      "1941",
+      "High-frequency bias reaches the Magnetophon",
+      "Germany",
+      "Tape",
+      "Public demonstration · June",
+      "Walter Weber and Hans-Joachim von Braunmühl’s work at German radio led to an improved Magnetophon demonstration in 1941.",
+      "",
+      "The demonstration marks a practical application in Germany. Earlier work and independent rediscoveries make a single worldwide invention date misleading.",
+      "hist87 hist81",
+      "path-ac-bias"
+    ],
+    [
+      "1942",
+      "Two channels on the Magnetophon K 7",
+      "Germany",
+      "Stereo",
+      "Studio equipment",
+      "The RRG used an AEG K 7 transport in equipment for stereophonic recording and reproduction with high-frequency bias.",
+      "",
+      "The AES account identifies the equipment in 1942. This engineering date does not place every surviving wartime stereo performance in that year.",
+      "hist70",
+      "path-stereo-tape"
+    ],
+    [
+      "1943",
+      "V-Discs for service personnel",
+      "USA",
+      "Disc",
+      "Wartime distribution",
+      "The American V-Disc programme sent music to troops abroad. The record now had to survive a supply chain as well as sound convincing in a room.",
+      "",
+      "The programme began in 1943. Material and repertoire vary between issues. The programme date cannot identify the compound used in a particular pressing.",
+      "hist63 hist43",
+      "path-v-discs"
+    ],
+    [
+      "1944",
+      "RRG R 26 transportable tape recorder",
+      "Germany",
+      "Tape",
+      "Transportable equipment",
+      "An AES technical history lists the R 26 as transportable equipment with high-frequency bias and tape travel of about eighteen centimetres per second.",
+      "",
+      "The quoted speed describes the R 26 in a retrospective engineering account. The wavelength calculations illustrate geometry and make no claim about its measured bandwidth.",
+      "hist70",
+      "path-rrg-r26"
+    ],
+    [
+      "1945",
+      "Altec A-4 Voice of the Theatre",
+      "USA",
+      "Loudspeaker",
+      "System introduction",
+      "The A-4 combined a large low-frequency cabinet with a separate high-frequency horn. The system had to behave as one source through the transition.",
+      "",
+      "The historical account identifies the original A-4 and John Hilliard’s collaboration with James Lansing. Later Voice of the Theatre cabinets include much smaller models.",
+      "hist45",
+      "path-altec-a4"
+    ],
+    [
+      "1946",
+      "Jack Mullin demonstrates tape in San Francisco",
+      "USA",
+      "Tape",
+      "IRE meeting · May",
+      "Mullin showed engineers what a high-quality magnetic recording could deliver after wartime German development. An American broadcast industry organized around live shows and discs now had another option.",
+      "",
+      "Mullin recalled the May 1946 meeting in his own account. His demonstration preceded the delivery of production Ampex machines.",
+      "hist46",
+      "path-mullin-demo"
+    ],
+    [
+      "1947",
+      "The point-contact transistor",
+      "USA",
+      "Amplifier",
+      "Bell Labs · December",
+      "John Bardeen and Walter Brattain placed two closely spaced contacts against germanium. A signal at one contact changed the current at the other.",
+      "",
+      "The Computer History Museum places the laboratory demonstration in December 1947 and the public announcement in 1948. This device differs physically from later junction transistors.",
+      "hist47",
+      "path-point-transistor"
+    ],
+    [
+      "1948",
+      "Ampex Model 200A",
+      "USA",
+      "Tape",
+      "First deliveries · April",
+      "The first production Ampex machines went to Jack Mullin for work associated with Bing Crosby’s programme. A performance could be assembled before transmission.",
+      "",
+      "The company history dates production deliveries to April 1948. The numerical example explains monitoring geometry and is not a measurement of the pictured machine.",
+      "hist48",
+      "path-ampex-200a"
+    ],
+    [
+      "1948",
+      "Columbia’s long-playing microgroove disc",
+      "USA",
+      "Disc",
+      "Introduction · June",
+      "Columbia combined a 33⅓ rpm turntable speed with closely spaced microgrooves and a quiet vinyl surface. A twelve-inch side could approach twenty-three minutes.",
+      "",
+      "The Library of Congress reproduces the launch claims. Duration depends on the actual cut. A nominal twenty-three minutes is a useful example rather than a fixed capacity.",
+      "hist51",
+      "path-columbia-lp"
+    ],
+    [
+      "1948",
+      "Les Paul layers guitar on Lover",
+      "USA",
+      "Recording",
+      "Release · 1948",
+      "Lover made overdubbing audible as an arrangement technique. The earlier disc work is easy to confuse with Les Paul’s later tape experiments.",
+      "",
+      "The Les Paul Foundation’s chronology dates the hit to 1948. Sound-on-sound combines parts on each pass. Multitrack recording later allowed separate parts to survive until the mix.",
+      "hist84 hist69 more103",
+      "path-les-paul-lover"
+    ],
+    [
+      "1949",
+      "RCA Victor’s 45 rpm changer",
+      "USA",
+      "Disc",
+      "System introduction",
+      "RCA’s seven-inch system coupled a light record to a changer. Its conspicuous spindle did more than centre the groove.",
+      "",
+      "The Henry Ford dates its surviving 6-JY-1C to 1949–51. The story year identifies the format introduction rather than a precise manufacturing date for that example.",
+      "hist49 hist19",
+      "path-rca-45"
+    ],
+    [
+      "1949",
+      "Neumann U 47",
+      "Germany",
+      "Microphone",
+      "Introduction",
+      "The U 47 brought a switchable directional response to Neumann’s valve condenser line. The change takes place electrically at the capsule.",
+      "",
+      "Neumann dates the introduction to 1949. The two ideal patterns simplify a response that in practice varies with frequency and the microphone body.",
+      "hist57",
+      "path-neumann-u47"
+    ],
+    [
+      "1950",
+      "Tokyo Tsushin Kogyo G-Type",
+      "Japan",
+      "Tape",
+      "Introduction",
+      "The company later known as Sony introduced the G-Type for institutional use. A local supply of suitable recording tape mattered as much as the recorder itself.",
+      "",
+      "Sony explains the G as Government. Its lighter home and personal successors are separate models. The current company name helps identify the source of the retrospective.",
+      "hist50 more102",
+      "path-sony-g-type"
+    ],
+    [
+      "1950",
+      "RCA Victor adds long-playing albums",
+      "USA",
+      "Disc",
+      "Classical catalogue · February",
+      "RCA Victor began issuing ten- and twelve-inch long-playing albums. By 1950 the size of the disc alone was a poor guide to the player it required.",
+      "",
+      "The RCA album discography separates early classical releases from later catalogue additions. The format transition was a period of overlap, not a single replacement date.",
+      "hist85",
+      "path-rca-lp"
+    ],
+    [
+      "1920",
+      "KDKA reads the election returns",
+      "USA",
+      "Broadcast",
+      "Pittsburgh · 2 November",
+      "In Pittsburgh a small radio audience could follow the presidential returns as a sequence of announcements.",
+      "",
+      "The Library of Congress describes the audience and the date. Earlier experimental transmissions make any broad claim about the first broadcast dependent on definitions.",
+      "more100",
+      "path-kdka-election"
+    ],
+    [
+      "1927",
+      "The Jazz Singer and synchronized speech",
+      "USA",
+      "Film sound",
+      "Theatrical release",
+      "Warner Bros. used Vitaphone for spoken passages as well as songs. Much of the storytelling still relied on silent-film techniques.",
+      "",
+      "The Library of Congress describes the synchronized dialogue. The film also includes blackface performance, a racist stage tradition that shaped its presentation of popular entertainment.",
+      "more99",
+      "path-jazz-singer"
+    ],
+    [
+      "1928",
+      "Pfleumer’s magnetic paper",
+      "Germany",
+      "Tape",
+      "Patent",
+      "Fritz Pfleumer proposed a paper carrier coated with magnetic material. The idea allowed the support and recording layer to serve different purposes.",
+      "",
+      "The Computer History Museum records earlier proposals as well as Pfleumer’s 1928 patent and licensing to AEG. The commercial Magnetophon followed years later.",
+      "more98",
+      "path-pfleumer-paper"
+    ],
+    [
+      "1934",
+      "Instantaneous lacquer discs",
+      "USA",
+      "Disc",
+      "Recording blank",
+      "A lacquer-coated blank let an engineer cut and replay a single recording in the same session.",
+      "",
+      "The Library of Congress dates the introduction of lacquer blanks to 1934 and documents their later use in field recording. Surviving discs can have aluminium or glass bases.",
+      "more101 hist19",
+      "path-lacquer-disc"
     ]
   ],
   "years": [
@@ -1168,6 +2061,261 @@ const DATA = {
       "Different prices for different rooms",
       "The Gem and Concert served very different budgets. Berliner’s June sessions with Sousa’s Band show how a tightly scheduled set of performances could fill a catalogue.",
       "a01 j20"
+    ],
+    [
+      "A magnetic message in Paris",
+      "Poulsen took magnetic recording from the workshop to the Paris exhibition. A visitor could hear a voice retrieved from apparently unchanged steel.",
+      "hist0"
+    ],
+    [
+      "Records and players sold together",
+      "Eldridge Johnson’s Victor Talking Machine Company joined a mechanical problem to a publishing problem. One successful take had to reach many parlours.",
+      "hist19"
+    ],
+    [
+      "Copies from a common mould",
+      "Gold belonged to the tooling. The record a listener slid onto the mandrel was hard black wax.",
+      "hist66"
+    ],
+    [
+      "Wireless signals in the headphones",
+      "A moving iron band appears here in a receiver. Its job is to present fresh magnetic material to each arriving signal.",
+      "hist3"
+    ],
+    [
+      "A valve selects one direction",
+      "Fleming put the one-way conduction observed in hot lamps to work in a radio receiver.",
+      "hist4"
+    ],
+    [
+      "A disc with a different groove",
+      "Pathé chose a rounded sapphire for a broad vertical groove. Some early sides even begin near the label and run outwards.",
+      "hist5x1"
+    ],
+    [
+      "Sound leaves the horn and the wire",
+      "Victor moved the conspicuous horn of a talking machine inside a cabinet. Two doors faced the listener. A sustained radio oscillation gave Fessenden a carrier whose amplitude could follow speech.",
+      "hist6x1 hist59"
+    ],
+    [
+      "A grid controls an electron stream",
+      "A wire grid sits between the heated source of electrons and the collecting plate. Small electrical changes close to the source can affect many passing electrons.",
+      "hist67"
+    ],
+    [
+      "More music on the same surface",
+      "Columbia announced a shift to double-faced discs in the American trade press. The reverse became a second playing surface. Edison packed about twice as many turns into each inch of usable cylinder. The motor could keep turning at the familiar rate.",
+      "hist8 hist60"
+    ],
+    [
+      "One drive for two groove pitches",
+      "The Fireside offered two playing times in a single cylinder machine. A change in gear ratio solved only part of the problem.",
+      "hist9"
+    ],
+    [
+      "Opera crosses the footlights",
+      "Lee de Forest used a makeshift antenna on the roof of the Metropolitan Opera House during two January performances.",
+      "hist10"
+    ],
+    [
+      "The office voice becomes a working document",
+      "An office cylinder held working speech. A surviving illustration shows a typist using a Dictaphone in 1911.",
+      "hist11"
+    ],
+    [
+      "A tougher skin and a thicker disc",
+      "Edison retained a fine vertical track and changed the material beneath the reproducing point. Edison transferred vertical recording to a thick flat disc. The machine took responsibility for advancing the reproducer.",
+      "hist65 hist73"
+    ],
+    [
+      "A cylinder keeps time with a projector",
+      "Edison returned to the picture and phonograph combination with the audience now looking at a screen.",
+      "hist13"
+    ],
+    [
+      "A line reaches the other coast",
+      "A completed route linked the American coasts in 1914. Public service followed early the next year.",
+      "hist14"
+    ],
+    [
+      "A moving coil speaks outdoors",
+      "An outdoor demonstration in San Francisco put the moving coil to a practical test. A small motion at the microphone had to move a great deal of air at the far end.",
+      "hist15x1"
+    ],
+    [
+      "A moving plate changes capacitance",
+      "Edward Wente used a thin tensioned diaphragm as one plate of a capacitor. The second plate stays still.",
+      "hist86"
+    ],
+    [
+      "Balancing a band around a horn",
+      "Victor recorded the Original Dixieland Jazz Band’s Livery Stable Blues in New York. Its instrumentation makes an acoustic balance problem unusually easy to picture.",
+      "hist17x1"
+    ],
+    [
+      "One filter for many stations",
+      "Edwin Armstrong described a receiver in wartime Paris that translated a selected signal to a convenient intermediate frequency.",
+      "hist89"
+    ],
+    [
+      "A groove standard opens to competitors",
+      "Gennett entered the lateral market while Victor and Columbia held a formidable position in American disc recording.",
+      "hist19"
+    ],
+    [
+      "A ceremony goes on disc and election returns go on air",
+      "The burial service of the Unknown Warrior is an early commercial example of electrical recording, years before it became standard studio practice. In Pittsburgh a small radio audience could follow the presidential returns as a sequence of announcements.",
+      "hist19 more100"
+    ],
+    [
+      "A ball game becomes a voice",
+      "Harold Arlin adapted a telephone to report a Pirates game for KDKA. The announcer became part of the recording chain even though the programme went out live.",
+      "hist64"
+    ],
+    [
+      "A transmitter serves a city",
+      "A Marconi transmitter put the BBC’s London service on the air. The Science Museum preserves part of the 1.5 kW apparatus.",
+      "hist22"
+    ],
+    [
+      "Speech travels on the picture film",
+      "Phonofilm put a narrow photographic record beside the pictures. A changing shade of grey stood for a changing audio signal.",
+      "hist23"
+    ],
+    [
+      "A studio microphone moves outdoors",
+      "The BBC’s garden broadcasts paired Beatrice Harrison’s cello with birdsong. A microphone usually associated with studio work had to operate outside.",
+      "hist24x1"
+    ],
+    [
+      "The electrical studio meets the acoustic home",
+      "The Credenza made a long acoustic passage change direction inside a piece of furniture. A new recording method could still meet a mechanical player. Victor and Columbia adopted electrical recording in 1925. Engineers could now choose microphone position and cutting level separately. Chester Rice and Edward Kellogg developed a direct-radiating moving-coil loudspeaker. The cone itself faces the room.",
+      "hist25 hist19 hist53"
+    ],
+    [
+      "A disc lasts a whole reel",
+      "A large disc turning at 33⅓ rpm carried the score and effects for a reel of Don Juan. Projector and turntable had to share a time base.",
+      "hist26"
+    ],
+    [
+      "Keeping speech clear and in time",
+      "Black proposed sending a fraction of an amplifier’s output back to subtract from its input. A smaller error then drives the amplifier. Warner Bros. used Vitaphone for spoken passages as well as songs. Much of the storytelling still relied on silent-film techniques.",
+      "hist27 more99"
+    ],
+    [
+      "Three ways to carry a programme",
+      "The bottle-shaped CMV 3 brought a condenser capsule and its first electrical stage together in a manufactured microphone. A transcription put the programme schedule partly in the hands of the local station. Fritz Pfleumer proposed a paper carrier coated with magnetic material. The idea allowed the support and recording layer to serve different purposes.",
+      "hist28 hist19 more98"
+    ],
+    [
+      "A soundtrack changes width",
+      "Photophone used a photographic soundtrack whose transparent width changed along the film. The playback cell measured total passing light.",
+      "hist29x1"
+    ],
+    [
+      "Steel tape enters the studio",
+      "The BBC tried recording on a moving ribbon of steel. A broadcaster could rewind a speech and give a later audience the same performance.",
+      "hist30"
+    ],
+    [
+      "Two signals in a groove and more time on a side",
+      "Alan Blumlein described ways to preserve directional information from pickup through recording to two loudspeakers. RCA Victor offered long sides well before Columbia’s postwar LP. The shared speed disguises important differences in playback requirements.",
+      "hist88 hist55"
+    ],
+    [
+      "The microphone with a silent side",
+      "The ribbon occupies a narrow magnetic gap. Both faces are exposed to the room. A difference in pressure across them drives its motion.",
+      "hist93"
+    ],
+    [
+      "Frequency and position carry information",
+      "Armstrong described a system in which the programme shifts the instantaneous carrier frequency. The received amplitude can be limited before detection. Bell Laboratories carried an orchestra from Philadelphia to an audience in Washington through three separate channels.",
+      "hist33 hist56"
+    ],
+    [
+      "A long chapter and a quick replay",
+      "The Library of Congress purchased talking books made by the American Foundation for the Blind on twelve-inch discs at 33⅓ rpm. A lacquer-coated blank let an engineer cut and replay a single recording in the same session.",
+      "hist34 more101"
+    ],
+    [
+      "Coated tape replaces solid steel",
+      "The Magnetophon combined a tape transport and magnetic heads with a coated flexible strip. The supporting material and the part that retained the sound could now be engineered separately.",
+      "hist35"
+    ],
+    [
+      "An orchestra tests the tape",
+      "BASF technicians recorded Sir Thomas Beecham and the London Philharmonic in the company’s auditorium. The concert tested a whole recording chain under performance conditions.",
+      "hist61"
+    ],
+    [
+      "Speech becomes numbers and a coil moves closer to the ear",
+      "Reeves proposed describing successive speech amplitudes with numbers. A line could then carry a pattern of decisions. Eugen Beyer’s DT 48 brought moving-coil drive to a headphone that remained in production through many revisions.",
+      "hist37 hist78"
+    ],
+    [
+      "A delay inside a microphone",
+      "Benjamin Bauer gave a single diaphragm two routes to the surrounding air. The timing of the rear route is the critical detail.",
+      "hist72"
+    ],
+    [
+      "A directional microphone takes the stage",
+      "Shure’s Model 55 packaged a directional moving-coil system in a single microphone. The grille was part of an acoustic route to both sides of the diaphragm.",
+      "hist39x1"
+    ],
+    [
+      "Film carries instructions for playback",
+      "Fantasound combined separate programme tracks with a control track. The audience heard the orchestra while the equipment also read instructions about gain.",
+      "hist40"
+    ],
+    [
+      "A high-frequency current improves tape",
+      "Walter Weber and Hans-Joachim von Braunmühl’s work at German radio led to an improved Magnetophon demonstration in 1941.",
+      "hist87"
+    ],
+    [
+      "Parallel tracks keep time together",
+      "The RRG used an AEG K 7 transport in equipment for stereophonic recording and reproduction with high-frequency bias.",
+      "hist70"
+    ],
+    [
+      "Music travels in military shipments",
+      "The American V-Disc programme sent music to troops abroad. The record now had to survive a supply chain as well as sound convincing in a room.",
+      "hist63"
+    ],
+    [
+      "Tape travels at a lower speed",
+      "An AES technical history lists the R 26 as transportable equipment with high-frequency bias and tape travel of about eighteen centimetres per second.",
+      "hist70"
+    ],
+    [
+      "Two drivers cover one auditorium",
+      "The A-4 combined a large low-frequency cabinet with a separate high-frequency horn. The system had to behave as one source through the transition.",
+      "hist45"
+    ],
+    [
+      "Magnetic recording crosses the Atlantic",
+      "Mullin showed engineers what a high-quality magnetic recording could deliver after wartime German development. An American broadcast industry organized around live shows and discs now had another option.",
+      "hist46"
+    ],
+    [
+      "Amplification without a heater",
+      "John Bardeen and Walter Brattain placed two closely spaced contacts against germanium. A signal at one contact changed the current at the other.",
+      "hist47"
+    ],
+    [
+      "The long side, the tape machine and the layered guitar",
+      "The first production Ampex machines went to Jack Mullin for work associated with Bing Crosby’s programme. A performance could be assembled before transmission. Columbia combined a 33⅓ rpm turntable speed with closely spaced microgrooves and a quiet vinyl surface. A twelve-inch side could approach twenty-three minutes. Lover made overdubbing audible as an arrangement technique. The earlier disc work is easy to confuse with Les Paul’s later tape experiments.",
+      "hist48 hist51 hist84"
+    ],
+    [
+      "Automatic selection and switchable direction",
+      "RCA’s seven-inch system coupled a light record to a changer. Its conspicuous spindle did more than centre the groove. The U 47 brought a switchable directional response to Neumann’s valve condenser line. The change takes place electrically at the capsule.",
+      "hist49 hist57"
+    ],
+    [
+      "Tape finds an institutional audience as disc formats coexist",
+      "The company later known as Sony introduced the G-Type for institutional use. A local supply of suitable recording tape mattered as much as the recorder itself. RCA Victor began issuing ten- and twelve-inch long-playing albums. By 1950 the size of the disc alone was a poor guide to the player it required.",
+      "hist50 hist85"
     ]
   ],
   "tracks": [
@@ -8560,6 +9708,468 @@ const DATA = {
       "A volume of notes beside a spiral disc.",
       "g00",
       "ylv laboratories · interpretive model"
+    ],
+    [
+      "path-paris-wire",
+      "Voice → Wire → Earpiece. How can a smooth wire remember a voice?",
+      "hist0",
+      "ylv laboratories · explanatory diagram · 1900"
+    ],
+    [
+      "path-victor-company",
+      "Master → Stamper → Pressing. Why sell records alongside the machine?",
+      "hist19",
+      "ylv laboratories · explanatory diagram · 1901"
+    ],
+    [
+      "path-gold-moulded",
+      "Wax master → Metal shell → Black wax. Why is a gold record black?",
+      "hist66",
+      "ylv laboratories · explanatory diagram · 1902"
+    ],
+    [
+      "path-magnetic-detector",
+      "Aerial → Iron band → Headphones. Why keep a radio detector moving?",
+      "hist3",
+      "ylv laboratories · explanatory diagram · 1903"
+    ],
+    [
+      "path-fleming-valve",
+      "Filament → Plate → Detector. What can current in one direction reveal?",
+      "hist4",
+      "ylv laboratories · explanatory diagram · 1904"
+    ],
+    [
+      "US803684",
+      "Fleming · Rectification of alternating current. First drawing sheet. Enlarge to inspect the original labels.",
+      "histu4",
+      "US patent 803684 · Google Patents"
+    ],
+    [
+      "path-pathe-sapphire",
+      "Deep cut → Sapphire → Diaphragm. Why might a needle be the wrong shape?",
+      "hist5x1",
+      "ylv laboratories · explanatory diagram · 1905"
+    ],
+    [
+      "path-internal-horn",
+      "Sound box → Tapered duct → Doors. What did the cabinet doors control?",
+      "hist6x1",
+      "ylv laboratories · explanatory diagram · 1906"
+    ],
+    [
+      "path-brant-rock",
+      "Alternator → Voice level → Aerial. Why replace a train of sparks?",
+      "hist59",
+      "ylv laboratories · explanatory diagram · 1906"
+    ],
+    [
+      "path-audion-grid",
+      "Filament → Grid → Plate. What did a third electrode buy?",
+      "hist67",
+      "ylv laboratories · explanatory diagram · 1907"
+    ],
+    [
+      "US879532",
+      "De Forest · Space telegraphy. First drawing sheet. Enlarge to inspect the original labels.",
+      "hist67",
+      "US patent 879532 · Google Patents"
+    ],
+    [
+      "path-columbia-double",
+      "Side A → Press → Side B. Where could another performance fit?",
+      "hist8",
+      "ylv laboratories · explanatory diagram · 1908"
+    ],
+    [
+      "path-wax-amberol",
+      "Two minutes → Finer feed → Four minutes. How could the same cylinder hold twice as much?",
+      "hist60",
+      "ylv laboratories · explanatory diagram · 1908"
+    ],
+    [
+      "path-fireside-feed",
+      "Mandrel → Gear ratio → Carriage. How can two record standards share a drive?",
+      "hist9",
+      "ylv laboratories · explanatory diagram · 1909"
+    ],
+    [
+      "path-met-opera",
+      "Stage → Microphone → Aerial. Could a theatre reach listeners outside its walls?",
+      "hist10",
+      "ylv laboratories · explanatory diagram · 1910"
+    ],
+    [
+      "path-dictation-cylinder",
+      "Dictation → Wax groove → Transcript. What did an office need from replay?",
+      "hist11",
+      "ylv laboratories · explanatory diagram · 1911"
+    ],
+    [
+      "path-blue-amberol",
+      "Plaster core → Celluloid → Point. What if the fine track had a tougher skin?",
+      "hist65",
+      "ylv laboratories · explanatory diagram · 1912"
+    ],
+    [
+      "path-diamond-disc",
+      "Feed screw → Diamond → Vertical cut. Why drive the arm from the motor?",
+      "hist73",
+      "ylv laboratories · explanatory diagram · 1912"
+    ],
+    [
+      "path-kinetophone-1913",
+      "Projection → Drive link → Cylinder. How could a voice stay with a projected face?",
+      "hist13",
+      "ylv laboratories · explanatory diagram · 1913"
+    ],
+    [
+      "path-transcontinental",
+      "Copper line → Repeater → Next span. Why amplify along the way?",
+      "hist14",
+      "ylv laboratories · explanatory diagram · 1914"
+    ],
+    [
+      "path-magnavox-park",
+      "Microphone → Voice coil → Horn. How can a small coil address a crowd?",
+      "hist15x1",
+      "ylv laboratories · explanatory diagram · 1915"
+    ],
+    [
+      "path-wente-condenser",
+      "Membrane → Air gap → Backplate. Can a microphone work without touching contacts?",
+      "hist86",
+      "ylv laboratories · explanatory diagram · 1916"
+    ],
+    [
+      "US1333744",
+      "Wente · Condenser telephone transmitter. First drawing sheet. Enlarge to inspect the original labels.",
+      "histu16",
+      "US patent 1333744 · Google Patents"
+    ],
+    [
+      "path-livery-stable",
+      "Ensemble → Horn → Wax master. Who mixed the instruments before a mixing desk?",
+      "hist17x1",
+      "ylv laboratories · explanatory diagram · 1917"
+    ],
+    [
+      "path-superheterodyne",
+      "Station → Mixer → Fixed filter. Why tune by changing frequency twice?",
+      "hist89",
+      "ylv laboratories · explanatory diagram · 1918"
+    ],
+    [
+      "US1342885",
+      "Armstrong · Receiving high frequency oscillations. First drawing sheet. Enlarge to inspect the original labels.",
+      "histu18",
+      "US patent 1342885 · Google Patents"
+    ],
+    [
+      "path-gennett-lateral",
+      "Side cut → Needle → Sound box. Who could make records for an existing player?",
+      "hist19",
+      "ylv laboratories · explanatory diagram · 1919"
+    ],
+    [
+      "path-abbey-recording",
+      "Abbey → Microphone → Cutter. How could a ceremony reach a cutting lathe?",
+      "hist19",
+      "ylv laboratories · explanatory diagram · 1920"
+    ],
+    [
+      "path-kdka-baseball",
+      "Commentator → Telephone → Station. What does a microphone miss at a ball game?",
+      "hist64",
+      "ylv laboratories · explanatory diagram · 1921"
+    ],
+    [
+      "path-london-2lo",
+      "Studio → Transmitter → Listeners. How can one studio serve thousands of receivers?",
+      "hist22",
+      "ylv laboratories · explanatory diagram · 1922"
+    ],
+    [
+      "path-phonofilm",
+      "Light level → Film density → Photocell. How can film carry the voice as well as the face?",
+      "hist23",
+      "ylv laboratories · explanatory diagram · 1923"
+    ],
+    [
+      "path-nightingale",
+      "Garden → Moving coil → Line. How do you pick up a bird beside a cello?",
+      "hist24x1",
+      "ylv laboratories · explanatory diagram · 1924"
+    ],
+    [
+      "path-orthophonic",
+      "Sound box → Folded path → Mouth. How can a long horn fit a cabinet?",
+      "hist25",
+      "ylv laboratories · explanatory diagram · 1925"
+    ],
+    [
+      "path-electric-cut",
+      "Microphone → Amplifier → Cutter. Why separate listening from cutting?",
+      "hist19",
+      "ylv laboratories · explanatory diagram · 1925"
+    ],
+    [
+      "path-rice-kellogg",
+      "Current → Voice coil → Cone. Can a cone move room air directly?",
+      "hist53",
+      "ylv laboratories · explanatory diagram · 1925"
+    ],
+    [
+      "US1707570",
+      "Rice · Loudspeaker. First drawing sheet. Enlarge to inspect the original labels.",
+      "histu53",
+      "US patent 1707570 · Google Patents"
+    ],
+    [
+      "path-vitaphone",
+      "Start mark → Disc motor → Projector. How can a disc last a whole reel?",
+      "hist26",
+      "ylv laboratories · explanatory diagram · 1926"
+    ],
+    [
+      "path-negative-feedback",
+      "Input difference → Gain → Return path. Why give up some amplification?",
+      "hist27",
+      "ylv laboratories · explanatory diagram · 1927"
+    ],
+    [
+      "US2102671",
+      "Black · Wave translation system. First drawing sheet. Enlarge to inspect the original labels.",
+      "histu27",
+      "US patent 2102671 · Google Patents"
+    ],
+    [
+      "path-neumann-bottle",
+      "Capsule → Valve → Cable. Why put a valve in the microphone?",
+      "hist28",
+      "ylv laboratories · explanatory diagram · 1928"
+    ],
+    [
+      "path-radio-transcription",
+      "Studio master → Local disc → Airtime. Could a station schedule a performance twice?",
+      "hist19",
+      "ylv laboratories · explanatory diagram · 1928"
+    ],
+    [
+      "path-photophone-film",
+      "Mirror → Clear width → Photocell. Can width carry what grey once carried?",
+      "hist29x1",
+      "ylv laboratories · explanatory diagram · 1929"
+    ],
+    [
+      "path-blattnerphone",
+      "Steel strip → Head → Reel. Could broadcasting escape the short disc side?",
+      "hist30",
+      "ylv laboratories · explanatory diagram · 1930"
+    ],
+    [
+      "path-blumlein",
+      "Left and right → Two axes → One groove. How can a single stylus carry two signals?",
+      "hist88",
+      "ylv laboratories · explanatory diagram · 1931"
+    ],
+    [
+      "path-program-transcription",
+      "Slow turn → Fine spacing → Long side. Why did slow discs reach homes twice?",
+      "hist55",
+      "ylv laboratories · explanatory diagram · 1931"
+    ],
+    [
+      "path-rca-ribbon",
+      "Front pressure → Ribbon → Rear pressure. Why can a loud sound vanish at the side?",
+      "hist93",
+      "ylv laboratories · explanatory diagram · 1932"
+    ],
+    [
+      "path-armstrong-fm",
+      "Audio → Deviation → Detector. Can a receiver discard changes in level?",
+      "hist33",
+      "ylv laboratories · explanatory diagram · 1933"
+    ],
+    [
+      "US1941069",
+      "Armstrong · Radio signalling. First drawing sheet. Enlarge to inspect the original labels.",
+      "hist96x4",
+      "US patent 1941069 · Google Patents"
+    ],
+    [
+      "path-orchestra-lines",
+      "Stage → Three lines → Hall. Why install a centre loudspeaker?",
+      "hist56",
+      "ylv laboratories · explanatory diagram · 1933"
+    ],
+    [
+      "path-talking-books",
+      "Narrator → Long side → Reader. How much of a chapter fits before a turn?",
+      "hist34",
+      "ylv laboratories · explanatory diagram · 1934"
+    ],
+    [
+      "path-magnetophon",
+      "Oxide layer → Head gap → Take-up. Why put magnetic material on a backing?",
+      "hist35",
+      "ylv laboratories · explanatory diagram · 1935"
+    ],
+    [
+      "path-beecham-tape",
+      "Orchestra → Tape → Replay. What does an orchestra reveal about tape?",
+      "hist61",
+      "ylv laboratories · explanatory diagram · 1936"
+    ],
+    [
+      "path-reeves-pcm",
+      "Samples → Numbers → Pulses. Can a repeater rebuild a signal rather than amplify its errors?",
+      "hist37",
+      "ylv laboratories · explanatory diagram · 1937"
+    ],
+    [
+      "US2272070",
+      "Reeves · Electric signalling system. First drawing sheet. Enlarge to inspect the original labels.",
+      "histu37",
+      "US patent 2272070 · Google Patents"
+    ],
+    [
+      "path-dt48",
+      "Coil → Diaphragm → Ear cavity. What changes when the room is only centimetres wide?",
+      "hist78",
+      "ylv laboratories · explanatory diagram · 1937"
+    ],
+    [
+      "path-uniphase",
+      "Front inlet → Rear delay → Diaphragm. How can a microphone reject the rear as well as the side?",
+      "hist72",
+      "ylv laboratories · explanatory diagram · 1938"
+    ],
+    [
+      "US2237298",
+      "Bauer · Conversion of wave motion into electrical energy. First drawing sheet. Enlarge to inspect the original labels.",
+      "hist72",
+      "US patent 2237298 · Google Patents"
+    ],
+    [
+      "path-unidyne-55",
+      "Talker → Rear ports → Monitor. Where should a stage monitor go?",
+      "hist39x1",
+      "ylv laboratories · explanatory diagram · 1939"
+    ],
+    [
+      "path-fantasound",
+      "Optical tracks → Control tones → Speakers. Why record instructions as well as music?",
+      "hist40",
+      "ylv laboratories · explanatory diagram · 1940"
+    ],
+    [
+      "path-ac-bias",
+      "Speech plus bias → Head → Residual pattern. Why add a signal the listener should never hear?",
+      "hist87",
+      "ylv laboratories · explanatory diagram · 1941"
+    ],
+    [
+      "path-stereo-tape",
+      "Two inputs → Parallel tracks → Two outputs. What keeps two tape channels together?",
+      "hist70",
+      "ylv laboratories · explanatory diagram · 1942"
+    ],
+    [
+      "path-v-discs",
+      "Session → Pressing → Shipment. How do you send music where a broadcast cannot reach?",
+      "hist63",
+      "ylv laboratories · explanatory diagram · 1943"
+    ],
+    [
+      "path-rrg-r26",
+      "Reel → Slower tape → Head gap. What must a travelling recorder give up?",
+      "hist70",
+      "ylv laboratories · explanatory diagram · 1944"
+    ],
+    [
+      "path-altec-a4",
+      "Crossover → Bass and treble → Hall. Why split a cinema speaker in two?",
+      "hist45",
+      "ylv laboratories · explanatory diagram · 1945"
+    ],
+    [
+      "path-mullin-demo",
+      "Recording → Rewind → Replay. Could a recorded programme pass for live sound?",
+      "hist46",
+      "ylv laboratories · explanatory diagram · 1946"
+    ],
+    [
+      "path-point-transistor",
+      "Emitter → Germanium → Collector. Can a solid replace the heated valve?",
+      "hist47",
+      "ylv laboratories · explanatory diagram · 1947"
+    ],
+    [
+      "path-ampex-200a",
+      "Record head → Playback head → Monitor. What can an engineer hear before a reel ends?",
+      "hist48",
+      "ylv laboratories · explanatory diagram · 1948"
+    ],
+    [
+      "path-columbia-lp",
+      "Fine stylus → Tight spiral → Long side. How did a symphony fit on fewer sides?",
+      "hist51",
+      "ylv laboratories · explanatory diagram · 1948"
+    ],
+    [
+      "path-les-paul-lover",
+      "First part → New part → New master. Can one player perform an ensemble?",
+      "hist84",
+      "ylv laboratories · explanatory diagram · 1948"
+    ],
+    [
+      "path-rca-45",
+      "Stack → Spindle → Tonearm. Why make a smaller record after the LP?",
+      "hist49",
+      "ylv laboratories · explanatory diagram · 1949"
+    ],
+    [
+      "path-neumann-u47",
+      "Front capsule → Rear response → Pattern. How can one microphone change its listening direction?",
+      "hist57",
+      "ylv laboratories · explanatory diagram · 1949"
+    ],
+    [
+      "path-sony-g-type",
+      "Microphone → Paper tape → Replay. Who needed a machine heavier than a suitcase?",
+      "hist50",
+      "ylv laboratories · explanatory diagram · 1950"
+    ],
+    [
+      "path-rca-lp",
+      "Speed → Stylus → Programme. What did the format contest leave listeners with?",
+      "hist85",
+      "ylv laboratories · explanatory diagram · 1950"
+    ],
+    [
+      "path-kdka-election",
+      "Returns → Announcer → Aerial. Why listen to a voice reading numbers?",
+      "more100",
+      "ylv laboratories · explanatory diagram · 1920"
+    ],
+    [
+      "path-jazz-singer",
+      "Speech → Disc → Picture. Why does a spoken consonant expose a timing error?",
+      "more99",
+      "ylv laboratories · explanatory diagram · 1927"
+    ],
+    [
+      "path-pfleumer-paper",
+      "Paper → Coating → Head. Why separate the magnetic layer from the strip?",
+      "more98",
+      "ylv laboratories · explanatory diagram · 1928"
+    ],
+    [
+      "path-lacquer-disc",
+      "Blank → Cutter → Playback. How soon could a broadcaster hear a fresh disc?",
+      "more101",
+      "ylv laboratories · explanatory diagram · 1934"
     ]
   ],
   "refs": {
@@ -9014,6 +10624,370 @@ const DATA = {
     "tel84": [
       "AT&T · Events in Telephone History, 1974, entries for 1883 and 1884",
       "https://www.telephonecollectors.info/index.php/browse/document-repository/catalogs-manuals/bell-system-we/history-books-1/11178-att-events-in-telephone-history-1974-ocr-r/file#page=37"
+    ],
+    "hist0": [
+      "Nature · The Telegraphone, 1901",
+      "https://www.nature.com/articles/064183a0"
+    ],
+    "hist19": [
+      "Library of Congress · Recorded sound timeline",
+      "https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf"
+    ],
+    "hist1": [
+      "African American Performers on Early Sound Recordings, 1892 to 1916",
+      "https://www.loc.gov/collections/african-american-band-music/articles-and-essays/african-american-performers-1892-1916/"
+    ],
+    "hist66": [
+      "Library of Congress · History of the cylinder phonograph",
+      "https://www.loc.gov/static/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph.html"
+    ],
+    "hist3": [
+      "Marconi magnetic wireless detector",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co34836/marconi-magnetic-wireless-detector-serial-number"
+    ],
+    "hist4": [
+      "Science Museum Group · Fleming experimental valve",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co467863/one-of-flemings-first-thermionic-diode-valves-1889"
+    ],
+    "histu4": [
+      "Fleming · Rectification of alternating current",
+      "https://patents.google.com/patent/US803684A/en"
+    ],
+    "hist5x1": [
+      "Pathé's vertical groove",
+      "https://www.nfsa.gov.au/stories/articles/pathes-vertical-groove"
+    ],
+    "hist6x1": [
+      "Section 3 · Dating your phonograph",
+      "https://victor-victrola.com/started3.htm"
+    ],
+    "hist59": [
+      "Radio’s First Two Decades · Fessenden",
+      "https://www.worldradiohistory.com/BOOKSHELF-ARH/History/Radio%27s-First-Two-Decades-1987.pdf#page=34"
+    ],
+    "hist67": [
+      "Space telegraphy.",
+      "https://patents.google.com/patent/US879532A/en"
+    ],
+    "hist7": [
+      "The Saga of the Vacuum Tube · The Audion",
+      "https://tubes.mit.edu/6S917/_static/2024/resources/saga_of_tube.pdf#page=63"
+    ],
+    "hist8": [
+      "The Talking Machine World · Columbia announces double-faced discs",
+      "https://www.worldradiohistory.com/Archive-Talking-Machine/00s/Talking-Machine-1908-09.pdf#page=38"
+    ],
+    "hist60": [
+      "Edison Phonograph Monthly, Dec., 1908",
+      "https://npgallery.nps.gov/GetAsset/d4def728-c57e-44f7-a47f-46fe8b2375b6/original#page=129"
+    ],
+    "hist9": [
+      "Edison 'Fireside' phonograph, c.1909",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co117114/edison-fireside-phonograph-c-1909"
+    ],
+    "hist10": [
+      "Spirit of Radio",
+      "https://www.metopera.org/discover/articles/spirit-of-radio/"
+    ],
+    "hist11": [
+      "Sound and Science",
+      "https://soundandscience.net/artefacts/dictaphone-dictation-machine/"
+    ],
+    "hist65": [
+      "Bill Klinger · Cylinder records and preservation",
+      "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/klinger.pdf#page=5"
+    ],
+    "hist73": [
+      "History of the Edison Disc Phonograph",
+      "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/"
+    ],
+    "hist13": [
+      "Life of Thomas Alva Edison",
+      "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/biography/life-of-thomas-alva-edison/"
+    ],
+    "hist14": [
+      "Some Very Long Telephone Circuits of the Bell System",
+      "https://www.nokia.com/bell-labs/publications-and-media/publications/some-very-long-telephone-circuits-of-the-bell-system/"
+    ],
+    "hist15x1": [
+      "A brief history of electroacoustics, pt. 4 · Early moving coil loudspeakers",
+      "https://acousticsresearchcentre.no/a-brief-history-of-electroacoustics-pt-4-early-moving-coil-loudspeakers-2/"
+    ],
+    "hist86": [
+      "Telephone-transmitter",
+      "https://patents.google.com/patent/US1333744"
+    ],
+    "hist16": [
+      "The History of Condenser Microphones and Artifacts from the Shure Archives - Shure USA",
+      "https://www.shure.com/en-US/insights/the-history-of-condenser-microphones-and-artifacts-from-the-shure-archives"
+    ],
+    "histu16": [
+      "Wente · Condenser telephone transmitter",
+      "https://patents.google.com/patent/US1333744A/en"
+    ],
+    "hist17x1": [
+      "Livery stable blues",
+      "https://www.loc.gov/item/jukebox-186254/"
+    ],
+    "hista": [
+      "Library of Congress · Acoustical recording",
+      "https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/"
+    ],
+    "hist89": [
+      "Columbia University Libraries Online Exhibitions",
+      "https://exhibitions.library.columbia.edu/exhibits/show/jewels/themes/science/171"
+    ],
+    "hist68x1": [
+      "Edwin H. Armstrong, of Paris, France Method of Receiving High-Frequency Oscillations Patent # 1,342,885 Application filed Feb. 8, 1919 - Patented June 8, 1920 - IEEE Reach",
+      "https://reach.ieee.org/primary-sources/edwin-h-armstrong-of-paris-france-method-of-receiving-high-frequency-oscillations-patent-1342885-application-filed-feb-8-1919-patented-june-8-1920/"
+    ],
+    "histu18": [
+      "Armstrong · Receiving high frequency oscillations",
+      "https://patents.google.com/patent/US1342885A/en"
+    ],
+    "hist20": [
+      "First sound recording - the technology",
+      "https://benbeck.co.uk/firsts/1_Technology/sound1t.htm"
+    ],
+    "hist64": [
+      "Memories from the Mic",
+      "https://baseballhall.org/discover/baseball-history/memories-from-the-mic"
+    ],
+    "hist22": [
+      "Main part of Marconi 1.5KW transmitter from 2LO",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co8229226/main-part-of-marconi-15kw-transmitter-from-2lo"
+    ],
+    "hist23": [
+      "FIAF Technical Commission · Optical recording and Phonofilm",
+      "https://www.fiafnet.org/images/tinyUpload/2022/07/English-COMPLETO_1.pdf#page=141"
+    ],
+    "hist24x1": [
+      "Marconi-Sykes Magnetophone microphone",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co8355868/marconi-sykes-magnetophone-microphone-microphone"
+    ],
+    "hist25": [
+      "Encyclopedia of Recorded Sound · Victor Talking Machine Co.",
+      "https://www.worldradiohistory.com/BOOKSHELF-ARH/Radio-Programming/Encyclopedia-of-Recorded-Sound-in-the-United-States-Marco.pdf#page=796"
+    ],
+    "hist52": [
+      "Wildwood Flower",
+      "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Wildwood-Flower_Dooley.pdf#page=2"
+    ],
+    "hist53": [
+      "Page 10 — RADIO WORLD — June 20, 1925",
+      "https://www.worldradiohistory.com/Archive-Radio-World/20s/25/Radio-World-1925-Jun-20.pdf#page=10"
+    ],
+    "hist95": [
+      "BTH Type RK Loudspeaker",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co8355702/bth-type-rk-loudspeaker"
+    ],
+    "histu53": [
+      "Rice · Loudspeaker",
+      "https://patents.google.com/patent/US1707570A/en"
+    ],
+    "hist26": [
+      "THE TALKING MACHINE WORLD — August 15, 1926",
+      "https://www.worldradiohistory.com/Archive-Talking-Machine/20s/Talking-Machine-1926-08.pdf#page=156"
+    ],
+    "hist27": [
+      "Harold Black and the negative-feedback amplifier - IEEE Control Systems Magazine",
+      "https://www.vanderheem.info/Negative-Feedback_Harold-S-Black_1937.pdf#page=1"
+    ],
+    "hist97": [
+      "Feedback amplifier",
+      "https://technav.ieee.org/topic/feedback-amplifier/"
+    ],
+    "histu27": [
+      "Black · Wave translation system",
+      "https://patents.google.com/patent/US2102671A/en"
+    ],
+    "hist28": [
+      "Neumann Product History",
+      "https://www.neumann.com/en-gb/history-products/"
+    ],
+    "hist90": [
+      "Documenting Early Radio",
+      "https://www.otrr.org/FILES/Articles/Elizabeth%20McLeod/Documenting%20Early%20Radio.htm"
+    ],
+    "hist29x1": [
+      "Photophone theatre system by RCA — Resonant",
+      "https://livesoundhistory.com/equipment/rca-photophone"
+    ],
+    "hist29": [
+      "Short length of Photophone film",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co18625/short-length-of-photophone-film"
+    ],
+    "hist30": [
+      "Broadcasting in Britain · The BBC trial",
+      "https://www.worldradiohistory.com/UK/UK-Books/Broadcasting-in-Britain-1922-1972-Geddes-1972.pdf#page=17"
+    ],
+    "hist74": [
+      "Louis Blattner",
+      "https://collection.sciencemuseumgroup.org.uk/people/cp131282/louis-blattner"
+    ],
+    "hist88": [
+      "Improvements in and relating to sound-transmission, sound-recording and sound-reproducing systems",
+      "https://patents.google.com/patent/GB394325A/en"
+    ],
+    "hist31": [
+      "68  The Inventor of Stereo · The Life and Works of Alan Dower Blumlein",
+      "https://www.worldradiohistory.com/BOOKSHELF-ARH/Biography/The-Inventor-of-Stereo-Blumlein-Alexander-1999.pdf#page=86"
+    ],
+    "hist55": [
+      "Part 2 - RCA Program Transcription Album Discs (1931-33)",
+      "https://www.bsnpubs.com/stereoproject/rca33.html"
+    ],
+    "hist93": [
+      "RCA Types PB-31, PB-140, PB-144, 44-A, 44-B",
+      "https://www.coutant.org/pb31/index.html"
+    ],
+    "hist32": [
+      "AEA · RCA 44-A ribbon history",
+      "https://s3.amazonaws.com/sonicc/uploads/AEA-R44C-Mic-Owner-Manual.pdf#page=17"
+    ],
+    "hist33": [
+      "Behind the Tube · Armstrong and FM",
+      "https://www.worldradiohistory.com/BOOKSHELF-ARH/History/Behind-the-Tube-Inglis-1990.pdf#page=139"
+    ],
+    "hist96x4": [
+      "Radiosignaling",
+      "https://patents.google.com/patent/US1941069A/en"
+    ],
+    "hist56": [
+      "Electronics · Philadelphia to Washington, May 1933",
+      "https://www.worldradiohistory.com/Archive-Electronics/30s/Electronics-1933-05.pdf#page=4"
+    ],
+    "hist34": [
+      "News October–December 2024 - National Library Service for the Blind and Print Disabled (NLS)",
+      "https://www.loc.gov/nls/news-and-updates/quarterly-newsletter-news/news-october-december-2024/"
+    ],
+    "hist35": [
+      "Engel and Hammar · Magnetic tape history",
+      "https://www.aes.org/wp-content/uploads/2025/03/Engel_Hammar-Magnetic_Tape_History.pdf#page=3"
+    ],
+    "hist61": [
+      "Engel and Hammar · The Type C concert test",
+      "https://aes.org/wp-content/uploads/2025/03/Engel_Hammar-Magnetic_Tape_History.pdf#page=4"
+    ],
+    "hist37": [
+      "Pulse-code Modulation",
+      "https://www.comsoc.org/node/19016"
+    ],
+    "histu37": [
+      "Reeves · Electric signalling system",
+      "https://patents.google.com/patent/US2272070A/en"
+    ],
+    "hist78": [
+      "A journey through 100 years of beyerdynamic",
+      "https://blog-en.beyerdynamic.com/time-travel-100-years-beyerdynamic/"
+    ],
+    "hist72": [
+      "Conversion of wave motion into electrical energy",
+      "https://patents.google.com/patent/US2237298A/en"
+    ],
+    "hist38": [
+      "Shure · The Unidyne Story",
+      "https://content-files.shure.com/KnowledgeBaseFiles/shure-the-unidyne-story.pdf#page=26"
+    ],
+    "hist39x1": [
+      "100 Years of Extraordinary Sound - Shure USA",
+      "https://www.shure.com/en-US/about-us/history"
+    ],
+    "hist39": [
+      "The History of Moving Coil Dynamic Microphones from the Shure Archives - Shure USA",
+      "https://info.shure.com/en-US/insights/the-history-of-moving-coil-dynamic-microphones-and-artifacts-from-the-shure-archives"
+    ],
+    "hist40": [
+      "Radio-Craft · Theatre sound and Fantasound",
+      "https://www.worldradiohistory.com/Archive-Radio-Craft/1940s/Radio-Craft-1941-02.pdf#page=49"
+    ],
+    "hist87": [
+      "Friedrich Engel · The 1941 demonstration",
+      "https://www.fktg.org/sites/default/files/musik_abgrund.pdf#page=1"
+    ],
+    "hist81": [
+      "McKnight and McKnight · Independent discoveries of AC bias",
+      "https://aes.org/aeshc/pdf/mcknight_some-popular-misconceptions.pdf#page=1"
+    ],
+    "hist70": [
+      "Audio Engineering Society · German broadcasting and magnetic recording",
+      "https://aes.org/publications/elibrary/elibrary-page/?id=4778"
+    ],
+    "hist63": [
+      "War, Vinyl and Print · Music for the Troops during World War II",
+      "https://www.neh.gov/divisions/research/featured-project/war-vinyl-and-print-music-the-troops-during-world-war-ii"
+    ],
+    "hist43": [
+      "Guide to Vintage Audio Formats",
+      "https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/vintage-audio-formats-and-equiment-information/guide-to-vintage-audio-formats/"
+    ],
+    "hist45": [
+      "Lansing Heritage · Altec Lansing",
+      "https://www.audioheritage.org/html/history/lansing/altec.htm"
+    ],
+    "hist46": [
+      "Jack Mullin · Tape recording recollections",
+      "https://durenberger.com/wp-content/uploads/2019/11/JACK-MULLIN-VIEWS.pdf#page=2"
+    ],
+    "hist47": [
+      "1947 · Invention of the Point-Contact Transistor",
+      "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/?trk=article-ssr-frontend-pulse_little-text-block"
+    ],
+    "hist48": [
+      "HISTORY OF THE EARLY DAYS OF AMPEX CORPORATION",
+      "https://www.ampex.com/wp-content/uploads/2023/08/History-of-the-Early-Days-of-Ampex.pdf#page=4"
+    ],
+    "hist51": [
+      "Inside the Archival Box · The First Long-Playing Disc",
+      "https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/"
+    ],
+    "hist84": [
+      "Les Paul Foundation · Recording timeline",
+      "https://www.les-paul.com/wp-content/uploads/2021/05/Les-Pauls-Living-Timeline.pdf#page=4"
+    ],
+    "hist69": [
+      "How High the Moon",
+      "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf#page=3"
+    ],
+    "hist49": [
+      "The Henry Ford · RCA 45 rpm changer",
+      "https://www.thehenryford.org/collections/explore/artifact/172093"
+    ],
+    "hist57": [
+      "U 47 - Switchable Condenser Microphone",
+      "https://www.neumann.com/en-gb/products/historical/u-47"
+    ],
+    "hist50": [
+      "Product & Technology Milestones−Home Audio - Sony Group Portal",
+      "https://www.sony.com/en/SonyInfo/CorporateInfo/History/sonyhistory-a.html"
+    ],
+    "hist85": [
+      "RCA Victor LPM-1 Series",
+      "https://www.friktech.com/labels/LPM1to99.pdf#page=2"
+    ],
+    "more98": [
+      "Computer History Museum · From paper to coated tape",
+      "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/"
+    ],
+    "more99": [
+      "Library of Congress · The Jazz Singer",
+      "https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/?loclr=blogcop"
+    ],
+    "more100": [
+      "Library of Congress · KDKA election coverage",
+      "https://www.loc.gov/static/portals/about/documents/gazette/43_Gazette_111320_web.pdf#page=1"
+    ],
+    "more101": [
+      "Library of Congress · Recording and preservation history",
+      "https://www.loc.gov/static/programs/national-recording-preservation-plan/publications-and-reports/documents/pub148.pdf#page=26"
+    ],
+    "more102": [
+      "Sony · Developing a paper recording tape",
+      "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/1-02.html"
+    ],
+    "more103": [
+      "Library of Congress · Les Paul’s recording process",
+      "https://blogs.loc.gov/loc/2019/12/les-paul-inventing-modern-sound/"
     ]
   },
   "stories": [
@@ -9736,6 +11710,964 @@ const DATA = {
         "The recording has another direction of motion. In a vertical cut, rapid changes in the depth of the floor move the point and excite the diaphragm. The mounting has to accommodate slow sideways drift while still transmitting those quicker vertical movements."
       ],
       "related": 19
+    },
+    {
+      "slug": "paris-wire",
+      "heading": "How can a smooth wire remember a voice?",
+      "body": [
+        "Pass a varying telephone current through a coil on an iron core. The field near its tip follows the voice. Relative motion between that tip and the steel leaves a sequence of magnetized regions.",
+        "Connect the winding to a receiver for the return pass. A rapid change of flux induces a larger voltage than a slow one. Stop halfway and the stored message stays put while the voltage falls away."
+      ],
+      "related": 55,
+      "stages": [
+        "Voice",
+        "Wire",
+        "Earpiece"
+      ]
+    },
+    {
+      "slug": "victor-company",
+      "heading": "Why sell records alongside the machine?",
+      "body": [
+        "In the lateral system the walls steer the point sideways. In the factory a raised metal counterpart of the groove can press the same path into many softened blanks.",
+        "At home the stylus pushes a diaphragm. The spring motor supplies the energy lost to friction and to making sound. An inexpensive copy still needs a steady motor and a suitable pickup."
+      ],
+      "related": 38,
+      "stages": [
+        "Master",
+        "Stamper",
+        "Pressing"
+      ]
+    },
+    {
+      "slug": "gold-moulded",
+      "heading": "Why is a gold record black?",
+      "body": [
+        "A thin conducting deposit on the wax original let metal build up over its surface. Separating the two left a mould with fine ridges on the inside where the original had grooves.",
+        "Fresh material took the impression of the ridges. Contraction during cooling gave the cylinder clearance for removal. The manufacturing step replaced a succession of mechanical dubbing passes."
+      ],
+      "related": 75,
+      "stages": [
+        "Wax master",
+        "Metal shell",
+        "Black wax"
+      ]
+    },
+    {
+      "slug": "magnetic-detector",
+      "heading": "Why keep a radio detector moving?",
+      "body": [
+        "A clockwork drive carries iron strands through the fields of permanent magnets. Magnetization lags behind the applied field. A burst from the aerial winding can provoke a sudden rearrangement.",
+        "A second winding picks up the rapid change and sends a pulse to the headphones. Compare Poulsen’s recording wire. In this circuit the operator listens immediately and the band goes round again."
+      ],
+      "related": 81,
+      "stages": [
+        "Aerial",
+        "Iron band",
+        "Headphones"
+      ]
+    },
+    {
+      "slug": "fleming-valve",
+      "heading": "What can current in one direction reveal?",
+      "body": [
+        "Heat a filament in an evacuated envelope. Electrons can escape its surface. A positive collecting plate attracts them. Reverse the voltage and the cold plate supplies very few electrons for a return journey.",
+        "The resulting current pulses all point the same way. A following circuit can smooth over individual radio cycles while retaining slower variations in their strength."
+      ],
+      "related": 77,
+      "stages": [
+        "Filament",
+        "Plate",
+        "Detector"
+      ]
+    },
+    {
+      "slug": "pathe-sapphire",
+      "heading": "Why might a needle be the wrong shape?",
+      "body": [
+        "In a vertical cut the bottom rises and falls under the ball. The reproducer must let that motion reach the diaphragm. A conventional lateral sound box expects its main movement across the groove.",
+        "Imagine following the same spiral at two radii. At constant rotational speed the outer turn carries more surface past the point each second. On a centre-start side the available length per note increases as the performance goes on."
+      ],
+      "related": 23,
+      "stages": [
+        "Deep cut",
+        "Sapphire",
+        "Diaphragm"
+      ]
+    },
+    {
+      "slug": "internal-horn",
+      "heading": "What did the cabinet doors control?",
+      "body": [
+        "The stylus moves a diaphragm in the sound box. The hollow arm conducts pressure changes towards a passage whose cross section increases on its way to the cabinet front.",
+        "A larger exit helps transfer motion to the room air. Partly closing it reflects some energy back into the passage. Nothing about that adjustment changes how far the needle travels in its groove."
+      ],
+      "related": 82,
+      "stages": [
+        "Sound box",
+        "Tapered duct",
+        "Doors"
+      ]
+    },
+    {
+      "slug": "brant-rock",
+      "heading": "Why replace a train of sparks?",
+      "body": [
+        "An alternator produced rapid, regular cycles. Changes at the microphone varied the size of successive cycles. The envelope connecting their peaks followed the much slower voice vibration.",
+        "At the receiving end a detector converted that changing envelope back to an audio current. A strong carrier alone could occupy the receiver without producing an intelligible word."
+      ],
+      "related": 85,
+      "stages": [
+        "Alternator",
+        "Voice level",
+        "Aerial"
+      ]
+    },
+    {
+      "slug": "audion-grid",
+      "heading": "What did a third electrode buy?",
+      "body": [
+        "Make the grid more negative relative to the filament and fewer electrons pass. Let it become less negative and plate current rises. A load in the plate circuit converts the changing flow into a voltage.",
+        "The power supply provides the extra energy. Later amplifier stages could repeat this operation to drive a cutter or a loudspeaker. A receiver adjusted merely to detect a station need not deliver faithful amplification."
+      ],
+      "related": 85,
+      "stages": [
+        "Filament",
+        "Grid",
+        "Plate"
+      ]
+    },
+    {
+      "slug": "columbia-double",
+      "heading": "Where could another performance fit?",
+      "body": [
+        "A press can close two different stampers around one charge of material. Both faces acquire an independent spiral. The two masters can carry different performers, dates and matrix numbers.",
+        "The listener now turns the carrier over. In the factory a decision about which masters to pair determines what the purchaser takes home. A cracked disc can lose both selections at once."
+      ],
+      "related": 82,
+      "stages": [
+        "Side A",
+        "Press",
+        "Side B"
+      ]
+    },
+    {
+      "slug": "wax-amberol",
+      "heading": "How could the same cylinder hold twice as much?",
+      "body": [
+        "At 160 revolutions per minute, 320 turns last two minutes. Give the same axial length 640 turns and it lasts four. The surface still travels around the mandrel at essentially the same speed.",
+        "The carriage must advance only half as far per turn. Changing the motor alone would slow the music and lower pitch. Matching the feed and point preserves timing."
+      ],
+      "related": 83,
+      "stages": [
+        "Two minutes",
+        "Finer feed",
+        "Four minutes"
+      ]
+    },
+    {
+      "slug": "fireside-feed",
+      "heading": "How can two record standards share a drive?",
+      "body": [
+        "Count the mandrel turns needed to carry the head an inch. A two-minute cylinder needs roughly 100. A four-minute cylinder needs roughly 200. The feed mechanism sets that relationship.",
+        "A compatible reproducer must also fit the narrower groove. A selector changes how fast the carriage walks along the bed. It cannot make a large stylus tip smaller."
+      ],
+      "related": 91,
+      "stages": [
+        "Mandrel",
+        "Gear ratio",
+        "Carriage"
+      ]
+    },
+    {
+      "slug": "met-opera",
+      "heading": "Could a theatre reach listeners outside its walls?",
+      "body": [
+        "In a hall the listener can turn towards a singer. At a remote receiver the listener inherits the balance at the microphone. A loud instrument close to that microphone can cover a more distant voice.",
+        "The signal then has to modulate a transmitter and survive reception. A receiver that can pick out speech may lose much of the harmonic detail that distinguishes two instruments playing the same note."
+      ],
+      "related": 88,
+      "stages": [
+        "Stage",
+        "Microphone",
+        "Aerial"
+      ]
+    },
+    {
+      "slug": "dictation-cylinder",
+      "heading": "What did an office need from replay?",
+      "body": [
+        "The speaker moves a recording diaphragm through a speaking tube. A cutter follows the turning wax and leaves the words in its surface. The cylinder can then move to a second desk.",
+        "A typist needs to pause after a phrase, return to an unclear name and resume at the right word. These short movements make access to the groove as important as the total playing time."
+      ],
+      "related": 25,
+      "stages": [
+        "Dictation",
+        "Wax groove",
+        "Transcript"
+      ]
+    },
+    {
+      "slug": "blue-amberol",
+      "heading": "What if the fine track had a tougher skin?",
+      "body": [
+        "A moulded celluloid surface carries the modulation. An inner plaster support gives the thin shell its shape. A diamond stylus can follow repeated changes in depth without cutting a fresh path on every pass.",
+        "A strong outer surface does not guarantee an accurate cylinder. If the support loses its circular shape, even steady rotation can give the head a distracting rise and fall once per turn."
+      ],
+      "related": 91,
+      "stages": [
+        "Plaster core",
+        "Celluloid",
+        "Point"
+      ]
+    },
+    {
+      "slug": "diamond-disc",
+      "heading": "Why drive the arm from the motor?",
+      "body": [
+        "Separate two movements. The motor carries the head gradually across the disc. At the same time a diamond follows much faster rises and falls in the bottom of the groove.",
+        "A typical lateral machine lets the spiral walls carry the arm towards the centre. Matching dimensions and rotational speed alone cannot make those two systems interchangeable."
+      ],
+      "related": 86,
+      "stages": [
+        "Feed screw",
+        "Diamond",
+        "Vertical cut"
+      ]
+    },
+    {
+      "slug": "kinetophone-1913",
+      "heading": "How could a voice stay with a projected face?",
+      "body": [
+        "A mechanical connection links the projector and cylinder drive. The operator must align a starting picture with the corresponding point on the recording. Equal running rates then preserve that initial offset.",
+        "Imagine losing eight frames in a repair. At an illustrative sixteen frames per second the picture now reaches every later gesture half a second early. A speed adjustment treats a different problem."
+      ],
+      "related": 40,
+      "stages": [
+        "Projection",
+        "Drive link",
+        "Cylinder"
+      ]
+    },
+    {
+      "slug": "transcontinental",
+      "heading": "Why amplify along the way?",
+      "body": [
+        "Copper loses energy and its distributed capacitance makes the loss depend on frequency. Loading coils help shape the line’s response. Repeaters use local power to replace lost signal.",
+        "Consider three stages that each weaken a consonant more than a vowel. Those small differences accumulate, even if the overall level is restored. A useful repeater must preserve balance as well as volume."
+      ],
+      "related": 78,
+      "stages": [
+        "Copper line",
+        "Repeater",
+        "Next span"
+      ]
+    },
+    {
+      "slug": "magnavox-park",
+      "heading": "How can a small coil address a crowd?",
+      "body": [
+        "Run the speech current through a coil in a magnetic gap. The current and field exert a force. Reverse the current and the force reverses. A diaphragm attached to the coil follows that motion.",
+        "The narrow throat loads the diaphragm. An expanding passage couples it to a broad mouth, helping transfer energy into the air. The electrical source supplies the power the speaker’s lungs could never deliver alone."
+      ],
+      "related": 70,
+      "stages": [
+        "Microphone",
+        "Voice coil",
+        "Horn"
+      ]
+    },
+    {
+      "slug": "wente-condenser",
+      "heading": "Can a microphone work without touching contacts?",
+      "body": [
+        "For a simple air gap the capacitance is proportional to plate area divided by separation. As sound presses the diaphragm closer, capacitance rises. If charge changes little over a cycle, the voltage falls.",
+        "A high resistance lets the charge adjust slowly. A nearby amplifier then senses the tiny rapid voltage changes without discharging the capsule. Air trapped behind the diaphragm also damps its motion."
+      ],
+      "related": 67,
+      "stages": [
+        "Membrane",
+        "Air gap",
+        "Backplate"
+      ]
+    },
+    {
+      "slug": "livery-stable",
+      "heading": "Who mixed the instruments before a mixing desk?",
+      "body": [
+        "Cornet, clarinet, trombone, piano and percussion deliver different amounts of energy to a recording horn. Moving one musician changes the proportion of that instrument in the combined pressure at the throat.",
+        "The diaphragm and cutter must respond to the sum. A transient that drives the cutter too far compromises everything sounding at that instant. Electrical microphones would later loosen the link between placement and available cutting power."
+      ],
+      "related": 87,
+      "stages": [
+        "Ensemble",
+        "Horn",
+        "Wax master"
+      ]
+    },
+    {
+      "slug": "superheterodyne",
+      "heading": "Why tune by changing frequency twice?",
+      "body": [
+        "Mix an illustrative 1,000 kHz station with a local oscillation at 1,455 kHz. A nonlinear element produces sum and difference components. A filter passes the difference at 455 kHz, carrying the programme variations with it.",
+        "A station at 1,910 kHz also differs from the oscillator by 455 kHz. Once both have reached that filter they are difficult to separate. Selection must begin before mixing."
+      ],
+      "related": 85,
+      "stages": [
+        "Station",
+        "Mixer",
+        "Fixed filter"
+      ]
+    },
+    {
+      "slug": "gennett-lateral",
+      "heading": "Who could make records for an existing player?",
+      "body": [
+        "Trace one groove from above. The centre line wanders across the spiral while its nominal depth stays nearly steady. A needle following the walls rocks the pickup sideways.",
+        "A listener with a compatible sound box could now buy programmes from an additional supplier. That gave a legal dispute about a mechanical movement consequences for the music available in shops."
+      ],
+      "related": 23,
+      "stages": [
+        "Side cut",
+        "Needle",
+        "Sound box"
+      ]
+    },
+    {
+      "slug": "abbey-recording",
+      "heading": "How could a ceremony reach a cutting lathe?",
+      "body": [
+        "With a microphone at the event, a cable can carry an electrical representation to the recording apparatus. The physical locations of pickup and cutting are no longer inseparable.",
+        "Sound reflected from a long stone interior reaches the microphone after the direct voice. Delay and overlap soften the boundaries between syllables. Moving a microphone can do something a louder amplifier cannot."
+      ],
+      "related": 100,
+      "stages": [
+        "Abbey",
+        "Microphone",
+        "Cutter"
+      ],
+      "listening": true
+    },
+    {
+      "slug": "kdka-baseball",
+      "heading": "What does a microphone miss at a ball game?",
+      "body": [
+        "A hit makes a sharp sound, but its sound cannot tell a listener which runner reached base. Arlin translated visual events into language. The telephone transmitter then converted those words into a changing current.",
+        "Moving the pickup close to the commentator favours his voice over the surrounding crowd. The same choice can weaken the listener’s sense of being among the spectators."
+      ],
+      "related": 93,
+      "stages": [
+        "Commentator",
+        "Telephone",
+        "Station"
+      ]
+    },
+    {
+      "slug": "london-2lo",
+      "heading": "How can one studio serve thousands of receivers?",
+      "body": [
+        "Audio from the studio controls the amplitude of a much faster oscillation. The aerial radiates a wave whose envelope carries the music. Each home receiver selects that carrier and detects the slower variation.",
+        "Doubling the number of listeners does not require twice the transmitter output. A telephone exchange, in contrast, has to establish a path for each conversation."
+      ],
+      "related": 88,
+      "stages": [
+        "Studio",
+        "Transmitter",
+        "Listeners"
+      ]
+    },
+    {
+      "slug": "phonofilm",
+      "heading": "How can film carry the voice as well as the face?",
+      "body": [
+        "A microphone and electrical circuit vary the exposing light. As film moves, successive instants occupy successive short lengths of the track. A dark patch later passes less reading light than a pale one.",
+        "A narrow slit isolates a short interval. A photocell converts the transmitted light to current. A wide slit averages several rapid changes together and loses high frequencies."
+      ],
+      "related": 17,
+      "stages": [
+        "Light level",
+        "Film density",
+        "Photocell"
+      ]
+    },
+    {
+      "slug": "nightingale",
+      "heading": "How do you pick up a bird beside a cello?",
+      "body": [
+        "A moving conductor in a magnetic field develops a voltage. Attach the conductor to a diaphragm and sound supplies that motion. This reverses the energy conversion in a moving-coil loudspeaker.",
+        "Place the microphone closer to the cello and the player gains level relative to the garden. Move it away and the balance shifts towards the surrounding space. There is no separate channel for the bird."
+      ],
+      "related": 99,
+      "stages": [
+        "Garden",
+        "Moving coil",
+        "Line"
+      ]
+    },
+    {
+      "slug": "orthophonic",
+      "heading": "How can a long horn fit a cabinet?",
+      "body": [
+        "Follow the air path from the small sound box towards the outlet. The area grows along the path. Folding preserves much of the length while limiting the external dimensions.",
+        "The taper helps a small, relatively stiff diaphragm transfer energy into a large volume of air. Tight bends and the finite mouth affect that transfer. Cabinet height alone tells little about the distance travelled inside."
+      ],
+      "related": 87,
+      "stages": [
+        "Sound box",
+        "Folded path",
+        "Mouth"
+      ]
+    },
+    {
+      "slug": "electric-cut",
+      "heading": "Why separate listening from cutting?",
+      "body": [
+        "A capsule makes a small voltage. An amplifier draws energy from a power supply to deliver a larger signal to a magnetic cutter. The cutter translates it back into motion in the wax.",
+        "For a fixed peak cutting velocity, halving frequency doubles the required excursion. Deep bass can therefore crowd adjacent grooves. Level and frequency balance have to be chosen together."
+      ],
+      "related": 101,
+      "stages": [
+        "Microphone",
+        "Amplifier",
+        "Cutter"
+      ]
+    },
+    {
+      "slug": "rice-kellogg",
+      "heading": "Can a cone move room air directly?",
+      "body": [
+        "The coil sits in a narrow magnetic gap. Current in the winding produces an axial force that reverses with the current. The cone follows while its suspension keeps the coil centred.",
+        "When the front compresses air the rear produces a rarefaction. If both reach the listener by nearly equal paths, their pressures cancel. A panel lengthens the path around the edge."
+      ],
+      "related": 99,
+      "stages": [
+        "Current",
+        "Voice coil",
+        "Cone"
+      ]
+    },
+    {
+      "slug": "vitaphone",
+      "heading": "How can a disc last a whole reel?",
+      "body": [
+        "The operator lines up a frame and places the pickup at a specified start. Linked operation keeps the disc and film advancing at their intended ratio. The timing depends on both starting position and rate.",
+        "At 33⅓ rpm one revolution lasts 1.8 seconds. Jumping a single groove can therefore move a sound nearly two seconds away from its picture even if both motors run perfectly."
+      ],
+      "related": 97,
+      "stages": [
+        "Start mark",
+        "Disc motor",
+        "Projector"
+      ]
+    },
+    {
+      "slug": "negative-feedback",
+      "heading": "Why give up some amplification?",
+      "body": [
+        "Suppose the forward gain is 100 and the return fraction is 0.09. Closed-loop gain is 100 divided by the sum of 1 and 9, or 10. Double the forward gain and the result only rises to about 10.53.",
+        "The circuit trades spare gain for consistency. It can also reduce distortion introduced inside the loop when adequate gain remains. It cannot repair distortion already present in the source."
+      ],
+      "related": 98,
+      "stages": [
+        "Input difference",
+        "Gain",
+        "Return path"
+      ]
+    },
+    {
+      "slug": "neumann-bottle",
+      "heading": "Why put a valve in the microphone?",
+      "body": [
+        "A tiny change in charge on a small capacitance can produce a useful voltage. Put a long cable directly across that capacitance and the same charge change produces a smaller voltage.",
+        "The nearby valve presents a light electrical load to the capsule. The following circuit can drive the cable more effectively. The conspicuous bottle houses more than the part exposed to sound."
+      ],
+      "related": 100,
+      "stages": [
+        "Capsule",
+        "Valve",
+        "Cable"
+      ]
+    },
+    {
+      "slug": "radio-transcription",
+      "heading": "Could a station schedule a performance twice?",
+      "body": [
+        "A studio performance became a disc that could be distributed. At the station a pickup converted the groove into a signal suitable for the broadcast chain. The same material could reach several markets on different days.",
+        "The recorded duration is now fixed. A station can plan the next announcement precisely, provided the turntable runs at the intended speed. A one percent error can move a ten-minute ending by roughly six seconds."
+      ],
+      "related": 106,
+      "stages": [
+        "Studio master",
+        "Local disc",
+        "Airtime"
+      ]
+    },
+    {
+      "slug": "photophone-film",
+      "heading": "Can width carry what grey once carried?",
+      "body": [
+        "An oscillating optical element moves the edge of an image on the recording film. On a print the clear part of the track grows and shrinks. The film must travel steadily past the sound head.",
+        "A fixed slit admits one narrow slice of track. Twice as much clear width admits roughly twice as much light under uniform illumination. The electrical circuit removes the steady component and amplifies the variations."
+      ],
+      "related": 107,
+      "stages": [
+        "Mirror",
+        "Clear width",
+        "Photocell"
+      ]
+    },
+    {
+      "slug": "blattnerphone",
+      "heading": "Could broadcasting escape the short disc side?",
+      "body": [
+        "The strip itself carries the magnetic pattern. The machine pulls it past a head, storing rapid changes over short distances. Reading those distances at a different speed changes the pitch.",
+        "As one spool empties and the other fills, a turn represents a different length on each. The drive must regulate the passing strip as well as maintain enough tension to keep it near the head."
+      ],
+      "related": 81,
+      "stages": [
+        "Steel strip",
+        "Head",
+        "Reel"
+      ]
+    },
+    {
+      "slug": "blumlein",
+      "heading": "How can a single stylus carry two signals?",
+      "body": [
+        "A stylus has two independent directions of travel in the plane across the groove. In a diagonal system each channel acts along its own tilted axis. Equal in-phase channels combine into sideways motion and opposing channels into vertical motion.",
+        "An ideal lateral pickup hears the common component. A two-axis pickup can recover the differences as well. Excessive low-frequency difference demands deep vertical travel and can compromise tracking."
+      ],
+      "related": 73,
+      "stages": [
+        "Left and right",
+        "Two axes",
+        "One groove"
+      ],
+      "listening": true
+    },
+    {
+      "slug": "program-transcription",
+      "heading": "Why did slow discs reach homes twice?",
+      "body": [
+        "At the same radius, a 33⅓ rpm groove travels about 43 percent as fast as a 78 rpm groove. A given note has the same number of cycles per second. Each cycle must therefore fit into less than half the length.",
+        "The inner turns pose the hardest test because the circumference is smallest there. Groove geometry, stylus shape and surface quality all matter alongside the nominal speed."
+      ],
+      "related": 112,
+      "stages": [
+        "Slow turn",
+        "Fine spacing",
+        "Long side"
+      ]
+    },
+    {
+      "slug": "rca-ribbon",
+      "heading": "Why can a loud sound vanish at the side?",
+      "body": [
+        "A wave from the front reaches one face first. A wave from the rear reverses the order and the voltage polarity. A wave arriving exactly from the side applies nearly equal pressure to both faces.",
+        "The result approaches a figure of eight. Place two voices opposite each other for strong pickup or point the side towards an unwanted instrument. Room reflections can fill the ideal null."
+      ],
+      "related": 100,
+      "stages": [
+        "Front pressure",
+        "Ribbon",
+        "Rear pressure"
+      ],
+      "listening": true
+    },
+    {
+      "slug": "armstrong-fm",
+      "heading": "Can a receiver discard changes in level?",
+      "body": [
+        "On an amplitude-modulated wave, clipping the peaks would destroy information. On an ideal FM wave the message survives in the changing time between cycles. A limiter removes much of the unwanted variation in height.",
+        "A frequency discriminator then turns departures above and below the centre frequency into positive and negative output. Wider excursions can improve noise performance if the receiver admits the needed bandwidth."
+      ],
+      "related": 106,
+      "stages": [
+        "Audio",
+        "Deviation",
+        "Detector"
+      ]
+    },
+    {
+      "slug": "orchestra-lines",
+      "heading": "Why install a centre loudspeaker?",
+      "body": [
+        "Picture a sound source passing from left to right. Its changing balance at three pickup positions controls loudspeakers in corresponding positions in the second hall. The centre channel gives centrally placed sounds a physical anchor.",
+        "Each hall adds its own reflections. The audience hears a combination of the recorded perspective, the transmission paths and the receiving room. More channels do not erase the second room."
+      ],
+      "related": 118,
+      "stages": [
+        "Stage",
+        "Three lines",
+        "Hall"
+      ]
+    },
+    {
+      "slug": "talking-books",
+      "heading": "How much of a chapter fits before a turn?",
+      "body": [
+        "A slower turntable lets the same number of groove turns last longer. With speech, a publisher can give priority to intelligible consonants and a consistent voice level when choosing the recorded bandwidth.",
+        "Reducing side changes helps continuity. Yet a page number has no automatic counterpart on a continuous spiral. The case, labels and sequence are functional parts of this reading system."
+      ],
+      "related": 119,
+      "stages": [
+        "Narrator",
+        "Long side",
+        "Reader"
+      ]
+    },
+    {
+      "slug": "magnetophon",
+      "heading": "Why put magnetic material on a backing?",
+      "body": [
+        "A changing current in the record winding produces a field across a narrow head gap. Particles passing through the field retain a pattern. A playback gap senses the changing flux as the tape passes again.",
+        "A capstan controls linear travel. The take-up reel turns more slowly as its radius grows. If the reel alone set the speed at constant rpm, the pitch of a long note would drift through the programme."
+      ],
+      "related": 117,
+      "stages": [
+        "Oxide layer",
+        "Head gap",
+        "Take-up"
+      ]
+    },
+    {
+      "slug": "beecham-tape",
+      "heading": "What does an orchestra reveal about tape?",
+      "body": [
+        "A steady note exposes variations in transport speed. A pause exposes the background noise. A rapid crescendo tests the headroom between an adequate signal and magnetic overload.",
+        "Raising the recording level helps the quiet passage sit above the noise floor. The same change leaves less room for a loud peak. This compromise made improvements to the magnetization process especially valuable."
+      ],
+      "related": 124,
+      "stages": [
+        "Orchestra",
+        "Tape",
+        "Replay"
+      ]
+    },
+    {
+      "slug": "reeves-pcm",
+      "heading": "Can a repeater rebuild a signal rather than amplify its errors?",
+      "body": [
+        "In a simple binary example three bits distinguish eight levels. Assign a sample to the nearest level and transmit its code. A receiver builds a stepped approximation and smooths it with a filter.",
+        "A small disturbance that leaves the code readable can disappear at a repeater. A mistaken high-order bit, however, can create a large amplitude error. Filtering before sampling is also necessary to keep high frequencies from folding into the speech band."
+      ],
+      "related": 98,
+      "stages": [
+        "Samples",
+        "Numbers",
+        "Pulses"
+      ],
+      "listening": true
+    },
+    {
+      "slug": "dt48",
+      "heading": "What changes when the room is only centimetres wide?",
+      "body": [
+        "The current produces force on a coil attached to a diaphragm. Instead of moving enough air for a hall, the diaphragm changes pressure in a small cavity next to the ear.",
+        "A leak lets slow pressure changes escape. High frequencies interact with the shape of the ear and reflections inside the cup. Measuring a loose driver in air cannot predict the whole listening response."
+      ],
+      "related": 111,
+      "stages": [
+        "Coil",
+        "Diaphragm",
+        "Ear cavity"
+      ]
+    },
+    {
+      "slug": "uniphase",
+      "heading": "How can a microphone reject the rear as well as the side?",
+      "body": [
+        "A wave from behind reaches the rear inlet first. Delay that short route internally and it can arrive at the back of the diaphragm at the same time as the external wave reaches the front. Their forces largely cancel.",
+        "From the front the external path to the rear port adds to the internal delay. The two pressures now differ, so the diaphragm moves. Port spacing and acoustic resistance set the result."
+      ],
+      "related": 120,
+      "stages": [
+        "Front inlet",
+        "Rear delay",
+        "Diaphragm"
+      ]
+    },
+    {
+      "slug": "unidyne-55",
+      "heading": "Where should a stage monitor go?",
+      "body": [
+        "Face the pickup towards the talker and aim its less sensitive rear towards the return loudspeaker. Less of the amplified sound enters the microphone on the next pass.",
+        "At a frequency where the signal returns in phase and strong enough to sustain itself, the loop can whistle. Moving the microphone or loudspeaker changes that return path as well as the apparent level."
+      ],
+      "related": 128,
+      "stages": [
+        "Talker",
+        "Rear ports",
+        "Monitor"
+      ]
+    },
+    {
+      "slug": "fantasound",
+      "heading": "Why record instructions as well as music?",
+      "body": [
+        "Recorded control tones could be separated by frequency. Their levels operated gain controls in the playback chain. A quiet passage could travel on film at a useful recorded level and then be reduced in the theatre.",
+        "Multiple output channels also let a source shift apparent position by changing the level balance. A separate sound carrier had to remain aligned with the picture throughout."
+      ],
+      "related": 122,
+      "stages": [
+        "Optical tracks",
+        "Control tones",
+        "Speakers"
+      ]
+    },
+    {
+      "slug": "ac-bias",
+      "heading": "Why add a signal the listener should never hear?",
+      "body": [
+        "Superimpose a rapid alternating current on the audio in the record head. A particle leaving the gap encounters reversals that become gradually weaker as it moves away. The slower audio component shifts the balance between them.",
+        "The remaining magnetization can now follow small audio changes more smoothly. Bias is applied during recording. Adding a whistle during playback cannot restore information a poorly biased recording missed."
+      ],
+      "related": 125,
+      "stages": [
+        "Speech plus bias",
+        "Head",
+        "Residual pattern"
+      ]
+    },
+    {
+      "slug": "stereo-tape",
+      "heading": "What keeps two tape channels together?",
+      "body": [
+        "Two head gaps laid down parallel magnetic patterns along one strip. Both tracks encounter the same transport and the same physical splice. This removes the need to start two independent machines together.",
+        "Alignment across the width remains critical. A small timing difference has a greater effect at high frequency. Summing misaligned channels can cancel part of a recording that sounded clear through either channel alone."
+      ],
+      "related": 118,
+      "stages": [
+        "Two inputs",
+        "Parallel tracks",
+        "Two outputs"
+      ]
+    },
+    {
+      "slug": "v-discs",
+      "heading": "How do you send music where a broadcast cannot reach?",
+      "body": [
+        "A pressed groove required no radio reception. A listener supplied the drive and pickup at the destination. A tougher pressing material could reduce the loss of whole discs during shipping.",
+        "A more resilient material still has a delicate groove. An abrasive point or excess force can damage the modulation even when the disc survives a fall. Mechanical durability and replay life are separate tests."
+      ],
+      "related": 90,
+      "stages": [
+        "Session",
+        "Pressing",
+        "Shipment"
+      ]
+    },
+    {
+      "slug": "rrg-r26",
+      "heading": "What must a travelling recorder give up?",
+      "body": [
+        "At that speed a 1 kHz tone occupies about 0.18 millimetres per cycle. A 10 kHz tone occupies just 0.018 millimetres. The playback head has to distinguish neighbouring magnetic changes on this scale.",
+        "Doubling the speed doubles both distances and halves the duration available on a reel. A field recorder therefore trades high-frequency margin against the tape a crew can carry."
+      ],
+      "related": 132,
+      "stages": [
+        "Reel",
+        "Slower tape",
+        "Head gap"
+      ]
+    },
+    {
+      "slug": "altec-a4",
+      "heading": "Why split a cinema speaker in two?",
+      "body": [
+        "A crossover divides the electrical programme. Large cone drivers move substantial air for bass. A smaller high-frequency driver couples to a horn that directs shorter wavelengths towards the audience.",
+        "Follow one frequency that both sections reproduce. If one path is half a wavelength longer, the arrivals oppose each other. Driver position and listening angle can matter as much as nominal crossover frequency."
+      ],
+      "related": 111,
+      "stages": [
+        "Crossover",
+        "Bass and treble",
+        "Hall"
+      ]
+    },
+    {
+      "slug": "mullin-demo",
+      "heading": "Could a recorded programme pass for live sound?",
+      "body": [
+        "The recorder had to maintain constant linear speed, make quiet passages audible above hiss and leave enough room for peaks. Bias, tape formulation and electronic equalization all contributed.",
+        "The shift from a fixed disc side to a long strip changed editing too. A producer could locate a pause, remove a length of tape and rejoin the ends. A badly chosen cut still produces an audible jump."
+      ],
+      "related": 131,
+      "stages": [
+        "Recording",
+        "Rewind",
+        "Replay"
+      ]
+    },
+    {
+      "slug": "point-transistor",
+      "heading": "Can a solid replace the heated valve?",
+      "body": [
+        "The emitter introduces charge carriers into the material. A nearby biased collector responds to the change in carrier population. A load turns the current variations into an output voltage.",
+        "As with the grid valve, the output energy comes from a supply. The input controls how much reaches the load. The absence of a heater changes the budget for a battery-powered audio amplifier."
+      ],
+      "related": 89,
+      "stages": [
+        "Emitter",
+        "Germanium",
+        "Collector"
+      ]
+    },
+    {
+      "slug": "ampex-200a",
+      "heading": "What can an engineer hear before a reel ends?",
+      "body": [
+        "A section of tape passes the record gap and travels a short distance to a separate playback head. The second signal contains the effects of the tape and recording electronics. A feed taken directly from the microphone cannot reveal a failed recording.",
+        "Divide head spacing by tape speed to find the delay. With an illustrative gap of 7.6 centimetres and tape moving at 76 centimetres per second, the check arrives a tenth of a second late."
+      ],
+      "related": 136,
+      "stages": [
+        "Record head",
+        "Playback head",
+        "Monitor"
+      ]
+    },
+    {
+      "slug": "columbia-lp",
+      "heading": "How did a symphony fit on fewer sides?",
+      "body": [
+        "Count turns before counting minutes. At 33⅓ rpm a twenty-three-minute side needs about 767 turns. Smaller spacing lets many turns share a limited radial band. A suitable stylus can follow the finer detail.",
+        "At the outer edge, each revolution covers more distance than it does near the label. The same high note becomes physically shorter as the arm moves in. A mastering engineer must consider level and programme order."
+      ],
+      "related": 119,
+      "stages": [
+        "Fine stylus",
+        "Tight spiral",
+        "Long side"
+      ]
+    },
+    {
+      "slug": "les-paul-lover",
+      "heading": "Can one player perform an ensemble?",
+      "body": [
+        "Play a recorded guitar part while adding a new one to a fresh recording. The next pass contains both. Repeat the operation and the earliest part passes through the chain more often than the last.",
+        "A part played at half the final speed comes back twice as fast and an octave higher. To make the notes land together, the performer has to plan the slower rhythm as well as the pitch."
+      ],
+      "related": 75,
+      "stages": [
+        "First part",
+        "New part",
+        "New master"
+      ],
+      "listening": true
+    },
+    {
+      "slug": "rca-45",
+      "heading": "Why make a smaller record after the LP?",
+      "body": [
+        "A stack rests above the platter. At the end of a selection the pickup lifts and moves clear. The spindle releases the bottom disc while retaining the others. The arm returns to the lead-in.",
+        "Columbia lengthened the uninterrupted side. RCA shortened the interruption between individual selections. Those are different answers to the same question about how often the listener must get up."
+      ],
+      "related": 139,
+      "stages": [
+        "Stack",
+        "Spindle",
+        "Tonearm"
+      ]
+    },
+    {
+      "slug": "neumann-u47",
+      "heading": "How can one microphone change its listening direction?",
+      "body": [
+        "Imagine combining two opposite-facing cardioid responses. Use the front response by itself for a forward preference. Combine corresponding front and rear contributions and the idealized result approaches omnidirectional pickup.",
+        "A voice on axis may stay prominent in both settings while a wall reflection behind the microphone changes markedly. At close range, a pressure-gradient component can also emphasize bass."
+      ],
+      "related": 114,
+      "stages": [
+        "Front capsule",
+        "Rear response",
+        "Pattern"
+      ]
+    },
+    {
+      "slug": "sony-g-type",
+      "heading": "Who needed a machine heavier than a suitcase?",
+      "body": [
+        "A light backing supports the magnetic coating. The transport must pull it steadily past the head without stretching or tearing it. Uneven coating or a crease increases spacing and weakens the short wavelengths first.",
+        "For spoken records, a user may need to rewind to a disputed word immediately. Rapid access, clear consonants and enough continuous running time matter more than a specification taken in isolation."
+      ],
+      "related": 138,
+      "stages": [
+        "Microphone",
+        "Paper tape",
+        "Replay"
+      ]
+    },
+    {
+      "slug": "rca-lp",
+      "heading": "What did the format contest leave listeners with?",
+      "body": [
+        "A 33⅓ rpm side played at 45 runs 1.35 times as fast. A one-minute passage finishes in about forty-four seconds and every note rises by the same frequency ratio.",
+        "A speed selector corrects that error. It cannot correct a point too large for the groove, an incompatible arm or the wrong centre fitting. Those remain mechanical questions even in a player with an electronic amplifier."
+      ],
+      "related": 141,
+      "stages": [
+        "Speed",
+        "Stylus",
+        "Programme"
+      ],
+      "listening": true
+    },
+    {
+      "slug": "kdka-election",
+      "related": 93,
+      "heading": "Why listen to a voice reading numbers?",
+      "body": [
+        "A tally reached the station as information about votes. An announcer turned the figures into pressure waves at a microphone. The transmitter made the same successive announcements available to listeners tuned to it.",
+        "A newspaper keeps earlier figures in sight. Radio trades that persistence for rapid updates. Repeating the candidate’s name and the location becomes particularly important when a listener joins halfway through."
+      ],
+      "stages": [
+        "Returns",
+        "Announcer",
+        "Aerial"
+      ]
+    },
+    {
+      "slug": "jazz-singer",
+      "related": 112,
+      "heading": "Why does a spoken consonant expose a timing error?",
+      "body": [
+        "Try saying “paper” while watching a mirror. The lips close before the burst of air. The image supplies the closure and the sound supplies the release. Shifting one against the other breaks that relationship.",
+        "With a separate disc, the operator had to align the beginning of both carriers. A missing stretch of film changes their relative timing from the splice onwards. Optical sound on a shared strip addressed that particular risk."
+      ],
+      "stages": [
+        "Speech",
+        "Disc",
+        "Picture"
+      ]
+    },
+    {
+      "slug": "pfleumer-paper",
+      "related": 81,
+      "heading": "Why separate the magnetic layer from the strip?",
+      "body": [
+        "The support takes the pulling force of the reels. A thin coating faces the recording head. Only that layer has to retain a magnetic pattern. The backing can be chosen for flexibility and ease of winding.",
+        "A crease lifts the active layer away from the head. The field from closely spaced magnetic changes falls off rapidly with distance, so a small separation can take the brightness out of a phrase."
+      ],
+      "stages": [
+        "Paper",
+        "Coating",
+        "Head"
+      ]
+    },
+    {
+      "slug": "lacquer-disc",
+      "related": 115,
+      "heading": "How soon could a broadcaster hear a fresh disc?",
+      "body": [
+        "The cutter translates electrical variations into stylus motion and removes a continuous thread of material. The base holds the surface flat while a feed mechanism advances the cutter to fresh lacquer.",
+        "After the cut the groove is already in playable form. The speed of access comes with a preservation problem. If the disc is the only original, each replay puts the master itself under the pickup."
+      ],
+      "stages": [
+        "Blank",
+        "Cutter",
+        "Playback"
+      ]
     }
   ],
   "audioByStory": {
@@ -9935,7 +12867,75 @@ const DATA = {
     61,
     62,
     63,
-    64
+    64,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    145,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    146,
+    114,
+    115,
+    147,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    148,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144
   ]
 };
 if (typeof module !== "undefined") module.exports = DATA;

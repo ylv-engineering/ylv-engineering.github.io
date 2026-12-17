@@ -1,6 +1,41 @@
 // A study focuses on one conversion. Each step names the moving part,
 // explains its effect and identifies the quantity plotted under the model.
 const studies={}
+const modern={
+ 'audion-grid':['Where does the extra energy come from?','Grid','Grid voltage','Plate current',
+ 'Heat|The hot filament releases electrons. The moving dots represent individual charges travelling towards the positive plate.',
+ 'Control|A more negative grid repels more electrons. Watch the stream thin out at the mesh as the upper trace falls.',
+ 'Collect|The plate supply provides the energy. Compare the lower trace with the grid voltage. Near cutoff the current no longer follows the entire swing.'],
+ 'wente-condenser':['What moves in a condenser capsule?','Gap','Gap width','Capacitance',
+ 'Pressure|Air pushes the flexible silver membrane towards the brass backplate. Only the centre bows. The rim stays clamped.',
+ 'Gap|Watch the short red line between the plates. A smaller separation increases capacitance.',
+ 'Voltage|The meter shows capacitance. At nearly constant charge the voltage moves in the opposite direction. A nearby high-impedance amplifier senses that change.'],
+ 'rice-kellogg':['How does current move the cone?','Coil','Signed current','Axial force',
+ 'Field|The two pole pieces establish a strong magnetic field across the gap. The copper winding sits in that gap.',
+ 'Force|Reverse the direction of current and the force reverses. Look at the attached coil from the side.',
+ 'Radiate|The paper cone carries the motion to a larger area of air. Rings show the direction of radiation. Real cone travel depends on mass and suspension.'],
+ 'rca-ribbon':['Why does the side go quiet?','Ribbon','Sound pressure','Ribbon motion',
+ 'Front|Watch the blue ribbon move across the magnetic gap. A pressure difference between its faces produces the motion.',
+ 'Side|The same wave reaches both faces together. Their forces cancel in this ideal example, even though the source continues.',
+ 'Rear|Now the rear face receives the wave first. Compare the traces. The ribbon moves in the opposite direction for the same source pressure.'],
+ 'magnetophon':['Which part keeps the tape speed steady?','Head','Supply reel speed','Take-up reel speed',
+ 'Supply|Tape leaves the left pack. As its radius falls the reel must turn faster to send out the same length each second.',
+ 'Head|Watch the marked tape pass the gap. The capstan sets the linear speed. A soft pinch roller holds the tape against it.',
+ 'Take-up|The right pack grows. It needs fewer turns for each length of tape. Compare the two rotational speeds below.'],
+ 'columbia-lp':['Why is the inner groove harder to read?','Stylus','Groove radius','Length per cycle',
+ 'Outer turn|Follow the stylus from above. The longer outer circumference carries more vinyl beneath the tip in one revolution.',
+ 'Spiral|Every turn lasts the same time. The pickup travels slowly towards the label as the spiral radius falls.',
+ 'Inner turn|The same note must fit into a shorter length. The model spreads the turns apart so the spiral is visible.'],
+ 'reeves-pcm':['What gets lost between two digital levels?','Nearest level','Continuous input','Eight possible levels',
+ 'Sample|The red marker follows the smooth input. Read the height at equally spaced times, marked by columns.',
+ 'Round|The gold columns stop at the closest of eight allowed heights. The difference from the input is quantization error.',
+ 'Encode|The lamps on the right show the binary weights 4, 2 and 1 from top to bottom. Add the lit weights to read the selected level.']
+}
+for(const [slug,details] of Object.entries(modern)){
+ study(slug,...details)
+ studies[slug].modern=true
+}
+
 function study(slug,title,focus,input,output,...steps){
   studies[slug]={title,focus,input,output,steps:steps.map(s=>s.split('|'))}
 }
@@ -112,7 +147,7 @@ function render(slug,viewer){
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>${m.steps.map(([name],i)=>`<button type="button" aria-pressed="${!i}"><span>0${i+1}</span>${name}</button>`).join('')}</div>
     ${setting?`<div class="setting" hidden><label>${setting[0]} <select><option value="light">${setting[1]}</option><option value="open">${setting[2]}</option><option value="fixed">${setting[3]}</option></select></label><span aria-live="polite"></span></div>`:''}
     ${viewer(slug,m)}
-    <div class="demo-drawings" hidden><img src="../media/model-${slug}.jpg" alt="${m.title}"></div>
+    <div class="demo-drawings" hidden><img src="${m.modern?'../media/path-'+slug+'.svg':'../media/model-'+slug+'.jpg'}" alt="${m.title}"></div>
     <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite">${m.steps.map(([title,body])=>`<li><b>${title}.</b> ${body}</li>`).join('')}</ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
