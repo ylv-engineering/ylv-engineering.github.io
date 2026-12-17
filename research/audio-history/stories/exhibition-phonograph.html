@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -18,28 +20,81 @@
   <nav aria-label="Laboratories">
     <a href="../../#research">Research</a>
     <a href="../../#evaluation">Evaluation</a>
-    <a href="../">Audio history</a>
+    <a href="../">History</a>
   </nav>
   <a class="back" href="../../../" aria-label="Back to ylv.engineering">Back<span> to ylv.engineering</span></a>
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">Audio history</a><span>/</span><a href="../#catalogue">Catalogue</a><span>/</span>04
+  <a href="../">History</a><span>/</span><a href="../#y1878">1878 catalogue</a><span>/</span>04
 </nav>
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
-    <h1>Edison exhibition phonograph</h1><p class="basis">Public exhibitions</p></header>
-    <div class="spread">
+    <h1>Edison exhibition phonograph</h1><p class="basis">St. Louis · envelope dated 22 June 1878</p></header>
+    <section id="mechanism" aria-labelledby="how-title" data-model="exhibition-phonograph">
+    <a href="#take-21" class="under">Listen to the original St. Louis foil ↓</a>
+    <div class="demo-heading"><h2 id="how-title">Could the audience hear its own words again?</h2><span>1878 · Exhibition model</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
+      <button type="button" aria-pressed="true"><span>01</span> Perform</button><button type="button" aria-pressed="false"><span>02</span> Rewind</button><button type="button" aria-pressed="false"><span>03</span> Replay</button>
+    </div>
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Point close-up</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Cutaway</button><button type="button" aria-pressed="false">2D</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of Edison’s tinfoil phonograph. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div><div class="demo-drawings" hidden><figure><figcaption>The operator’s crank</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="The operator’s crank" aria-describedby="step-copy"></svg></figure><figure><figcaption>A slice through the foil</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="A slice through the foil" aria-describedby="step-copy"></svg></figure></div>
+    <div class="demo-bar" hidden>
+      <button type="button" class="demo-start">▶ Animate</button>
+      <input type="range" min="0" max="1900" value="0" aria-label="Animation position">
+      <button type="button" class="demo-reset" aria-label="Return to the start" title="Return to the start">↺</button>
+    </div>
+    <div class="demo-text">
+      <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Perform.</b> A visitor speaks into the mouthpiece while the operator turns the crank. The diaphragm moves a point into soft foil. The screw shifts the cylinder so every turn has fresh foil to press against.</li><li><b>Rewind.</b> The operator lifts the recording head before winding back. With the point raised, the dents survive the return trip. The head must line up with the beginning of the track again.</li><li><b>Replay.</b> A light follower rides the dents and drives a second diaphragm. The flared opening helps the audience hear it. Try a faster crank speed, then compare the simulated tone with the surviving recording below.</li></ol>
+      <small>This model uses the tinfoil principle from the 1878 patent. It places the heads in turn above the same track. The cutaway straightens the spiral. The geometry is illustrative and the actual St. Louis machine is unidentified. Motion is slowed and enlarged.</small></div>
+      <div class="demo-listen" hidden>
+        <label>Playback speed <select><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>
+        <button type="button">Hear example</button>
+        <small class="pitch" aria-live="polite"></small>
+        <small>Choose 2× to hear the pitch rise. A synthesized tone plays once at normal speed, then at your chosen speed.</small>
+      </div>
+    </div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">The Edison Speaking Phonograph Company organized demonstrations. A skilled operator could make a recording in front of a crowd, wind back and let the audience hear its own words.</p>
         <h2>The audience supplied the test</h2><p>A prepared performance could leave a crowd wondering whether the sound had been hidden inside the cabinet. An audience member’s unexpected phrase made a stronger demonstration. The words had just been spoken, and the operator could return them before the speaker left the room.</p>
-        <p>That immediacy came at a cost. The operator had to seat the foil, set the point and recover the trace before repeated contact damaged it. The St Louis demonstration of 22 June 1878 is a separate event from the portrait here. It is the surviving sheet from that event that made a much later recovery possible.</p>
-        <h3>Historical context</h3><p>A foil could withstand only a few passes. When a performance survives, the sheet and the mechanism have independent histories.</p>
-        <h3>Reading the evidence</h3><p>A foil’s fold pattern, label and chain of custody may carry more evidence than a machine displayed beside it. Preserve them together in photographs.</p>
+        <p>What could the visitor take home? Once the operator removed the foil, the spiral opened into a series of nearly parallel tracks. Folding the sheet to fit an envelope damaged those tracks in the same places on successive turns. The marks from packing and the vibrations of the performance are now mixed together in the transfer.</p>
+        <h3>Historical context</h3><p>The souvenir envelope bears the handwritten date 22 June 1878. That is strong evidence for the exhibition date. The identities of the people heard on the foil are less certain. The sheet entered the museum collection in Schenectady in 1978.</p>
+        <h3>Reading the evidence</h3><p>Compare the long folds in the photograph with the much finer rows of dents. In 2012 a team at Berkeley Lab and the Library of Congress recovered the sound by measuring the surface optically. The scan spared the foil another pass under a needle.</p>
       </div>
       <aside aria-label="Story media">
       <figure>
+    <a href="../media/stlouis-foil.jpg" class="magnify" data-zoom aria-label="Enlarge image — The St. Louis foil after unfolding. Large creases cross the much finer sound tracks.">
+      <img src="../media/stlouis-foil.jpg" alt="The St. Louis foil after unfolding. Large creases cross the much finer sound tracks." ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>The St. Louis foil after unfolding. Large creases cross the much finer sound tracks.<small>miSci collection · Berkeley Lab / Library of Congress · IRENE project</small></figcaption>
+  </figure>
+<figure>
+    <a href="../media/stlouis-scan.jpg" class="magnify" data-zoom aria-label="Enlarge image — Optical scan in 2012. The objective reads the surface of the foil without dragging a point through the track.">
+      <img src="../media/stlouis-scan.jpg" alt="Optical scan in 2012. The objective reads the surface of the foil without dragging a point through the track." loading="lazy"><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Optical scan in 2012. The objective reads the surface of the foil without dragging a point through the track.<small>miSci collection · Berkeley Lab / Library of Congress · IRENE project</small></figcaption>
+  </figure>
+<figure>
     <a href="../media/3b442160.jpg" class="magnify" data-zoom aria-label="Enlarge image — Thomas Edison beside his phonograph, circa 1878. Notice the small space occupied by the entire apparatus.">
-      <img src="../media/3b442160.jpg" alt="Thomas Edison beside his phonograph, circa 1878. Notice the small space occupied by the entire apparatus." ><span aria-hidden="true">+</span>
+      <img src="../media/3b442160.jpg" alt="Thomas Edison beside his phonograph, circa 1878. Notice the small space occupied by the entire apparatus." loading="lazy"><span aria-hidden="true">+</span>
     </a>
     <figcaption>Thomas Edison beside his phonograph, circa 1878. Notice the small space occupied by the entire apparatus.<small>Library of Congress · 3b44216</small></figcaption>
   </figure>
@@ -51,12 +106,27 @@
   </figure>
       </aside>
     </div>
-
+    <section class="sound-block"><h2>Listen to the surviving foil</h2>
+    <p>miSci collection · Optical recovery by Berkeley Lab and the Library of Congress, 2012.</p>
+    <div class="takes"><div class="take" id="take-21">
+    <p class="label">1878 · June · 1:10</p><h3><a href="../recordings/stlouis.html">St. Louis tinfoil ↗</a></h3>
+    <small>St. Louis, Missouri · miSci collection</small>
+    <div class="wave" aria-hidden="true">
+      <svg viewBox="0 0 480 100" preserveAspectRatio="none"><path d="M1 8v84M3 0v100M5 42v16M7 35.5v29M9 0v100M11 39v22M13 24.5v51M15 39v22M17 37v26M19 35.5v29M21 29.5v41M23 36v28M25 33.5v33M27 34.5v31M29 37v26M31 36v28M33 35.5v29M35 33.5v33M37 30.5v39M39 40v20M41 28v44M43 9v82M45 41v18M47 38v24M49 37.5v25M51 30v40M53 29.5v41M55 32.5v35M57 3v94M59 16.5v67M61 27.5v45M63 28v44M65 5v90M67 26.5v47M69 34.5v31M71 32v36M73 39v22M75 26v48M77 32.5v35M79 34.5v31M81 36v28M83 13.5v73M85 39.5v21M87 34v32M89 29.5v41M91 41.5v17M93 24.5v51M95 40.5v19M97 36.5v27M99 34v32M101 29.5v41M103 0v100M105 34.5v31M107 37.5v25M109 40.5v19M111 29v42M113 38v24M115 23v54M117 30v40M119 31.5v37M121 31v38M123 18.5v63M125 37v26M127 32v36M129 25v50M131 12.5v75M133 33v34M135 35.5v29M137 38v24M139 37.5v25M141 35v30M143 24.5v51M145 31.5v37M147 22.5v55M149 0v100M151 29.5v41M153 9v82M155 37.5v25M157 28.5v43M159 37v26M161 20v60M163 13v74M165 22v56M167 19.5v61M169 34.5v31M171 2v96M173 29.5v41M175 41.5v17M177 38v24M179 22v56M181 31v38M183 14.5v71M185 25v50M187 29v42M189 34.5v31M191 12.5v75M193 36v28M195 34v32M197 32v36M199 25.5v49M201 0v100M203 33.5v33M205 38v24M207 0v100M209 37.5v25M211 37v26M213 0v100M215 38.5v23M217 33v34M219 40.5v19M221 35v30M223 33.5v33M225 2.5v95M227 41v18M229 19v62M231 17v66M233 15.5v69M235 25v50M237 38v24M239 20v60M241 36.5v27M243 31.5v37M245 36v28M247 38v24M249 38v24M251 39v22M253 37v26M255 36.5v27M257 37v26M259 32v36M261 38v24M263 35.5v29M265 20v60M267 15.5v69M269 0v100M271 20.5v59M273 40v20M275 16.5v67M277 30v40M279 38.5v23M281 42v16M283 34v32M285 28v44M287 0v100M289 32v36M291 36v28M293 31.5v37M295 34v32M297 35.5v29M299 43v14M301 38.5v23M303 0v100M305 40.5v19M307 41.5v17M309 41v18M311 33.5v33M313 35.5v29M315 25.5v49M317 30.5v39M319 0v100M321 33v34M323 27.5v45M325 38.5v23M327 37v26M329 33.5v33M331 42v16M333 36.5v27M335 35.5v29M337 31v38M339 40.5v19M341 33v34M343 33.5v33M345 38v24M347 32v36M349 41v18M351 36v28M353 41.5v17M355 29v42M357 39.5v21M359 40.5v19M361 39v22M363 35v30M365 43.5v13M367 27.5v45M369 38.5v23M371 40v20M373 39v22M375 41.5v17M377 38v24M379 37.5v25M381 40v20M383 19.5v61M385 38v24M387 9v82M389 37.5v25M391 34v32M393 41v18M395 0v100M397 42v16M399 27v46M401 32.5v35M403 33v34M405 32.5v35M407 33.5v33M409 35.5v29M411 40.5v19M413 41v18M415 41.5v17M417 40v20M419 34v32M421 28.5v43M423 35.5v29M425 36.5v27M427 28.5v43M429 42.5v15M431 36v28M433 36v28M435 38v24M437 40v20M439 42.5v15M441 27.5v45M443 38.5v23M445 11v78M447 40.5v19M449 24.5v51M451 37v26M453 24v52M455 42.5v15M457 28v44M459 0v100M461 31v38M463 35.5v29M465 34v32M467 36.5v27M469 25v50M471 35v30M473 37.5v25M475 19.5v61M477 39v22M479 38v24" stroke="currentColor" stroke-width="1.45"/></svg>
+      <span></span>
+    </div>
+    <audio controls preload="none" src="../media/stlouis.wav" aria-label="St. Louis tinfoil · St. Louis, Missouri · miSci collection"></audio>
+    <p>Start with the faint pulses from the folds. Listen for the cornet, then a voice reciting “Mary Had a Little Lamb” and “Old Mother Hubbard” between bursts of laughter. This is the full filtered optical transfer, including the lead-in.</p>
+  </div></div></section>
     <div class="related"><span class="label">Related story · 1877</span><a href="../stories/edison-tinfoil.html">Edison tinfoil phonograph →</a></div>
     <section class="credits"><h2>Sources and credits</h2>
-  <ul><li><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" rel="noopener noreferrer" target="_blank">History of the Cylinder Phonograph ↗</a> <small>loc.gov</small></li>
+  <ul><li><a href="https://edison.rutgers.edu/life-of-edison/biographical-essays/tinfoil-phonograph/inventing-sound-recording" rel="noopener noreferrer" target="_blank">Thomas A. Edison Papers, Rutgers University · Inventing Sound Recording ↗</a> <small>edison.rutgers.edu</small></li>
+<li><a href="https://patents.google.com/patent/US200521A/en" rel="noopener noreferrer" target="_blank">T. A. Edison · US patent 200,521, 19 February 1878, description and drawings ↗</a> <small>patents.google.com</small></li>
+<li><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" rel="noopener noreferrer" target="_blank">History of the Cylinder Phonograph ↗</a> <small>loc.gov</small></li>
 <li><a href="https://www.youtube.com/watch?v=NL9-PrmeG7g" rel="noopener noreferrer" target="_blank">The Earliest Voice Recording - Heard 1st Time Since 1878 - Schenectady GE - YouTube ↗</a> <small>youtube.com</small></li>
 <li><a href="https://www.loc.gov/pictures/item/89714876/" rel="noopener noreferrer" target="_blank">Edison seated with phonograph, c. 1878 ↗</a> <small>loc.gov</small></li>
+<li><a href="https://irene.cornell7.net/Tinfoil.html" rel="noopener noreferrer" target="_blank">IRENE · Optical imaging of the 1878 St. Louis Edison tinfoil, including the filtered WAV and scan photographs ↗</a> <small>irene.cornell7.net</small></li>
+<li><a href="https://www.loc.gov/static/programs/national-recording-preservation-board/documents/St-Louis-Tinfoil_Stephens-Hunter.pdf" rel="noopener noreferrer" target="_blank">Library of Congress · The St. Louis tinfoil, National Recording Registry essay ↗</a> <small>loc.gov</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/edison-tinfoil.html"><small>← Previous</small>Edison tinfoil phonograph</a><a href="../stories/hughes-carbon.html"><small>Next →</small>Hughes carbon-pencil microphones</a></nav>
@@ -65,4 +135,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script src="../mechanism.js"></script>
+<script type="module" src="../edison.js"></script>
 </body></html>

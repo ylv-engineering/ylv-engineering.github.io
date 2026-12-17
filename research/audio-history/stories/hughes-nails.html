@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -18,22 +20,63 @@
   <nav aria-label="Laboratories">
     <a href="../../#research">Research</a>
     <a href="../../#evaluation">Evaluation</a>
-    <a href="../">Audio history</a>
+    <a href="../">History</a>
   </nav>
   <a class="back" href="../../../" aria-label="Back to ylv.engineering">Back<span> to ylv.engineering</span></a>
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">Audio history</a><span>/</span><a href="../#catalogue">Catalogue</a><span>/</span>06
+  <a href="../">History</a><span>/</span><a href="../#y1878">1878 catalogue</a><span>/</span>06
 </nav>
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; England &nbsp; / &nbsp; Transmission</p>
-    <h1>Hughes three-nail microphone</h1><p class="basis">Range 1875–80 · grouped with Hughes</p></header>
-    <div class="spread">
+    <h1>Hughes three-nail microphone</h1><p class="basis">Museum range 1875–80 · described in 1878</p></header>
+    <section id="mechanism" aria-labelledby="how-title" data-model="hughes-nails">
+
+    <div class="demo-heading"><h2 id="how-title">Why does the third nail matter?</h2><span>Hughes · Two junctions</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
+      <button type="button" aria-pressed="true"><span>01</span> Bridge</button><button type="button" aria-pressed="false"><span>02</span> Vibrate</button><button type="button" aria-pressed="false"><span>03</span> Listen</button>
+    </div>
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Contacts</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Receiver</button><button type="button" aria-pressed="false">2D</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of Hughes’s microphone. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div><div class="demo-drawings" hidden><figure><figcaption>Across the two contacts</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Across the two contacts" aria-describedby="step-copy"></svg></figure><figure><figcaption>Current through the receiver</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Current through the receiver" aria-describedby="step-copy"></svg></figure></div>
+    <div class="demo-bar" hidden>
+      <button type="button" class="demo-start">▶ Animate</button>
+      <input type="range" min="0" max="1900" value="0" aria-label="Animation position">
+      <button type="button" class="demo-reset" aria-label="Return to the start" title="Return to the start">↺</button>
+    </div>
+    <div class="demo-text">
+      <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Bridge.</b> Two nails lie parallel on a board. The loose nail across them makes two junctions. Follow the path from one lead to the other through both red marks.</li><li><b>Vibrate.</b> When the board vibrates, the weight on each junction changes slightly. The two contact resistances add together. Both affect the current in the same loop.</li><li><b>Listen.</b> A changing current drives the receiver. Choose Open to lift the bridge. Both contacts disappear and the receiver goes quiet. Choose Light to restore transmission.</li></ol>
+      <small>The three stages highlight simultaneous effects. The crossed nails illustrate the published contact arrangement. The museum dates its example to 1875–80 and qualifies its attribution. Motion is slowed and enlarged.</small></div>
+      <div class="demo-listen" hidden>
+        <label>Contact <select><option value="light">Light</option><option value="fixed">Fixed</option><option value="open">Open</option></select></label>
+        <button type="button">Hear example</button>
+        <small class="pitch" aria-live="polite"></small>
+        <small>Hear a synthesized input, then the receiver. Fixed and open contacts produce silence in the second interval.</small>
+      </div>
+    </div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">A small detector used ordinary metal nails as contacts. The Science Museum also records a gauze-covered box with this example.</p>
-        <h2>Where the circuit can move</h2><p>A nail makes a useful electrical conductor, but the sensitive part of this experiment is the loose junction between pieces. If the contact separates completely, the circuit opens. If it is clamped rigidly, a gentle vibration has less opportunity to change the contact.</p>
-        <p>Read the diagram as a comparison. Follow the circuit through the transmitting contact and then the receiver. A disturbance at one end can be heard at the other while the circuit operates. Once it stops, there is no stored message to play again. Adding a recording medium was a separate invention.</p>
-        <h3>Historical context</h3><p>Its simplicity makes the principle visible. The points where the pieces touch matter more than the overall size of the apparatus.</p>
+        <h2>Where the circuit can move</h2><p>Lay two nails parallel without letting them touch. A third nail resting across both completes a path from the first nail to the second. The current must pass through two tiny junctions in succession. Watch the highlights at the crossings as the bridge bears down and relaxes.</p>
+        <p>Lift one end of the bridge and the path breaks. A receiver might click as the circuit opens, then fall quiet. With the bridge resting lightly, a vibration can vary the current while the path stays connected. Compare the carbon pencil, where a single junction does the same job.</p>
+        <h3>Historical context</h3><p>In an account published in Scientific American in August 1878, Hughes singled out his three iron nails as a particularly sensitive arrangement. The Science Museum Group dates its example more broadly, to 1875–80.</p>
         <h3>Reading the evidence</h3><p>The date spans years before this guide begins. The index position groups related work and makes no claim for an 1878 launch. Attribution is probable.</p>
       </div>
       <aside aria-label="Story media">
@@ -51,6 +94,8 @@
   <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co33067/three-nail-microphone-1875-1880-microphone" rel="noopener noreferrer" target="_blank">Three-nail microphone, 1875-1880 ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
 <li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co33053/experimental-microphones-1878-1890-microphone" rel="noopener noreferrer" target="_blank">Experimental microphones, 1878-1890 ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" rel="noopener noreferrer" target="_blank">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <small>gutenberg.org</small></li>
+<li><a href="https://www.gutenberg.org/files/43282/43282-h/43282-h.htm" rel="noopener noreferrer" target="_blank">D. E. Hughes on the microphone · Scientific American, 10 August 1878 ↗</a> <small>gutenberg.org</small></li>
+<li><a href="https://upload.wikimedia.org/wikipedia/commons/4/44/The_practical_telephone_handbook_-_and_guide_to_the_telephonic_exchange_%28IA_cu31924031233996%29.pdf#page=62" rel="noopener noreferrer" target="_blank">The Practical Telephone Handbook · Fig. 21, nail arrangement and circuit ↗</a> <small>upload.wikimedia.org</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/15617/pg15617-images.html#fig_008" rel="noopener noreferrer" target="_blank">Cyclopedia of Telephony and Telegraphy, vol. 1 · figure 8 ↗</a> <small>gutenberg.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/hughes-carbon.html"><small>← Previous</small>Hughes carbon-pencil microphones</a><a href="../stories/smith-magnetism.html"><small>Next →</small>Oberlin Smith’s magnetic experiments</a></nav>
@@ -59,4 +104,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script src="../signals.js"></script>
+<script type="module" src="../instruments.js"></script>
 </body></html>

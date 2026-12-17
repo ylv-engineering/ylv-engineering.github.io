@@ -289,7 +289,9 @@
     find('.pitch').textContent=`220 Hz → ${ratio*220} Hz · ${ratio===1?'same pitch':ratio===2?'one octave higher':ratio===.5?'one octave lower':'higher pitch'}`
   }
   speed.onchange=()=>{stopTone();pitch()}
+  document.addEventListener('play',stopTone,true)
   hear.onclick=async()=>{
+    document.querySelectorAll('audio').forEach(a=>a.pause())
     if(sound){stopTone();return}
     try {
       context ||= new (window.AudioContext||window.webkitAudioContext)()

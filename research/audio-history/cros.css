@@ -24,9 +24,11 @@
   .cros-cue {font-size:.91rem;padding:.65rem}
 }
 
-#mechanism[data-model^="edison"] .drag-tip {padding:.1rem .35rem;background:#fffaf0dc}
+#mechanism:not([data-model="cros"]) .drag-tip {padding:.1rem .35rem;background:#fffaf0dc}
 @media(max-width:480px){
-  #mechanism[data-model^="edison"] .view-tools button {min-width:0;max-width:24%;padding:.4rem .15rem;text-wrap:balance}
-  [data-model^="edison"] .labels3 span {font-size:.73rem}
-  [data-model^="edison"] .cros-cue {min-height:4rem}
+  #mechanism:not([data-model="cros"]) .view-tools button {min-width:0;max-width:24%;padding:.4rem .15rem;text-wrap:balance}
+  #mechanism:not([data-model="cros"]) .labels3 span {font-size:.73rem}
+  #mechanism:not([data-model="cros"]) .cros-cue {min-height:4rem}
 }
+
+#mechanism > .under {display:inline-block;margin-bottom:1rem;color:var(--accent)}

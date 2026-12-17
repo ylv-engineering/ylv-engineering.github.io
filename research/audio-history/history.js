@@ -36,7 +36,7 @@ function entry(r,i){
   <img loading="lazy" width="116" height="84" src="${media[im]}" alt="">
   <span><span class="name">${escapeHTML(title)}</span>
     <small>${escapeHTML(place)} · ${escapeHTML(type)} · ${escapeHTML(d)}</small>
-    <span class="teaser">${escapeHTML(DATA.stories[i].heading)}${y==='1877'?' · ▶ Animation':''}${sound?' · Audio':''}${id===39||id===40?' · Film':''}</span>
+    <span class="teaser">${escapeHTML(DATA.stories[i].heading)}${y==='1877'||y==='1878'?' · ▶ Animation':''}${sound?' · Audio':''}${id===39||id===40?' · Film':''}</span>
   </span><span class="arrow" aria-hidden="true">↗</span></a>`
 }
 $('list').innerHTML=years.map(([title,note,s],j)=>{
@@ -54,7 +54,7 @@ let year=''
 const q=$('search'),kind=$('kind'),norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()
 const words=records.map((r,i)=>norm([...r.slice(0,8), DATA.stories[i].heading,...DATA.stories[i].body].join(' ')))
 for(const k of [...new Set(records.map(r=>r[3]))].sort())kind.add(new Option(k,k))
-for(const y of ['',...years.map((_,i)=>String(1877+i))]){let b=document.createElement('button');b.textContent=y||'All';b.dataset.year=y;b.onclick=()=>{year=y;kind.value=q.value='';filter()};$('years').append(b)}
+for(const y of ['',...years.map((_,i)=>String(1877+i))]){let b=document.createElement('button');b.textContent=y||'All';b.dataset.year=y;b.onclick=()=>selectYear(y);$('years').append(b)}
 function filter(){
  const terms=norm(q.value).split(' ').filter(Boolean)
  let n=0
@@ -62,15 +62,22 @@ function filter(){
  records.forEach((r,i)=>{let hit=(!year||year===r[0])&&(!kind.value||kind.value===r[3])&&terms.every(t=>words[i].includes(t));$('r'+(i+1)).hidden=!hit;if(hit)n++})
  let visible=0
  years.forEach(([t,s],j)=>{let y=String(1877+j),box=$('y'+y);box.hidden=!(box.querySelector('.record:not([hidden])')||(!kind.value&&(!year||year===y)&&terms.every(w=>norm(y+' '+t+' '+s).includes(w))));if(!box.hidden)visible++})
- $('count').textContent=visible?n+' stories · '+visible+' year notes':'No matches. Clear the filters or try another term.'
+ $('count').textContent=visible?n+' stories · '+visible+(visible===1?' year note':' year notes'):'No matches. Clear the filters or try another term.'
 }
-function reset(){year=kind.value=q.value='';filter()}
+function selectYear(value,bookmark=true){
+  year=value
+  kind.value=q.value=''
+  filter()
+  if(bookmark)history.replaceState(null,'',year?'#y'+year:'#catalogue')
+}
+function reset(){selectYear('')}
 q.oninput=kind.onchange=filter;$('reset').onclick=reset
 
 function go(){
   const id=location.hash.slice(1)
   const el=$(id)
   if(!el)return
+  if(/^y18[0-9]{2}$/.test(id))selectYear(id.slice(1),false)
   if(el.classList.contains('record')){
     location.replace(story(Number(id.slice(1))))
     return

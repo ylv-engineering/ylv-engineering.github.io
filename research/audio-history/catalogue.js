@@ -61,7 +61,10 @@ const DATA = {
     "EDIS-SRP-0155-14": "media/EDIS-SRP-0155-14.mp3",
     "EDIS-SRP-0155-06": "media/EDIS-SRP-0155-06.mp3",
     "EDIS-SRP-0155-03": "media/EDIS-SRP-0155-03.mp3",
-    "EDIS-SRP-0155-02": "media/EDIS-SRP-0155-02.mp3"
+    "EDIS-SRP-0155-02": "media/EDIS-SRP-0155-02.mp3",
+    "stlouis-foil": "media/stlouis-foil.jpg",
+    "stlouis-scan": "media/stlouis-scan.jpg",
+    "stlouis": "media/stlouis.wav"
   },
   "records": [
     [
@@ -105,12 +108,12 @@ const DATA = {
       "Edison exhibition phonograph",
       "USA",
       "Cylinder",
-      "Public exhibitions",
+      "St. Louis · envelope dated 22 June 1878",
       "The Edison Speaking Phonograph Company organized demonstrations. A skilled operator could make a recording in front of a crowd, wind back and let the audience hear its own words.",
-      "A foil could withstand only a few passes. When a performance survives, the sheet and the mechanism have independent histories.",
-      "A foil’s fold pattern, label and chain of custody may carry more evidence than a machine displayed beside it. Preserve them together in photographs.",
-      "a01 g60 c90",
-      "3b442160 illo285"
+      "The souvenir envelope bears the handwritten date 22 June 1878. That is strong evidence for the exhibition date. The identities of the people heard on the foil are less certain. The sheet entered the museum collection in Schenectady in 1978.",
+      "Compare the long folds in the photograph with the much finer rows of dents. In 2012 a team at Berkeley Lab and the Library of Congress recovered the sound by measuring the surface optically. The scan spared the foil another pass under a needle.",
+      "a01 g60 c90 irene registry",
+      "stlouis-foil stlouis-scan 3b442160 illo285"
     ],
     [
       "1878",
@@ -119,9 +122,9 @@ const DATA = {
       "Transmission",
       "Objects dated 1878–90",
       "David Edward Hughes experimented with contacts whose electrical resistance changed under vibration. One surviving arrangement suspends a horizontal carbon pencil against a vertical one.",
-      "A second example puts the knife edges of two pencils together. Compare the geometry of the contact with a diaphragm driving a cutting point. These devices transmit a signal and leave no groove.",
+      "Hughes described his experiments in 1878. The Science Museum Group gives a broader date range for the surviving carbon microphones. A second arrangement uses the narrow edges of two carbon pieces to concentrate the pressure.",
       "The museum qualifies the maker attribution. Record the support, contact tips and orientation before describing a loose pencil as an original part.",
-      "e30 e32 byrn",
+      "e30 e32 byrn hughes",
       "fig008 illo094"
     ],
     [
@@ -129,11 +132,11 @@ const DATA = {
       "Hughes three-nail microphone",
       "England",
       "Transmission",
-      "Range 1875–80 · grouped with Hughes",
+      "Museum range 1875–80 · described in 1878",
       "A small detector used ordinary metal nails as contacts. The Science Museum also records a gauze-covered box with this example.",
-      "Its simplicity makes the principle visible. The points where the pieces touch matter more than the overall size of the apparatus.",
+      "In an account published in Scientific American in August 1878, Hughes singled out his three iron nails as a particularly sensitive arrangement. The Science Museum Group dates its example more broadly, to 1875–80.",
       "The date spans years before this guide begins. The index position groups related work and makes no claim for an 1878 launch. Attribution is probable.",
-      "e37 e30 byrn",
+      "e37 e30 byrn hughes crossed",
       "fig008"
     ],
     [
@@ -141,11 +144,11 @@ const DATA = {
       "Oberlin Smith’s magnetic experiments",
       "USA",
       "Experiment",
-      "Experimental work",
+      "Experiments in 1878 · published in 1888",
       "Smith investigated steel wire and threads containing steel particles as possible recording carriers. With magnetism, the stored pattern could be invisible.",
-      "Compare this line of work with Poulsen’s moving electromagnet twenty years later. The crucial question changes from how to shape a groove to how to retain changing magnetization.",
-      "Treat a proposed carrier, an experimental setup and a demonstrated recording as three separate claims. No retail model is implied.",
-      "d00",
+      "Smith began investigating magnetic recording in Bridgeton, New Jersey, in 1878. Ten years later he published sketches and a description in The Electrical World. His account leaves open whether the recovered signal could drive a receiver loudly enough.",
+      "The reels and coil in the animation interpret the 1888 description. The historical diagram below shows the later Telegraphone. Neither is evidence of a working Smith recorder in 1878.",
+      "d00 smith88 aes78",
       "illo360"
     ],
     [
@@ -852,9 +855,9 @@ const DATA = {
       "a01"
     ],
     [
-      "A performance for a crowd",
-      "The patent and the exhibition business followed the invention. Metal contacts in England and Smith’s magnetic investigations in the US point to other paths for sound.",
-      "a01 e37 d00"
+      "Can a sound outlast its source?",
+      "In St. Louis, a cornet performance survived on a folded sheet of foil. In England, David Hughes made a small vibration audible at a distance. In New Jersey, Oberlin Smith wondered if steel could remember a voice without a single dent.",
+      "registry hughes aes78"
     ],
     [
       "A numbered instrument",
@@ -5982,6 +5985,257 @@ const DATA = {
         0,
         0
       ]
+    ],
+    [
+      "stlouis",
+      "1878 · June",
+      "St. Louis tinfoil",
+      "St. Louis, Missouri · miSci collection",
+      "Start with the faint pulses from the folds. Listen for the cornet, then a voice reciting “Mary Had a Little Lamb” and “Old Mother Hubbard” between bursts of laughter. This is the full filtered optical transfer, including the lead-in.",
+      "irene",
+      70.02,
+      [
+        84,
+        100,
+        16,
+        29,
+        100,
+        22,
+        51,
+        22,
+        26,
+        29,
+        41,
+        28,
+        33,
+        31,
+        26,
+        28,
+        29,
+        33,
+        39,
+        20,
+        44,
+        82,
+        18,
+        24,
+        25,
+        40,
+        41,
+        35,
+        94,
+        67,
+        45,
+        44,
+        90,
+        47,
+        31,
+        36,
+        22,
+        48,
+        35,
+        31,
+        28,
+        73,
+        21,
+        32,
+        41,
+        17,
+        51,
+        19,
+        27,
+        32,
+        41,
+        100,
+        31,
+        25,
+        19,
+        42,
+        24,
+        54,
+        40,
+        37,
+        38,
+        63,
+        26,
+        36,
+        50,
+        75,
+        34,
+        29,
+        24,
+        25,
+        30,
+        51,
+        37,
+        55,
+        100,
+        41,
+        82,
+        25,
+        43,
+        26,
+        60,
+        74,
+        56,
+        61,
+        31,
+        96,
+        41,
+        17,
+        24,
+        56,
+        38,
+        71,
+        50,
+        42,
+        31,
+        75,
+        28,
+        32,
+        36,
+        49,
+        100,
+        33,
+        24,
+        100,
+        25,
+        26,
+        100,
+        23,
+        34,
+        19,
+        30,
+        33,
+        95,
+        18,
+        62,
+        66,
+        69,
+        50,
+        24,
+        60,
+        27,
+        37,
+        28,
+        24,
+        24,
+        22,
+        26,
+        27,
+        26,
+        36,
+        24,
+        29,
+        60,
+        69,
+        100,
+        59,
+        20,
+        67,
+        40,
+        23,
+        16,
+        32,
+        44,
+        100,
+        36,
+        28,
+        37,
+        32,
+        29,
+        14,
+        23,
+        100,
+        19,
+        17,
+        18,
+        33,
+        29,
+        49,
+        39,
+        100,
+        34,
+        45,
+        23,
+        26,
+        33,
+        16,
+        27,
+        29,
+        38,
+        19,
+        34,
+        33,
+        24,
+        36,
+        18,
+        28,
+        17,
+        42,
+        21,
+        19,
+        22,
+        30,
+        13,
+        45,
+        23,
+        20,
+        22,
+        17,
+        24,
+        25,
+        20,
+        61,
+        24,
+        82,
+        25,
+        32,
+        18,
+        100,
+        16,
+        46,
+        35,
+        34,
+        35,
+        33,
+        29,
+        19,
+        18,
+        17,
+        20,
+        32,
+        43,
+        29,
+        27,
+        43,
+        15,
+        28,
+        28,
+        24,
+        20,
+        15,
+        45,
+        23,
+        78,
+        19,
+        51,
+        26,
+        52,
+        15,
+        44,
+        100,
+        38,
+        29,
+        32,
+        27,
+        50,
+        30,
+        25,
+        61,
+        22,
+        24
+      ]
     ]
   ],
   "plates": [
@@ -6224,6 +6478,18 @@ const DATA = {
       "C. E. Stevens advertises the Edison Concert and Gem at opposite ends of the price range.",
       "p919",
       "The Phonoscope · July 1899, p. 19 · Library of Congress"
+    ],
+    [
+      "stlouis-foil",
+      "The St. Louis foil after unfolding. Large creases cross the much finer sound tracks.",
+      "irene",
+      "miSci collection · Berkeley Lab / Library of Congress · IRENE project"
+    ],
+    [
+      "stlouis-scan",
+      "Optical scan in 2012. The objective reads the surface of the foil without dragging a point through the track.",
+      "irene",
+      "miSci collection · Berkeley Lab / Library of Congress · IRENE project"
     ]
   ],
   "refs": {
@@ -6550,6 +6816,30 @@ const DATA = {
     "p919": [
       "The Phonoscope · July 1899, p. 19",
       "https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1899-07/phonoscope13hunt-1899-07.pdf#page=19"
+    ],
+    "irene": [
+      "IRENE · Optical imaging of the 1878 St. Louis Edison tinfoil, including the filtered WAV and scan photographs",
+      "https://irene.cornell7.net/Tinfoil.html"
+    ],
+    "registry": [
+      "Library of Congress · The St. Louis tinfoil, National Recording Registry essay",
+      "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/St-Louis-Tinfoil_Stephens-Hunter.pdf"
+    ],
+    "hughes": [
+      "D. E. Hughes on the microphone · Scientific American, 10 August 1878",
+      "https://www.gutenberg.org/files/43282/43282-h/43282-h.htm"
+    ],
+    "crossed": [
+      "The Practical Telephone Handbook · Fig. 21, nail arrangement and circuit",
+      "https://upload.wikimedia.org/wikipedia/commons/4/44/The_practical_telephone_handbook_-_and_guide_to_the_telephonic_exchange_%28IA_cu31924031233996%29.pdf#page=62"
+    ],
+    "smith88": [
+      "Oberlin Smith · Some Possible Forms of Phonograph, The Electrical World, 8 September 1888, figs. 4–6",
+      "https://museufaraday.tecnico.ulisboa.pt/HistTecnology/OberlinSmith1888.pdf"
+    ],
+    "aes78": [
+      "Friedrich Engel and Peter Hammar · Early magnetic recording experiments, Audio Engineering Society",
+      "https://www.aes.org/wp-content/uploads/2025/03/Engel_Hammar-Magnetic_Tape_History.pdf"
     ]
   },
   "stories": [
@@ -6585,7 +6875,7 @@ const DATA = {
       "heading": "The audience supplied the test",
       "body": [
         "A prepared performance could leave a crowd wondering whether the sound had been hidden inside the cabinet. An audience member’s unexpected phrase made a stronger demonstration. The words had just been spoken, and the operator could return them before the speaker left the room.",
-        "That immediacy came at a cost. The operator had to seat the foil, set the point and recover the trace before repeated contact damaged it. The St Louis demonstration of 22 June 1878 is a separate event from the portrait here. It is the surviving sheet from that event that made a much later recovery possible."
+        "What could the visitor take home? Once the operator removed the foil, the spiral opened into a series of nearly parallel tracks. Folding the sheet to fit an envelope damaged those tracks in the same places on successive turns. The marks from packing and the vibrations of the performance are now mixed together in the transfer."
       ],
       "related": 3
     },
@@ -6593,8 +6883,8 @@ const DATA = {
       "slug": "hughes-carbon",
       "heading": "A microphone made of contacts",
       "body": [
-        "The shape of the carbon pieces is less important than the tiny area where they touch. A vibration changes the pressure at that junction. In a powered circuit, the resulting resistance change alters the current sent to the receiver.",
-        "Compare two arrangements in the Science Museum collection. One hangs a horizontal pencil against a vertical one. Another brings two knife edges together. Both concentrate motion into a small contact. The circuit study here illustrates the same principle in related designs, so the drawing should not be used to reconstruct the museum objects."
+        "Imagine a piece of charcoal resting on another. Even apparently smooth surfaces meet at tiny high points. A small increase in force can bring more of those points into electrical contact. The resistance falls and the battery sends more current through the series circuit. As pressure eases, the current falls again.",
+        "A telephone receiver turns that changing current into a changing magnetic pull on a thin diaphragm. Try the fixed-contact setting. Current can still flow, but the diaphragm loses its repeated motion. The energy that makes a faint vibration audible at the far end comes from the battery."
       ],
       "related": 6
     },
@@ -6602,8 +6892,8 @@ const DATA = {
       "slug": "hughes-nails",
       "heading": "Where the circuit can move",
       "body": [
-        "A nail makes a useful electrical conductor, but the sensitive part of this experiment is the loose junction between pieces. If the contact separates completely, the circuit opens. If it is clamped rigidly, a gentle vibration has less opportunity to change the contact.",
-        "Read the diagram as a comparison. Follow the circuit through the transmitting contact and then the receiver. A disturbance at one end can be heard at the other while the circuit operates. Once it stops, there is no stored message to play again. Adding a recording medium was a separate invention."
+        "Lay two nails parallel without letting them touch. A third nail resting across both completes a path from the first nail to the second. The current must pass through two tiny junctions in succession. Watch the highlights at the crossings as the bridge bears down and relaxes.",
+        "Lift one end of the bridge and the path breaks. A receiver might click as the circuit opens, then fall quiet. With the bridge resting lightly, a vibration can vary the current while the path stays connected. Compare the carbon pencil, where a single junction does the same job."
       ],
       "related": 5
     },
@@ -6611,8 +6901,8 @@ const DATA = {
       "slug": "smith-magnetism",
       "heading": "What does a magnetic record look like?",
       "body": [
-        "A groove offers a tempting kind of evidence. The point passed here, then here, and the path is still visible. A magnetic carrier poses a different problem for a historian. Its shape might look much the same before and after the recording.",
-        "Smith considered two ways to give a thread magnetic properties. The thread itself could be steel, or it could carry small pieces of steel. The continuity and distribution of the material would matter at every instant along the recording. Poulsen later gave this question a concrete form with piano wire and a moving magnet."
+        "Picture a thread spun with fragments of hardened steel. As it passes through a small coil, each fragment briefly encounters the magnetic field made by the microphone current. A fragment can retain some magnetization after it leaves. A louder or quieter part of the sound can therefore leave a different magnetic pattern along the thread.",
+        "On a second pass, the changing magnetic flux through the coil induces a voltage. Stop the thread and the pattern stays in place, but the induced voltage disappears. The model uses colour to make that invisible pattern visible. Look for the fastest change between adjacent colours. That is where the idealized pickup gives a large signal."
       ],
       "related": 55
     },
@@ -7191,6 +7481,9 @@ const DATA = {
     ],
     "53": [
       20
+    ],
+    "4": [
+      21
     ]
   },
   "trackOwners": [
@@ -7213,7 +7506,8 @@ const DATA = {
     25,
     25,
     28,
-    29
+    29,
+    4
   ]
 };
 if (typeof module !== "undefined") module.exports = DATA;

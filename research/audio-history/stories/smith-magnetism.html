@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -18,23 +20,64 @@
   <nav aria-label="Laboratories">
     <a href="../../#research">Research</a>
     <a href="../../#evaluation">Evaluation</a>
-    <a href="../">Audio history</a>
+    <a href="../">History</a>
   </nav>
   <a class="back" href="../../../" aria-label="Back to ylv.engineering">Back<span> to ylv.engineering</span></a>
 </header>
 <main id="main" tabindex="-1">
 <nav class="trail" aria-label="Breadcrumb">
-  <a href="../">Audio history</a><span>/</span><a href="../#catalogue">Catalogue</a><span>/</span>07
+  <a href="../">History</a><span>/</span><a href="../#y1878">1878 catalogue</a><span>/</span>07
 </nav>
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Experiment</p>
-    <h1>Oberlin Smith’s magnetic experiments</h1><p class="basis">Experimental work</p></header>
-    <div class="spread">
+    <h1>Oberlin Smith’s magnetic experiments</h1><p class="basis">Experiments in 1878 · published in 1888</p></header>
+    <section id="mechanism" aria-labelledby="how-title" data-model="smith-magnetism">
+
+    <div class="demo-heading"><h2 id="how-title">Can a thread hold a sound without a groove?</h2><span>1878 experiments · 1888 proposal</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
+      <button type="button" aria-pressed="true"><span>01</span> Write</button><button type="button" aria-pressed="false"><span>02</span> Rewind</button><button type="button" aria-pressed="false"><span>03</span> Read</button>
+    </div>
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="false">Coil close-up</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Thread</button><button type="button" aria-pressed="false">2D</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of Smith’s magnetic thread. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div><div class="demo-drawings" hidden><figure><figcaption>Thread through the coil</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Thread through the coil" aria-describedby="step-copy"></svg></figure><figure><figcaption>Magnetization and induced voltage</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="Magnetization and induced voltage" aria-describedby="step-copy"></svg></figure></div>
+    <div class="demo-bar" hidden>
+      <button type="button" class="demo-start">▶ Animate</button>
+      <input type="range" min="0" max="1900" value="0" aria-label="Animation position">
+      <button type="button" class="demo-reset" aria-label="Return to the start" title="Return to the start">↺</button>
+    </div>
+    <div class="demo-text">
+      <div><ol id="step-copy" aria-live="polite" aria-atomic="true"><li><b>Write.</b> A microphone current creates a varying magnetic field inside the coil. As the thread passes through, its steel particles retain different amounts of magnetization. Darker red means stronger magnetization.</li><li><b>Rewind.</b> Disconnect the writing current and wind the thread back. The coloured pattern stays with the thread. The surface has no dents for a needle to follow.</li><li><b>Read.</b> Passing the thread through the coil again changes the magnetic flux. The induced voltage is strongest where the pattern changes fastest. Compare the two curves in 2D.</li></ol>
+      <small>An idealized reading of Smith’s 1888 sketches. The colours reveal an invisible property. There is no known 1878 playback to hear. This simulation assumes the signal can be amplified. Motion is slowed and enlarged.</small></div>
+      <div class="demo-listen" hidden>
+        <label>Playback speed <select><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>
+        <button type="button">Hear example</button>
+        <small class="pitch" aria-live="polite"></small>
+        <small>Choose 2× to hear the pitch rise. A synthesized tone plays once at normal speed, then at your chosen speed.</small>
+      </div>
+    </div>
+  </section><div class="spread">
       <div class="copy"><p class="lead">Smith investigated steel wire and threads containing steel particles as possible recording carriers. With magnetism, the stored pattern could be invisible.</p>
-        <h2>What does a magnetic record look like?</h2><p>A groove offers a tempting kind of evidence. The point passed here, then here, and the path is still visible. A magnetic carrier poses a different problem for a historian. Its shape might look much the same before and after the recording.</p>
-        <p>Smith considered two ways to give a thread magnetic properties. The thread itself could be steel, or it could carry small pieces of steel. The continuity and distribution of the material would matter at every instant along the recording. Poulsen later gave this question a concrete form with piano wire and a moving magnet.</p>
-        <h3>Historical context</h3><p>Compare this line of work with Poulsen’s moving electromagnet twenty years later. The crucial question changes from how to shape a groove to how to retain changing magnetization.</p>
-        <h3>Reading the evidence</h3><p>Treat a proposed carrier, an experimental setup and a demonstrated recording as three separate claims. No retail model is implied.</p>
+        <h2>What does a magnetic record look like?</h2><p>Picture a thread spun with fragments of hardened steel. As it passes through a small coil, each fragment briefly encounters the magnetic field made by the microphone current. A fragment can retain some magnetization after it leaves. A louder or quieter part of the sound can therefore leave a different magnetic pattern along the thread.</p>
+        <p>On a second pass, the changing magnetic flux through the coil induces a voltage. Stop the thread and the pattern stays in place, but the induced voltage disappears. The model uses colour to make that invisible pattern visible. Look for the fastest change between adjacent colours. That is where the idealized pickup gives a large signal.</p>
+        <h3>Historical context</h3><p>Smith began investigating magnetic recording in Bridgeton, New Jersey, in 1878. Ten years later he published sketches and a description in The Electrical World. His account leaves open whether the recovered signal could drive a receiver loudly enough.</p>
+        <h3>Reading the evidence</h3><p>The reels and coil in the animation interpret the 1888 description. The historical diagram below shows the later Telegraphone. Neither is evidence of a working Smith recorder in 1878.</p>
       </div>
       <aside aria-label="Story media">
       <figure>
@@ -49,6 +92,8 @@
     <div class="related"><span class="label">Related story · 1898</span><a href="../stories/poulsen.html">Poulsen magnetic wire apparatus →</a></div>
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/" rel="noopener noreferrer" target="_blank">1898: Poulsen records voice on magnetic wire ↗</a> <small>computerhistory.org</small></li>
+<li><a href="https://museufaraday.tecnico.ulisboa.pt/HistTecnology/OberlinSmith1888.pdf" rel="noopener noreferrer" target="_blank">Oberlin Smith · Some Possible Forms of Phonograph, The Electrical World, 8 September 1888, figs. 4–6 ↗</a> <small>museufaraday.tecnico.ulisboa.pt</small></li>
+<li><a href="https://www.aes.org/wp-content/uploads/2025/03/Engel_Hammar-Magnetic_Tape_History.pdf" rel="noopener noreferrer" target="_blank">Friedrich Engel and Peter Hammar · Early magnetic recording experiments, Audio Engineering Society ↗</a> <small>aes.org</small></li>
 <li><a href="https://www.gutenberg.org/cache/epub/48454/pg48454-images.html#Fig208" rel="noopener noreferrer" target="_blank">George Iles · Inventors at Work (1907), pp. 313–315 ↗</a> <small>gutenberg.org</small></li></ul></section>
   </article>
   <nav class="pager" aria-label="Read in sequence"><a href="../stories/hughes-nails.html"><small>← Previous</small>Hughes three-nail microphone</a><a href="../stories/parlor-1586.html"><small>Next →</small>Edison Parlor phonograph No. 1586</a></nav>
@@ -57,4 +102,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script src="../signals.js"></script>
+<script type="module" src="../instruments.js"></script>
 </body></html>
