@@ -4,14 +4,18 @@ const studies={}
 function study(slug,title,focus,input,output,...steps){
   studies[slug]={title,focus,input,output,steps:steps.map(s=>s.split('|'))}
 }
-study('berliner-contact','How does a loose contact carry a voice?','Contact','Air pressure','Line current',
- 'Speak|Pressure waves reach the thin plate. Its centre moves back and forth against the screw tip.',
- 'Press|As the plate pushes harder against the ball, more of their surfaces conduct. The resistance falls.',
- 'Send|The battery drives more current through the tighter contact. The variations carry the speech to the far end.')
-study('hunnings-granules','What happens between the grains?','Grains','Air pressure','Conductance',
- 'Flex|The large metal plate moves towards a fixed back plate. The section is open so you can see the carbon.',
- 'Pack|Dark grains press together. Watch the gaps shrink and the conducting paths tighten.',
- 'Relax|When the pressure eases, resistance rises. The curve shows the combined effect of many changing contacts.')
+study('berliner-contact','How can one screw silence a telephone?','Ball','Air pressure','Battery current',
+ 'Air → plate|Follow the red rings. Air pushes the silver diaphragm inwards and it springs back. The screw stays still.',
+ 'At the ball|The brass ball just touches the plate. The red patch grows as they press together. A larger conducting area means less resistance. Try backing the screw out.',
+ 'At the ear|The battery drives current around the loop. A stronger current pulls the receiver plate harder. Clamp the contact and the steady pull produces no continuing sound.')
+study('carbon-button','Where is the carbon button?','Button','Air pressure','Primary current',
+ 'Air → plate|Look just behind the silver diaphragm. The black puck sits between its centre and a fixed brass backing.',
+ 'Squeeze|The moving plate squeezes the lampblack button against the backing. Its resistance falls and the battery drives more current through the first winding.',
+ 'Two circuits|The red battery loop ends at the first winding. Its changing field induces a signal in the blue line winding. A constant squeeze cannot sustain sound in the receiver.')
+study('hunnings-granules','Can current get through a shifting pile of grains?','Grains','Air pressure','Battery current',
+ 'Air → plate|Sound moves the silver wall of the chamber. The brass wall stays put. Watch the grains nearest the moving wall.',
+ 'Paths|Follow the red routes between the walls. One can break while another carries current. Pressing harder brings more grains into contact and lowers the combined resistance.',
+ 'Packing|Try Packed, then Loose. A tightly packed filling still conducts but changes little under pressure. Compare the lower trace and the motion at the receiver.')
 study('chalk-receiver','Why turn a handle to hear a voice?','Contact','Line current','Friction',
  'Crank|The handle turns the damp chalk beneath a spring. The moving surface drags the spring with it.',
  'Release|A rise in current reduces the drag at the contact. Watch the spring relax as the current rises.',
@@ -39,7 +43,7 @@ study('volta-graphophone','What changed inside the cylinder?','Cutter','Diaphrag
 study('ader-opera','Can you follow a singer with your ears?','Stage','Left pickup','Right pickup',
  'Left side|The red source starts near the left pickup. The left channel carries the stronger signal.',
  'Centre|Near the middle both pickups receive a similar level. Each has its own path to one ear.',
- 'Right side|The source approaches the other pickup. Try the headphone example and compare it with the centred repeat.')
+ 'Right side|The source approaches the other pickup. Compare the levels here with those at centre stage.')
 study('volta-electrotype','How does a groove become a ridge?','Relief','Wax relief','Copper relief',
  'Cut|A sideways deviation of the track carries the signal. Watch the darker line across the wax.',
  'Form|A conducting surface allows copper to build up against the cut. The deposit fills each recess.',
@@ -90,31 +94,28 @@ study('floating-stylus','How does the groove guide the playback point?','Suspens
  'Reproduce|A separate, quicker vertical motion follows the changing groove depth. This is the movement that excites the diaphragm.')
 const references={
  'parlor-1586':'edison-tinfoil',
- 'carbon-button':'berliner-contact',
  'blake-transmitter':'berliner-contact',
  'composite-disc':'volta-electrotype',
  'bell-voice':'green-wax'
 }
 const stills=['tainter-home-journal']
-const sounds={
- 'ader-opera':'Headphones · left to right, then the same phrase centred.',
- 'interrupted-light':'Two pulse rates · 120 and 240 pulses per second.',
- 'pain-organ':'The same melody at two feed speeds. Listen for the unchanged tuning.',
- 'metallic-line':'One channel with interference, then the difference between a balanced pair.',
- 'hughes-audiometer':'A tone fades towards the balance point and returns on the other side.'
+const adjust={
+ 'berliner-contact':['Screw','Just touching','Backed out','Clamped'],
+ 'carbon-button':['Button','Light pressure','Gap','Clamped'],
+ 'hunnings-granules':['Filling','Loose','Gap','Packed']
 }
 function render(slug,viewer){
  const m=studies[slug]
- const sound=sounds[slug]
+ const setting=adjust[slug]
  return `<section id="mechanism" class="study" data-model="${slug}" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">${m.title}</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>${m.steps.map(([name],i)=>`<button type="button" aria-pressed="${!i}"><span>0${i+1}</span>${name}</button>`).join('')}</div>
+    ${setting?`<div class="setting" hidden><label>${setting[0]} <select><option value="light">${setting[1]}</option><option value="open">${setting[2]}</option><option value="fixed">${setting[3]}</option></select></label><span aria-live="polite"></span></div>`:''}
     ${viewer(slug,m)}
     <div class="demo-drawings" hidden><img src="../media/model-${slug}.jpg" alt="${m.title}"></div>
     <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite">${m.steps.map(([title,body])=>`<li><b>${title}.</b> ${body}</li>`).join('')}</ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
-      ${sound?`<div class="demo-listen" hidden><button type="button">Hear example</button><small>Synthesized example · ${sound}</small></div>`:''}
     </div><div class="traces" hidden>${[m.input,m.output].map(t=>`<div>${t}<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div>`).join('')}</div></div>
   </section>`
 }

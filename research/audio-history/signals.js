@@ -5,7 +5,7 @@
   const smith=host.dataset.model==='smith-magnetism', nails=host.dataset.model==='hughes-nails'
   const steps=[...host.querySelectorAll('.demo-steps button')], notes=[...host.querySelectorAll('#step-copy li')]
   const [left,right]=host.querySelectorAll('.demo-drawings svg')
-  const range=q('input'), start=q('.demo-start'), mode=q('select'), hear=q('.demo-listen button')
+  const range=q('input'), start=q('.demo-start'), mode=q('.demo-listen select'), carrier=q('#carrier')
   const inputButton=q('.sound-input')
   let inputOn=true
   const tau=2*Math.PI, pressure=a=>Math.sin(tau*a)
@@ -22,8 +22,11 @@
   left.innerHTML=smith?`
     <path d="M20 132H420" stroke="#68533a" stroke-width="9"/>
     <g id="grains">${Array.from({length:55},()=>'<circle r="4" cy="132"/>').join('')}</g>
-    <g fill="none" stroke="#ae5b2e" stroke-width="5">${Array.from({length:6},(_,i)=>`<ellipse cx="${194+i*10}" cy="132" rx="9" ry="43"/>`).join('')}</g>
-    <text x="220" y="60" text-anchor="middle">Wire coil</text>
+    <g id="helix" fill="none" stroke="#ae5b2e" stroke-width="5">${Array.from({length:6},(_,i)=>`<ellipse cx="${194+i*10}" cy="132" rx="9" ry="43"/>`).join('')}</g>
+    <text id="circuit" x="220" y="32" text-anchor="middle"></text>
+    <path d="M167 48H194V89M230 89V48H272" stroke="#ad5232" stroke-width="3" fill="none"/>
+    <g id="pole" fill="#48433b"><path d="M186 85h68v45h-8V94h-52v36h-8Z"/></g>
+    <text id="head" x="220" y="185" text-anchor="middle">Coil</text>
     <text id="transport" x="220" y="220" text-anchor="middle"></text>`:`
     <path d="M74 135V220H182M202 220H365V135" stroke="#554b39" stroke-width="4" fill="none"/>
     <path d="M182 206V237M202 212V231" stroke="#45352a" stroke-width="5"/>
@@ -62,13 +65,18 @@
     const a=smith?u*8:t, setting=mode.value
     const flow=current(a,setting), signal=(flow-.5)*4.4
     const motion=inputOn?-pressure(a):0
-    const frame={phase,u,a,setting,flow,flux,voltage,motion,inputOn,signal:setting==='light'?signal:0,
+    const iles=carrier?.value==='iles'
+    const frame={phase,u,a,iles,setting,flow,flux,voltage,motion,inputOn,signal:setting==='light'?signal:0,
       force:setting==='open'?0:setting==='fixed'||!inputOn ? .5:flux(a)}
     host.frame3D=frame
     host.render3D?.(frame)
     if(!q('.demo-drawings').hidden){
       if(smith){
-        q('#transport').textContent=['← Write the pattern','Return the thread →','← Read the pattern'][phase]
+        q('#helix').setAttribute('transform',iles?'translate(44 -26) scale(.8 .73)':'')
+        q('#pole').style.display=iles?'':'none'
+        q('#head').textContent=iles?'Head above steel wire':'Thread through coil'
+        q('#circuit').textContent=['Voice → microphone + battery → coil','Circuit open','Coil → receiver → sound'][phase]
+        q('#transport').textContent=['← Write the pattern','Return the carrier →','← Read the pattern'][phase]
         q('#grains').querySelectorAll('circle').forEach((c,i)=>{
           const x=22+i*7.35-(a*68)%7.35, v=a+(x-220)/68
           c.setAttribute('cx',x)
@@ -121,13 +129,6 @@
   q('.demo-reset').onclick=()=>seek(0)
   steps.forEach((b,i)=>b.onclick=()=>{seek(starts[i]);play()})
   host.addEventListener('flatview',draw)
-  let context,bus,timer
-  function silence(){
-    clearTimeout(timer)
-    bus?.disconnect()
-    bus=null
-    hear.textContent='Hear example'
-  }
   if(inputButton)inputButton.onclick=()=>{
     inputOn=!inputOn
     inputButton.setAttribute('aria-pressed',inputOn)
@@ -135,42 +136,14 @@
     mode.onchange()
     if(inputOn&&!running)play()
   }
+  if(carrier){carrier.closest('.setting').hidden=false;carrier.onchange=draw}
   mode.onchange=()=>{
-    silence()
-    q('.pitch').textContent=smith?`220 Hz → ${220*Number(mode.value)} Hz`:
+    q('.pitch').textContent=smith?`Reading at ${mode.value}× recording speed`:
       !inputOn?'Board at rest · switch sound on to compare':({light:'Variable current · audible signal',fixed:'Steady current · no vibration',open:'No current · no vibration'})[mode.value]
-    hear.disabled=!inputOn
     draw()
   }
-  hear.onclick=async()=>{
-    if(bus){silence();return}
-    try{
-      context ||= new (window.AudioContext||window.webkitAudioContext)()
-      await context.resume()
-      if(document.hidden||bus)return
-      host.querySelectorAll('audio').forEach(p=>p.pause())
-      bus=context.createGain()
-      bus.connect(context.destination)
-      const rate=context.sampleRate, speed=smith?Number(mode.value):1
-      for(let pass=0;pass<2;pass++){
-        const buffer=context.createBuffer(1,rate,rate), data=buffer.getChannelData(0)
-        for(let i=0;i<rate;i++){
-          const a=i*220/rate
-          const sample=pass===0?pressure(a):smith?voltage(a):mode.value==='light'?(current(a,'light')-.526)*4.4:0
-          data[i]=.096*sample*Math.min(1,i/(rate*.02),(rate-i)/(rate*.04))
-        }
-        const player=context.createBufferSource()
-        player.buffer=buffer
-        player.playbackRate.value=pass?speed:1
-        player.connect(bus)
-        player.start(context.currentTime+.045+pass*1.26)
-      }
-      timer=setTimeout(silence,1350+1000/speed)
-      hear.textContent='Stop sound'
-    }catch{silence();q('.pitch').textContent='Audio unavailable in this browser.'}
-  }
-  document.addEventListener('visibilitychange',()=>{if(document.hidden){pause();silence()}})
-  window.addEventListener('pagehide',()=>{pause();silence()})
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){pause()}})
+  window.addEventListener('pagehide',()=>{pause()})
   host.querySelectorAll('.demo-steps,.demo-bar,.demo-drawings,.demo-listen').forEach(el=>el.hidden=false)
   host.classList.add('ready')
   mode.onchange()

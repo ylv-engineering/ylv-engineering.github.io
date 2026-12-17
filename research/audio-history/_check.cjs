@@ -20,6 +20,15 @@ for(const [i,n] of order.entries()){
   years.add(year)
   const {slug} = stories[n-1]
   const html = content.get(storyPath(n))
+  const [other,gain,limit]=require('./_connections.cjs')[n]
+  assert(other!==n&&html.includes('../'+storyPath(other))&&gain&&limit&&html.includes('class="comparison"'),slug)
+  assert(!html.includes('Hear example'),slug)
+  if([5,6,7,66,67,68].includes(n)){
+    assert(html.includes('data-voice="model"')&&html.includes('../voice.js')&&html.includes('../media/voice-study.wav'),slug)
+  }
+  if(n===4)assert.equal(html.match(/data-seek=/g)?.length,4)
+  if(n===7)assert(html.includes('id="carrier"')&&html.includes('id="iles"'))
+  if([66,67,68].includes(n))assert(html.includes('class="setting"')&&cases[slug]?.steps.length===3,slug)
   if(i) assert(+year>=+records[order[i-1]-1][0],slug)
   const pager = html.split('class="pager"')[1]
   for(const j of [i-1,i+1]){

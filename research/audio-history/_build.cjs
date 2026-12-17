@@ -3,6 +3,13 @@ const fs = require('node:fs')
 process.chdir(__dirname)
 const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners,transfers,order:sequence} = require('./catalogue.js')
 const models = require('./_mechanisms.cjs')
+const connections=require('./_connections.cjs')
+function connection(n){
+  const [other,gain,limit]=connections[n]||[]
+  if(!gain||!limit||other===n||!stories[other-1])throw Error('Supply a linked gain and limitation for story '+n)
+  const [year,title]=records[other-1]
+  return `<div class="comparison"><p>${escape(gain)} ${escape(limit)}</p><a class="under" href="${storyPath(other)}">Compare · ${year} · ${escape(title)} →</a></div>`
+}
 const archive=fs.readFileSync('index.html','utf8')
 const animated=Object.keys(models.cases)
 const stills=[...Object.keys(models.references),...models.stills]
@@ -26,7 +33,7 @@ const figure = (key,first=false,slug='') => {
   const [id,description,src,credit]=plate(key)
   const caption=slug==='cros'&&key==='illo284'?'For comparison, an Edison cylinder machine. Its crank drives the recording surface past the point.':
     slug==='edison-paper'&&key==='illo285'?'For comparison, an Edison drum with a lengthwise feed and a head shown separately.':description
-  return `<figure>
+  return `<figure${key==='illo360'?' id="iles"':''}>
     <a href="../${media[id]}" class="magnify" data-zoom aria-label="Enlarge image — ${escape(caption)}">
       <img src="../${media[id]}" alt="${escape(caption)}" ${first?'':'loading="lazy"'}><span aria-hidden="true">+</span>
     </a>
@@ -68,7 +75,7 @@ function write(path,title,description,markup,demo=false){
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
-<script src="../reader.js"></script>${demo&&!demo.focus?'\n<script src="../'+(demo.signal?'signals':'mechanism')+'.js"></script>':''}${viewer?'\n<script type="module" src="../'+viewer+'.js"></script>':''}
+<script src="../reader.js"></script>${markup.includes('class="speech"')?'\n<script src="../voice.js"></script>':''}${demo&&!demo.focus?'\n<script src="../'+(demo.signal?'signals':'mechanism')+'.js"></script>':''}${viewer?'\n<script type="module" src="../'+viewer+'.js"></script>':''}
 </body></html>\n`
   fs.writeFileSync(path.slice(3),html.replace(/[ \t]+$/gm,''))
 }
@@ -94,16 +101,23 @@ stories.forEach(({slug,heading,body,related},i)=>{
   const labels={4:'Listen to the surviving foil',25:'London and New Jersey · 1888',26:'Two transfers of one metal ring',27:'Two metal rings at different speeds',28:'The pianist and the European tour',29:'A contemporary march, recorded in 1889',31:'Earlier metal prototypes',35:'Earlier brown-wax examples from the tour',37:'For comparison · Edison’s American doll trials',41:'Earlier cylinder speech · 1888',48:'A performance recorded before the Home',53:'A musical cylinder recorded in 1889'}
   const target=models.references[slug]
   const original=target&&records[stories.findIndex(s=>s.slug===target)]
-  const principle={'carbon-button':'Pressure and current','blake-transmitter':'The single contact','composite-disc':'Making a negative','bell-voice':'Reading a vertical groove'}
+  const principle={'blake-transmitter':'The single contact','composite-disc':'Making a negative','bell-voice':'Reading a vertical groove'}
   const reference=target?`<div id="mechanism" class="related"><span class="label">${principle[slug]||"How it works"} · ${original[0]}</span><a href="${target}.html#mechanism">Explore ${escape(original[1])} in 3D →</a></div>`:''
   const transfer=transfers[tracks[sounds[0]-1]?.[0]]
   const listening=sounds.length?`<section class="sound-block"><h2>${transfer?'Listen to the optical transfer':labels[n]}</h2>
     <p>${transfer?transfer+' · Smithsonian, Berkeley Lab and Library of Congress · MP3 listening copy':n===4?'miSci collection · Optical recovery by Berkeley Lab and the Library of Congress, 2012.':'Thomas Edison National Historical Park · National Park Service. Each waveform shows the peak level relative to its own recording.'}</p>
+    ${n===4?`<div class="foil-guide"><h3>What is making that sound?</h3>
+      <p><button data-seek="0">0:00 · Lead-in</button> Listen before the music starts. A fold crosses successive turns of the spiral. Each crossing can make a tick. A flattened dent loses part of the original vibration, even in an optical scan.</p>
+      <p><button data-seek="2.48">0:02 · Cornet</button> Follow a sustained note. If the hand crank slowed down, the dents crowded together. Read at a uniform speed, that stretch sounds higher. A faster crank has the opposite effect. The player can bend the pitch too.</p>
+      <p><button data-seek="26.33">0:26 · Mary</button> <button data-seek="36.99">0:37 · Laughter</button> Compare the blurred consonants with the clearer rhythm of the laugh. The diaphragm and foil captured some frequencies better than others. Filtering reduces noise but cannot reconstruct a lost dent.</p>
+      <small>These positions follow the <a class="under" href="${refs.irene[1]}">2012 optical recovery</a>. The <a class="under" href="${refs.registry[1]}">later speed correction</a> is a separate treatment.</small>
+    </div>`:''}
     <div class="takes">${sounds.map(k=>audio(k)).join('\n')}</div></section>`:''
   const article=`${crumb(number(sequence.indexOf(n)+1),year+' catalogue','y'+year)}
   <article>
     <header class="story-title"><p class="label">${year} &nbsp; / &nbsp; ${escape(place)} &nbsp; / &nbsp; ${escape(category)}</p>
     <h1>${escape(title)}</h1><p class="basis">${escape(basis)}</p></header>
+    ${connection(n)}
     ${reference||models.render(slug)}${target&&n!==4?`<figure class="study-still"><img src="../media/model-${slug}.jpg" alt="${escape(title)}"><figcaption>ylv laboratories · interpretive study of ${escape(title)}</figcaption></figure>`:''}${transfer||target?listening:''}<div class="spread">
       <div class="copy"><p class="lead">${escape(lead)}</p>
         <h2>${escape(heading)}</h2><p>${escape(body[0])}</p>
@@ -116,7 +130,7 @@ stories.forEach(({slug,heading,body,related},i)=>{
       </aside>
     </div>
     ${transfer||target?'':listening}
-    ${target===stories[related-1].slug?'':`<div class="related"><span class="label">Related story · ${more[0]}</span><a href="${storyPath(related)}">${escape(more[1])} →</a></div>`}
+    ${related===connections[n][0]||target===stories[related-1].slug?'':`<div class="related"><span class="label">Related story · ${more[0]}</span><a href="${storyPath(related)}">${escape(more[1])} →</a></div>`}
     ${credits(evidence,models.cases[slug])}
   </article>
   ${pager(sequence.indexOf(n)+1,sequence,i=>storyPath(sequence[i-1]),i=>records[i-1][1],'catalogue')}`

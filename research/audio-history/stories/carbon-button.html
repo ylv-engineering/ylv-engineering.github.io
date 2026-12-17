@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../lab.css">
 <link rel="stylesheet" href="../history.css">
+<link rel="stylesheet" href="../cros.css">
+<link rel="stylesheet" href="../mechanism.css">
 </head>
 <body class="story" id="top">
 <a href="#main" class="skip">Skip to content</a>
@@ -29,7 +31,41 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Microphone</p>
     <h1>Edison’s carbon-button transmitter</h1><p class="basis">US patent · 30 April</p></header>
-    <div id="mechanism" class="related"><span class="label">Pressure and current · 1877</span><a href="berliner-contact.html#mechanism">Explore Berliner’s loose-contact transmitter in 3D →</a></div><figure class="study-still"><img src="../media/model-carbon-button.jpg" alt="Edison’s carbon-button transmitter"><figcaption>ylv laboratories · interpretive study of Edison’s carbon-button transmitter</figcaption></figure><div class="spread">
+    <div class="comparison"><p>Berliner varied the pressure at a metal point. Edison put a black disc of compressed lampblack immediately behind the silver diaphragm. Both let speech control battery power. The button needs an initial squeeze. Too much pressure leaves little variation for the induction coil to pass down the line.</p><a class="under" href="../stories/berliner-contact.html">Compare · 1877 · Berliner’s loose-contact transmitter →</a></div>
+    <section id="mechanism" class="study" data-model="carbon-button" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">Where is the carbon button?</h2><span>Interactive study · simplified motion</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Air → plate</button><button type="button" aria-pressed="false"><span>02</span>Squeeze</button><button type="button" aria-pressed="false"><span>03</span>Two circuits</button></div>
+    <div class="setting" hidden><label>Button <select><option value="light">Light pressure</option><option value="open">Gap</option><option value="fixed">Clamped</option></select></label><span aria-live="polite"></span></div>
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="Viewing angle">
+        <button type="button" aria-pressed="true">Follow steps</button>
+        <button type="button" aria-pressed="false">Button</button>
+        <button type="button" aria-pressed="false">From above</button>
+        <button type="button" aria-pressed="false">Still</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of carbon button. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="Zoom in">+</button>
+          <button type="button" aria-label="Zoom out">−</button>
+          <button type="button" aria-label="Reset camera">⌂</button>
+        </div>
+        <span class="drag-tip">Drag to rotate</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../media/model-carbon-button.jpg" alt="Where is the carbon button?"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Air → plate.</b> Look just behind the silver diaphragm. The black puck sits between its centre and a fixed brass backing.</li><li><b>Squeeze.</b> The moving plate squeezes the lampblack button against the backing. Its resistance falls and the battery drives more current through the first winding.</li><li><b>Two circuits.</b> The red battery loop ends at the first winding. Its changing field induces a signal in the blue line winding. A constant squeeze cannot sustain sound in the receiver.</li></ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+    </div><div class="traces" hidden><div>Air pressure<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Primary current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  <div class="speech" id="speech"><h3>Listen to the same voice</h3>
+ <div class="demo-listen"><button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Simulated receiver</button><span role="status"></span></div>
+ <p>A compressed button varies the current. The induction coil passes the changes to the receiver.</p>
+ <small>“One, two, three, four” · Modern speech through an illustrative model with a limited frequency range. The settings are estimates. The simulation cannot establish how the historical device sounded.</small>
+ <small>Jackson · <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a> · Takes 1–4, sample 0, joined, level adjusted and processed here. Source and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small></div></section><div class="spread">
       <div class="copy"><p class="lead">A thin diaphragm presses on a small button of carbon made from lampblack. The voice only has to change the pressure. A local battery supplies the energy that travels down the line.</p>
         <h2>A voice controls battery power</h2><p>Start at the mouthpiece. The diaphragm moves a little farther inward during a compression of the air. Pressure on the carbon increases, its resistance falls and more current flows through the primary winding. During the opposite half of the vibration the pressure eases.</p>
         <p>The secondary winding responds to changes in the magnetic field. A steady squeeze can maintain a current in the battery circuit, but it cannot sustain a note in the receiver. Speech works because its pressure is continually changing.</p>
@@ -57,4 +93,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script src="../voice.js"></script>
+<script type="module" src="../studies.js"></script>
 </body></html>

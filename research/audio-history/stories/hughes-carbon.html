@@ -31,9 +31,12 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; England &nbsp; / &nbsp; Transmission</p>
     <h1>Hughes carbon-pencil microphones</h1><p class="basis">Objects dated 1878–90</p></header>
+    <div class="comparison"><p>A carbon rod resting lightly on another turns small board vibrations into changes in current. How much depends on carbon itself? Try the same experiment with three iron nails.</p><a class="under" href="../stories/hughes-nails.html">Compare · 1878 · Hughes three-nail microphone →</a></div>
     <section id="mechanism" aria-labelledby="how-title" data-model="hughes-carbon">
 
     <div class="demo-heading"><h2 id="how-title">How does sound set the board vibrating?</h2><span>Hughes · Carbon contact</span></div>
+
+
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
       <button type="button" aria-pressed="true"><span>01</span> Sound</button><button type="button" aria-pressed="false"><span>02</span> Conduct</button><button type="button" aria-pressed="false"><span>03</span> Listen</button>
     </div>
@@ -67,11 +70,14 @@
       <small>Toggle the incoming sound to compare motion with rest. All three processes happen together. The model highlights each in turn. The crossing rods follow the museum description. The supports, scale and circuit are illustrative. Motion is slowed and enlarged.</small></div>
       <div class="demo-listen" hidden>
         <label>Contact <select><option value="light">Light</option><option value="fixed">Fixed</option><option value="open">Open</option></select></label>
-        <button type="button">Hear example</button>
         <small class="pitch" aria-live="polite"></small>
-        <small>Hear a synthesized input, then the receiver. A fixed or open contact silences the receiver. The example uses the selected contact even when the animation is paused.</small>
       </div>
     </div>
+    <div class="speech" id="speech"><h3>Listen to the same voice</h3>
+ <div class="demo-listen"><button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Simulated receiver</button><span role="status"></span></div>
+ <p>One loose junction changes resistance as the board vibrates. Compare the roughness of the same words through the <a class="under" href="hughes-nails.html#speech">two nail contacts</a>.</p>
+ <small>“One, two, three, four” · Modern speech through an illustrative model with a limited frequency range. The settings are estimates. The simulation cannot establish how the historical device sounded.</small>
+ <small>Jackson · <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a> · Takes 1–4, sample 0, joined, level adjusted and processed here. Source and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small></div>
   </section><div class="spread">
       <div class="copy"><p class="lead">David Edward Hughes experimented with contacts whose electrical resistance changed under vibration. One surviving arrangement suspends a horizontal carbon pencil against a vertical one.</p>
         <h2>A microphone made of contacts</h2><p>Imagine a piece of charcoal resting on another. Even apparently smooth surfaces meet at tiny high points. A small increase in force can bring more of those points into electrical contact. The resistance falls and the battery sends more current through the series circuit. As pressure eases, the current falls again.</p>
@@ -89,7 +95,7 @@
       </aside>
     </div>
 
-    <div class="related"><span class="label">Related story · 1878</span><a href="../stories/hughes-nails.html">Hughes three-nail microphone →</a></div>
+
     <section class="credits"><h2>Sources and credits</h2>
   <ul><li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co33053/experimental-microphones-1878-1890-microphone" rel="noopener noreferrer" target="_blank">Experimental microphones, 1878-1890 ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
 <li><a href="https://collection.sciencemuseumgroup.org.uk/objects/co33059/experimental-carbon-pencil-microphone-1878-1890-microphone" rel="noopener noreferrer" target="_blank">Experimental carbon pencil microphone, 1878-1890 ↗</a> <small>collection.sciencemuseumgroup.org.uk</small></li>
@@ -102,6 +108,7 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script src="../voice.js"></script>
 <script src="../signals.js"></script>
 <script type="module" src="../instruments.js"></script>
 </body></html>

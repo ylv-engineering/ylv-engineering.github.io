@@ -7,8 +7,15 @@ const tau=Math.PI*2, sin=x=>Math.sin(x*tau), cos=x=>Math.cos(x*tau)
 const clamp=x=>Math.max(0,Math.min(1,x))
 const notes=[[0,0,2],[2,2,1],[4,3,1],[1,4,2],[3,6,1],[5,7,1],[0,8,2],[4,8,2],[2,10,1],[5,11,1],[0,12,3],[2,12,3],[4,12,3]]
 const playing=(t,start,len)=>t*16>=start&&t*16<start+len
+const setting=host.querySelector('.setting select')
 function sample(t){
  const a=sin(6*t),b=cos(2*t), pulse=.5+.46*a
+ if(setting){
+   const grains=slug==='hunnings-granules'
+   const current=setting.value==='open'?0:setting.value==='fixed'?(grains?.76+.045*a:.76):
+     grains?.13+.46*pulse+.16*Number(pulse>.34)+.16*Number(pulse>.67):1/(2-.84*a)
+   return [pulse,current]
+ }
  switch(slug){
    case 'hughes-audiometer':return [t,Math.abs(.78-t)/.78]
    case 'chalk-receiver':return [pulse,1-pulse]
@@ -30,9 +37,23 @@ const seek=get('.demo-bar input'), play=get('.demo-start'),steps=[...host.queryS
 const copies=[...host.querySelectorAll('#step-copy li')]
 const plots=[...host.querySelectorAll('.traces svg')]
 const frames=1800
-plots.forEach((svg,i)=>{
+function trace(){
+ plots.forEach((svg,i)=>{
  svg.querySelector('path').setAttribute('d',Array.from({length:601},(_,k)=>(k?'L':'M')+(k/2)+','+(49-44*sample(k/600)[i]).toFixed(2)).join(''))
 })
+}
+trace()
+if(setting){
+ const row=get('.setting')
+ row.hidden=false
+ setting.onchange=()=>{
+   row.querySelector('span').textContent=setting.value==='open'?'No current':setting.value==='fixed'?
+    slug==='hunnings-granules'?'Small changes in current':'Steady current':'Changing current'
+   trace()
+   set(+seek.value)
+ }
+ setting.onchange()
+}
 function set(n){
  const t=n/frames, phase=Math.min(2,Math.floor(t*3))
  seek.value=n
@@ -66,7 +87,7 @@ play.onclick=()=>{
  raf=requestAnimationFrame(tick)
 }
 seek.oninput=()=>{stop();set(+seek.value)}
-steps.forEach((el,i)=>el.onclick=()=>{stop();set(600*i+(i===2?300:120))})
+steps.forEach((el,i)=>el.onclick=()=>{stop();set(600*i+(setting?0:i===2?300:120));if(setting){get('.view-tools button').click();play.click()}})
 get('.demo-reset').onclick=()=>{stop();set(0)}
 host.classList.add('ready')
 for(const el of host.querySelectorAll('.demo-steps,.demo-bar,.traces,.demo-drawings'))el.hidden=false
@@ -74,53 +95,6 @@ host.addEventListener('flatview',()=>get('.demo-drawings').hidden=false)
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
 set(slug==='interrupted-light'?0:60)
 
-// New examples use only Web Audio. They never replace a historic recording.
-const listen=get('.demo-listen')
-if(listen&&window.AudioContext){
- listen.hidden=false
- const button=listen.querySelector('button')
- let ctx
- function hush(){
-   if(ctx)ctx.close()
-   ctx=null
-   button.textContent='Hear example'
- }
- button.onclick=async()=>{
-   if(ctx)return hush()
-   document.querySelectorAll('audio,video').forEach(el=>el.pause())
-   const c=ctx=new AudioContext()
-   await c.resume()
-   if(c!==ctx)return
-   button.textContent='Stop example'
-   let end=0
-   function note(at,length,freq,amp=.085,pan=0){
-     const source=c.createOscillator(),env=c.createGain(),ear=c.createStereoPanner()
-     const s=c.currentTime+at+.04
-     source.frequency.value=freq
-     if(slug==='interrupted-light')source.type='triangle'
-     env.gain.setValueAtTime(0,s)
-     env.gain.linearRampToValueAtTime(amp,s+.012)
-     env.gain.setValueAtTime(amp,s+length-.025)
-     env.gain.linearRampToValueAtTime(0,s+length)
-     ear.pan.value=pan
-     source.connect(env).connect(ear).connect(c.destination)
-     source.start(s);source.stop(s+length)
-     end=Math.max(end,at+length)
-   }
-   if(slug==='pain-organ'){
-     for(const [start,beat] of [[0,.25],[4.4,.145]])for(const [k,i,len] of notes)note(start+i*beat,len*beat,[262,294,330,349,392,440][k],.062)
-   }else if(slug==='interrupted-light'){note(0,1.6,120);note(2,1.6,240)}
-   else if(slug==='hughes-audiometer'){
-     for(let k=0;k<=24;k++)note(k*.17,.155,440,.09*sample(k/24)[1])
-   }else{
-     for(let j=0;j<2;j++)for(let i=0;i<13;i++)note(3.5*j+i*.225,.19,[392,440,494,523][i%4],.09,slug==='ader-opera'&&!j?i/6-1:0)
-     if(slug==='metallic-line')note(0,3,150,.075)
-   }
-   setTimeout(()=>{if(ctx===c)hush()},end*1000+200)
- }
- document.addEventListener('play',hush,true)
- window.addEventListener('pagehide',hush)
-}
 display(build)
 
 function build(api){
@@ -199,53 +173,141 @@ function build(api){
  function controls(points,words,update,close,settings={}){
   tags=points; cues=words;run=update;focus=close;Object.assign(cam,settings)
  }
- if(['berliner-contact','hunnings-granules','carbon-button','blake-transmitter'].includes(slug)){
-  const grains=slug==='hunnings-granules',button=slug==='carbon-button',blake=slug==='blake-transmitter'
-  const plate=stand(-1.25,2.04,1.32,tin),waves=sound(-2.91,2.04)
-
-  const nodes=[]
-  if(grains){
-   stand(.19,2.04,1.32,brass)
-   for(let i=0;i<4;i++)for(let j=-3;j<=3;j++)for(let k=-3;k<=3;k++){
-     if(j*j+k*k>12||k>0&&j>0)continue
-     const g=ball(base,-.99+.307*i,2.04+j*.319,k*.32,.163,(j+k)%2?soot:ink)
-     nodes.push([g,(3-i)/3])
+ if(setting){
+   const grains=slug==='hunnings-granules',button=slug==='carbon-button'
+   const y=1.94,x=-2
+   ground.position.y=-.34
+   box(base,0,-.16,0,9.4,.3,3.1,wood)
+   box(base,0,-.03,0,9.36,.05,3.04,bronze)
+   // The diaphragm edge stays clamped. Bow its centre in the direction of the load.
+   post(x,.89)
+   const bezel=group(base,x,y)
+   bezel.rotation.z=-Math.PI/2
+   ring(bezel,1.12,.083,0,brass)
+   const plate=mesh(bezel,new T.CircleGeometry(1.12,80),tin)
+   plate.rotation.x=-Math.PI/2
+   const face=plate.geometry.attributes.position
+   const waves=sound(-3.68,y)
+   const fixed=group(base)
+   const material=button?'Carbon button':grains?'Carbon grains':'Metal ball'
+   const buttonDisc=button&&drum(-1.56,y,0,.59,.86,soot,'x',fixed)
+   const nodes=[],routes=[]
+   if(button||grains){
+     stand(-.99,y,grains?1.1:.76,brass)
+     if(grains){
+       // Three example chains in a section through the filling. A route
+       // lights only when the two ends span the conducting plates.
+       for(let j=-3;j<=3;j++)for(let i=0;i<4;i++)for(let k=0;k<=1;k++){
+         const p=ball(base,0,y+.245*j,-.24*k,.127,(i+j+k)%2?ink:soot)
+         nodes.push({p,i,j})
+       }
+       for(let j=-1;j<=1;j++){
+         const g=group(base,0,y+.49*j,.13)
+         box(g,.5,0,0,1,.032,.03,red)
+         for(let i=0;i<4;i++)ball(g,(i+.5)/4,0,0,.04,rim)
+         routes.push(g)
+       }
+     }
+   }else{
+     post(-.54,y)
+     ball(fixed,-1.7,y,0,.3,brass)
+     shaft(fixed,-.82,y,1.65,.105,iron)
+     for(let i=0;i<12;i++)drum(-1.15+i*.092,y,0,.15,.05,brass,'x',fixed)
+     drum(.02,y,0,.38,.14,wood,'x',fixed)
    }
-  }else if(button){
-   stand(-.25,2.04,.8,bronze)
-   drum(-.76,2.04,0,.58,.8,soot,'x')
-  }else if(blake){
-   post(.66,3.4)
-   box(base,.04,3.35,0,1.65,.1,.19,brass)
-   box(base,-.73,2.65,0,.08,1.38,.32,tin)
-   box(base,.08,2.62,0,.07,1.49,.42,bronze)
-   drum(-.19,2.04,0,.42,.61,soot,'x')
-   shaft(base,-.89,2.04,.67,.09,tin)
-  }else{
-   post(1.05,2.1)
-   shaft(base,.15,2.04,2.14,.125,iron)
-   ball(base,-.905,2.04,0,.255,brass)
-   for(let i=0;i<13;i++)drum(.04+.114*i,2.04,0,.162,.045,brass,'x')
-   drum(1.36,2.04,0,.42,.172,wood,'x')
-  }
-  const cell=group(base,3,.03,-.25)
-  solid(cell,.49,1.7,.87,paper)
-  for(const h of [.06,1.71])solid(cell,.51,.1,h,bronze)
-  solid(cell,.175,.22,1.85,soot)
-  wire(base,[[3,1.99,-.25],[2.55,2.64,-.05],[1.74,.35,.87],[grains?.19:button?-.25:blake?.66:1,.86,.04]],red)
-  wire(base,[[3.27,1.81,-.25],[3.78,.3,1.18],[.15,.06,1.37],[-1.25,.22,1.09],[-1.25,1,.15]],ink)
-  const dot=ball(base,3,1.99,-.25,.105,red)
-  controls([['Diaphragm',-1.22,3,0],[grains?'Granules':'Ball contact',-.76,2.12,.21],['Battery',3,1.56,0]],
-   ['Air pressure flexes the plate.','More pressure lowers the contact resistance.','The battery supplies the changing current.'],
-   ({t,u})=>{
-    waves(t)
-    const dx=(grains?.138:.05)*(u-.5)
-    plate.position.x=-1.25+dx
-    if(!grains)plate.scale.y=1-dx/.09
-    for(const [p,k] of nodes)p.position.x=-.069-k*(.921-dx)
-    dot.scale.setScalar(.55+u)
-   },[-.8,2.06,0],{az:grains?-.34:-.61,el:.36,scale:3.65})
- }else if(slug==='hughes-audiometer'){
+   const patch=drum(x,y,0,.25,.068,red,'x')
+   const outputStart=base.children.length
+   const out=sound(3.21,y)
+   const cell=group(base,-.22,0,1.03)
+   solid(cell,.34,1.18,.59,paper)
+   for(const h of [.04,1.17])solid(cell,.35,.07,h,bronze)
+   solid(cell,.113,.14,1.26,soot)
+   coil(2.56,y,.36,.66)
+   post(2.53,1.62)
+   const ear=drum(3.04,y,0,.75,.095,tin,'x')
+   ring(ear,.75,.056,0,brass)
+   // Edison couples a local and a line circuit through adjacent windings.
+   if(button){
+     post(1.14,1.3)
+     shaft(base,1.14,1.56,1.24,.23,iron)
+     coil(.88,1.56,.34,.47)
+     coil(1.4,1.56,.34,.47,blue)
+   }
+   const paths=[]
+   function lead(pts,secondary=false){
+     const tube=wire(base,pts,secondary?blue:red,.031)
+     const dot=ball(base,0,0,0,.086,secondary?blue:rim)
+     paths.push({curve:tube.geometry.parameters.path,dot,secondary})
+   }
+   lead([[-.22,1.33,1.03],[-1.24,.5,1.26],[x,.42,.67],[x,.85,0]])
+   lead([[button||grains?-.99:-.54,1.28,0],[.08,.67,-.66],button?[.88,1.35,-.2]:[2.43,1.7,-.2]])
+   lead([button?[.88,1.35,.22]:[2.71,1.7,.18],[1.13,.24,1.05],[.09,.15,1.04]])
+   if(button){
+     lead([[1.4,1.41,-.26],[1.94,1.04,-.54],[2.43,1.71,-.22]],true)
+     lead([[2.68,1.71,.22],[2.03,.73,.54],[1.4,1.41,.26]],true)
+   }
+   const output=base.children.slice(outputStart)
+   return {angles:[[.16,.17],[.21,.12],[0,1.54]],update({t,u,v,phase},view,aspect){
+     const close=view===1||view===0&&phase===1
+     const first=view===0&&phase===0
+     for(const part of output)part.visible=!(first||close)
+     const open=setting.value==='open',locked=setting.value==='fixed'
+     const dx=(u-.5)*(locked?.018:grains||button||open?.32:.065)
+     const gap=open?.32:0
+     face.setZ(0,dx)
+     face.needsUpdate=true
+     waves(t*2,close?.12:1)
+     patch.visible=!open&&!grains&&!button
+     patch.position.x=x+dx+.036
+     patch.scale.x=patch.scale.z=.48+v*1.14
+     if(button){
+       const width=.92-dx-gap
+       buttonDisc.position.x=-1.08-width/2
+       buttonDisc.scale.y=width/.86
+     }else if(grains){
+       for(const {p,i,j} of nodes){
+         const d=dx*(1-Math.abs(j)*.1)+gap+(locked?0:Math.max(0,j*.044-dx)*.65)
+         p.position.x=-1.08-(3.5-i)*(.92-d)/4
+         p.scale.x=(.92-d)/.99
+         p.position.y=y+j*.245+.026*(u-.5)*(i%2?1:-1)
+       }
+       routes.forEach((g,i)=>{
+         g.visible=!open&&(locked||i===0||u>(i===1?.34:.67))
+         g.position.x=x+dx
+         g.scale.x=.92-dx
+         g.scale.y=.68+v
+       })
+     }else fixed.position.x=gap
+     const silent=open||locked&&!grains
+     const signal=silent?0:v-(locked?.76:.5)
+     ear.position.x=3.04+.31*signal
+     out(t*2,silent?0:locked?.14:1)
+     for(const {curve,dot,secondary} of paths){
+       dot.visible=!first&&!close&&!open&&(!secondary||!silent)
+       dot.position.copy(curve.getPointAt(secondary?.5+.46*sin(t*6):(6*t)%1))
+       dot.scale.setScalar(.46+1.28*(secondary?Math.abs(signal):v))
+     }
+     const cue=open?'Air still moves the plate. The gap interrupts the circuit.':
+       locked?grains?'Packed grains pass a nearly steady current. The receiver barely moves.':'A steady current holds the receiver still.':
+       ['Red rings show sound arriving at the silver diaphragm.',
+        grains?'Red lines trace conducting paths. Watch them appear and disappear.':button?'The black carbon button shortens as the diaphragm moves right.':'The red patch shows where the metal surfaces conduct.',
+        button?'Changes in the red loop induce a signal in the blue loop.':'A changing magnetic pull moves the receiver plate and launches sound.'][phase]
+     return {target:V(close?-1.62:first?-1.78:0,close?y:1.65,0),
+       span:close?Math.max(2.78,3.85/aspect):first?Math.max(4.85,5.9/aspect):Math.max(5,10.6/aspect),cue,
+       labels(mark){
+         if(close||first){
+           mark(0,first?'Sound in':'Diaphragm',first?V(-3.1,y,0):V(x,2.65,.26),.19,.13)
+           mark(1,first?'Diaphragm':material,first?V(x,2.68,0):V(grains?-1.44:button?-1.54:-1.74+gap,y,.27),.76,.14)
+           mark(2,first?material:open?'Gap':grains?'Current paths':button?'Backing plate':'Screw',V(first?-1.56:open?-1.84:grains?-1.48:button?-1:-.55,grains?1.49:y,.12),.56,.8)
+         }else{
+           mark(0,button?'Local circuit':material,V(-1.47,y,.15),.2,.14)
+           mark(1,button?'Two coils':'Battery',button?V(1.12,1.59,0):V(-.22,1.04,1.28),.46,.78)
+           mark(2,silent?'Silent':'Receiver',V(3.02,y,.16),.79,.14)
+         }
+       }}
+   }}
+ }
+ if(slug==='hughes-audiometer'){
   for(const s of [-1,1]){post(s*3.3,1.57);coil(s*3.3,1.57,s===-1?1.17:.68,s===-1?1.12:.52)}
   shaft(base,0,1.57,7.7,.115,iron)
   const pickup=coil(0,1.57,.89,.92,brass)

@@ -274,51 +274,14 @@
     draw()
     if(!running)play()
   })
-  document.addEventListener('visibilitychange',()=>{if(document.hidden) {pause();stopTone()}})
-  window.addEventListener('pagehide',()=>{pause();stopTone()})
+  document.addEventListener('visibilitychange',()=>{if(document.hidden) {pause()}})
+  window.addEventListener('pagehide',()=>{pause()})
 
-  const hear=find('.demo-listen button')
-  let context, sound, endTimer
-  function stopTone() {
-    clearTimeout(endTimer)
-    if(sound){sound.disconnect();sound=null}
-    hear.textContent='Hear example'
-  }
   function pitch() {
     const ratio=Number(speed.value)
-    find('.pitch').textContent=`220 Hz → ${ratio*220} Hz · ${ratio===1?'same pitch':ratio===2?'one octave higher':ratio===.5?'one octave lower':'higher pitch'}`
+    find('.pitch').textContent=`Replay at ${ratio}× · ${ratio===1?'same pitch':ratio===2?'one octave higher':ratio===.5?'one octave lower':'higher pitch'}`
   }
-  speed.onchange=()=>{stopTone();pitch()}
-  document.addEventListener('play',stopTone,true)
-  hear.onclick=async()=>{
-    document.querySelectorAll('audio').forEach(a=>a.pause())
-    if(sound){stopTone();return}
-    try {
-      context ||= new (window.AudioContext||window.webkitAudioContext)()
-      await context.resume()
-      if(sound||document.hidden)return
-      const bus=context.createGain()
-      sound=bus
-      bus.connect(context.destination)
-      const start=context.currentTime+.04
-      const ratio=Number(speed.value)
-      // Replay precisely the same samples at the selected transport rate.
-      const rate=context.sampleRate
-      const sample=context.createBuffer(1,rate,rate), a=sample.getChannelData(0)
-      for(let i=0;i<a.length;i++){
-        a[i]=.095*Math.min(1,i/(rate*.025),(a.length-i)/(rate*.04))*Math.sin(220*tau*i/rate)
-      }
-      for(const [delay,speed] of [[0,1],[1.28,ratio]]){
-        const src=context.createBufferSource()
-        src.buffer=sample
-        src.playbackRate.value=speed
-        src.connect(bus)
-        src.start(start+delay)
-      }
-      hear.textContent='Stop sound'
-      endTimer=setTimeout(stopTone,1340+1000/ratio)
-    }catch{stopTone();find('.pitch').textContent='Your browser could not play the example.'}
-  }
+  speed.onchange=pitch
   draw()
   pitch()
   host.querySelectorAll('.demo-steps,.demo-bar,.demo-drawings,.demo-listen').forEach(el=>el.hidden=false)

@@ -40,5 +40,13 @@ for (const player of document.querySelectorAll('.take audio')) {
   })
 }
 
+for (const button of document.querySelectorAll('[data-seek]')) {
+  const player=button.closest('.sound-block').querySelector('audio')
+  button.onclick=()=>{
+    player.currentTime=Number(button.dataset.seek)
+    player.play().catch(()=>player.focus())
+  }
+}
+
 // Load after the catalogue and reader controls have initialized.
 import('./notes.js')

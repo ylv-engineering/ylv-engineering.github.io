@@ -64,15 +64,66 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
     }
     const level=.57
     box(scene,0,deck+.11,0,1.65,.22,.86,bronze)
+    const stand=group(scene)
     for(const x of [-.63,.63]){
-      const post=group(scene,x,deck)
+      const post=group(stand,x,deck)
       solid(post,.075,1.88,.96,brass,.11)
-      washer(scene,x,level,.49,brass)
+      washer(stand,x,level,.49,brass)
     }
     const coil=helix(scene,0,level,.398,1.15,11)
     coil.material=copper.clone()
-    for(const sign of [-1,1]){
-      wire([[sign*.575,level+.398,0],[sign*.85,.87,-.54],[sign*.92,-.45,-.74],[sign*1.13,deck,-1.76]],sign===1?iron:red)
+    // The two positions in Iles's plate are successive connections to the
+    // same moving carrier. Smith's thread goes through a coil instead.
+    const pole=group(scene)
+    box(pole,0,1.55,0,1.24,.23,.43,iron)
+    for(const x of [-.49,.49]){
+      box(pole,x,1.16,0,.25,.72,.42,iron)
+      const foot=group(pole,x,.75)
+      solid(foot,.18,.21,0,iron,.047)
+    }
+    const incoming=group(scene), outgoing=group(scene)
+    const blue=finish(0x146d8c), cream=finish(0xf8ddb2)
+    const cell=group(incoming,-1.51,2.18)
+    solid(cell,.23,.78,0,cream)
+    for(const h of [-.38,.38])solid(cell,.25,.05,h,bronze)
+    solid(cell,.098,.1,.45,iron)
+    function instrument(parent,sign){
+      const horn=group(parent,sign*2.83,2.55)
+      horn.rotation.z=-sign*Math.PI/2
+      solid(horn,.48,.54,0,bronze,.23)
+      ring(horn,.48,.04,.27,rim)
+      const membrane=solid(horn,.42,.048,.27,tin)
+      const waves=Array.from({length:4},()=>{
+        const material=new T.MeshBasicMaterial({color:0x136e94,transparent:true})
+        return ring(horn,1,.036,0,material)
+      })
+      return (a,value)=>{
+        membrane.position.y=.3+value*.105
+        waves.forEach((o,i)=>{
+          const k=((i+a*4)%4)/4
+          o.position.y=.5+1.53*(sign===1?k:1-k)
+          o.scale.setScalar(.32+.35*k)
+          o.material.opacity=.28+.72*Math.sin(k*Math.PI)
+        })
+      }
+    }
+    const speak=instrument(incoming,-1),hear=instrument(outgoing,1)
+    const circuits=[]
+    for(const iles of [false,true]){
+      const h=iles?1.93:.968
+      for(const sign of [-1,1]){
+        const parent=group(sign<0?incoming:outgoing)
+        function connect(pts){
+          const path=wire(pts,sign<0?red:blue,.041,parent).geometry.parameters.path
+          const dot=ball(parent,0,0,0,.102,rim)
+          circuits.push({parent,iles,path,dot})
+        }
+        connect([[-sign*.57,h,0],[-sign*.71,3.05,0],[sign*1.54,3.23,0],[sign*2.57,3,0],[sign*2.67,2.7,0]])
+        if(sign<0){
+          connect([[-.57,h,0],[-.93,1.57,0],[-1.51,1.79,0]])
+          connect([[-1.51,2.68,0],[-2.09,2.71,0],[-2.64,2.41,0]])
+        }else connect([[.57,h,0],[1,1.85,0],[2.19,2.01,0],[2.66,2.44,0]])
+      }
     }
     shaft(scene,0,level,5.6,.047,tin)
     const units=98
@@ -92,13 +143,25 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
       const a=j*.26
       box(gauge,.41*Math.sin(a),-.2+.41*Math.cos(a),.136,.022,.047,.02,iron)
     }
-    return {angles:[[.29,.28],[.19,.28],[0,1.54],[.03,.15]],update({phase,a,u,flux,voltage},view,aspect){
+    return {labelCount:5,angles:[[.11,.16],[.19,.28],[0,1.54],[.03,.15]],update({phase,a,iles,flux,voltage},view,aspect){
       const back=phase===1, read=phase===2, near=view===1, inside=view===3
       for(const reel of reels)reel.rotation.z=a*1.23/spoolRadius
       const value=back?0:read?voltage(a):Math.sin(a*tau)
+      incoming.visible=phase===0
+      outgoing.visible=read
+      pole.visible=iles&&!inside
+      stand.visible=!iles&&!inside
+      coil.position.y=iles?.97:0
+      speak(a,value)
+      hear(a,value)
+      for(const path of circuits){
+        path.parent.visible=path.iles===iles
+        path.dot.position.copy(path.path.getPointAt((a*.8)%1))
+        path.dot.scale.setScalar(.88+.44*value)
+      }
       pointer.rotation.z=-.75*value
       coil.material.emissive.setRGB(.25*Math.abs(value),.032*Math.abs(value),0)
-      movingArrow.position.x=back?-.64:.64
+      movingArrow.position.set(back?-.64:.64,.16,.61)
       movingArrow.setDirection(V(back?1:-1,0,0))
       movingArrow.visible=!near&&!inside
       coil.visible=!inside
@@ -109,13 +172,17 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
         grains.setColorAt(i,tint.copy(plain).lerp(strong,stored ? .15+.85*flux(sample):0))
       }
       grains.instanceMatrix.needsUpdate=grains.instanceColor.needsUpdate=true
-      const cue=inside?'Coil hidden. Follow the red bands along the thread as it moves.':
-        ['Current in the coil magnetizes steel in the moving thread.','The coil is disconnected. The magnetic pattern travels back with the thread.','Changing magnetization induces a voltage. Watch the meter swing.'][phase]
-      const detail=near||inside
-      return {target:detail?V(0,.28,0):V(0,-.16,0),span:detail?Math.max(2.75,4.5/aspect):Math.max(5.9,10.4/aspect),cue,labels(mark){
-        mark(0,detail?'Steel particles':back?'Take-up reel':'Supply reel',detail?V(1.01,level,0):V(2.8,-.46,.4),.79,.115)
-        mark(1,inside?'Magnetic pattern':'Coil',inside?V(.33,level,0):V(.19,.958,0),.26,.115)
-        mark(2,back?'Disconnected':read?'Voltage':'Current',V(0,-.7,.55),.35,.81)
+      const detail=near||inside,carrier=iles?'wire':'thread'
+      const cue=inside?'Head hidden. The red bands travel with the '+carrier+'.':
+        ['Sound → microphone → battery current → magnetized '+carrier+'.',
+         'Circuit open. The '+carrier+' rewinds with the magnetic pattern intact.',
+         'Moving '+carrier+' → voltage in the coil → vibrating receiver → sound.'][phase]
+      return {target:detail?V(0,iles?1.08:.48,0):V(0,.69,0),span:detail?Math.max(3,4.5/aspect):Math.max(7.45,11.5/aspect),cue,labels(mark){
+        mark(0,iles?'Steel wire':'Steel thread',V(1.34,level,0),.78,detail?.14:.72)
+        mark(1,inside?'Magnetic pattern':iles?'Pole tips':'Coil',inside?V(.33,level,0):V(.46,iles?.74:.96,0),detail?.23:.71,detail?.14:.38)
+        mark(2,back?'Disconnected':read?'Voltage':'Current',V(0,-.7,.55),.33,.79)
+        mark(3,back?'Return reel':read?'Sound out':'Sound in',detail?null:back?V(2.8,-.45,.4):V(read?3.65:-3.65,2.55,0),read||back?.82:.16,.11)
+        mark(4,back?'Rewind':read?'Receiver':'Battery',detail?null:back?V(0,.16,.61):read?V(2.75,2.55,0):V(-1.5,2.25,0),back?.23:.49,.12)
       }}
     }}
   }

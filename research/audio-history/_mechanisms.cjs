@@ -22,7 +22,6 @@ const cases = {
   },
   'hughes-nails': {
     signal:'nails',heading:'What did three nails demonstrate?',scope:'Hughes · Two junctions',
-    comparison:'Three ordinary nails made the principle easy to test. Hughes praised their sensitivity in 1878 when comparing them with Edison’s carbon-button telephone. He gave no measurements showing that they outperformed his own carbon-pencil microphone. Two contacts in series do not automatically double sensitivity.',
     views:['Across the two contacts','Current through the receiver'],
     steps:[
       ['Bridge','Two nails lie parallel on a board. The loose nail across them makes two junctions. Follow the path from one lead to the other through both red marks.'],
@@ -34,13 +33,13 @@ const cases = {
   },
   'smith-magnetism': {
     signal:'smith',heading:'Can a thread hold a sound without a groove?',scope:'1878 experiments · 1888 proposal',
-    views:['Thread through the coil','Magnetization and induced voltage'],
+    views:['Moving carrier and recording head','Magnetization and induced voltage'],
     steps:[
-      ['Write','A microphone current creates a varying magnetic field inside the coil. As the thread passes through, its steel particles retain different amounts of magnetization. Darker red means stronger magnetization.'],
-      ['Rewind','Disconnect the writing current and wind the thread back. The coloured pattern stays with the thread. The surface has no dents for a needle to follow.'],
-      ['Read','Passing the thread through the coil again changes the magnetic flux. The induced voltage is strongest where the pattern changes fastest. Compare the two curves in 2D.']
+      ['Voice in','Sound moves the microphone diaphragm. Its motion changes the battery current, which changes the coil’s magnetic field. Steel moving through the field retains a magnetic pattern. Darker red means stronger magnetization.'],
+      ['Rewind','Disconnect the writing current and wind back. The coloured pattern stays on the carrier. The surface has no dents for a needle to follow.'],
+      ['Voice out','The coil now feeds an earpiece. Changing magnetic flux produces a voltage that can move its diaphragm. The induced voltage is strongest where the pattern changes fastest. Compare the two curves in 2D.']
     ],
-    note:'An idealized reading of Smith’s 1888 sketches. The colours reveal an invisible property. There is no known 1878 playback to hear. This simulation assumes the signal can be amplified.',
+    note:'Two schematic interpretations of the published drawings. The colours reveal an invisible property. There is no known 1878 playback to hear. This simulation assumes the signal can be amplified.',
     credit:[]
   },
   cros: {
@@ -82,10 +81,10 @@ const cases = {
 }
 const viewer = (slug,item) => `<div class="cros-view" hidden>
       <div class="view-tools" role="group" aria-label="Viewing angle">
-        <button type="button" aria-pressed="true">Whole machine</button>
+        <button type="button" aria-pressed="true">${['berliner-contact','carbon-button','hunnings-granules'].includes(slug)?'Follow steps':'Whole machine'}</button>
         <button type="button" aria-pressed="false">${item.focus|| (item.signal==='smith'?'Coil close-up':item.signal?'Contacts':'Point close-up')}</button>
         <button type="button" aria-pressed="false">From above</button>
-        ${slug==='cros'||item.focus?'':`<button type="button" aria-pressed="false">${item.signal==='smith'?'Thread':item.signal?'Receiver':'Cutaway'}</button>`}${item.signal&&item.signal!=='smith'?'<button type="button" aria-pressed="false">Board</button>':''}<button type="button" aria-pressed="false">${item.focus?'Still':'2D'}</button>
+        ${slug==='cros'||item.focus?'':`<button type="button" aria-pressed="false">${item.signal==='smith'?'Pattern':item.signal?'Receiver':'Cutaway'}</button>`}${item.signal&&item.signal!=='smith'?'<button type="button" aria-pressed="false">Board</button>':''}<button type="button" aria-pressed="false">${item.focus?'Still':'2D'}</button>
       </div>
       <div class="stage3">
         <canvas tabindex="0" role="img" aria-label="Rotatable model of ${item.focus?slug.replaceAll('-',' '):slug==='cros'?'Cros’s sound reproducer':slug==='edison-paper'?'Edison’s paper strip':item.signal==='smith'?'Smith’s magnetic thread':item.signal?'Hughes’s microphone':'Edison’s tinfoil phonograph'}. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
@@ -100,15 +99,33 @@ const viewer = (slug,item) => `<div class="cros-view" hidden>
       </div>
       <div class="cros-cue" aria-live="polite"></div>
     </div>`
+const listening={
+ 'hughes-carbon':'One loose junction changes resistance as the board vibrates. Compare the roughness of the same words through the <a class="under" href="hughes-nails.html#speech">two nail contacts</a>.',
+ 'hughes-nails':'Listen for a rough edge on the louder syllables. In this model two contacts in series respond unequally and one can briefly lose contact. Compare the <a class="under" href="hughes-carbon.html#speech">single carbon junction</a>.',
+ 'berliner-contact':'One moving metal contact can break briefly on a strong outward swing. Try the screw settings above.',
+ 'carbon-button':'A compressed button varies the current. The induction coil passes the changes to the receiver.',
+ 'hunnings-granules':'Several paths conduct together. Choose Packed to hear how little of the voice survives when the resistance barely varies.',
+ 'smith-magnetism':'The model reads changes in magnetization and boosts the weak result. Change playback speed above and listen again.'
+}
+function speech(slug){
+ if(!listening[slug])return ''
+ return `<div class="speech" id="speech"><h3>Listen to the same voice</h3>
+ <div class="demo-listen"><button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Simulated receiver</button><span role="status"></span></div>
+ <p>${listening[slug]}</p>
+ <small>“One, two, three, four” · Modern speech through an illustrative model with a limited frequency range. The settings are estimates. The simulation cannot establish how the historical device sounded.</small>
+ <small>Jackson · <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a> · Takes 1–4, sample 0, joined, level adjusted and processed here. Source and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small></div>`
+}
 function render(slug){
   const item=cases[slug]
   if(!item)return ''
-  if(item.focus)return lab.render(slug,viewer)
+  if(item.focus)return lab.render(slug,viewer).replace('</section>',speech(slug)+'</section>')
   const mic=item.signal && item.signal!=='smith'
   return `<section id="mechanism" aria-labelledby="how-title" data-model="${slug}">
 
     <div class="demo-heading"><h2 id="how-title">${item.heading}</h2><span>${item.scope}</span></div>
-    ${item.comparison?`<p class="comparison">${item.comparison} <a href="#hughes-letter">Read the source note ↓</a></p>`:''}<div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
+    ${slug==='hughes-nails'?'<p class="source-note">Did the nails work better? Hughes compared them with Edison’s telephone. He reported no measured advantage over his own carbon pencil. <a class="under" href="#hughes-letter">Read the comparison ↓</a></p>':''}
+    ${item.signal==='smith'?'<p class="source-note">Follow the two circuits in <a class="under" href="#iles">George Iles’s drawing ↓</a>. Switch from Smith’s thread inside a coil to Poulsen’s later steel wire beneath two pole tips. Each circuit appears when it is connected.</p><div class="setting" hidden><label>Recording head <select id="carrier"><option value="smith">Smith · 1888 thread</option><option value="iles">Iles · 1907 wire</option></select></label></div>':''}
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
       ${item.steps.map(([label],i)=>`<button type="button" aria-pressed="${i===0}"><span>0${i+1}</span> ${label}</button>`).join('')}
     </div>
     ${viewer(slug,item)}<div class="demo-drawings" hidden>${item.views.map((name,i)=>`<figure><figcaption>${name}</figcaption><svg viewBox="0 0 440 270" role="img" aria-label="${name}" aria-describedby="step-copy"></svg></figure>`).join('')}</div>
@@ -122,11 +139,10 @@ function render(slug){
       <small>${item.note} Motion is slowed and enlarged.</small></div>
       <div class="demo-listen" hidden>
         ${mic?`<label>Contact <select><option value="light">Light</option><option value="fixed">Fixed</option><option value="open">Open</option></select></label>`:`<label>Playback speed <select><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>`}
-        <button type="button">Hear example</button>
         <small class="pitch" aria-live="polite"></small>
-        <small>${mic?'Hear a synthesized input, then the receiver. A fixed or open contact silences the receiver. The example uses the selected contact even when the animation is paused.':'Choose 2× to hear the pitch rise. A synthesized tone plays once at normal speed, then at your chosen speed.'}</small>
       </div>
     </div>
+    ${speech(slug)}
   </section>`
 }
 module.exports={render,cases,sources,references,stills:lab.stills}
