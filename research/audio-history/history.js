@@ -10,15 +10,16 @@ $('vid').poster=media.frame
 $('filmrefs').innerHTML=`<a href="${story(39)}">Read the Dickson story →</a><a href="${story(40)}">The Kinetophone →</a>`
 $('soundrefs').innerHTML=`<a href="${story(26)}">Doll experiments</a><a href="${story(28)}">Wangemann’s tour</a><a href="${story(25)}">Early Edison recordings</a>`
 $('tracks').innerHTML=tracks.map(([id,d,t,p,n,s,secs],i)=>`
-  <article id="${id}"><span class="label">${two(i+1)} / ${escapeHTML(d)}</span>
+  <article id="${id}"><span class="label">${escapeHTML(d)}</span>
     <h3>${escapeHTML(t)}</h3><small>${escapeHTML(p)} · ${Math.floor(secs/60)}:${two(Math.floor(secs%60))}</small>
     <p>${escapeHTML(n)}</p>
     <audio aria-label="${escapeHTML(t)}" controls preload="none" src="${media[id]}"></audio>
     <div class="refs"><a href="${recording(id)}">Open recording →</a><a href="${story(DATA.trackOwners[i])}">Related story →</a></div>
   </article>`).join('')
 $('gallery').innerHTML=plates.map(([id,cap,s,credit],i)=>{
-  const owner=records.findIndex(r=>opts(r[9]).includes(id))
-  const item=owner+1
+  const owner=records.findIndex(r=>opts(r[9])[0]===id)
+  const fallback=records.findIndex(r=>opts(r[9]).includes(id))
+  const item=(owner<0?fallback:owner)+1
   return `<figure id="p${i+1}">
     <a href="${media[id]}" class="magnify" data-zoom aria-label="Enlarge plate ${i+1}">
       <img loading="lazy" src="${media[id]}" alt="${escapeHTML(cap)}"><span aria-hidden="true">+</span>
@@ -27,7 +28,12 @@ $('gallery').innerHTML=plates.map(([id,cap,s,credit],i)=>{
     <div class="refs"><a href="${story(item)}">${escapeHTML(records[item-1][1])} →</a>
     <a href="#source-${s}">Credit</a></div></figure>`
 }).join('')
-const sequence=records.map((r,i)=>i+1).sort((a,b)=>records[a-1][0]-records[b-1][0])
+const sequence=DATA.order
+// Keep stable recording identifiers while presenting the transfers in listening order.
+const room=$('tracks')
+const rank=new Map(tracks.map(([id],i)=>[id,sequence.indexOf(DATA.trackOwners[i])]))
+const ordered=[...room.children].sort((a,b)=>rank.get(a.id)-rank.get(b.id))
+room.replaceChildren(...ordered)
 const animated=new Set(($('list').dataset.models||'').split(' '))
 const stills=new Set(opts($('list').dataset.stills))
 function entry(r,i){
@@ -45,7 +51,7 @@ function entry(r,i){
 }
 $('list').innerHTML=years.map(([title,note,s],j)=>{
   const y=j+1877
-  const items=records.map((r,i)=>+r[0]===y?entry(r,i):'').join('')
+  const items=sequence.filter(n=>+records[n-1][0]===y).map(n=>entry(records[n-1],n-1)).join('')
   return `<div id="y${y}"><div class="year"><div class="date">${y}</div>
     <div><h3>${escapeHTML(title)}</h3><p>${escapeHTML(note)}</p>
       <div class="refs">${s.split(' ').map(k=>`<a href="#source-${k}">${escapeHTML(refs[k][0])}</a>`).join(' ')}</div>
@@ -66,7 +72,7 @@ function filter(){
  records.forEach((r,i)=>{let hit=(!year||year===r[0])&&(!kind.value||kind.value===r[3])&&terms.every(t=>words[i].includes(t));$('r'+(i+1)).hidden=!hit;if(hit)n++})
  let visible=0
  years.forEach(([t,s],j)=>{let y=String(1877+j),box=$('y'+y);box.hidden=!(box.querySelector('.record:not([hidden])')||(!kind.value&&(!year||year===y)&&terms.every(w=>norm(y+' '+t+' '+s).includes(w))));if(!box.hidden)visible++})
- $('count').textContent=visible?n+' stories · '+visible+(visible===1?' year note':' year notes'):'No matches. Clear the filters or try another term.'
+ $('count').textContent=visible?n+(n===1?' story · ':' stories · ')+visible+(visible===1?' year note':' year notes'):'No matches. Clear the filters or try another term.'
 }
 function selectYear(value,bookmark=true){
   year=value

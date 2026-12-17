@@ -42,3 +42,21 @@
   [data-model^="hughes"] .demo-bar {display:grid;grid-template-columns:1fr 1fr 46px}
   [data-model^="hughes"] .demo-bar input {grid-row:2;grid-column:1/-1;width:100%;min-height:32px}
 }
+
+#mechanism.study .demo-drawings {display:block;background:#eeeae3}
+.study .demo-drawings img {display:block;margin:auto;max-height:400px;width:100%;object-fit:contain}
+.study .traces {display:grid;gap:.6rem;align-self:start;min-width:0}
+.study .traces div {color:#175772;font-size:.88rem}
+.study .traces div+div {color:var(--accent)}
+.study .traces svg {display:block;background:#eeeae3;width:100%;height:auto;max-height:96px;margin-top:.25rem}
+.study .traces path {fill:none;stroke:currentColor;stroke-width:1.4}
+.study .traces line {stroke:#74695f;stroke-dasharray:3 2}
+.study .traces circle {fill:currentColor}
+.study .demo-listen {margin:1rem 0}
+.study .demo-listen small {margin:0}
+.study .demo-bar input {min-width:0;flex:1}
+@media(max-width:570px){
+  #mechanism.study .demo-steps button {min-width:0;font-size:.93rem;padding:.6rem .24rem;overflow-wrap:anywhere}
+  #mechanism.study .demo-steps button span {display:none}
+  #mechanism.study .view-tools button {max-width:30%}
+}

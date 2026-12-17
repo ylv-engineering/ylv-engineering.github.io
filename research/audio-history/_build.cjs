@@ -1,11 +1,11 @@
 // Rebuild all permalink pages with node research/audio-history/_build.cjs
 const fs = require('node:fs')
 process.chdir(__dirname)
-const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners} = require('./catalogue.js')
+const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners,transfers,order:sequence} = require('./catalogue.js')
 const models = require('./_mechanisms.cjs')
 const archive=fs.readFileSync('index.html','utf8')
 const animated=Object.keys(models.cases)
-const stills=Object.keys(models.references)
+const stills=[...Object.keys(models.references),...models.stills]
 const base=archive.replace(/<div id="list"(?: data-models="[^"]*")?(?: data-stills="[^"]*")?>/,
   `<div id="list" data-models="${animated.join(' ')}" data-stills="${stills.join(' ')}">`)
 if(base!==archive)fs.writeFileSync('index.html',base)
@@ -21,7 +21,7 @@ const storyPath = n => '../stories/' + stories[n-1].slug + '.html'
 const trackPath = n => '../recordings/' + tracks[n-1][0] + '.html'
 const plate = key => plates.find(p => p[0] === key)
 const duration = t => Math.floor(t/60) + ':' + number(Math.floor(t%60))
-const sequence = records.map((r,i)=>i+1).sort((a,b)=>records[a-1][0]-records[b-1][0])
+if(sequence.length!==stories.length||new Set(sequence).size!==stories.length||sequence.some(n=>!stories[n-1]))throw Error('Invalid catalogue order')
 const figure = (key,first=false,slug='') => {
   const [id,description,src,credit]=plate(key)
   const caption=slug==='cros'&&key==='illo284'?'For comparison, an Edison cylinder machine. Its crank drives the recording surface past the point.':
@@ -61,14 +61,14 @@ function write(path,title,description,markup,demo=false){
     .replace('href="history.css"','href="../history.css"')
     .replace('<body id="top">','<body class="story" id="top">')
     .replace('href="../../#audio-history"','href="../"')
-  const viewer=demo?(demo.signal?'instruments':path==='../stories/cros.html'?'cros':'edison'):null
+  const viewer=demo?(demo.focus?'studies':demo.signal?'instruments':path==='../stories/cros.html'?'cros':'edison'):null
   const pageHead=viewer?head.replace('</head>','<link rel="stylesheet" href="../cros.css">\n</head>'):head
   const html=(demo?pageHead.replace('</head>','<link rel="stylesheet" href="../mechanism.css">\n</head>'):head)+markup+`
 </main>
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
-<script src="../reader.js"></script>${demo?'\n<script src="../'+(demo.signal?'signals':'mechanism')+'.js"></script>':''}${viewer?'\n<script type="module" src="../'+viewer+'.js"></script>':''}
+<script src="../reader.js"></script>${demo&&!demo.focus?'\n<script src="../'+(demo.signal?'signals':'mechanism')+'.js"></script>':''}${viewer?'\n<script type="module" src="../'+viewer+'.js"></script>':''}
 </body></html>\n`
   fs.writeFileSync(path.slice(3),html.replace(/[ \t]+$/gm,''))
 }
@@ -94,15 +94,17 @@ stories.forEach(({slug,heading,body,related},i)=>{
   const labels={4:'Listen to the surviving foil',25:'London and New Jersey · 1888',26:'Two transfers of one metal ring',27:'Two metal rings at different speeds',28:'The pianist and the European tour',29:'A contemporary march, recorded in 1889',31:'Earlier metal prototypes',35:'Earlier brown-wax examples from the tour',37:'For comparison · Edison’s American doll trials',41:'Earlier cylinder speech · 1888',48:'A performance recorded before the Home',53:'A musical cylinder recorded in 1889'}
   const target=models.references[slug]
   const original=target&&records[stories.findIndex(s=>s.slug===target)]
-  const reference=target?`<div id="mechanism" class="related"><span class="label">How it works · ${original[0]}</span><a href="${target}.html#mechanism">Explore the ${escape(original[1])} in 3D →</a></div>`:''
-  const listening=sounds.length?`<section class="sound-block"><h2>${labels[n]}</h2>
-    <p>${n===4?'miSci collection · Optical recovery by Berkeley Lab and the Library of Congress, 2012.':'Thomas Edison National Historical Park · National Park Service. Each waveform shows the peak level relative to its own recording.'}</p>
+  const principle={'carbon-button':'Pressure and current','blake-transmitter':'The single contact','composite-disc':'Making a negative','bell-voice':'Reading a vertical groove'}
+  const reference=target?`<div id="mechanism" class="related"><span class="label">${principle[slug]||"How it works"} · ${original[0]}</span><a href="${target}.html#mechanism">Explore ${escape(original[1])} in 3D →</a></div>`:''
+  const transfer=transfers[tracks[sounds[0]-1]?.[0]]
+  const listening=sounds.length?`<section class="sound-block"><h2>${transfer?'Listen to the optical transfer':labels[n]}</h2>
+    <p>${transfer?transfer+' · Smithsonian, Berkeley Lab and Library of Congress · MP3 listening copy':n===4?'miSci collection · Optical recovery by Berkeley Lab and the Library of Congress, 2012.':'Thomas Edison National Historical Park · National Park Service. Each waveform shows the peak level relative to its own recording.'}</p>
     <div class="takes">${sounds.map(k=>audio(k)).join('\n')}</div></section>`:''
   const article=`${crumb(number(sequence.indexOf(n)+1),year+' catalogue','y'+year)}
   <article>
     <header class="story-title"><p class="label">${year} &nbsp; / &nbsp; ${escape(place)} &nbsp; / &nbsp; ${escape(category)}</p>
     <h1>${escape(title)}</h1><p class="basis">${escape(basis)}</p></header>
-    ${reference||models.render(slug)}${target?listening:''}<div class="spread">
+    ${reference||models.render(slug)}${target&&n!==4?`<figure class="study-still"><img src="../media/model-${slug}.jpg" alt="${escape(title)}"><figcaption>ylv laboratories · interpretive study of ${escape(title)}</figcaption></figure>`:''}${transfer||target?listening:''}<div class="spread">
       <div class="copy"><p class="lead">${escape(lead)}</p>
         <h2>${escape(heading)}</h2><p>${escape(body[0])}</p>
         <p>${escape(body[1])}</p>
@@ -113,8 +115,8 @@ stories.forEach(({slug,heading,body,related},i)=>{
       ${pics.map((k,j)=>hasFilm&&k==='frame'?'':figure(k,j===0,slug)).join('\n')}
       </aside>
     </div>
-    ${target?'':listening}
-    ${target?'':`<div class="related"><span class="label">Related story · ${more[0]}</span><a href="${storyPath(related)}">${escape(more[1])} →</a></div>`}
+    ${transfer||target?'':listening}
+    ${target===stories[related-1].slug?'':`<div class="related"><span class="label">Related story · ${more[0]}</span><a href="${storyPath(related)}">${escape(more[1])} →</a></div>`}
     ${credits(evidence,models.cases[slug])}
   </article>
   ${pager(sequence.indexOf(n)+1,sequence,i=>storyPath(sequence[i-1]),i=>records[i-1][1],'catalogue')}`
@@ -122,16 +124,16 @@ stories.forEach(({slug,heading,body,related},i)=>{
 })
 tracks.forEach(([key,date,title,place,note,ref,secs],i)=>{
   const n=i+1,owner=trackOwners[i],r=records[owner-1],image=r[9].split(' ')[0]
-  const carrier=owner===4?'Tinfoil · Optical transfer, 2012':i===0||i===1?'Metal prototype · 80 rpm':i===2?'Metal cylinder · 95 rpm':i<14?'Brown-wax cylinder · European tour':'Yellow paraffin cylinder'
-  const caption=owner===4?'The surviving sheet from the miSci collection.':i<3?'The photograph shows the later production mechanism.':owner===28?'Portrait of the recording engineer.':'Period illustration for context. The recording apparatus for this performance has not been identified from the sound.'
+  const carrier=transfers[key]||(owner===4?'Tinfoil · Optical transfer, 2012':i===0||i===1?'Metal prototype · 80 rpm':i===2?'Metal cylinder · 95 rpm':i<14?'Brown-wax cylinder · European tour':'Yellow paraffin cylinder')
+  const caption=transfers[key]?carrier:owner===4?'The surviving sheet from the miSci collection.':i<3?'The photograph shows the later production mechanism.':owner===28?'Portrait of the recording engineer.':'Period illustration for context. The recording apparatus for this performance has not been identified from the sound.'
   const suffix=i===0?' · Restored':i===1?' · Unrestored':''
   write(trackPath(n),title+suffix,note,`${crumb(number(n),'Listening room','listen')}
   <article><header class="story-title"><p class="label">${escape(date)} / ${duration(secs)}</p><h1>${escape(title+suffix)}</h1><p class="basis">${carrier}</p></header>
   <div class="spread"><div class="copy">${audio(n,true)}
-    <small>Waveform normalized to this transfer’s peak. ${owner===4?'The waveform comes from the IRENE project’s filtered mono transfer.':'The audio is the original park MP3.'}</small>
+    <small>Waveform normalized to this transfer’s peak. ${transfers[key]?'MP3 listening copy of the IRENE optical transfer.':owner===4?'The waveform comes from the IRENE project’s filtered mono transfer.':'The audio is the original park MP3.'}</small>
     <h2>${escape(stories[owner-1].heading)}</h2><p>${escape(stories[owner-1].body[0])}</p>
     <p><a class="under" href="${storyPath(owner)}">${escape(r[1])} →</a></p>
-    <p>${owner===4?'miSci · Lawrence Berkeley National Laboratory and Library of Congress':'Thomas Edison National Historical Park · National Park Service'}</p>
+    <p>${transfers[key]?'Smithsonian National Museum of American History · Lawrence Berkeley National Laboratory · Library of Congress':owner===4?'miSci · Lawrence Berkeley National Laboratory and Library of Congress':'Thomas Edison National Historical Park · National Park Service'}</p>
   </div><aside>${figure(image,true)}<small>${caption}</small></aside></div>
   ${credits([ref,plate(image)[2],...r[8].split(' ')])}</article>
   ${pager(n,tracks,trackPath,t=>t[2],'listen')}`)

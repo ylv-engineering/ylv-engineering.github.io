@@ -1,0 +1,121 @@
+// A study focuses on one conversion. Each step names the moving part,
+// explains its effect and identifies the quantity plotted under the model.
+const studies={}
+function study(slug,title,focus,input,output,...steps){
+  studies[slug]={title,focus,input,output,steps:steps.map(s=>s.split('|'))}
+}
+study('berliner-contact','How does a loose contact carry a voice?','Contact','Air pressure','Line current',
+ 'Speak|Pressure waves reach the thin plate. Its centre moves back and forth against the screw tip.',
+ 'Press|As the plate pushes harder against the ball, more of their surfaces conduct. The resistance falls.',
+ 'Send|The battery drives more current through the tighter contact. The variations carry the speech to the far end.')
+study('hunnings-granules','What happens between the grains?','Grains','Air pressure','Conductance',
+ 'Flex|The large metal plate moves towards a fixed back plate. The section is open so you can see the carbon.',
+ 'Pack|Dark grains press together. Watch the gaps shrink and the conducting paths tighten.',
+ 'Relax|When the pressure eases, resistance rises. The curve shows the combined effect of many changing contacts.')
+study('chalk-receiver','Why turn a handle to hear a voice?','Contact','Line current','Friction',
+ 'Crank|The handle turns the damp chalk beneath a spring. The moving surface drags the spring with it.',
+ 'Release|A rise in current reduces the drag at the contact. Watch the spring relax as the current rises.',
+ 'Listen|The changing pull shakes the diaphragm. Mechanical work comes from the hand turning the cylinder.')
+study('hughes-audiometer','Where does the sound disappear?','Pickup','Pickup position','Signal magnitude',
+ 'Strong side|The sliding coil sits near the larger winding. One induced voltage dominates.',
+ 'Approach|Slide towards the smaller winding. Its contribution increasingly cancels the first.',
+ 'Balance|Near the shorter winding the two effects cancel. Travel past the minimum and the signal grows again. The scale is illustrative.')
+study('photophone','How does a mirror send a voice?','Mirror','Mirror flex','Received light',
+ 'Speak|Sound changes the curvature of a reflecting diaphragm. Watch the mirror flex at the left.',
+ 'Reflect|As the beam spreads, less of it reaches the distant collector. The amber path shows the fraction intercepted.',
+ 'Receive|The dish concentrates the light on selenium. In brighter light its resistance falls, increasing current through the telephone.')
+study('interrupted-light','Why does a flashing beam produce a note?','Chopper','Open aperture','Absorbed power',
+ 'Interrupt|The wheel moves a row of openings across a beam. Light passes through only when a hole aligns.',
+ 'Absorb|The dark target absorbs each flash. Watch the outgoing beam turn on and off.',
+ 'Sound|Repeated heating and cooling drive pressure changes. The repetition rate of the flashes sets the pitch.')
+study('volta-air','Can air follow a cut without touching it?','Nozzle','Groove depth','Escaping air',
+ 'Supply|The nozzle stays still over an enlarged length of groove. Air flows continuously towards the record.',
+ 'Restrict|A high spot passes close to the nozzle. The narrow opening throttles the flow.',
+ 'Release|A hollow leaves more clearance. Repeated changes in air flow create pressure waves. Follow the blue jet and the moving surface.')
+study('volta-graphophone','What changed inside the cylinder?','Cutter','Diaphragm travel','Cut depth',
+ 'Prepare|Wax fills a broad spiral channel in the drum. The surrounding metal guides the recording path.',
+ 'Cut|Sound drives the point into the soft filling. Watch the cutting edge remove a shaving of wax.',
+ 'Advance|The drum turns and moves along its axis. The next revolution brings a fresh strip under the point.')
+study('ader-opera','Can you follow a singer with your ears?','Stage','Left pickup','Right pickup',
+ 'Left side|The red source starts near the left pickup. The left channel carries the stronger signal.',
+ 'Centre|Near the middle both pickups receive a similar level. Each has its own path to one ear.',
+ 'Right side|The source approaches the other pickup. Try the headphone example and compare it with the centred repeat.')
+study('volta-electrotype','How does a groove become a ridge?','Relief','Wax relief','Copper relief',
+ 'Cut|A sideways deviation of the track carries the signal. Watch the darker line across the wax.',
+ 'Form|A conducting surface allows copper to build up against the cut. The deposit fills each recess.',
+ 'Separate|Lift the copper. The profile is inverted and the wandering line survives as a raised rib on the underside.')
+study('pain-organ','What does a moving score control?','Ports','Open ports','Notes sounding',
+ 'Feed|Each lane of the paper lines up with a different opening in the wind chest.',
+ 'Open|When a slot reaches the reading bar, air passes through. The active ports light up.',
+ 'Play|Two aligned holes give a chord. Longer slots keep the port open longer. Speed changes duration while the reeds retain their tuning.')
+study('volta-dubbing','Can one disc cut another?','Bridge','Source height','Copy depth',
+ 'Trace|The feeler follows a raised copper pattern. Both discs turn together.',
+ 'Invert|The reading end rises. A pivot in the centre of this schematic linkage makes the opposite end fall.',
+ 'Cut|The descending point cuts more deeply into the blank. A raised feature becomes a hollow in the copy.')
+study('water-jet','How can a stream push a cutter?','Lever','Jet force','Cut depth',
+ 'Disturb|Sound disturbs the narrow stream at its support. Ripples travel downwards to the little brass target.',
+ 'Pivot|The changing force on the target rocks a lever about its bearing. Watch the disc and the point below it.',
+ 'Mark|The point impresses a changing depth in moving wax. The trace establishes motion. Its intelligibility remains unknown.')
+study('edison-effect','Which way can the charge travel?','Collector','Collector bias','Collected current',
+ 'Heat|The hot filament emits electrons. The surrounding space contains very little gas.',
+ 'Attract|A positive collector attracts the emitted electrons. Watch the dots move across the gap.',
+ 'Reverse|A negative collector turns them back. The cooler electrode emits very little in return.')
+study('metallic-line','What cancels in a pair of wires?','Pair','One wire','Difference',
+ 'Send|The wanted signal appears with opposite signs on the two conductors. The receiver responds to the difference.',
+ 'Disturb|A nearby field adds the same ripple to each wire in this ideal example. Watch the two markers rise together.',
+ 'Subtract|Subtracting the two voltages removes their shared ripple. Unequal pickup in a real line leaves some interference.')
+study('volta-bench','How does a stream control exposure?','Slit','Jet coverage','Transmitted light',
+ 'Concentrate|A lens focuses light on a narrow slit. A coloured liquid jet crosses the path.',
+ 'Modulate|When more liquid covers the opening, less light reaches the sensitized surface.',
+ 'Expose|The plate moves during exposure. Successive changes in light become neighbouring marks along the plate.')
+study('glass-disc-1884','How does a band of light hold sound?','Reading slit','Track width','Light through slit',
+ 'Illuminate|Imagine a narrow reading window across the photographic spiral. The lamp is steady.',
+ 'Measure|A wider transparent region lets more light through. Watch the changing width under the crossing bar.',
+ 'Recover|Measure the light as the disc advances. Ordered samples of brightness make a waveform. This is a reading model, separate from the original exposure apparatus.')
+study('upright-graphophones','Why drive the back of the disc?','Drive wheel','Contact radius','Disc speed',
+ 'Outer track|The drive wheel touches the back near the rim. One revolution of the large disc needs a long length of travel.',
+ 'Move in|Slide the contact closer to the spindle. The drive wheel still delivers the same length of surface per second.',
+ 'Inner track|The disc turns faster as the radius shrinks. A head opposite the wheel sees nearly constant surface speed.')
+study('green-wax','Where is the sound in a vertical cut?','Profile','Groove depth','Follower travel',
+ 'Find the turn|The brass rim holds a layer of wax. The space between spiral turns is the feed pitch.',
+ 'Follow|Look along one groove. Its floor rises and falls much faster than the spiral moves inward.',
+ 'Measure|The red probe tracks height. The side profile exaggerates the variations a modern optical scan can read without touching the wax.')
+study('photographic-speech','What changes if the band stays the same width?','Reading slit','Optical density','Light through slit',
+ 'Illuminate|A narrow window samples a fixed width of the track. This time the image itself grows lighter and darker.',
+ 'Attenuate|A dense part of the image transmits less light. Watch the dark bands travel past the reader.',
+ 'Recover|Changes of transmission preserve the signal. Compare the changing width in the November experiment with the changing density here.')
+study('floating-stylus','How does the groove guide the playback point?','Suspension','Lateral error','Head correction',
+ 'Feed|A carriage moves towards the spindle at a steady average rate. The model exaggerates a small offset between groove centre and axle.',
+ 'Correct|Watch the free end move sideways relative to its support. It follows the slowly wandering track.',
+ 'Reproduce|A separate, quicker vertical motion follows the changing groove depth. This is the movement that excites the diaphragm.')
+const references={
+ 'parlor-1586':'edison-tinfoil',
+ 'carbon-button':'berliner-contact',
+ 'blake-transmitter':'berliner-contact',
+ 'composite-disc':'volta-electrotype',
+ 'bell-voice':'green-wax'
+}
+const stills=['tainter-home-journal']
+const sounds={
+ 'ader-opera':'Headphones · left to right, then the same phrase centred.',
+ 'interrupted-light':'Two pulse rates · 120 and 240 pulses per second.',
+ 'pain-organ':'The same melody at two feed speeds. Listen for the unchanged tuning.',
+ 'metallic-line':'One channel with interference, then the difference between a balanced pair.',
+ 'hughes-audiometer':'A tone fades towards the balance point and returns on the other side.'
+}
+function render(slug,viewer){
+ const m=studies[slug]
+ const sound=sounds[slug]
+ return `<section id="mechanism" class="study" data-model="${slug}" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">${m.title}</h2><span>Interactive study · simplified motion</span></div>
+    <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>${m.steps.map(([name],i)=>`<button type="button" aria-pressed="${!i}"><span>0${i+1}</span>${name}</button>`).join('')}</div>
+    ${viewer(slug,m)}
+    <div class="demo-drawings" hidden><img src="../media/model-${slug}.jpg" alt="${m.title}"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ Animate</button><input type="range" min="0" max="1800" value="0" aria-label="Animation position"><button type="button" class="demo-reset" aria-label="Return to the start">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite">${m.steps.map(([title,body])=>`<li><b>${title}.</b> ${body}</li>`).join('')}</ol>
+      <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
+      ${sound?`<div class="demo-listen" hidden><button type="button">Hear example</button><small>Synthesized example · ${sound}</small></div>`:''}
+    </div><div class="traces" hidden>${[m.input,m.output].map(t=>`<div>${t}<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div>`).join('')}</div></div>
+  </section>`
+}
+module.exports={studies,references,stills,render}

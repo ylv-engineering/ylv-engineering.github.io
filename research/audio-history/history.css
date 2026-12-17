@@ -120,3 +120,7 @@ main section:not(.page-header) a.record {display:grid;grid-template-columns:2rem
   .trail {gap:.6rem}
   .pager {font-size:1.075rem}
 }
+
+.story .study-still {max-width:36rem;margin:0 auto 2rem}
+.story .study-still img {display:block;width:100%}
+.story .study-still figcaption {color:var(--muted);font-size:.92rem;margin-top:.6rem}

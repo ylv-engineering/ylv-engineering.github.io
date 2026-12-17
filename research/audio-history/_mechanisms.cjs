@@ -5,8 +5,10 @@ const sources = [
   ['T. A. Edison · US patent 200,521, 19 February 1878, description and drawings','https://patents.google.com/patent/US200521A/en']
 ]
 // One demonstration per mechanism. Later uses link to its original story.
-const references = {'exhibition-phonograph':'edison-tinfoil'}
+const lab=require('./_studies.cjs')
+const references = {...lab.references,'exhibition-phonograph':'edison-tinfoil'}
 const cases = {
+  ...lab.studies,
   'hughes-carbon': {
     signal:'carbon',heading:'How does sound set the board vibrating?',scope:'Hughes · Carbon contact',
     views:['Sound, board and contact','Current through the receiver'],
@@ -81,12 +83,12 @@ const cases = {
 const viewer = (slug,item) => `<div class="cros-view" hidden>
       <div class="view-tools" role="group" aria-label="Viewing angle">
         <button type="button" aria-pressed="true">Whole machine</button>
-        <button type="button" aria-pressed="false">${item.signal==='smith'?'Coil close-up':item.signal?'Contacts':'Point close-up'}</button>
+        <button type="button" aria-pressed="false">${item.focus|| (item.signal==='smith'?'Coil close-up':item.signal?'Contacts':'Point close-up')}</button>
         <button type="button" aria-pressed="false">From above</button>
-        ${slug==='cros'?'':`<button type="button" aria-pressed="false">${item.signal==='smith'?'Thread':item.signal?'Receiver':'Cutaway'}</button>`}${item.signal&&item.signal!=='smith'?'<button type="button" aria-pressed="false">Board</button>':''}<button type="button" aria-pressed="false">2D</button>
+        ${slug==='cros'||item.focus?'':`<button type="button" aria-pressed="false">${item.signal==='smith'?'Thread':item.signal?'Receiver':'Cutaway'}</button>`}${item.signal&&item.signal!=='smith'?'<button type="button" aria-pressed="false">Board</button>':''}<button type="button" aria-pressed="false">${item.focus?'Still':'2D'}</button>
       </div>
       <div class="stage3">
-        <canvas tabindex="0" role="img" aria-label="Rotatable model of ${slug==='cros'?'Cros’s sound reproducer':slug==='edison-paper'?'Edison’s paper strip':item.signal==='smith'?'Smith’s magnetic thread':item.signal?'Hughes’s microphone':'Edison’s tinfoil phonograph'}. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
+        <canvas tabindex="0" role="img" aria-label="Rotatable model of ${item.focus?slug.replaceAll('-',' '):slug==='cros'?'Cros’s sound reproducer':slug==='edison-paper'?'Edison’s paper strip':item.signal==='smith'?'Smith’s magnetic thread':item.signal?'Hughes’s microphone':'Edison’s tinfoil phonograph'}. Use arrow keys to turn the view, plus or minus to zoom, Home to reset." aria-describedby="step-copy"></canvas>
         <svg aria-hidden="true" class="leaders"></svg>
         <div class="labels3" aria-hidden="true"></div>
         <div class="orbit-tools">
@@ -101,6 +103,7 @@ const viewer = (slug,item) => `<div class="cros-view" hidden>
 function render(slug){
   const item=cases[slug]
   if(!item)return ''
+  if(item.focus)return lab.render(slug,viewer)
   const mic=item.signal && item.signal!=='smith'
   return `<section id="mechanism" aria-labelledby="how-title" data-model="${slug}">
 
@@ -126,4 +129,4 @@ function render(slug){
     </div>
   </section>`
 }
-module.exports={render,cases,sources,references}
+module.exports={render,cases,sources,references,stills:lab.stills}

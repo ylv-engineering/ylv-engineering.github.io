@@ -1,0 +1,64 @@
+// Run after _build.cjs. Only the generated site and Node are needed.
+const assert = require('node:assert/strict')
+const fs = require('node:fs')
+const path = require('node:path')
+const crypto = require('node:crypto')
+const data = require('./catalogue.js')
+const {cases, references, stills} = require('./_mechanisms.cjs')
+const {stories, records, tracks, trackOwners, order, media, plates, refs} = data
+process.chdir(__dirname)
+const storyPath = n => 'stories/' + stories[n-1].slug + '.html'
+const pages = ['index.html', ...order.map(storyPath), ...tracks.map(t=>'recordings/'+t[0]+'.html')]
+const content = new Map(pages.map(f=>[f,fs.readFileSync(f,'utf8')]))
+assert.equal(content.size, pages.length)
+assert.equal(records.length, stories.length)
+assert.deepEqual(order.slice().sort((a,b)=>a-b), stories.map((_,i)=>i+1))
+const hashes = new Set()
+const years = new Set()
+for(const [i,n] of order.entries()){
+  const [year] = records[n-1]
+  years.add(year)
+  const {slug} = stories[n-1]
+  const html = content.get(storyPath(n))
+  if(i) assert(+year>=+records[order[i-1]-1][0],slug)
+  const pager = html.split('class="pager"')[1]
+  for(const j of [i-1,i+1]){
+    if(order[j]) assert(pager.includes('../'+storyPath(order[j])),slug)
+  }
+  if(+year<=1885){
+    assert(cases[slug]||references[slug]||stills.includes(slug),slug)
+    const photo = fs.readFileSync('media/model-'+slug+'.jpg')
+    const hash = crypto.createHash('sha256').update(photo).digest('hex')
+    assert(!hashes.has(hash),'Duplicate preview for '+slug)
+    hashes.add(hash)
+    assert.equal(html.includes('<canvas'),Boolean(cases[slug]),slug)
+    if(references[slug]) assert(html.includes(references[slug]+'.html#mechanism'),slug)
+  }
+}
+for(const [file,html] of content){
+  assert(!html.includes('undefined'),file)
+  for(const [,attr,link] of html.matchAll(/(href|src)="([^"]+)"/g)){
+    if(/^https?:/.test(link)){
+      assert.equal(attr,'href','External embed in '+file)
+      continue
+    }
+    const [relative,id] = link.split('#')
+    const target = relative ? path.join(path.dirname(file),relative) : file
+    assert(fs.existsSync(target),file+' → '+link)
+    if(id && target.startsWith('stories/') && content.has(target)){
+      assert(content.get(target).includes('id="'+id+'"'),file+' → '+link)
+    }
+  }
+}
+for(const [key,,ref] of plates){
+  assert(media[key] && refs[ref],key)
+  assert(records.some(row=>row[9].split(' ').includes(key)),key)
+}
+for(const [i,[key,,,,,ref,seconds,peaks]] of tracks.entries()){
+  const owner=trackOwners[i]
+  assert(fs.existsSync(media[key]) && refs[ref],key)
+  assert(seconds>0 && peaks.length===240 && Math.max(...peaks)===100,key)
+  assert(data.audioByStory[owner].includes(i+1),key)
+  assert(content.get(storyPath(owner)).includes(media[key]),key)
+}
+console.log(years.size,'years,',stories.length,'stories,',hashes.size,'distinct early illustrations,',tracks.length,'tracks,',plates.length,'plates')
