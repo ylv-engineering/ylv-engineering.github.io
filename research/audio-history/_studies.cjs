@@ -51,14 +51,14 @@ study('hunnings-granules','Can current get through a shifting pile of grains?','
  'Air → plate|Sound moves the silver wall of the chamber. The brass wall stays put. Watch the grains nearest the moving wall.',
  'Paths|Follow the red routes between the walls. One can break while another carries current. Pressing harder brings more grains into contact and lowers the combined resistance.',
  'Packing|Try Packed, then Loose. A tightly packed filling still conducts but changes little under pressure. Compare the lower trace and the motion at the receiver.')
-study('chalk-receiver','Why turn a handle to hear a voice?','Contact','Line current','Friction',
+study('chalk-receiver','Why turn a handle to hear a voice?','Contact','Line current','Sliding drag',
  'Crank|The handle turns the damp chalk beneath a spring. The moving surface drags the spring with it.',
- 'Release|A rise in current reduces the drag at the contact. Watch the spring relax as the current rises.',
- 'Listen|The changing pull shakes the diaphragm. Mechanical work comes from the hand turning the cylinder.')
+ 'Release|A rise in current reduces the drag at the contact. The red contact relaxes left as the current rises. The top of the drum travels right.',
+ 'Listen|The changing pull shakes the diaphragm. Stop the drum above. The current can still vary, but there is no sliding motion to supply power.')
 study('hughes-audiometer','Where does the sound disappear?','Pickup','Pickup position','Signal magnitude',
  'Strong side|The sliding coil sits near the larger winding. One induced voltage dominates.',
  'Approach|Slide towards the smaller winding. Its contribution increasingly cancels the first.',
- 'Balance|Near the shorter winding the two effects cancel. Travel past the minimum and the signal grows again. The scale is illustrative.')
+ 'Balance|Near the shorter winding the two effects cancel. The pointer stops at the model’s balance position. A listener may lose the sound earlier. Drag the timeline back to compare positions.')
 study('photophone','How does a mirror send a voice?','Mirror','Mirror flex','Received light',
  'Speak|Sound changes the curvature of a reflecting diaphragm. Watch the mirror flex at the left.',
  'Reflect|As the beam spreads, less of it reaches the distant collector. The amber path shows the fraction intercepted.',

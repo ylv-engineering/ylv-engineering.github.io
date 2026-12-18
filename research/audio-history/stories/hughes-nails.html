@@ -31,7 +31,7 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; England &nbsp; / &nbsp; Transmission</p>
     <h1>Hughes three-nail microphone</h1><p class="basis">Museum range 1875–80 · described in 1878</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Would ordinary metal contacts detect vibration as a carbon rod did?</p><p>Compare the suspended carbon rod with Hughes’s loose iron bridge. Ordinary nails made the experiment easy to repeat.</p></div>
     <div><h2>Drawback</h2><p>The pencil has one changing junction. The nails have two in series. Lift either end and the whole circuit falls silent.</p></div>
@@ -76,15 +76,10 @@
       <div class="demo-listen condition" hidden>
         <label>Contact pressure <select><option value="light">Light</option><option value="fixed">Fixed</option><option value="open">Open</option></select></label>
         <small class="pitch" aria-live="polite"></small>
-        <button class="play-setting" type="button">▶ Hear this setting</button>
       </div>
     </div>
-    <div class="speech" id="speech"><h3>Listen to the same voice</h3>
- <div class="demo-listen"><button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Simulated receiver</button><span role="status"></span></div>
- <p>Listen for a rough edge on the louder syllables. In this model two contacts in series respond unequally and one can briefly lose contact. Compare the <a class="under" href="hughes-carbon.html#speech">single carbon junction</a>.</p>
- <small>“One, two, three, four” · Modern speech through an illustrative model with a limited frequency range. The settings are estimates. The simulation cannot establish how the historical device sounded.</small>
- <small>Jackson · <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a> · Takes 1–4, sample 0, joined, level adjusted and processed here. Source and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small></div>
-  </section><div class="spread">
+
+  </section><div class="principle"><div><p class="label">Working principle</p><h3>Two chances to lose contact</h3></div><div><p>The crosspiece completes a series path. Both contact resistances add. A single open junction stops current through both. More contacts alone tell us nothing about sensitivity. That comparison needs equal sound pressure and the same electrical load.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-hughes">David Edward Hughes →</a></div></div></div><div class="spread">
       <div class="copy"><p class="lead">A small detector used ordinary metal nails as contacts. The Science Museum also records a gauze-covered box with this example.</p>
         <h2>Where the circuit can move</h2><p>Lay two nails parallel without letting them touch. A third nail resting across both completes a path from the first nail to the second. The current must pass through two tiny junctions in succession. Watch the highlights at the crossings as the bridge bears down and relaxes.</p>
         <p>Lift one end of the bridge and the path breaks. A receiver might click as the circuit opens, then fall quiet. With the bridge resting lightly, a vibration can vary the current while the path stays connected. Compare the carbon pencil, where a single junction does the same job.</p>
@@ -123,7 +118,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
-<script src="../voice.js"></script>
 <script src="../signals.js"></script>
 <script type="module" src="../instruments.js"></script>
 </body></html>

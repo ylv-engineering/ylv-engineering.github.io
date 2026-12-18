@@ -6,8 +6,8 @@ edison-tinfoil sound Spoken phrase|Foil indentation → reset → replay|Reprodu
 exhibition-phonograph sound Audience voice|Impress → rewind → trace|Public playback horn
 hughes-carbon sound Sound at board|Board motion → carbon contact → battery current|Receiver sound ear
 hughes-nails sound Board vibration|Loose junctions → current → receiver|Sound at ear ear
-smith-magnetism mic Microphone current|Coil → magnetic carrier → pickup coil|Receiver sound ear
-parlor-1586 sound Voice and crank|Foil marks → hand drive → diaphragm|Speech at player horn
+smith-magnetism sound Voice at microphone|Microphone → magnetic carrier → pickup coil → receiver|Receiver sound ear
+parlor-1586 crank Recorded foil and crank|Foil marks → hand drive → diaphragm|Speech at player horn
 photophone sound Speech pressure|Mirror → light beam → selenium cell|Receiver sound ear
 volta-air wax Recorded groove|Air jet → varying flow → listening tube|Air vibration sound
 volta-graphophone sound Spoken words|Diaphragm → point → wax|Recorded cylinder wax
@@ -66,11 +66,11 @@ slot-grand coin Coin and record|Unlock → play → reset|Paid playback horn
 berliner-seven disc Seven-inch disc|Rotation rate → groove speed → pitch|Music at horn horn
 tainter-home-journal disc Dated discs|April objects → May account → June opening|Journal chronology book
 berliner-contact sound Voice pressure|Diaphragm → single contact → line current|Receiver motion ear
-carbon-button sound Voice pressure|Button → varying resistance → induction coil|Line signal meter
+carbon-button sound Voice pressure|Button → battery loop → induction coil → receiver|Speech at ear ear
 hunnings-granules sound Speech pressure|Grain contacts → resistance → current|Receiver sound ear
-blake-transmitter sound Voice pressure|Light electrode → weighted contact → current|Line signal meter
-chalk-receiver battery Speech current|Chalk friction → contact motion → diaphragm|Air vibration sound
-hughes-audiometer battery Interrupted current|Opposed fields → sliding coil → earpiece|Threshold position meter
+blake-transmitter sound Voice pressure|Two springs → variable contact → battery → receiver|Speech at ear ear
+chalk-receiver telephone Speech current and crank|Chalk friction → contact motion → diaphragm|Air vibration sound
+hughes-audiometer battery Interrupted current|Opposed fields → sliding coil → earpiece|Earpiece and scale ear
 interrupted-light lamp Steady light|Chopper → rubber sheet → pressure pulses|Audible tone ear
 ader-opera mic Stage microphones|Two line circuits → separate receivers|Two-ear image phones
 volta-electrotype disc Grooved master|Conductive surface → metal growth → release|Raised negative disc
@@ -153,7 +153,7 @@ pickard-detector crystal Tuned radio wave|Silicon contact → rectification → 
 rca-theremin theremin Hand position|Capacitance → oscillator → difference tone|Continuous pitch speaker
 frying-pan guitar Steel string|Motion → magnetic flux → coil voltage|Amplified note speaker
 hammond-organ keys Held key|Tonewheels → pickups → drawbars|Organ tone speaker
-dudley-vocoder mic Speech|Filter bank → envelopes → new excitation|Synthesized speech filters
+dudley-vocoder mic Test signal|Filter bank → envelopes → new excitation|Rebuilt waveform meter
 wurlitzer-1015 coin Coin and choice|Index → lift → pickup → return|Selected song speaker
 western-555 amp Drive current|Dome → phase plug → throat|Cinema horn horn
 webster-wire mic Speech|Head → wire winding → replay|Recorded voice speaker

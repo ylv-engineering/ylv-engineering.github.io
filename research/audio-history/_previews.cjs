@@ -49,9 +49,9 @@ function capturePlate({yaw,pitch,part}){
  return renderer.domElement.toDataURL('image/jpeg',.89).split(',')[1]
 }
 const featured={
- 85:'right',88:'left',93:'right',98:'right',102:'left',104:'right',105:'left',106:'right',108:'left',
- 110:'right',113:'left',114:'left',121:'right',122:'right',130:'right',140:'left',145:'left',
- 150:'left',151:'left',154:'right',158:'right'
+ 85:'right',88:'left',93:'right',98:'right',102:'left',104:'right',105:'left',106:'right',
+ 110:'right',114:'left',121:'right',122:'right',140:'left',145:'left',
+ 150:'left',151:'left',158:'right'
 }
 async function render(){
  const browser=await chromium.launch({channel:'chrome',chromiumSandbox:true,args:['--enable-unsafe-swiftshader']})

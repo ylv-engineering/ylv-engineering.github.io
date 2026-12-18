@@ -1,7 +1,7 @@
 import {library} from './parts.js'
 // Illustrated transfers. The same normalized time drives the
 // moving geometry, the reading cursor and the two explanatory traces.
-import {bench,signals} from './workbench.js'
+import {bench,signals,feedback} from './workbench.js'
 import {display} from './viewer.js'
 const host=document.getElementById('mechanism')
 const slug=host.dataset.model
@@ -10,6 +10,9 @@ const clamp=x=>Math.max(0,Math.min(1,x))
 const notes=[[0,0,2],[2,2,1],[4,3,1],[1,4,2],[3,6,1],[5,7,1],[0,8,2],[4,8,2],[2,10,1],[5,11,1],[0,12,3],[2,12,3],[4,12,3]]
 const playing=(t,start,len)=>t*16>=start&&t*16<start+len
 const setting=host.querySelector('.setting select')
+let driving=true
+const balance=t=>Math.min(1,t/.84)
+const strength=t=>1-balance(t)
 function sample(t){
  if(host.dataset.kind)return signals(t)
  const a=sin(6*t),b=cos(2*t), pulse=.5+.46*a
@@ -30,17 +33,17 @@ function sample(t){
      const value=x=>.5+.37*sin(3*x)+.09*cos(7*x)
      return [value(t),Math.round(7*value(Math.floor(t*32)/32))/7]
    }
-   case 'hughes-audiometer':return [t,Math.abs(.78-t)/.78]
-   case 'chalk-receiver':return [pulse,1-pulse]
-   case 'interrupted-light':{const f=Number(cos(12*t)>-.24);return [f,f]}
+   case 'hughes-audiometer':return [balance(t),strength(t)]
+   case 'chalk-receiver':return [pulse,driving?1-pulse:0]
+   case 'interrupted-light':{const f=Number(cos(12*t)>.815);return [f,f]}
    case 'ader-opera':return [Math.cos(t*Math.PI/2),Math.sin(t*Math.PI/2)]
    case 'pain-organ':{const n=notes.filter(([,s,l])=>playing(t,s,l)).length/3;return [n,n]}
    case 'edison-effect':{const bias=.5-.48*cos(t);return [bias,2*Math.max(0,bias-.5)]}
    case 'metallic-line':return [.5+.24*a+.22*sin(19*t),pulse]
-   case 'volta-bench':return [pulse,1-pulse]
+   case 'volta-bench':return [pulse,driving?1-pulse:0]
    case 'photographic-speech':return [1-pulse,10**(-1.45*(1-pulse))]
    case 'upright-graphophones':return [1-.7*t,.3/(1-.7*t)]
-   case 'volta-electrotype':return [pulse,1-pulse]
+   case 'volta-electrotype':return [pulse,driving?1-pulse:0]
    case 'floating-stylus':return [.5+.42*b,.5+.42*b]
    default:return [pulse,pulse]
  }
@@ -54,6 +57,33 @@ function trace(){
  plots.forEach((svg,i)=>{
  svg.querySelector('path').setAttribute('d',Array.from({length:601},(_,k)=>(k?'L':'M')+(k/2)+','+(49-44*sample(k/600)[i]).toFixed(2)).join(''))
 })
+}
+let readout
+if(slug==='negative-feedback'){
+ const row=document.createElement('label')
+ row.className='setting'
+ row.innerHTML='<input id="return-path" type="checkbox" checked> Return half the output <output></output>'
+ get('.demo-steps').before(row)
+ const toggle=row.querySelector('input')
+ toggle.onchange=()=>{trace();set(+seek.value)}
+}
+if(['hughes-audiometer','chalk-receiver'].includes(slug)){
+ const row=document.createElement('div')
+ row.className='setting'
+ readout=document.createElement('output')
+ if(slug==='chalk-receiver'){
+  const button=document.createElement('button')
+  button.type='button'
+  button.textContent='Stop drum'
+  button.onclick=()=>{
+   driving=!driving
+   button.textContent=driving?'Stop drum':'Turn drum'
+   trace();set(+seek.value)
+  }
+  row.append(button)
+ }
+ row.append(readout)
+ get('.demo-steps').before(row)
 }
 trace()
 if(setting){
@@ -75,7 +105,12 @@ function set(n){
   copies[j].hidden=j!==phase
  })
  const [u,v]=sample(t)
- host.frame3D={t,u,v,phase}
+ if(slug==='negative-feedback'){
+  const f=feedback(t)
+  get('.setting output').textContent='Input '+f.input.toFixed(2)+' · Error '+f.error.toFixed(2)+' · Output '+f.output.toFixed(2)
+ }
+ host.frame3D={t,u,v,phase,silent:slug==='chalk-receiver'&&!driving,level:slug==='hughes-audiometer'?v:undefined}
+ if(readout)readout.textContent=slug==='hughes-audiometer'?'Travel '+Math.round(100*u)+'% · '+(v<.001?'Balanced · zero net pickup':'Relative signal '+Math.round(v*100)+'%'):slug==='chalk-receiver'?(driving?'Sliding · drag '+Math.round(v*100)+'%':'Stopped · no sliding power'):''
  host.render3D?.(host.frame3D)
  plots.forEach((p,i)=>{
    const x=300*t, line=p.querySelector('line'),circle=p.querySelector('circle')
@@ -211,8 +246,8 @@ function build(api){
          nodes.push({p,i,j})
        }
        for(let j=-1;j<=1;j++){
-         const g=group(base,0,y+.49*j,.13)
-         box(g,.5,0,0,1,.032,.03,red)
+         const g=group(base,0,y+.49*j,.17)
+         wire(g,[[0,0,0],[.125,.018,0],[.375,-.035,0],[.625,.035,0],[.875,-.018,0],[1,0,0]],red,.028)
          for(let i=0;i<4;i++)ball(g,(i+.5)/4,0,0,.04,rim)
          routes.push(g)
        }
@@ -225,7 +260,7 @@ function build(api){
      drum(.02,y,0,.38,.14,wood,'x',fixed)
    }
    const patch=drum(x,y,0,.25,.068,red,'x')
-   const outputStart=base.children.length
+
    const out=sound(3.21,y)
    const cell=group(base,-.22,0,1.03)
    solid(cell,.34,1.18,.59,paper)
@@ -255,11 +290,8 @@ function build(api){
      lead([[1.4,1.41,-.26],[1.94,1.04,-.54],[2.43,1.71,-.22]],true)
      lead([[2.68,1.71,.22],[2.03,.73,.54],[1.4,1.41,.26]],true)
    }
-   const output=base.children.slice(outputStart)
    return {angles:[[.16,.17],[.21,.12],[0,1.54]],update({t,u,v,phase},view,aspect){
-     const close=view===1||view===0&&phase===1
-     const first=view===0&&phase===0
-     for(const part of output)part.visible=!(first||close)
+     const close=view===1
      const open=setting.value==='open',locked=setting.value==='fixed'
      const dx=(u-.5)*(locked?.018:grains||button||open?.32:.065)
      const gap=open?.32:0
@@ -275,8 +307,10 @@ function build(api){
        buttonDisc.scale.y=width/.86
      }else if(grains){
        for(const {p,i,j} of nodes){
-         const d=dx*(1-Math.abs(j)*.1)+gap+(locked?0:Math.max(0,j*.044-dx)*.65)
-         p.position.x=-1.08-(3.5-i)*(.92-d)/4
+         const chain=(j+2)/2
+         const cut=!locked&&((chain===1&&u<=.34)||(chain===2&&u<=.67))
+         const d=dx+gap+(cut?.145:0)
+         p.position.x=-1.08-(3.5-i)*(.92-d)/4-(cut&&i<2?.145:0)
          p.scale.x=(.92-d)/.99
          p.position.y=y+j*.245+.026*(u-.5)*(i%2?1:-1)
        }
@@ -288,12 +322,12 @@ function build(api){
        })
      }else fixed.position.x=gap
      const silent=open||locked&&!grains
-     const signal=silent?0:v-(locked?.76:.5)
+     const signal=silent?0:button?cos(6*t)*.48/(2-.84*sin(6*t))**2:v-(locked?.76:.5)
      ear.position.x=3.04+.31*signal
      out(t*2,silent?0:locked?.14:1)
      for(const {curve,dot,secondary} of paths){
-       dot.visible=!first&&!close&&!open&&(!secondary||!silent)
-       dot.position.copy(curve.getPointAt(secondary?.5+.46*sin(t*6):(6*t)%1))
+       dot.visible=!open&&(!secondary||!silent)
+       dot.position.copy(curve.getPointAt(secondary?.5+.46*cos(t*6):(6*t)%1))
        dot.scale.setScalar(.46+1.28*(secondary?Math.abs(signal):v))
      }
      const cue=open?'Air still moves the plate. The gap interrupts the circuit.':
@@ -301,13 +335,13 @@ function build(api){
        ['Red rings show sound arriving at the silver diaphragm.',
         grains?'Red lines trace conducting paths. Watch them appear and disappear.':button?'The black carbon button shortens as the diaphragm moves right.':'The red patch shows where the metal surfaces conduct.',
         button?'Changes in the red loop induce a signal in the blue loop.':'A changing magnetic pull moves the receiver plate and launches sound.'][phase]
-     return {target:V(close?-1.62:first?-1.78:0,close?y:1.65,0),
-       span:close?Math.max(2.78,3.85/aspect):first?Math.max(4.85,5.9/aspect):Math.max(5,10.6/aspect),cue,
+     return {target:V(close?-1.62:0,close?y:1.65,0),
+       span:close?Math.max(2.78,3.85/aspect):Math.max(5,10.6/aspect),cue,
        labels(mark){
-         if(close||first){
-           mark(0,first?'Sound in':'Diaphragm',first?V(-3.1,y,0):V(x,2.65,.26),.19,.13)
-           mark(1,first?'Diaphragm':material,first?V(x,2.68,0):V(grains?-1.44:button?-1.54:-1.74+gap,y,.27),.76,.14)
-           mark(2,first?material:open?'Gap':grains?'Current paths':button?'Backing plate':'Screw',V(first?-1.56:open?-1.84:grains?-1.48:button?-1:-.55,grains?1.49:y,.12),.56,.8)
+         if(close){
+           mark(0,'Diaphragm',V(x,2.65,.26),.19,.13)
+           mark(1,material,V(grains?-1.44:button?-1.54:-1.74+gap,y,.27),.76,.14)
+           mark(2,open?'Gap':grains?'Current paths':button?'Backing plate':'Screw',V(open?-1.84:grains?-1.48:button?-1:-.55,grains?1.49:y,.12),.56,.8)
          }else{
            mark(0,button?'Local circuit':material,V(-1.47,y,.15),.2,.14)
            mark(1,button?'Two coils':'Battery',button?V(1.12,1.59,0):V(-.22,1.04,1.28),.46,.78)
@@ -473,24 +507,55 @@ function build(api){
   box(base,0,.35,1.18,6.54,.16,.51,paper)
   for(let i=-30;i<=30;i++)box(base,i*.104,.44,1.15,.022,.012,i%5?.16:.38,ink)
   const pointer=box(base,0,.62,1.15,.075,.38,.22,red)
+  box(pickup,.69,0,0,1.4,.067,.073,red)
+  const pickupWires=[-1,1].map(j=>{
+   const end=ball(base,3.94,.48,.8+j*.16,.082,brass)
+   return [j,end,box(base,0,0,0,.04,1,.04,blue)]
+  })
+  const earpiece=drum(3.94,.48,.8,.4,.42,iron,'x')
+  const film=solid(earpiece,.385,.044,.25,tin)
   wire(base,[[-3.32,1.39,.3],[-3.88,.12,1.38],[-1.72,.18,-1.21],[2.49,.13,-1.24],[3.32,1.26,.11]],red)
   controls([['Strong coil',-3.29,2.59,0],['Pickup',0,2,0],['Weak coil',3.3,2.07,0]],
-   ['A changing current induces a voltage.','The fixed coils act in opposition.','Look for the quiet point on the lower trace.'],
-   ({t})=>{tags[1][1]=pickup.position.x=pointer.position.x=-2.15+t*4.55},[.62,1.49,.27],{scale:5.3,az:.27,y:1.4})
+   ['A changing current induces a voltage.','The fixed coils act in opposition.','The red pointer marks coil position. At balance the receiver stops.'],
+   ({t,u,v})=>{
+     const x=tags[1][1]=pickup.position.x=pointer.position.x=-2.15+u*3.56
+     film.position.y=.25+.1*v*sin(t*9)
+     for(const [j,end,lead] of pickupWires){
+       const a=V(x+.36*j,1.37,.77),b=end.position
+       lead.position.lerpVectors(a,b,.5)
+       lead.scale.y=a.distanceTo(b)
+       lead.quaternion.setFromUnitVectors(V(0,1,0),b.clone().sub(a).normalize())
+     }
+   },[.62,1.49,.27],{scale:5.3,az:.27,y:1.4})
  }else if(slug==='chalk-receiver'){
-  for(const x of [-2.96,1.6])post(x,1.57)
-  const roll=drum(-.89,1.55,0,1.02,2.98,paper,'x')
-  solid(roll,.13,5.13,0,iron)
-  for(let j=0;j<12;j++)box(roll,1.019*cos(j/12),0,1.019*sin(j/12),.028,2.88,.026,tin)
-  for(const k of [-1,1])solid(roll,1.07,.14,1.54*k,brass)
-  box(roll,.59,-2.55,0,1.32,.15,.15,bronze);solid(roll,.12,.65,-2.87,wood).position.x=1.18
-  const lid=stand(2.61,2.57,1,brass),arm=group(base,2.53,2.62)
-  box(arm,-1.79,0,0,3.55,.093,.18,iron)
-  ball(arm,-3.55,0,0,.122,red)
-  const wave=sound(2.78,2.57)
-  controls([['Crank',-3.46,1.6,0],['Spring',-1,2.63,0],['Diaphragm',2.61,3,.22]],
-  ['The crank supplies the work.','The signal varies the drag.','The spring transmits the changing pull.'],
-  ({t,u})=>{roll.rotation.y=t*tau*3;arm.rotation.y=(u-.5)*.115;arm.position.x=2.53+.09*(u-.5);lid.position.x=2.61+.09*(u-.5);wave(t)},[-.9,2.18,0],{az:-.46,el:.37,y:1.84})
+  // A transverse axle makes the surface tangent parallel to the diaphragm axis.
+  const roll=drum(-1.27,1.49,0,1,1.63,paper,'z')
+  solid(roll,.12,3.21,0,iron)
+  for(let j=0;j<18;j++)box(roll,cos(j/18),0,sin(j/18),.026,1.59,.026,tin)
+  for(const k of [-1,1]){solid(roll,1.025,.092,.84*k,brass);post(-1.27,1.44,1.04*k)}
+  box(roll,.57,1.42,0,1.3,.14,.15,bronze)
+  solid(roll,.105,.57,1.68,wood).position.x=1.14
+  const rimStand=stand(2.1,2.58,1,brass)
+  const film=solid(rimStand,.95,.06,.13,tin)
+  const arm=group(base,-1.27,2.59)
+  box(arm,1.74,0,0,3.5,.068,.24,iron)
+  ball(arm,0,0,0,.114,red)
+  const arrow=new T.ArrowHelper(V(1,0,0),V(-1.88,2.99,.27),1.3,0x9b361a,.19,.13)
+  base.add(arrow)
+  box(base,-3.91,.75,.4,.39,1.47,.55,wood)
+  for(const h of [.72,1.15])drum(-3.91,h,.64,.11,.26,brass,'z')
+  wire(base,[[-3.91,1.15,.72],[-3.37,3.22,-.2],[-.01,2.61,0]],red)
+  wire(base,[[-1.27,1.49,-1.54],[-2.76,.48,-1.55],[-3.91,.72,.72]],blue)
+  const wave=sound(2.49,2.58)
+  controls([['Crank',-1.27,1.49,1.46],['Contact',-1.27,2.58,0],['Diaphragm',2.1,3,.22]],
+  ['The top of the chalk drum slides to the right.','More current reduces the drag in this example.','The spring and the centre of the diaphragm move together.'],
+  ({t,v})=>{
+   if(driving)roll.rotation.y=-t*tau*3
+   arrow.visible=driving
+   const stroke=driving?.24*(v-.5):0
+   arm.position.x=-1.27+stroke;film.position.y=.13+stroke
+   wave(t,Number(driving))
+  },[-1.27,2.25,0],{az:.4,el:.31,y:1.84})
  }else if(slug==='photophone'||slug==='interrupted-light'||slug==='volta-bench'){
   const mirror=slug==='photophone',wheel=slug==='interrupted-light'
   const y=2.22

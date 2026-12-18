@@ -31,7 +31,7 @@
   <article>
     <header class="story-title"><p class="label">1950 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>RCA Victor adds long-playing albums</h1><p class="basis">Classical catalogue · February</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Offer long classical works on uninterrupted sides while keeping the short selection and automatic changer business.</p></div>
     <div><h2>Drawback</h2><p>One household now needs to identify speed, groove and centre fitting before it can play every record it owns.</p></div>
@@ -66,11 +66,7 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Choose.</b> The programme and its groove geometry determine the playback setting.</li><li><b>Speed.</b> A record intended for 33⅓ turns too quickly at 45.</li><li><b>Trace.</b> Restore the correct speed and use a point sized for the groove.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  <div id="speech" class="speech" data-experiment="rca-lp"><h3>What if the player is set to 45?</h3><p>This voice represents a 33⅓ rpm record. The speed ratio sets both the frequency shift and how soon the fourth word arrives.</p>
-   <div class="demo-listen"><label>Player speed <select><option value="45">45 rpm</option><option value="33.333333">33⅓ rpm</option><option value="78">78 rpm</option></select></label>
-   <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
-   <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div></section><div class="spread">
+  </section><div class="principle"><div><p class="label">Working principle</p><h3>Identifying the right setting</h3></div><div><p>Playing a 33⅓ rpm side at 45 rpm raises every frequency by a factor of 1.35 and reduces duration to about 74%. Correct speed alone cannot compensate for an oversized stylus.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
       <div class="copy"><p class="lead">RCA Victor began issuing ten- and twelve-inch long-playing albums. By 1950 the size of the disc alone was a poor guide to the player it required.</p>
         <h2>What did the format contest leave listeners with?</h2><p>A 33⅓ rpm side played at 45 runs 1.35 times as fast. A one-minute passage finishes in about forty-four seconds and every note rises by the same frequency ratio.</p>
         <p>A speed selector corrects that error. It cannot correct a point too large for the groove, an incompatible arm or the wrong centre fitting. Those remain mechanical questions even in a player with an electronic amplifier.</p>
@@ -104,6 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
-<script src="../voice.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

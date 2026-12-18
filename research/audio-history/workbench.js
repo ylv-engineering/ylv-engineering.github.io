@@ -5,11 +5,11 @@ const id=+document.querySelector('#mechanism').dataset.study
 const kind=document.querySelector('#mechanism').dataset.kind
 const has=(...ids)=>ids.includes(id)
 const returning=has(4,19,53,136), coin=has(29,51,63), weight=has(22,54)
-const pos=t=>returning?t<1/3?3*t:t<2/3?2-3*t:t*3-2:
+const pos=t=>id===25?t<.8?t/.8:1-ramp(t,.8,1):id===134?(t-.3*t*t)/.7:id===8?t+.065*sin(t):returning?t<1/3?3*t:t<2/3?2-3*t:t*3-2:
  coin?ramp(t,.25,.76)-ramp(t,.81,1):has(37,42,48)?ramp(t,id===42?.62:.29,1):
  id===94?ramp(t,0,.33)*.72-.22*ramp(t,.6,.72)+.5*ramp(t,.72,1):
  has(91,92)?Math.min(.38,t)*1.4+Math.max(0,t-.38)*.7:
- has(8,31,32,49)?t+.055*sin(2*t):id===64?(.92*t+.08*Math.min(1/3,Math.max(0,t-1/3))+.027*Math.max(0,t-2/3))/.956:
+ has(31,32)?t+.055*sin(2*t):id===64?(.92*t+.08*Math.min(1/3,Math.max(0,t-1/3))+.027*Math.max(0,t-2/3))/.956:
  id===144?(t+.35*Math.min(1/3,Math.max(0,t-1/3)))/1.1167:t
 const wave=t=>.73*sin(6*t)+.22*sin(15*t)
 const polar=t=>id===142?.5+.5*ramp(t,.32,.7)+.5*(1-ramp(t,.32,.7))*cos(t/2):.5+.5*cos(t/2)
@@ -19,7 +19,27 @@ const shift=t=>id===97?Math.min(.8,t):has(39,40)?t*.91:Math.max(0,t-.1*ramp(t,.6
 const clearance=t=>1-ramp(t,.19,.43)+ramp(t,.66,.91)
 const carrier=t=>sin(32*t)*(.54+.44*sin(4*t))
 const deviation=t=>sin(22*t-1.04*cos(3*t))
-const envelopes=t=>[.5+.46*sin(t*2),.5+.46*cos(t*3),.5+.44*sin(t*5)]
+// Synchronous detection of three known test frequencies over one analysis window.
+const bins=[8,16,24]
+const test=t=>.46*sin(8*t)*(.6+.4*cos(t))+.33*sin(16*t)*(.6+.4*sin(t))+.21*sin(24*t)*(.6-.4*cos(t))
+const bank=Array.from({length:601},(_,i)=>bins.map(f=>{
+ let x=0,y=0
+ for(let j=0;j<32;j++){
+  const a=i/600+(j-16)/256
+  x+=test(a)*cos(f*a);y+=test(a)*sin(f*a)
+ }
+ return Math.hypot(x,y)/16
+}))
+const envelopes=t=>bank[Math.round(((t%1+1)%1)*600)]
+export function feedback(t){
+ const input=.25*wave(t),beta=document.querySelector('#return-path')?.checked===false?0:.5
+ const A=4,output=A*input/(1+A*beta)
+ return {input,output,beta,error:input-beta*output}
+}
+const pulse=t=>Number(Math.abs(sin(t*3))<.25)
+const distance=(j,t)=>Math.hypot(3.35,2*j-2*t)
+const control=(t,i)=>.16+.84*Math.max(0,1-Math.abs(2*t-i))
+
 function electrical(t){
  const a=wave(t),b=sin(t*4)
  switch(id){
@@ -28,19 +48,24 @@ function electrical(t){
   case 98:return [a,a*(t<.34?.24:t<.67?.92:.39)]
   case 102:return [sin(t*19),t<.66?sin(t*19)*sin(t*16):.8*cos(t*3)]
   case 110:return [.27*a,a]
-  case 113:return [a*.28,a*(.78+.21*sin(2*t)*(1-ramp(t,.4,.7)))]
+  case 113:{const f=feedback(t);return [f.input,f.output]}
   case 114:return [a*.8,a*(.5+.42*ramp(t,.2,.49))]
   case 121:return [sin(t*3),deviation(t)]
   case 140:return [a,.55*a+.4*sin(t*12)*ramp(t,.25,.49)]
   case 151:return [sin(22*t),cos(t*1.5+6*t*t)]
   case 154:{
    const [l,m,h]=envelopes(t)
-   return [.52*l*sin(t*6)+.31*m*sin(t*15)+.17*h*sin(t*25),.52*l*cos(t*6)+.31*m*sin(15*t+.4)+.17*h*cos(25*t)]
+   return [test(t),l*cos(t*8)+m*cos(16*t+.4)+h*cos(24*t+.2)]
   }
  }
 }
 export function signals(t){
  const p=pos(t),a=sin(6*t),b=wave(t),v=x=>.5+.46*x
+ if(id===84)return [pulse(t),v(pulse(t)*sin(24*t))]
+ if(id===108)return [v(.5*sin(t*6)+.5*sin(t*19)),v(1.67*(sin(t*6)/distance(0,t)+sin(t*19)/distance(1,t)))]
+ if(id===130)return [control(t,0),control(t,2)]
+ if(id===132)return [v(sin(t*5)),v(cos(t*9))]
+ if(id===134)return [1-.6*t,1-.6*t]
  switch(kind){
  case 'cyl':return [(has(91,92)?t:p)*(has(26,27,31,37,45)?7:10)%1,p]
  case 'disc':return [p,1-p*.85]
@@ -51,7 +76,7 @@ export function signals(t){
  case 'music':return [t,v(Math.exp(-4*(t*12%1))*sin(t*48))]
  case 'wheel':return [v(sin(12*t)),v(.6*sin(12*t)+.4*sin(24*t)*ramp(t,.4,.8))]
  case 'polar':return [t,polar(t)]
- case 'contact':case 'string':return [v(a),v(id===69?a:cos(t*6))]
+ case 'contact':case 'string':return [v(a),id===69?1/(2-.82*a):v(cos(t*6))]
  case 'optical':return [v(b),v(id===107?-b:b)]
  case 'stereo':return [v(a*(t<.33||t>.66)),v(cos(t*6)*(t>.33))]
  case 'phones':return [v(a),v(a*gain(t))]
@@ -76,7 +101,142 @@ export function bench(tools){
   mesh(g,new T.LatheGeometry(profile,64),brass);ring(g,wide,.045,length,rim)
   return g
  }
- if(kind==='phones'){
+ // Dedicated geometry for processes that a generic carrier cannot explain.
+ if(id===69){
+  stand(-2.85,2,.92,brass)
+  const film=drum(-2.7,2,0,.86,.043,tin,'x')
+  box(base,-1.18,.27,0,2.66,.34,1,wood)
+  const light=group(base,-1.82,.45),mass=group(base,-.43,.45)
+  box(light,0,.78,0,.064,1.58,.24,tin)
+  box(mass,0,.78,0,.095,1.58,.35,brass)
+  const stem=drum(-.06,1.55,0,.11,1.65,tin,'x',light)
+  drum(-.3,1.55,0,.455,.66,brass,'x',mass)
+  drum(-.53,1.55,0,.32,.48,soot,'x',mass)
+  const joint=ball(base,-1.14,2,0,.15,red)
+  const cell=drum(.62,.86,.72,.34,1.32,paper)
+  solid(cell,.17,.12,.69,bronze)
+  coil(2.08,2,.45,.87);post(2.08,1.68)
+  const out=drum(2.79,2,0,.81,.12,tin,'x')
+  ring(out,.82,.055,0,brass)
+  const waves=sound(2.96,2),air=sound(-4.55,2)
+  const loops=[[[.62,1.59,.72],[-.44,1,1.05],[-1.82,.51,0]],[[-.43,.51,0],[.93,.68,-.76],[1.77,1.74,0]],[[2.38,1.74,0],[2,.24,1],[.62,.2,.72]]]
+  const paths=loops.map(pts=>[wire(base,pts,blue).geometry.parameters.path,ball(base,0,0,0,.082,rim)])
+  run([['Light spring',-1.82,1.27,0],['Weighted spring',-.43,1.42,0],['Receiver',2.79,2,.3]],({t,u,v})=>{
+   const d=(u-.5)*.18
+   film.position.x=-2.7+d
+   light.rotation.z=-d/1.55;mass.rotation.z=-d*.14/1.55
+   joint.position.x=-1.15+.55*d;joint.scale.set(.9, .5+v,.5+v)
+   out.position.x=2.79+.25*(v-.5)
+   for(const [path,dot] of paths){dot.position.copy(path.getPointAt(t*5%1));dot.scale.setScalar(.5+v)}
+   air(t);waves(t)
+  },[-1.16,1.67,0],{az:.18,el:.21})
+ }else if(id===83){
+  const mould=group(base,-1.13,2)
+  mould.rotation.z=-Math.PI/2
+  const shell=mesh(mould,new T.CylinderGeometry(1.24,1.24,3.37,72,1,true,Math.PI/2,Math.PI),brass)
+  for(const k of [-1,1])box(mould,k*1.24,0,0,.093,3.38,.09,rim)
+  const casting=drum(-1.13,2,0,1.21,3.3,soot,'x')
+  for(let i=0;i<26;i++)ring(casting,1.21,.019,-1.56+i*.125,bronze)
+  solid(casting,.69,.04,1.67,iron)
+  const mouldLabels=[['Shell',-2,3.22,0],['Casting',-.6,1.96,0],['Axis',2.64,1.91,0]]
+  shaftGuide()
+  function shaftGuide(){link([-3.63,2,0],[4.44,2,0],iron,.062)}
+  run(mouldLabels,({t})=>{
+    shell.scale.y=.01+.99*ramp(t,0,.3)
+    casting.children[0].material=t<.34?honey:soot
+    casting.scale.x=casting.scale.z=1-.17*ramp(t,.48,.66)
+    casting.position.x=-1.13+3.68*ramp(t,.67,.96)
+    mouldLabels[1][1]=casting.position.x
+    mouldLabels[1][0]=t<.34?'Master':'Casting'
+  },[0,2,0],{az:.55,el:.18})
+ }else if(id===90){
+   const tools=[-1,1].map(j=>{
+    const d=drum(0,0,0,2.29,.28,brass)
+    for(let i=1;i<14;i++)ring(d,.46+i*.13,.016,-j*.15,iron)
+    return d
+   })
+   const blank=disk(0,2,0,2.26,soot)
+   const faces=[-1,1].map(j=>{const g=group(blank);for(let i=1;i<=13;i++)ring(g,.47+i*.129,.015,j*.096,j<0?blue:red);return g})
+   const toolLabels=[['Upper tool',0,3.48,0],['Blank',1.85,2,0],['Lower tool',0,.48,0]]
+   run(toolLabels,({t})=>{
+     tools.forEach((d,i)=>d.position.y=2+(i?1:-1)*(.24+1.34*clearance(t)))
+     faces.forEach(g=>g.visible=t>.43)
+     blank.position.x=1.63*ramp(t,.79,1)
+     blank.rotation.x=1.09*ramp(t,.82,1)
+     toolLabels[0][2]=tools[1].position.y
+     toolLabels[2][2]=tools[0].position.y
+     toolLabels[1][1]=blank.position.x+1.85
+     toolLabels[1][0]=t>.43?'Disc':'Blank'
+   },[0,2,0],{az:.19,el:.22})
+ }else if(id===84){
+   const reels=[-3,3].map(x=>{const g=drum(x,1.71,0,.91,.41,brass,'z');box(g,0,.23,0,1.69,.06,.12,iron);return g})
+   for(const h of [.8,2.62])link([-3,h,0],[3,h,0],iron,.066)
+   for(const j of [-1,1]){
+     box(base,1.32*j,3.67,0,1.22,.24,.39,iron)
+     for(const k of [-1,1])box(base,1.32*j+.51*k,3.19,0,.2,.81,.4,k===j?blue:red)
+   }
+   coil(0,2.62,.29,1.03);coil(0,2.62,.45,.59,blue)
+   for(const j of [-1,1]){
+    wire(base,[[j*.22,2.6,.44],[1.5,1.71+j*.19,.5],[3.59,1.25+j*.12,.82]],blue)
+    wire(base,[[j*.44,2.57,.25],[-1.44,1.62+j*.21,.48],[-3.51,1.3+j*.14,.79]],red)
+   }
+   drum(-3.55,1.3,.8,.267,.26,iron,'z')
+   drum(3.58,1.25,.8,.43,.32,iron,'x')
+   for(const x of [-3,3])post(x,1.71,-.3)
+   const dots=range(25,i=>ball(base,0,2.62,0,.087,red)),w=sound(3.77,1.25,.8)
+   run([['Iron band',-2.52,2.64,0],['Pickup',0,2.62,.45],['Magnet',1.4,3.67,0]],frame=>{
+     const t=frame.t,pulse=Number(Math.abs(sin(t*3))<.25)
+     reels.forEach(r=>spin(r,t*2))
+     dots.forEach((d,i)=>{d.position.x=6*((i/25+t*2)%1)-3;d.material=d.position.x<0?blue:rim})
+     frame.level=pulse;w(t,pulse)
+   },[0,2.62,0],{az:.18,el:.24})
+ }else if(id===109){
+   // Section through a folded path. Width grows along the centre line.
+   const route=new T.CatmullRomCurve3([[-3.45,3.5],[-.48,3.5],[.31,3.41],[.54,3.03],[.32,2.61],[-.5,2.51],[-2.42,2.49],[-2.99,2.06],[-3.06,1.42],[-2.65,.88],[-1.77,.75],[1.18,.85],[3.49,1.13]].map(([x,y])=>new T.Vector3(x,y,0)))
+   const width=f=>.115+.87*f**5+.19*f
+   for(const side of [-1,1]){
+    const pts=range(97,i=>{const a=i/96,p=route.getPointAt(a),d=route.getTangentAt(a);return [p.x-side*d.y*width(a),p.y+side*d.x*width(a),0]})
+    wire(base,pts,brass,.067)
+   }
+   box(base,0,1.97,-.22,7.42,4,.18,wood)
+   const dots=range(28,i=>ball(base,0,0,0,.065,rim)),out=sound(3.56,1.15)
+   run([['Throat',-3.39,3.51,0],['Fold',.54,3.01,0],['Mouth',3.45,1.14,0]],({t})=>{
+     dots.forEach((d,i)=>{const f=(i/28+1.5*t)%1;d.position.copy(route.getPointAt(f));d.scale.setScalar(.78+.56*f)})
+     out(t,.9)
+   },[-1.27,2,0],{az:.06,el:.12})
+ }else if(id===113){
+   const junction=drum(-2.21,2.66,0,.47,.29,brass,'z')
+   box(junction,0,.17,0,.61,.07,.06,iron)
+   box(base,.14,2.66,0,1.62,1.32,.73,wood)
+   coil(.14,2.66,.41,1.2)
+   link([-3.88,2.66,0],[-2.68,2.66,0],blue)
+   link([-1.74,2.66,0],[3.71,2.66,0])
+   const loop=wire(base,[[2.62,2.66,0],[2.62,.86,0],[0,.68,0],[-2.21,.86,0],[-2.21,2.25,0]],red)
+   const dots=range(12,i=>ball(base,0,0,0,.091,rim))
+   const bars=[-3.5,-1.32,3.43].map(x=>box(base,x,2.66,.15,.16,1,.13,blue))
+   run([['Subtract',-2.21,2.66,0],['Gain',.14,2.66,0],['Return path',0,.68,0]],({t})=>{
+    const {input,error,output,beta}=feedback(t)
+    bars.forEach((b,i)=>{const val=[input,error,output][i];b.scale.y=Math.abs(val)*1.23+.01;b.position.y=2.66+.615*val})
+    loop.visible=beta>0
+    dots.forEach((d,i)=>{d.visible=beta>0;d.position.copy(loop.geometry.parameters.path.getPointAt((t*3+i/12)%1));d.scale.setScalar(.5+Math.abs(output))})
+   },[-.12,1.7,0],{az:.14,el:.18})
+ }else if(id===108){
+   const sources=[1,3].map(h=>drum(-3.35,h,0,.44,.4,brass,'x'))
+   const mic=stand(0,2,.49,iron)
+   const beams=sources.map(()=>range(10,i=>ball(base,0,0,0,.08,red)))
+   const cable=box(base,1.71,2,0,3.42,.064,.064,blue)
+   const port=drum(3.42,2,0,.45,.24,iron,'x')
+   const pickupLabels=[['Cello',-3.35,1,0],['Bird',-3.35,3,0],['Pickup',0,2,0]]
+   const waveOut=sound(3.56,2)
+   run(pickupLabels,({t})=>{
+    pickupLabels[2][2]=mic.position.y=1+2*t
+    cable.position.y=(2+mic.position.y)/2
+    cable.rotation.z=Math.atan2(2-mic.position.y,3.42)
+    cable.scale.x=Math.hypot(3.42,2-mic.position.y)/3.42
+    beams.forEach((row,j)=>row.forEach((d,i)=>{d.position.lerpVectors(sources[j].position,mic.position,(t*5+i/10)%1);d.material=j?blue:rim}))
+    waveOut(t)
+   },[-1.5,2,0])
+ }else if(kind==='phones'){
   const bey=id===127
   // Axial section. The front half of each cylindrical housing is removed.
   function half(x,r,w,m){
@@ -132,6 +292,12 @@ export function bench(tools){
    return [r*cos(a),w*(z-.5),r*sin(a)]
   })
   const cut=wire(roll,path,small?bronze:rim,.013)
+  const band=id===35&&ring(roll,r+.02,.038,-.23*w,red)
+  const gears=id===92&&[0,1].map(i=>{
+   const g=drum(-2.8,h-.64+i*1.05,0,i?.69:.345,.18,i?bronze:brass,'z')
+   for(let j=0;j<(i?24:12);j++){const f=j/(i?24:12);box(g,(i?.69:.345)*cos(f),0,(i?.69:.345)*sin(f),.11,.18,.11,tin)}
+   return g
+  })
   const grip=group(base,cx,h+r+.52,-.65)
   for(const x of [l-.39,l+w+.39])post(x,h+r+.42,-.65,bronze,.048)
   if(id===37||id===45){ring(grip,.28,.047,.11,brass);box(grip,0,.14,0,.71,.15,.21,bronze)}
@@ -170,7 +336,7 @@ export function bench(tools){
   if(motor){ring(motor,.49,.035,.35,brass);ball(motor,.32,.38,0,.1,red);link([-3.1,1,0],[l-.33,h,0],bronze,.08)}
   run([[weight?'Weight':coin?'Coin':motor?'Drive':'Surface',weight||coin||motor?-3:l,weight?h:coin?1.7:motor?1:h,.3],['Head',cx,h+r+.55,0],['Shaft',l+w+.68,h,0]],({t,u,v,phase})=>{
     const moving=has(33,46,61)?ramp(t,.76,1)+(id===46?1-ramp(t,0,.26):0):0
-    const lift=returning&&phase===1||coin&&(t<.25||t>.76)||has(34,44,56,95,43,50,59,62)&&t>.7||moving>0||id===48&&t<.36
+    const lift=id===25&&t>=.8||returning&&phase===1||coin&&(t<.25||t>.76)||has(34,44,56,95,43,50,59,62)&&t>.7||moving>0||id===48&&t<.36
     const turn=has(91,92)?t*10:v*count
     rotor.rotation.y=tau*(turn+.5);roll.position.y=moving*1.62
     if(has(4,19,25,28,33,35,53,94)){
@@ -178,6 +344,10 @@ export function bench(tools){
      cut.geometry.setDrawRange(0,Math.floor(cut.geometry.index.count*fraction/3)*3)
     }
     if(spare)spare.position.y=.48+.57*ramp(t,.68,.91)
+    if(id===44){head.position.y=.59+1.1*ramp(t,.68,.91);spare.position.x=-3.17+1.55*ramp(t,.68,.91)}
+    if(id===92){gears.forEach((g,i)=>spin(g,turn*(i?-.5:1)));gears[1].position.z=.69*ramp(t,.31,.39)}
+    if(id===35)band.visible=t>.26
+    if(id===25&&t>.8)cut.geometry.setDrawRange(0,cut.geometry.index.count)
     if(id===26)roll.position.x=.14
     carriage.position.set(l+w*v,h+r+.045+(lift?.51:.048*wave(t))+(id===26?.14*sin(turn):0),0)
     if(motor)spin(motor,t<.28?-t*4:turn*.48)
@@ -189,7 +359,7 @@ export function bench(tools){
   const table=group(base),platter=disk(0,.77,0,2.52,iron,table)
   post(0,.68)
   const record=disk(0,1,0,2.38,soot,table)
-  spiral(record,2.38,has(119,123)?17:10,bronze,.092,has(103,24)?.036:0)
+  const groove=spiral(record,2.38,has(119,123)?17:10,bronze,.092,has(103,24)?.036:0)
   solid(record,.56,.028,.102,id===141?red:honey)
   const carrier=id===155&&drum(0,2.39,0,2.49,.13,bronze)
   const arm=group(base,2.18,1.25,0)
@@ -201,12 +371,27 @@ export function bench(tools){
   const stack=changer&&[2.86,3.18].map(h=>disk(0,h,0,2.36,ink))
   if(changer)drum(0,2,0,.111,3.54,tin)
   if(id===36)for(const z of [-1,0,1])wire(arm,[[0,.52,.12],[.4,.84,.76],[1,.43,1.42+z*.6],[1.33,.6,1.75+z*.65]],iron,.047)
+  if(id===86)ball(arm,0,-.117,0,.13,blue)
+  if(id===96)wire(base,range(380,i=>[-.3+i*.01,1.92+.115*sin(i/15),-1.94+.115*cos(i/15)]),rim,.034)
+  if(id===47)ring(platter,1.8,.025,.37,red)
+  if(id===123){
+    for(let j=0;j<5;j++)box(base,-3.22,.38+j*.087,.33,1.49,.08,2,j===0?wood:paper)
+    for(let j=0;j<8;j++)box(base,-3.24,.78,j*.19-.42,1.14,.02,.055,iron)
+  }
+  const copy=id===115&&disk(-3.48,1.15,0,1,bronze)
+  const chip=id===148&&wire(arm,range(80,i=>[.13*cos(i/21),-.11+i*.013,.12*sin(i/21)+i*.012]),rim,.025)
   if(id===18){box(arm,0,.01,0,.04,.3,.046,red)}
   run([['Groove',-1.33,1,.76],[changer?'Stack':'Spindle',0,changer?3.2:1.2,0],['Pickup',2,1.38,0]],({t,u,v,phase})=>{
    const changed=has(24,38,115,148),swap=changed&&phase===1,drop=changer?ramp(t,.29,.49):1
    const travel=changer?ramp(t,.58,.97):changed?(phase===0?t*3:phase===1?2-3*t:t*3-2):u
    const radius=2.26-1.7*travel
-   spin(record,travel*(has(119,123)?17:10));spin(platter,travel*10)
+   const rotation=swap?1:travel
+   spin(record,-rotation*(has(119,123)?17:10));spin(platter,-rotation*(has(119,123)?17:10))
+   if(chip){
+     chip.visible=phase===0
+     groove.geometry.setDrawRange(0,Math.floor(groove.geometry.index.count*(phase===0?travel:1)/3)*3)
+   }
+   if(copy){copy.visible=phase===1;copy.position.x=-3.48+3.48*ramp(t,.34,.66);copy.position.y=1.25+1.13*sin(.5*ramp(t,.34,.66))}
    record.position.y=1+(1-drop)*1.52
    table.position.x=slide?2.26-radius:0
    const lift=swap||changer&&t<.55||id===52&&t<.36
@@ -224,9 +409,16 @@ export function bench(tools){
   if(doc){
    disk(-2.38,.63,0,1.45,bronze);negative.visible=bottom.visible=false
   }else{for(const x of [-3.22,3.22])post(x,3.66);panel(0,.47,0,7,2.72,wood)}
+  const copies=id===82&&range(3,i=>disk(0,.35+i*.24,1.92,.83,iron))
+  if(id===133){
+    for(const j of [-1,1])box(base,j*1.7,.8,1.65,.11,1.43,1,bronze)
+    box(base,0,.35,2.14,3.46,.54,.11,wood)
+    disk(0,.79,1.66,.63,red)
+  }
   const pages=doc&&[0,1].map(i=>panel(.47+2.4*i,.62,0,2,2.93,paper))
   run(doc?[['April',-2.38,.73,0],['May',.47,.68,0],['June',2.87,.68,0]]:[['Tool',-2.34,2.51,0],['Relief',0,1,0],['Copy',2.22,.6,0]],({t,v})=>{
     bottom.position.y=.72;negative.position.y=1.14+2.1*v
+    if(copies)copies.forEach((d,i)=>{d.visible=t>.57+i*.1;d.position.x=2.46*ramp(t,.57+i*.1,.78+i*.1)})
     if(doc)pages.forEach((g,i)=>{g.position.z=-4*(1-ramp(t,.29+i*.31,.49+i*.31));g.visible=t>.29+i*.31})
   },[0,1.77,0],{el:doc?.86:.37})
  }
@@ -241,24 +433,35 @@ export function bench(tools){
    return d
   })
   const h=2.1-r
-  box(base,0,h,0,5.5,.043,thin?.048:.47,id===147?paper:steel?tin:soot)
+  box(base,0,h,0,5.5,.043,thin?.048:.47,has(147,143)?paper:steel?tin:soot)
   const heads=(has(125,132,138,143,81)?[-.83,.83]:[0])
+  if(id===132)for(const x of heads)for(const j of [-1,1])box(base,x,h+.05,j*.17,.13,.13,.128,j<0?red:blue)
   for(const x of heads){box(base,x,h+.68,0,.6,1.27,.56,iron);box(base,x,h+.17,.31,.44,.26,.085,brass)
    for(let i=0;i<7;i++)box(base,x,h+.47+.091*i,0,.68,.067,.65,copper)
    if(id===20)drum(x,h-.35,0,.32,.59,brass,'z')
   }
+  if(id===143)box(base,0,h-.082,0,5.5,.12,.46,paper)
+  if(id===138){
+   link([-.83,3,0],[.83,3,0],blue)
+   for(const x of [-.83,.83])link([x,2.77,0],[x,3.2,0],blue)
+  }
   const traverse=drum(1.64,h+.17,0,.15,.21,rim,'z')
-  const marks=range(id===134?70:43,i=>ball(base,0,0,0,.071,red))
+  const marks=range(id===132?104:id===134?95:43,i=>ball(base,0,0,0,.071,red))
   run([['Supply',-2.74,2,.37],[id===20?'Cutter':'Head',0,h+1,.2],['Take-up',2.75,2,.37]],({t,u})=>{
    reels.forEach((g,i)=>spin(g,-u*(3+(i?.44:-.44)*(1-u))))
    traverse.position.z=id===157?.39*sin(2*t):0
    marks.forEach((o,i)=>{
-    const f=(i/marks.length+2*u)%1,x=f*5.5-2.75
-    const val=wave(x*.37-4*u)+ (id===131&&Math.abs(x)<.75?.65*sin(x*3-32*t):0)
+    const index=id===132?Math.floor(i/2)/52:i/marks.length
+    const f=(index+2*u)%1,x=f*5.5-2.75
+    const atHead=t-(x+.83)/11
+    // Invert integrated travel to recover when each patch crossed the gap.
+    const stamped=(1-Math.sqrt(1-1.2*.7*(u-x/11)))/.6
+    const val=id===134?sin(12*stamped):id===132?(i%2?cos(9*atHead):sin(5*atHead)):wave(x*.37-4*u)+ (id===131&&Math.abs(x)<.75?.65*sin(x*3-32*t):0)
     o.position.set(x,h,id===132?(i%2?.17:-.17):thin?0:.21)
     o.material=id===132?i%2?blue:red:val>0?red:rim
     o.visible=x>heads[0]||has(84,117,134,136)
     o.scale.y=.46+Math.abs(val)*1.12
+    if(has(132,134))o.position.y+=val*.19
    })
   },[0,h+.55,0],{az:id===157?.84:.23,el:id===132?.93:.28,y:1.9})
  }else if(kind==='signal'){
@@ -268,6 +471,7 @@ export function bench(tools){
     const led=box(base,x,2,.32,1.93,.23,.14,[blue,rim,red][i])
     return led
   })
+  if(id===150){box(base,-2.76,1.97,.23,.98,.29,.76,iron);link([-3.75,2.51,.38],[-2.64,2.11,.3],rim)}
   const bands=range(2,j=>{
     const h=2.86-1.72*j
     box(base,0,h,-.12,7.82,1.59,.12,ink)
@@ -304,6 +508,8 @@ export function bench(tools){
   box(film,0,0,.23,2.84,.049,.033,red)
   const spinner=sync&&(has(39,40,97)?drum(2,1.83,0,.83,2.74,bronze,'x'):disk(2,1,0,1.86,soot))
   if(sync){ball(spinner,has(39,40,97)?.82:1.55,has(39,40,97)?1.36:.14,0,.114,red);post(2,1);if(has(112,146))spiral(spinner,1.79,8,brass)}
+  if(id===40)for(const j of [-1,1])wire(base,[[2,2,.65],[2,2.69,1],[2+j,3.24,.83],[2+j,3.74,0]],iron,.071)
+  if(id===146)for(let i=0;i<4;i++)box(strips[5+i*12],-.41,.01,.44,.37,.03+.06*i,.04,red)
   const cell=!sync&&drum(3,2,0,.55,.27,blue,'x')
   const ray=!sync&&box(base,1.98,2,.23,2.3,.088,.1,rim)
   const cursors=sync&&[-2.15,2].map(x=>{box(base,x,.37,1,3.54,.05,.045,brass);return ball(base,x,.37,1,.12,red)})
@@ -364,16 +570,30 @@ export function bench(tools){
    stand(0,2,.8,iron)
    const plate=drum(-.13,2,0,.715,.082,tin,'x')
    const plot=wire(base,range(121,i=>{const a=i/120,r=1.63*(1+cos(a));return [-r*cos(a),.14,r*sin(a)]}),blue)
+   if(id===129){box(base,2.39,.61,0,1.13,1.22,1.61,wood);drum(1.79,.66,0,.51,.11,iron,'x')}
+   if(id===128)wire(base,[[.92,2.47,.32],[1.47,2.45,.43],[1.36,1.45,.62],[.52,1.5,.67],[.27,2,.5]],brass,.082)
+   if(id===142)wire(base,range(121,i=>[1.63*cos(i/120),.16,1.63*sin(i/120)]),rim)
    const dots=range(9,()=>ball(base,0,2,0,.065,red))
    run([['Front',-1.47,1.94,0],['Capsule',0,2.73,0],['Rear',1.37,1.92,0]],({t,v})=>{
     const angle=t*Math.PI
     source.position.set(-3.4*Math.cos(angle),2,3.4*Math.sin(angle));source.rotation.y=angle
-    if(id===142)plot.visible=t<.55
+    if(id===142)plot.scale.setScalar(1-.5*ramp(t,.32,.7))
     dots.forEach((o,i)=>o.position.copy(source.position).multiplyScalar((i/9+1-t*4%1)%1).setY(2))
     plate.position.x=-.21+.21*wave(t)*v
    },[0,2,0],{el:.71})
   }else{
-   const routes=range(multi||has(93,106,145)?3:feedback?2:1,i=>{
+   if(id===106){
+     post(0,3.9)
+     for(let j=0;j<3;j++)drum(0,3.79-.27*j,0,.37+j*.24,.059,brass)
+    }
+    if(id===145)for(let j=0;j<4;j++)box(base,-3.36,1.19,.93,j===3?1.03:.071,j===3?.07:.68,.085,brass).position.x+=j===3?0:(j-1)*.37
+    const faders=id===130&&range(3,i=>{
+     const x=-1.2+i*1.2
+     box(base,x,4,0,1.08,.44,.13,ink)
+     return box(base,x,4,.11,.92,.23,.09,i===1?rim:blue)
+    })
+    if(faders)wire(base,[[-3.3,2,0],[-2.76,3.95,0],[-1.26,4,0]],red)
+    const routes=range(multi||has(93,106,145)?3:feedback?2:1,i=>{
     const h=multi||has(93,106,145)?.79+1.21*i:2
     const a=[left,2,0],b=[right,h,0]
     const pts=feedback&&i?[a,[0,3.76,-1],b]:[a,[0,multi?h:2,0],b]
@@ -382,10 +602,11 @@ export function bench(tools){
     return {path:new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p))),dots:range(7,()=>ball(base,0,2,0,.072,i===1?blue:red)),diaphragm:drum(right+.23,h,0,.427,.084,tin,'x')}
    })
    post(0,1.48);post(left,1.55);post(right,1.61)
-   run([['Source',left,2,0],[feedback?'Long path':'Link',0,feedback?3.74:2,0],['Output',right,2,0]],({t,u,v})=>{
-    cone.position.x=.4+.25*(u-.5)
+   run([['Source',left,2,0],[faders?'Control':feedback?'Long path':'Link',0,faders?4:feedback?3.74:2,0],['Output',right,2,0]],({t,u,v})=>{
+    if(faders)faders.forEach((bar,i)=>bar.scale.x=control(t,i))
+     cone.position.x=.4+.25*(u-.5)
     routes.forEach(({path,dots,diaphragm},i)=>{
-     const a=multi?Math.max(.14,1-Math.abs(i-2*t)):feedback&&i?.45:1
+     const a=faders?control(t,2-i):multi?.67+.32*sin((i+2)*t):feedback&&i?.45:1
      diaphragm.position.x=right+.27+.37*(v-.5)*a
      dots.forEach((d,j)=>{const f=(j/7+t*(i&&feedback?2:3))%1;d.position.copy(path.getPointAt(i&&id===158?1-f:f));d.scale.setScalar(a*(1.31+.54*wave(t-f*.12)))})
     })

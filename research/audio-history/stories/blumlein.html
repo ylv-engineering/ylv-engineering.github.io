@@ -31,7 +31,7 @@
   <article>
     <header class="story-title"><p class="label">1931 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Stereo</p>
     <h1>Blumlein’s two-channel sound patent</h1><p class="basis">Filing · 14 December</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep a screen voice near its apparent source as a performer moves across the picture.</p></div>
     <div><h2>Drawback</h2><p>Two channels require matched paths. An error in polarity or mechanical alignment can move or weaken the centre image.</p></div>
@@ -66,11 +66,7 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Left.</b> The first channel moves the point along one diagonal.</li><li><b>Right.</b> The other channel has a perpendicular motion.</li><li><b>Combine.</b> Their sum and difference become lateral and vertical motion in one groove.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Left<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Right<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  <div id="speech" class="speech" data-experiment="blumlein"><h3>Where is the voice between the speakers?</h3><p>On headphones, follow the count from left to right. Equal contributions place a voice in the middle. This level demonstration isolates one stereo cue.</p>
-   <div class="demo-listen"><label>Level balance <select><option value="sweep">Left to right</option><option value="left">Left</option><option value="centre">Centre</option><option value="right">Right</option></select></label>
-   <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
-   <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div></section><div class="spread">
+  </section><div class="principle"><div><p class="label">Working principle</p><h3>Diagonal arithmetic</h3></div><div><p>With equal scaling, horizontal motion represents L + R and vertical motion L − R in a 45° pair. Equal inputs cancel the vertical component. Opposite inputs cancel the lateral one. A mono sum can therefore lose information.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
       <div class="copy"><p class="lead">Alan Blumlein described ways to preserve directional information from pickup through recording to two loudspeakers.</p>
         <h2>How can a single stylus carry two signals?</h2><p>A stylus has two independent directions of travel in the plane across the groove. In a diagonal system each channel acts along its own tilted axis. Equal in-phase channels combine into sideways motion and opposing channels into vertical motion.</p>
         <p>An ideal lateral pickup hears the common component. A two-axis pickup can recover the differences as well. Excessive low-frequency difference demands deep vertical travel and can compromise tracking.</p>
@@ -105,6 +101,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
-<script src="../voice.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

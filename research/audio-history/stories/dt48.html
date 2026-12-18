@@ -31,7 +31,7 @@
   <article>
     <header class="story-title"><p class="label">1937 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Headphones</p>
     <h1>Beyer DT 48 headphones</h1><p class="basis">Model introduction</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Give a technician a close listening position without a room speaker leaking back into a microphone.</p></div>
     <div><h2>Drawback</h2><p>The seal around the ear and the small enclosed air volume affect bass and resonance. Two listeners can hear different balances.</p></div>
@@ -66,11 +66,7 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Current.</b> The copper winding sits in a fixed magnetic gap. Reversing current reverses the force.</li><li><b>Motion.</b> Watch the winding and silver diaphragm travel together. A small displacement compresses the air beside the ear.</li><li><b>Leak.</b> The pad opens slightly. Slow pressure changes escape through the gap even though the diaphragm keeps moving.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Coil current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Pressure change<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  <div id="speech" class="speech" data-experiment="dt48"><h3>How does a gap under the pad change a voice?</h3><p>Play the original, then listen for the loss of low notes as you loosen the seal. A simple high-pass filter models air escaping from the cavity. The cutoff values illustrate the effect and do not measure a DT 48.</p>
-   <div class="demo-listen"><label>Pad seal <select><option value="360">Loose</option><option value="130">Small gap</option><option value="25">Close fit</option></select></label>
-   <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
-   <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div></section><div class="spread">
+  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why a gap matters</h3></div><div><p>The enclosed air acts as a spring. A leak provides a path for a slow pressure change to escape. In a simple model the corner frequency is 1/(2πRC), with acoustic flow resistance R and compliance C. Halve R and the corner doubles. Actual pad behaviour requires a measured seal.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
       <div class="copy"><p class="lead">Eugen Beyer’s DT 48 brought moving-coil drive to a headphone that remained in production through many revisions.</p>
         <h2>What changes when the room is only centimetres wide?</h2><p>The current produces force on a coil attached to a diaphragm. Instead of moving enough air for a hall, the diaphragm changes pressure in a small cavity next to the ear.</p>
         <p>A leak lets slow pressure changes escape. High frequencies interact with the shape of the ear and reflections inside the cup. Measuring a loose driver in air cannot predict the whole listening response.</p>
@@ -104,6 +100,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
-<script src="../voice.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

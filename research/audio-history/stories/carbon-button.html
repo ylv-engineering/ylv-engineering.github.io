@@ -31,7 +31,7 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Microphone</p>
     <h1>Edison’s carbon-button transmitter</h1><p class="basis">US patent · 30 April</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could compressed carbon give a diaphragm a controllable resistance?</p><p>Berliner varied the pressure at a metal point. Edison put a black disc of compressed lampblack immediately behind the silver diaphragm. Both let speech control battery power.</p></div>
     <div><h2>Drawback</h2><p>The button needs an initial squeeze. Too much pressure leaves little variation for the induction coil to pass down the line.</p></div>
@@ -66,11 +66,7 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Air → plate.</b> Look just behind the silver diaphragm. The black puck sits between its centre and a fixed brass backing.</li><li><b>Squeeze.</b> The moving plate squeezes the lampblack button against the backing. Its resistance falls and the battery drives more current through the first winding.</li><li><b>Two circuits.</b> The red battery loop ends at the first winding. Its changing field induces a signal in the blue line winding. A constant squeeze cannot sustain sound in the receiver.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Air pressure<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Primary current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  <div class="speech" id="speech"><h3>Listen to the same voice</h3>
- <div class="demo-listen"><button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Simulated receiver</button><span role="status"></span></div>
- <p>A compressed button varies the current. The induction coil passes the changes to the receiver.</p>
- <small>“One, two, three, four” · Modern speech through an illustrative model with a limited frequency range. The settings are estimates. The simulation cannot establish how the historical device sounded.</small>
- <small>Jackson · <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a> · Takes 1–4, sample 0, joined, level adjusted and processed here. Source and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small></div></section><div class="spread">
+  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why there are two loops</h3><p class="prompt">Pause the model and select Fixed. The primary carries current while the line winding loses its changing field.</p></div><div><p>Trace the red battery circuit from the carbon button through the first winding and back. Its changing current changes flux through the neighbouring blue winding. The line voltage follows the rate of flux change. Hold the diaphragm displaced and the secondary signal dies away even though the battery still supplies current.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a> <a href="https://edison.rutgers.edu/images/archive/patents/00203016.PDF#page=3">Edison · US 203016, circuit connections ↗</a></div></div></div><div class="spread">
       <div class="copy"><p class="lead">A thin diaphragm presses on a small button of carbon made from lampblack. The voice only has to change the pressure. A local battery supplies the energy that travels down the line.</p>
         <h2>A voice controls battery power</h2><p>Start at the mouthpiece. The diaphragm moves a little farther inward during a compression of the air. Pressure on the carbon increases, its resistance falls and more current flows through the primary winding. During the opposite half of the vibration the pressure eases.</p>
         <p>The secondary winding responds to changes in the magnetic field. A steady squeeze can maintain a current in the battery circuit, but it cannot sustain a note in the receiver. Speech works because its pressure is continually changing.</p>
@@ -105,6 +101,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
-<script src="../voice.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

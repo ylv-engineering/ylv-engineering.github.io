@@ -31,7 +31,7 @@
   <article>
     <header class="story-title"><p class="label">1932 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Microphone</p>
     <h1>RCA Type 44-A ribbon microphone</h1><p class="basis">Early production</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Turn the motion of a light conductor directly into voltage and use the microphone’s directional null to separate sources.</p></div>
     <div><h2>Drawback</h2><p>An exposed ribbon responds strongly to air blasts. A source directly behind it can be picked up almost as strongly as one in front.</p></div>
@@ -66,11 +66,7 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Front.</b> Watch the blue ribbon move across the magnetic gap. A pressure difference between its faces produces the motion.</li><li><b>Side.</b> The same wave reaches both faces together. Their forces cancel in this ideal example, even though the source continues.</li><li><b>Rear.</b> Now the rear face receives the wave first. Compare the traces. The ribbon moves in the opposite direction for the same source pressure.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Sound pressure<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Ribbon motion<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  <div id="speech" class="speech" data-experiment="rca-ribbon"><h3>What does a side null sound like?</h3><p>The ideal figure of eight scales pressure by the cosine of the angle. The front and rear sound equally loud in isolation despite reversed polarity. At 90° the model cancels the direct signal completely.</p>
-   <div class="demo-listen"><label>Angle to the front <select><option value="75">75°</option><option value="0">Front · 0°</option><option value="45">45°</option><option value="90">Side · 90°</option><option value="180">Rear · 180°</option></select></label>
-   <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
-   <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div></section><div class="spread">
+  </section><div class="principle"><div><p class="label">Working principle</p><h3>A null from equal pressure</h3></div><div><p>For an ideal figure-eight response, output varies as cos θ. At 60° the amplitude is half the on-axis value. At 90° the two faces see equal pressure. Turning to 180° reverses polarity, which becomes especially important when combining microphones.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
       <div class="copy"><p class="lead">The ribbon occupies a narrow magnetic gap. Both faces are exposed to the room. A difference in pressure across them drives its motion.</p>
         <h2>Why can a loud sound vanish at the side?</h2><p>A wave from the front reaches one face first. A wave from the rear reverses the order and the voltage polarity. A wave arriving exactly from the side applies nearly equal pressure to both faces.</p>
         <p>The result approaches a figure of eight. Place two voices opposite each other for strong pickup or point the side towards an unwanted instrument. Room reflections can fill the ideal null.</p>
@@ -105,6 +101,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
-<script src="../voice.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

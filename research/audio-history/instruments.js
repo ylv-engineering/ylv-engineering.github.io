@@ -103,7 +103,7 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
           const k=((i+a*4)%4)/4
           o.position.y=.5+1.53*(sign===1?k:1-k)
           o.scale.setScalar(.32+.35*k)
-          o.material.opacity=.28+.72*Math.sin(k*Math.PI)
+          o.material.opacity=value===0?0:.28+.72*Math.sin(k*Math.PI)
         })
       }
     }
@@ -114,9 +114,10 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
       for(const sign of [-1,1]){
         const parent=group(sign<0?incoming:outgoing)
         function connect(pts){
-          const path=wire(pts,sign<0?red:blue,.041,parent).geometry.parameters.path
+          const cable=wire(pts,sign<0?red:blue,.041,parent)
+          const path=cable.geometry.parameters.path
           const dot=ball(parent,0,0,0,.102,rim)
-          circuits.push({parent,iles,path,dot})
+          circuits.push({parent,iles,path,dot,cable,sign})
         }
         connect([[-sign*.57,h,0],[-sign*.71,3.05,0],[sign*1.54,3.23,0],[sign*2.57,3,0],[sign*2.67,2.7,0]])
         if(sign<0){
@@ -147,15 +148,17 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
       const back=phase===1, read=phase===2, near=view===1, inside=view===3
       for(const reel of reels)reel.rotation.z=a*1.23/spoolRadius
       const value=back?0:read?voltage(a):Math.sin(a*tau)
-      incoming.visible=phase===0
-      outgoing.visible=read
+      incoming.visible=true
+      outgoing.visible=true
       pole.visible=iles&&!inside
       stand.visible=!iles&&!inside
       coil.position.y=iles?.97:0
-      speak(a,value)
-      hear(a,value)
+      speak(a,phase===0?value:0)
+      hear(a,read?value:0)
       for(const path of circuits){
         path.parent.visible=path.iles===iles
+        path.dot.visible=path.sign<0?phase===0:read
+        path.cable.material=path.dot.visible?(path.sign<0?red:blue):steel
         path.dot.position.copy(path.path.getPointAt((a*.8)%1))
         path.dot.scale.setScalar(.88+.44*value)
       }
@@ -182,7 +185,7 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
         mark(1,inside?'Magnetic pattern':iles?'Pole tips':'Coil',inside?V(.33,level,0):V(.46,iles?.74:.96,0),detail?.23:.71,detail?.14:.38)
         mark(2,back?'Disconnected':read?'Voltage':'Current',V(0,-.7,.55),.33,.79)
         mark(3,back?'Return reel':read?'Sound out':'Sound in',detail?null:back?V(2.8,-.45,.4):V(read?3.65:-3.65,2.55,0),read||back?.82:.16,.11)
-        mark(4,back?'Rewind':read?'Receiver':'Battery',detail?null:back?V(0,.16,.61):read?V(2.75,2.55,0):V(-1.5,2.25,0),back?.23:.49,.12)
+        mark(4,read?'Active receiver':'Receiver off',detail?null:V(2.75,2.55,0),read?.49:.8,.24)
       }}
     }}
   }
@@ -304,7 +307,7 @@ display(({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
       arc.scale.setScalar(.24+.49*f)
       arc.material.opacity=.14+.85*Math.sin(Math.PI*f)
     })
-    bridge.position.y=contacts+(nails ? .078:.119)+lift
+    bridge.position.y=contacts+(nails ? .078:.119)+lift-(live?.035*motion:0)
     for(const p of patches){
       p.position.y=contacts
       p.visible=!open

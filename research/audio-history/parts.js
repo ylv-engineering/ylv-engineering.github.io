@@ -79,21 +79,52 @@ export function library(api){
    for(let j=-3;j<=3;j++)box(g,0,.31,j*r*.21,1.74*r*Math.sqrt(1-(j*.21)**2),.05,.035,bronze)
    moves.push((t,a)=>plate.position.y=.235+.052*a)
   }
-  deck()
+  // A relief profile and a pinna distinguish a person from a transducer.
+  function ear(parent,x,y,size){
+   const g=group(parent,x,y,.36)
+   g.scale.setScalar(size)
+   const outline=[[0,-.83],[-.29,-.62],[-.38,-.2],[-.52,.34],[-.35,.8],[.13,.91],[.47,.61],[.47,.08],[.26,-.52],[0,-.83]]
+   wire(g,outline.map(([a,b])=>[a,b,0]),brass,.118)
+   wire(g,[[-.36,.21,.01],[-.12,.49,.04],[.17,.4,.07],[.13,.05,.08],[-.07,-.28,.09]],rim,.079)
+   ball(g,-.17,-.12,.04,.146,bronze)
+  }
+  if(kind!=='mouth'&&kind!=='listener')deck()
   switch(kind){
+   case 'mouth':{
+    const face=new T.Shape()
+    face.moveTo(-1.58,.18)
+    face.lineTo(-1.4,1.13)
+    face.bezierCurveTo(-2,1.95,-1.69,3.43,-.53,3.43)
+    face.bezierCurveTo(.36,3.43,.63,2.98,.61,2.41)
+    for(const [x,y] of [[.95,1.99],[.63,1.93],[.71,1.75],[.39,1.62],[.7,1.49],[.65,1.13],[.09,1.04],[.03,.18]])face.lineTo(x,y)
+    mesh(root,new T.ExtrudeGeometry(face,{depth:.34,bevelSize:.033,bevelThickness:.055,bevelSegments:3}),honey,0,0,-.15)
+    ball(root,.36,2.38,.24,.073,iron)
+    ear(root,-.93,1.97,.43)
+    const lip=ball(root,.65,1.48,.085,.118,bronze)
+    moves.push((t,a)=>lip.position.y=1.48+.063*a)
+    break
+   }
+   case 'listener':{
+    ear(root,.32,1.68,1.48)
+    const receiver=cyl(-1.08,1.62,0,.63,.5,iron,'x')
+    const film=solid(receiver,.61,.055,.31,rim)
+    moves.push((t,a)=>film.position.y=.31+.075*a)
+    break
+   }
    case 'sound':case 'horn':{
-    if(kind==='horn')horn()
-    else{
+    const bell=kind==='horn'?horn():null
+    if(!bell){
      post(-1.06,1.64)
      const head=cyl(-1.05,1.64,0,1,.26,brass,'x')
      solid(head,.89,.059,.15,tin)
      ring(head,.98,.053,.15,rim)
      moves.push((t,a)=>head.position.x=-1.06+.097*a)
     }
-    const waves=many(3,()=>{const g=group(root);g.rotation.z=-Math.PI/2;ring(g,1,.021,0,red);return g})
+    const waves=many(3,()=>{const g=group(bell||root);g.rotation.z=bell?0:-Math.PI/2;ring(g,1,.021,0,red);return g})
     moves.push((t,a,level)=>waves.forEach((g,i)=>{
      const f=(t*5+i/3)%1
-     g.position.set(kind==='horn'?1.12+f*.68:-.71+2.48*f,kind==='horn'?2.49:1.64,0)
+     if(bell)g.position.set(0,2.35+f*.78,0)
+     else g.position.set(-.71+2.48*f,1.64,0)
      g.scale.setScalar((kind==='horn'?1:.45)+f*.56);g.visible=!!level
     }))
     break

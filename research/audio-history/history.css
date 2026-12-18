@@ -230,3 +230,17 @@ body:has(#reviews) .site-footer {padding-bottom:5rem}
 #field .flex {margin-top:0}
 #field .flex h2 {margin:0}
 .record img {object-fit:contain;background:#eeeae3}
+
+.profiles article,.principle{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.15fr);gap:clamp(1.2rem,4vw,4rem);padding:2.25rem 0;border-top:1px solid var(--line);scroll-margin-top:1.5rem}
+.profiles article:first-child{margin-top:2rem}
+.profiles figure{margin:0}
+.profiles img{display:block;object-fit:contain;width:100%;height:clamp(180px,21vw,320px)}
+.profiles figcaption{font-size:.8rem;line-height:1.5;margin-top:.85rem;color:var(--muted)}
+.profiles .refs,.principle .refs{display:flex;flex-wrap:wrap;gap:.25rem}
+.profiles small,.principle .label{font-variant-numeric:tabular-nums;color:var(--accent)}
+.principle{padding:clamp(1rem,3vw,2rem);background:color-mix(in srgb,var(--fg) 3%,transparent);margin:0 0 2rem;border-left:3px solid var(--accent);border-top:none}
+.principle p{line-height:1.6;max-width:66ch;margin:0 0 .8rem}
+.principle .prompt,.provenance{font-size:.94rem;color:var(--muted);margin-top:1rem}
+.principle .refs a{text-decoration:underline;text-underline-offset:.2em}
+.principle small{margin-top:1rem}
+@media(max-width:700px){.profiles article,.principle{grid-template-columns:1fr}.profiles img{height:230px}.principle .prompt{margin-bottom:0}}

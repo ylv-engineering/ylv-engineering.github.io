@@ -99,55 +99,16 @@ const viewer = (slug,item) => `<div class="cros-view" hidden>
       </div>
       <div class="cros-cue" aria-live="polite"></div>
     </div>`
-const experiments={
- 'dt48':['How does a gap under the pad change a voice?','Pad seal','360:Loose|130:Small gap|25:Close fit','Play the original, then listen for the loss of low notes as you loosen the seal. A simple high-pass filter models air escaping from the cavity. The cutoff values illustrate the effect and do not measure a DT 48.'],
- 'abbey-recording':['How do reflections blur speech?','Reflection delay','80:80 ms|170:170 ms|320:320 ms','The model adds three fading copies of the same words. Listen to the ends of “two” and “three” as the delay increases. The delays are illustrative, independent of the actual abbey acoustics.'],
- 'blumlein':['Where is the voice between the speakers?','Level balance','sweep:Left to right|left:Left|centre:Centre|right:Right','On headphones, follow the count from left to right. Equal contributions place a voice in the middle. This level demonstration isolates one stereo cue.'],
- 'rca-ribbon':['What does a side null sound like?','Angle to the front','75:75°|0:Front · 0°|45:45°|90:Side · 90°|180:Rear · 180°','The ideal figure of eight scales pressure by the cosine of the angle. The front and rear sound equally loud in isolation despite reversed polarity. At 90° the model cancels the direct signal completely.'],
- 'reeves-pcm':['How many levels can you hear?','Resolution','3:3 bits · 8 levels|2:2 bits · 4 levels|5:5 bits · 32 levels|8:8 bits · 256 levels','Listen for roughness on the quieter syllables as the number of available values falls. The simulation rounds to evenly spaced levels and keeps the timing fixed.'],
- 'les-paul-lover':['What happens on another pass?','Second part','2:Double speed|1.5:One and a half times|0.5:Half speed','A second copy enters a quarter of a second late. Changing its speed alters both register and rhythm. The voice illustrates layering without reproducing the guitar arrangement.'],
- 'rca-lp':['What if the player is set to 45?','Player speed','45:45 rpm|33.333333:33⅓ rpm|78:78 rpm','This voice represents a 33⅓ rpm record. The speed ratio sets both the frequency shift and how soon the fourth word arrives.']
-}
-function experiment(slug){
- const [title,control,options,tip]=experiments[slug]
- const select=options.split('|').map(pair=>{
-   const [value,name]=pair.split(':')
-   return `<option value="${value}">${name}</option>`
- }).join('')
- return `<div id="speech" class="speech" data-experiment="${slug}"><h3>${title}</h3><p>${tip}</p>
-   <div class="demo-listen"><label>${control} <select>${select}</select></label>
-   <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
-   <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div>`
-}
-
-const listening={
- 'hughes-carbon':'One loose junction changes resistance as the board vibrates. Compare the roughness of the same words through the <a class="under" href="hughes-nails.html#speech">two nail contacts</a>.',
- 'hughes-nails':'Listen for a rough edge on the louder syllables. In this model two contacts in series respond unequally and one can briefly lose contact. Compare the <a class="under" href="hughes-carbon.html#speech">single carbon junction</a>.',
- 'berliner-contact':'One moving metal contact can break briefly on a strong outward swing. Try the screw settings above.',
- 'carbon-button':'A compressed button varies the current. The induction coil passes the changes to the receiver.',
- 'hunnings-granules':'Several paths conduct together. Choose Packed to hear how little of the voice survives when the resistance barely varies.',
- 'smith-magnetism':'The model reads changes in magnetization and boosts the weak result. Change playback speed above and listen again.'
-}
-function speech(slug){
- if(experiments[slug])return experiment(slug)
- if(!listening[slug])return ''
- return `<div class="speech" id="speech"><h3>Listen to the same voice</h3>
- <div class="demo-listen"><button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Simulated receiver</button><span role="status"></span></div>
- <p>${listening[slug]}</p>
- <small>“One, two, three, four” · Modern speech through an illustrative model with a limited frequency range. The settings are estimates. The simulation cannot establish how the historical device sounded.</small>
- <small>Jackson · <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a> · Takes 1–4, sample 0, joined, level adjusted and processed here. Source and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small></div>`
-}
 function render(slug){
   const item=cases[slug]
-  if(!item)return experiments[slug]?experiment(slug):''
-  if(item.focus)return lab.render(slug,viewer).replace('</section>',speech(slug)+'</section>')
+  if(!item)return ''
+  if(item.focus)return lab.render(slug,viewer)
   const mic=item.signal && item.signal!=='smith'
   return `<section id="mechanism" aria-labelledby="how-title" data-model="${slug}">
 
     <div class="demo-heading"><h2 id="how-title">${item.heading}</h2><span>${item.scope}</span></div>
     ${slug==='hughes-nails'?'<p class="source-note">Did the nails work better? Hughes compared them with Edison’s telephone. He reported no measured advantage over his own carbon pencil. <a class="under" href="#hughes-letter">Read the comparison ↓</a></p>':''}
-    ${item.signal==='smith'?'<p class="source-note">Follow the two circuits in <a class="under" href="#iles">George Iles’s drawing ↓</a>. Switch from Smith’s thread inside a coil to Poulsen’s later steel wire beneath two pole tips. Each circuit appears when it is connected.</p><div class="setting" hidden><label>Recording head <select id="carrier"><option value="smith">Smith · 1888 thread</option><option value="iles">Iles · 1907 wire</option></select></label></div>':''}
+    ${item.signal==='smith'?'<p class="source-note">Follow the two circuits in <a class="under" href="#iles">George Iles’s drawing ↓</a>. Switch from Smith’s thread inside a coil to Poulsen’s later steel wire beneath two pole tips. The red writing loop and blue receiver loop stay visible. Moving dots identify the active connection.</p><div class="setting" hidden><label>Recording head <select id="carrier"><option value="smith">Smith · 1888 thread</option><option value="iles">Iles · 1907 wire</option></select></label></div>':''}
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden>
       ${item.steps.map(([label],i)=>`<button type="button" aria-pressed="${i===0}"><span>0${i+1}</span> ${label}</button>`).join('')}
     </div>
@@ -163,10 +124,9 @@ function render(slug){
       <div class="demo-listen condition" hidden>
         ${mic?`<label>Contact pressure <select><option value="light">Light</option><option value="fixed">Fixed</option><option value="open">Open</option></select></label>`:`<label>Playback speed <select><option value="0.5">½×</option><option value="1" selected>1×</option><option value="1.5">1½×</option><option value="2">2×</option></select></label>`}
         <small class="pitch" aria-live="polite"></small>
-        ${mic?'<button class="play-setting" type="button">▶ Hear this setting</button>':''}
       </div>
     </div>
-    ${speech(slug)}
+
   </section>`
 }
 module.exports={render,cases,sources,references,stills:lab.stills}

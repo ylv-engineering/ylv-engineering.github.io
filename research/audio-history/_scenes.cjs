@@ -54,7 +54,7 @@ const rows=`4 cyl Foil|Return|Replay|A fresh strip takes a line of dents as the 
 69 contact Pressure|Inertia|Contact|The light electrode follows the moving diaphragm.|The weighted support moves less in the same interval.|Watch the red junction change as pressure varies between the two parts.
 81 reel Speak|Magnetize|Induce|The voice controls current in a coil.|A moving wire preserves a succession of fields.|Move the pattern past a coil again. A changing flux induces the listening signal.
 82 press Master|Tool|Run|One performance fills the original surface.|Separate the tool with reversed relief.|Use the same profile for each record in the run.
-83 press Wax|Shell|Release|Start with a wax surface carrying relief.|Build a metal shell around the master. The section is shown opened flat.|A new wax casting shrinks enough to release it from the mould.
+83 press Wax|Shell|Release|Start with a wax surface carrying relief.|Build a metal shell around the master. The cutaway reveals the hollow mould. The dark cylinder represents a new casting.|A new wax casting shrinks enough to release it from the mould.
 84 reel Band|Disturb|Detect|Fresh iron travels into the magnetic field.|A radio pulse changes the state of the magnetized band.|A second coil detects the sudden change. The band keeps moving to renew the detector.
 85 signal Carrier|Rectify|Smooth|The blue trace alternates around zero.|A hot cathode supplies electrons. The cold plate passes current chiefly in one direction.|Average the pulses to follow the slower message.
 86 disc Depth|Ball|Plate|The groove changes in depth along its path.|A rounded sapphire rides the changing height.|Vertical motion reaches the diaphragm. A lateral pickup expects a different motion.
@@ -81,7 +81,7 @@ const rows=`4 cyl Foil|Return|Replay|A fresh strip takes a line of dents as the 
 109 horn Enter|Fold|Exit|The reproducer drives a small throat.|Follow the sound around the bend. Folding preserves path length in a shorter cabinet.|The enlarged opening radiates into the room.
 110 signal Sense|Gain|Drive|A microphone supplies a small alternating signal.|An amplifier draws on its power supply to increase the swing.|The resulting current drives the cutter. A stronger signal gives a larger excursion.
 112 sync Marks|Lock|Slip|Line up the picture and the start of the groove.|Coupled drives preserve the intended speed ratio.|A simulated needle skip changes the offset even though both speeds remain right.
-113 signal Error|Gain|Return|Subtract a fraction of the output from the command.|A high gain stage amplifies the small remaining error.|Close the loop. Increasing the returned fraction reduces the effect of forward gain variation.
+113 signal Error|Gain|Return|Subtract a fraction of the output from the command.|A high gain stage amplifies the small remaining error.|Toggle the return path. Compare the same input with the loop open and closed. The red path carries half the output back.
 114 signal Capsule|Buffer|Line|A condenser capsule supplies voltage at high impedance.|A nearby valve senses the signal with little loading.|The buffered signal can drive a cable with less high-frequency loss.
 115 disc Cut|Transport|Air|The original programme occupies a physical length of groove.|Raise the arm to represent delivery to a second location.|Start a local copy at the scheduled hour. The studio can now be silent.
 116 optical Mirror|Width|Read|The recording mirror changes the exposed width.|A clear strip widens and narrows as the film travels.|More clear area admits more light to the photocell.
@@ -118,7 +118,7 @@ const rows=`4 cyl Foil|Return|Replay|A fresh strip takes a line of dents as the 
 151 signal Approach|Mix|Pitch|Hand capacitance pulls one oscillator away from a reference.|Mixing produces a slow beat between two fast waveforms.|Their difference rises as the spacing in frequency grows. The model scales both oscillators down.
 152 string Pluck|Flux|Voltage|Follow the steel string vibrating between the supports.|Its motion changes the flux through the winding.|The induced voltage peaks as the string crosses its resting position.
 153 wheel Spin|Octave|Mix|Each tooth changes the magnetic path as it passes the pickup.|The second wheel has twice as many teeth. Its voltage completes two cycles for every one below.|Raise the second contribution and the combined waveform changes shape.
-154 signal Analyse|Control|Rebuild|Three illustrative bands divide the input.|The blue, gold and red bars follow the levels in the low, middle and high bands. The original phase is discarded.|New oscillations weighted by those levels add to form the reconstructed waveform.
+154 signal Analyse|Control|Rebuild|Three frequency measurements analyse an illustrative test signal. This silent model uses three tones in place of speech.|The blue, gold and red bars follow the levels in the low, middle and high bands. The original phase is discarded.|New oscillations weighted by those levels add to form the reconstructed waveform.
 155 disc Select|Lift|Return|Move the selected carrier clear of the others.|Raise the turntable through the carrier and lower the arm.|Lift the point first. Lower the disc before returning the carrier.
 156 horn Dome|Plug|Throat|A small coil drives a dome at the entrance.|Channels collect motion from different parts of the diaphragm.|The combined wave enters a narrow throat and expands into the horn.
 157 reel Wind|Traverse|Reverse|The take-up spool rotates continuously.|The guide distributes turns across the spool width.|At the flange the guide reverses while the spool keeps turning.
@@ -133,7 +133,7 @@ for(const row of rows.split('\n')){
  const story=stories[n-1],title=records[n-1][1]
  const fields={cyl:['Turn phase','Head position'],disc:['Turn progress','Reading radius'],reel:['Travel','Signal'],signal:['Input','Output'],phones:['Coil current','Pressure change'],contact:['Motion','Response'],polar:['Source angle','Sensitivity'],stereo:['Left','Right'],vent:['Cone motion','Vent airflow'],sync:['Picture progress','Sound progress'],press:['Sequence','Tool clearance'],wheel:['Lower pitch','Mixture'],music:['Rotation','Plucked note'],string:['Displacement','Induced voltage'],optical:['Recorded variation','Transmission'],route:['Source','Receiver'],horn:['Input vibration','Outlet vibration'],transistor:['Emitter signal','Collector signal']}
  if(copy.length!==3||!fields[kind]||scenes[story.slug])throw Error(row)
- const [input,output]=fields[kind]
+ const [input,output]=({84:['Radio burst','Pickup response'],130:['Left gain','Right gain'],132:['Left input','Right input'],134:['Tape speed','Wavelength'],108:['Equal mix','Distance weighted mix']})[n]||fields[kind]
  scenes[story.slug]={n,kind,title:'How it works · '+title,focus:'Detail',input,output,steps:[a,b,c].map((s,j)=>[s,copy[j]]),still:media[story.photo]}
 }
 module.exports=scenes

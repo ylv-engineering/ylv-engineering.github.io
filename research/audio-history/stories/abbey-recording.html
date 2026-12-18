@@ -31,7 +31,7 @@
   <article>
     <header class="story-title"><p class="label">1920 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Recording</p>
     <h1>A microphone at Westminster Abbey</h1><p class="basis">Armistice Day · 11 November</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Record a public service without gathering its participants around the small throat of a studio horn.</p></div>
     <div><h2>Drawback</h2><p>A distant microphone receives reverberation along with speech. Amplifying the whole signal raises both.</p></div>
@@ -66,11 +66,7 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Direct.</b> The shortest path reaches the microphone first.</li><li><b>Reflect.</b> A longer route brings back a weaker copy of the same sound.</li><li><b>Combine.</b> At the receiver the delayed copy overlaps the next sound. Try the voice experiment below.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Source<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Receiver<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  <div id="speech" class="speech" data-experiment="abbey-recording"><h3>How do reflections blur speech?</h3><p>The model adds three fading copies of the same words. Listen to the ends of “two” and “three” as the delay increases. The delays are illustrative, independent of the actual abbey acoustics.</p>
-   <div class="demo-listen"><label>Reflection delay <select><option value="80">80 ms</option><option value="170">170 ms</option><option value="320">320 ms</option></select></label>
-   <button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Play simulation</button><span role="status"></span></div>
-   <small>Modern voice study · “One, two, three, four” · Jackson, <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a>. Takes 1–4, sample 0, joined, level adjusted and processed here. Original and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small>
- </div></section><div class="spread">
+  </section><div class="principle"><div><p class="label">Working principle</p><h3>How long is a reflection?</h3></div><div><p>An extra path of 34.3 m gives about 100 ms of delay at 343 m/s. A reflected syllable can overlap the next consonant. Increasing electrical gain boosts both paths together. Moving the microphone changes their ratio.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
       <div class="copy"><p class="lead">The burial service of the Unknown Warrior is an early commercial example of electrical recording, years before it became standard studio practice.</p>
         <h2>How could a ceremony reach a cutting lathe?</h2><p>With a microphone at the event, a cable can carry an electrical representation to the recording apparatus. The physical locations of pickup and cutting are no longer inseparable.</p>
         <p>Sound reflected from a long stone interior reaches the microphone after the direct voice. Delay and overlap soften the boundaries between syllables. Moving a microphone can do something a louder amplifier cannot.</p>
@@ -105,6 +101,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
-<script src="../voice.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

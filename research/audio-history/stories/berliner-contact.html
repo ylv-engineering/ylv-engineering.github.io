@@ -31,7 +31,7 @@
   <article>
     <header class="story-title"><p class="label">1877 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Microphone</p>
     <h1>Berliner’s loose-contact transmitter</h1><p class="basis">Application · 4 June</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#speech">Voice study ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a weak voice control a stronger current?</p><p>A voice can shake a thin plate but supplies little power. Berliner let the plate regulate current from a battery by pressing on a metal ball.</p></div>
     <div><h2>Drawback</h2><p>Back the screw out and the contact breaks. Tighten it too far and the plate can barely move. Edison tried a compressible carbon button in the same role.</p></div>
@@ -66,11 +66,7 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Air → plate.</b> Follow the red rings. Air pushes the silver diaphragm inwards and it springs back. The screw stays still.</li><li><b>At the ball.</b> The brass ball just touches the plate. The red patch grows as they press together. A larger conducting area means less resistance. Try backing the screw out.</li><li><b>At the ear.</b> The battery drives current around the loop. A stronger current pulls the receiver plate harder. Clamp the contact and the steady pull produces no continuing sound.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Air pressure<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Battery current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  <div class="speech" id="speech"><h3>Listen to the same voice</h3>
- <div class="demo-listen"><button type="button" data-voice="source">▶ Original voice</button><button type="button" data-voice="model">▶ Simulated receiver</button><span role="status"></span></div>
- <p>One moving metal contact can break briefly on a strong outward swing. Try the screw settings above.</p>
- <small>“One, two, three, four” · Modern speech through an illustrative model with a limited frequency range. The settings are estimates. The simulation cannot establish how the historical device sounded.</small>
- <small>Jackson · <a class="under" href="https://github.com/Jakobovski/free-spoken-digit-dataset">Free Spoken Digit Dataset</a> · Takes 1–4, sample 0, joined, level adjusted and processed here. Source and adapted audio under <a class="under" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a class="under" href="../media/voice-study.wav">Voice WAV</a></small></div></section><div class="spread">
+  </section><div class="principle"><div><p class="label">Working principle</p><h3>Between silence and silence</h3></div><div><p>Back the screw away and the circuit opens. Press it too firmly and the diaphragm can barely change the resistance. A steady current reading can therefore accompany almost no speech signal. Check the variation around the resting value.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
       <div class="copy"><p class="lead">A metal ball resting against a vibrating plate can turn speech into a changing current. Emile Berliner put the ball on an adjustable screw. One small turn could make the difference between speech, a crackle and silence.</p>
         <h2>How lightly should two metals touch?</h2><p>Imagine two polished surfaces under a microscope. Only the tops of tiny irregularities meet. Pressing harder enlarges the conducting paths. As speech flexes the plate, the resistance at the meeting point rises and falls. A battery supplies the current and a receiver at the other end converts its fluctuations into sound.</p>
         <p>If the ball sits too far back, the plate breaks the circuit on each outward swing. Tighten the screw too far and the plate has little freedom to flex. The useful region lies between these extremes. That is why the screw is part of the signal path.</p>
@@ -105,6 +101,5 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
-<script src="../voice.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

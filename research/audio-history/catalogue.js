@@ -383,7 +383,7 @@ const DATA = {
       "USA",
       "Cylinder",
       "Archival photograph",
-      "What sounds like a short demonstration required careful coordination. The operator had to keep the foil tight, the point aligned and the speed steady while a visitor supplied the voice.",
+      "On a hand-driven phonograph the operator controls the pitch. No. 1586 gives us a way to ask why the very same foil could produce two different voices. The Smithsonian corrected the photograph’s identification from a machine of 1878 to this Parlor model of 1879.",
       "The Smithsonian catalogue identifies a photograph of Edison Parlor No. 1586 as an 1879 machine. The local images show related arrangements. They allow a comparison of shafts, uprights and recording heads without assigning either image that serial number.",
       "The serial identifies a particular photographed object. A sales total would require a ledger. The figure above is a study of a foil machine in this class.",
       "d21 a01 byrn",
@@ -12750,7 +12750,7 @@ const DATA = {
     },
     {
       "slug": "parlor-1586",
-      "heading": "What turned when the handle moved?",
+      "heading": "Why a slow crank changes a voice",
       "body": [
         "A visitor spoke into a diaphragm while an operator turned a handle. The shaft both rotated and advanced. Each new turn of foil met the point a little farther along the cylinder. If the shaft had simply spun in place, the next revolution would have crushed the last one.",
         "To hear the message again the operator had to clear the recording point, wind back and engage the reproducer. Turning the crank faster during playback would shorten the words and raise their pitch. A crease or a second misplaced pass could damage the only copy."
@@ -13875,7 +13875,6 @@ const DATA = {
         "Microphone",
         "Cutter"
       ],
-      "listening": true,
       "photo": "archive110"
     },
     {
@@ -14087,7 +14086,6 @@ const DATA = {
         "Two axes",
         "One groove"
       ],
-      "listening": true,
       "photo": "archive176"
     },
     {
@@ -14118,7 +14116,6 @@ const DATA = {
         "Ribbon",
         "Rear pressure"
       ],
-      "listening": true,
       "photo": "archive120",
       "preview": true
     },
@@ -14211,7 +14208,6 @@ const DATA = {
         "Numbers",
         "Pulses"
       ],
-      "listening": true,
       "photo": "archive237b",
       "preview": true
     },
@@ -14228,7 +14224,6 @@ const DATA = {
         "Diaphragm",
         "Ear cavity"
       ],
-      "listening": true,
       "photo": "archivedt48a"
     },
     {
@@ -14425,7 +14420,6 @@ const DATA = {
         "New part",
         "New master"
       ],
-      "listening": true,
       "photo": "archive140"
     },
     {
@@ -14486,7 +14480,6 @@ const DATA = {
         "Stylus",
         "Programme"
       ],
-      "listening": true,
       "photo": "archive144b"
     },
     {

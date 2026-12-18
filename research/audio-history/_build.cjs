@@ -2,6 +2,7 @@
 const fs = require('node:fs')
 process.chdir(__dirname)
 const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners,transfers,order:sequence} = require('./catalogue.js')
+const {principles,people}=require('./_principles.cjs')
 const models = require('./_mechanisms.cjs')
 const connections=require('./_connections.cjs')
 function connection(n){
@@ -45,7 +46,8 @@ function seeInside(slug){
  if(!models.cases[model])throw Error('No 3D model for '+model)
  return `<p class="model-link"><a class="under" href="${model}.html#mechanism">▶ 3D · ${escape(text)} →</a></p>`
 }
-const archive=fs.readFileSync('index.html','utf8')
+const archive=fs.readFileSync('index.html','utf8').replace(/<!--profiles-->[\s\S]*?<!--endprofiles-->/,()=> '<!--profiles-->'+people()+'<!--endprofiles-->')
+fs.writeFileSync('index.html',archive)
 const animated=Object.keys(models.cases)
 const stills=[...Object.keys(models.references),...models.stills]
 const base=archive.replace(/<div id="list"(?: data-models="[^"]*")?(?: data-stills="[^"]*")?>/,
@@ -110,7 +112,7 @@ function write(path,title,description,markup,demo=false){
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
-<script src="../reader.js"></script>${markup.includes('class="speech"')?'\n<script src="../voice.js"></script>':''}${demo&&!demo.focus?'\n<script src="../'+(demo.signal?'signals':'mechanism')+'.js"></script>':''}${viewer?'\n<script type="module" src="../'+viewer+'.js"></script>':''}
+<script src="../reader.js"></script>${demo&&!demo.focus?'\n<script src="../'+(demo.signal?'signals':'mechanism')+'.js"></script>':''}${viewer?'\n<script type="module" src="../'+viewer+'.js"></script>':''}
 </body></html>\n`
   fs.writeFileSync(path.slice(3),html.replace(/[ \t]+$/gm,''))
 }
@@ -122,7 +124,7 @@ function pager(n,all,path,name,section){
   return `<nav class="pager" aria-label="Read in sequence">${item(n-1,'← Previous')}${item(n+1,'Next →')}</nav>`
 }
 const film = `<div class="film-take" id="film-clip"><video controls playsinline width="800" height="576" preload="none" poster="../media/frame.jpg" src="../media/dickson.mp4" aria-label="Violinist playing into a horn as two men dance"></video>
-<p>Violin and surface noise · 16 seconds · No dialogue</p>
+<p>Dickson experiment · Archival film and cylinder synchronized later · Violin and surface noise · 16 seconds · No dialogue</p>
 <small>W. K. L. Dickson and William Heise, 1894–95. Cropped excerpt from the later synchronized presentation, 1:17.2–1:33.2. Synchronization by Walter Murch. Library of Congress, Motion Picture, Broadcasting, and Recorded Sound Division.</small>
 <a class="under" href="../media/black-maria.mp4">View the silent excerpt</a></div>`
 fs.mkdirSync('stories',{recursive:true})
@@ -130,7 +132,6 @@ fs.mkdirSync('recordings',{recursive:true})
 function articleAudioLink(slug,sounds,hasFilm){
   if(hasFilm)return '<a class="under" href="#film-clip">Film ↓</a>'
   if(sounds.length)return '<a class="under" href="#take-'+sounds[0]+'">Listen ↓</a>'
-  if(models.render(slug).includes('id="speech"'))return '<a class="under" href="#speech">Voice study ↓</a>'
   return ''
 }
 stories.forEach(({slug,heading,body,related},i)=>{
@@ -146,6 +147,7 @@ stories.forEach(({slug,heading,body,related},i)=>{
   const reference=target?`<div id="mechanism" class="related"><span class="label">${principle[slug]||"How it works"} · ${original[0]}</span><a href="${target}.html#mechanism">Explore ${escape(original[1])} in 3D →</a></div>`:''
   const transfer=transfers[tracks[sounds[0]-1]?.[0]]
   const listening=sounds.length?`<section class="sound-block"><h2>${transfer?'Listen to the optical transfer':labels[n]}</h2>
+    <p class="provenance">${[29,31,35,37,41,48,53].includes(n)?'Period comparison only. These recordings come from other equipment.':'Archival transfer. The animation is silent. The recording includes the effects of preservation and playback.'}</p>
     <p>${transfer?transfer+' · Smithsonian, Berkeley Lab and Library of Congress · MP3 listening copy':n===4?'miSci collection · Optical recovery by Berkeley Lab and the Library of Congress, 2012.':'Thomas Edison National Historical Park · National Park Service. Each waveform shows the peak level relative to its own recording.'}</p>
     ${n===4?`<div class="foil-guide"><h3>What is making that sound?</h3>
       <p><button data-seek="0">0:00 · Lead-in</button> Listen before the music starts. A fold crosses successive turns of the spiral. Each crossing can make a tick. A flattened dent loses part of the original vibration, even in an optical scan.</p>
@@ -160,7 +162,7 @@ stories.forEach(({slug,heading,body,related},i)=>{
     <h1>${escape(title)}</h1><p class="basis">${escape(basis)}</p>
     <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">${n===39?'Film frame':'Photograph'} ↓</a>${articleAudioLink(slug,sounds,hasFilm)}</nav></header>
     ${connection(n)}
-    ${reference||models.render(slug)}${target&&n!==4?`<figure class="study-still"><img src="../media/model-${slug}.jpg" alt="${escape(title)}"><figcaption>ylv laboratories · interpretive study of ${escape(title)}</figcaption></figure>`:''}${transfer||target||n===4?listening:''}<div class="spread">
+    ${reference||models.render(slug)}${principles(n)}${target&&n!==4?`<figure class="study-still"><img src="../media/model-${slug}.jpg" alt="${escape(title)}"><figcaption>ylv laboratories · interpretive study of ${escape(title)}</figcaption></figure>`:''}${transfer||target||n===4?listening:''}<div class="spread">
       <div class="copy"><p class="lead">${escape(lead)}</p>
         <h2>${escape(heading)}</h2><p>${escape(body[0])}</p>
         <p>${escape(body[1])}</p>
