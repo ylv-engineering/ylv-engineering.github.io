@@ -224,3 +224,9 @@ body:has(#reviews) .site-footer {padding-bottom:5rem}
 .story-media {display:flex;flex-wrap:wrap;gap:.58rem 1.35rem;margin-top:.95rem;font-size:1rem}
 .story-media a {color:var(--accent)}
 #photograph,#film-clip,#mechanism,#speech,.take {scroll-margin-top:1.4rem}
+
+#field[hidden] {display:none!important}
+#field:focus {outline:none}
+#field .flex {margin-top:0}
+#field .flex h2 {margin:0}
+.record img {object-fit:contain;background:#eeeae3}

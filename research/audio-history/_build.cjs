@@ -52,7 +52,7 @@ const base=archive.replace(/<div id="list"(?: data-models="[^"]*")?(?: data-stil
   `<div id="list" data-models="${animated.join(' ')}" data-stills="${stills.join(' ')}">`)
 if(base!==archive)fs.writeFileSync('index.html',base)
 for(const slug of [...animated,...stills]){
-  if(!models.cases[slug]?.kind&&!fs.existsSync('media/model-'+slug+'.jpg'))throw Error('Missing model preview for '+slug)
+  if(!fs.existsSync('media/model-'+slug+'.jpg'))throw Error('Missing model preview for '+slug)
 }
 for(const [slug,target] of Object.entries(models.references)){
   if(models.cases[slug]||!models.cases[target]||!stories.some(s=>s.slug===target))throw Error('Invalid mechanism reference for '+slug)

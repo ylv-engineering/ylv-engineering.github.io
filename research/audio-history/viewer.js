@@ -1,3 +1,4 @@
+import {assemblyView,systemKey} from './assembly.js'
 import * as T from './vendor/three-160.min.js'
 
 const host=document.getElementById('mechanism')
@@ -10,6 +11,7 @@ const smooth=x=>T.MathUtils.smoothstep(x,0,1)
 
 export function display(create){
   if(!host?.frame3D)return
+  systemKey(host)
   try{mountViewer(create)}catch(error){fallback();console.warn('Using the flat drawings.',error)}
 }
 function mountViewer(create){
@@ -70,8 +72,18 @@ function mountViewer(create){
   const ground=mesh(scene,new T.PlaneGeometry(50,50),new T.ShadowMaterial({opacity:.14}),0,-.84,0,false)
   ground.rotation.x=-Math.PI/2
 
-  const model=create({host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
-    brass,rim,bronze,iron,wood,soot,tin,floor,red,clear,smooth,clamp})
+  const api={host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
+    brass,rim,bronze,iron,wood,soot,tin,floor,red,clear,smooth,clamp}
+  const mechanism=group(scene)
+  const model=create({...api,scene:mechanism})
+  const assembly=assemblyView(api)
+  let overview=true
+  const switcher=document.createElement('div')
+  switcher.className='system-switch'
+  switcher.setAttribute('role','group')
+  switcher.setAttribute('aria-label','Model scope')
+  switcher.innerHTML='<button type="button" data-mode="system">Full system</button><button type="button" data-mode="detail">Mechanism</button>'
+  panel.prepend(switcher)
   const views=[...panel.querySelectorAll('.view-tools button')]
   const flatIndex=views.length-1
   const tags=Array.from({length:model.labelCount||3},()=>{
@@ -99,7 +111,11 @@ function mountViewer(create){
   function render(frame){
     if(view===flatIndex||!width)return
     const aspect=width/height, compact=aspect<1.23
-    const {target,span,cue,labels}=model.update(frame,view,aspect,compact)
+    ground.visible=true
+    const detail=model.update(frame,view,aspect,compact)
+    assembly.root.visible=overview
+    const {target,span,cue,labels}=overview?assembly.update(frame,aspect,detail):detail
+    if(overview)ground.visible=aspect>=1.45
     if(get('.cros-cue').textContent!==cue)get('.cros-cue').textContent=cue
     const half=span/(2*zoom)
     Object.assign(camera,{left:-half*aspect,right:half*aspect,top:half,bottom:-half})
@@ -108,6 +124,7 @@ function mountViewer(create){
     camera.lookAt(target)
     camera.updateProjectionMatrix()
     renderer.render(scene,camera)
+    if(overview)for(let i=2;i<tags.length;i++)labelAt(i,'',null)
     labels(labelAt)
   }
   const refresh=()=>render(host.frame3D)
@@ -119,9 +136,13 @@ function mountViewer(create){
     refresh()
   }
   function preset(index){
+    if(index!==0)overview=false
+    switcher.querySelectorAll('button').forEach((button,i)=>button.setAttribute('aria-pressed',String(overview===(i===0))))
+    get('.view-tools').hidden=overview
+    stage.classList.toggle('system-view',overview)
     view=index
     zoom=1
-    const orientation=model.angles[view]||[0,0]
+    const orientation=overview?[.105,.29]:model.angles[view]||[0,0]
     az=orientation[0]
     el=orientation[1]
     views.forEach((button,i)=>button.setAttribute('aria-pressed',i===view))
@@ -131,6 +152,10 @@ function mountViewer(create){
     get('.cros-cue').hidden=view===flatIndex
     resize()
   }
+  switcher.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>{
+    overview=i===0
+    preset(0)
+  })
   views.forEach((button,i)=>button.onclick=()=>preset(i))
   function adjust(yaw,pitch,scale=1){
     az+=yaw

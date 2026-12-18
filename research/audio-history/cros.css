@@ -60,3 +60,28 @@
   #mechanism.study .demo-steps button span {display:none}
   #mechanism.study .view-tools button {max-width:30%}
 }
+
+#mechanism .view-tools[hidden] {display:none!important}
+.system-key {display:grid;grid-template-columns:1fr 1.8fr 1fr;background:#eeeae3;margin:1rem 0;border:1px solid #d5cec1}
+.system-key>div {padding:.77rem 1rem;line-height:1.32;text-wrap:balance;font-size:clamp(.96rem,1.33vw,1.12rem)}
+.system-key b {display:block;font-size:.74rem;font-weight:500;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.29rem;color:#655845}
+.system-key>div:first-child {background:#e7ede9}
+.system-key>div:first-child b {color:#215d6d}
+.system-key>div:last-child {background:#f1e6df}
+.system-key>div:last-child b {color:var(--accent)}
+.system-switch {display:flex;justify-content:center;background:#eeeae3;border-bottom:1px solid #d5cec1}
+#mechanism .system-switch button {background:transparent;color:#51473c;border:0;padding:.65rem 1.2rem}
+#mechanism .system-switch button[aria-pressed=true] {background:var(--fg);color:var(--bg)}
+@media(max-width:620px){
+ .system-key {grid-template-columns:1fr 1fr}
+ .system-key>div {font-size:.9rem;padding:.58rem .65rem}
+ .system-key>div:nth-child(2) {grid-column:1/-1;grid-row:2;font-size:.87rem}
+ #mechanism .system-switch button {font-size:.94rem;flex:1;padding:.54rem}
+}
+
+/* Leave the lower output unit clear when the system folds on narrow screens. */
+@media(max-width:735px){
+ .stage3.system-view {overflow:visible;margin-bottom:48px}
+ .stage3.system-view .orbit-tools {bottom:-46px;right:0}
+ .stage3.system-view .drag-tip {bottom:-39px;left:.36rem}
+}

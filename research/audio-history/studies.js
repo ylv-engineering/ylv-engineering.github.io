@@ -1,3 +1,4 @@
+import {library} from './parts.js'
 // Illustrated transfers. The same normalized time drives the
 // moving geometry, the reading cursor and the two explanatory traces.
 import {bench,signals} from './workbench.js'
@@ -123,9 +124,8 @@ function build(api){
  const beam=finish(0xffbd3d);beam.transparent=true;beam.opacity=.54;beam.depthWrite=false
  const base=group(scene)
  const vector=a=>V(...a)
- function wire(parent,pts,m=bronze,r=.037){
-  return mesh(parent,new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(vector)),Math.max(40,pts.length*2),r,7,false),m)
- }
+ const parts=library(api)
+ const wire=(parent,pts,m=bronze,r=.037)=>parts.wire(parent,pts,m,r)
  const post=(x,h,z=0,m=brass,w=.115)=>{
   const p=group(base,x,0,z)
   solid(p,.365,.16,.08,bronze)
@@ -133,15 +133,7 @@ function build(api){
   solid(p,w*1.55,.105,h-.06,rim)
   return p
  }
- function drum(x,y,z,r,h,m,ax='y',parent=base){
-   const d=group(parent,x,y,z)
-   // Spin about the axle in local coordinates before tipping it.
-   d.rotation.order="ZXY"
-   if(ax==='x')d.rotation.z=-Math.PI/2
-   if(ax==='z')d.rotation.x=Math.PI/2
-   solid(d,r,h,0,m)
-   return d
- }
+ const drum=(x,y,z,r,h,m,axis='y',parent=base)=>parts.drum(parent,x,y,z,r,h,m,axis)
  function disk(x,y,z,r,m,parent=base){
   const g=drum(x,y,z,r,.16,m,'y',parent)
   ring(g,r,.04,0,brass)

@@ -35,13 +35,12 @@ const rank=new Map(tracks.map(([id],i)=>[id,sequence.indexOf(DATA.trackOwners[i]
 const ordered=[...room.children].sort((a,b)=>rank.get(a.id)-rank.get(b.id))
 room.replaceChildren(...ordered)
 const animated=new Set(($('list').dataset.models||'').split(' '))
-const stills=new Set(opts($('list').dataset.stills))
 function entry(r,i){
  const [y,title,place,type,d,desc,context,note,s,images]=r,id=i+1
  const {slug}=DATA.stories[i], sound=DATA.audioByStory[id]
  const model=animated.has(slug)
  const lab=DATA.stories[i].listening
- const thumbnail=(DATA.stories[i].preview||stills.has(slug))?'media/model-'+slug+'.jpg':media[DATA.stories[i].photo]
+ const thumbnail='media/model-'+slug+'.jpg'
  return `<a class="record" id="r${id}" href="${story(id)}">
   <span class="num">${two(sequence.indexOf(id)+1)}</span>
   <img loading="lazy" width="116" height="84" src="${thumbnail}" alt="">
@@ -98,3 +97,31 @@ function go(){
 addEventListener('hashchange',go)
 filter()
 go()
+
+// Convenience toggle only. Guide content remains on the public page.
+const guide=$('field')
+let previousElement,previousY
+function setGuide(open){
+ if(open===!guide.hidden)return
+ if(open){
+  previousElement=document.activeElement
+  previousY=window.scrollY
+  guide.hidden=false
+  guide.focus({preventScroll:true})
+  guide.scrollIntoView({block:'start',behavior:'instant'})
+ }else{
+  guide.hidden=true
+  previousElement?.focus({preventScroll:true})
+  scrollTo({top:previousY,behavior:'instant'})
+ }
+}
+$('hide-guide').onclick=()=>setGuide(false)
+document.addEventListener('keydown',event=>{
+ const target=event.target
+ if(event.defaultPrevented||event.repeat||event.isComposing||target.isContentEditable||
+    target.closest('input,select,textarea,[role=textbox],dialog,#reviews')||document.querySelector('dialog[open]'))return
+ if(event.ctrlKey&&event.shiftKey&&!event.altKey&&!event.metaKey&&event.code==='KeyG'){
+  event.preventDefault()
+  setGuide(guide.hidden)
+ }else if(event.key==='Escape'&&!guide.hidden)setGuide(false)
+})
