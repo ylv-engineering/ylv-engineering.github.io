@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1929 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Film sound</p>
     <h1>RCA Photophone’s variable-area track</h1><p class="basis">Theatre equipment · 1929</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Photophone used a photographic soundtrack whose transparent width changed along the film. The playback cell measured total passing light.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Make the audio signal depend on a moving boundary between clear and opaque film.</p></div>
     <div><h2>Drawback</h2><p>Blurred edges and scratches change the clear area. Fine high-frequency details remain vulnerable to poor focus.</p></div>
     <a class="under" href="../stories/phonofilm.html">Compare · 1923 · De Forest Phonofilm →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="photophone-film" data-study="116" data-kind="optical" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · RCA Photophone’s variable-area track</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Mirror</button><button type="button" aria-pressed="false"><span>02</span>Width</button><button type="button" aria-pressed="false"><span>03</span>Read</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Mirror.</b> The recording mirror changes the exposed width.</li><li><b>Width.</b> A clear strip widens and narrows as the film travels.</li><li><b>Read.</b> More clear area admits more light to the photocell.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Recorded variation<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Transmission<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Read the clear area</h3></div><div><p>A moving mirror changes the width of transparent film. For steady illumination the cell current follows the exposed clear area under the slit. Dirt removes part of that area and can generate a click unrelated to the original sound.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Photophone used a photographic soundtrack whose transparent width changed along the film. The playback cell measured total passing light.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Read the clear area</h3></div><div><p>A moving mirror changes the width of transparent film. For steady illumination the cell current follows the exposed clear area under the slit. Dirt removes part of that area and can generate a click unrelated to the original sound.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="116"><div><h4>How much light reaches the cell?</h4><p>Under uniform illumination a fully open slit admits 2 mW. Assume a linear response.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Clear fraction <b>50 %</b></label><input id="variable" type="range" min="0" max="100" step="1" value="50"><div class="result"><output for="variable">1 mW</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Record film speed, reading slit and the clear-area geometry. Determine the track variant from an actual frame.</p>
+ <h4>Proposed verification</h4><p>Measure the clear fraction under the slit over a known interval. Compare the result against integrated photocell output.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://livesoundhistory.com/equipment/rca-photophone" target="_blank" rel="noopener">Photophone theatre system by RCA — Resonant ↗</a> <a href="https://collection.sciencemuseumgroup.org.uk/objects/co18625/short-length-of-photophone-film" target="_blank" rel="noopener">Short length of Photophone film ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Can width carry what grey once carried?</h2><p>An oscillating optical element moves the edge of an image on the recording film. On a print the clear part of the track grows and shrinks. The film must travel steadily past the sound head.</p>
         <p>A fixed slit admits one narrow slice of track. Twice as much clear width admits roughly twice as much light under uniform illumination. The electrical circuit removes the steady component and amplifies the variations.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

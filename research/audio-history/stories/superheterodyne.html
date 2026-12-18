@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1918 &nbsp; / &nbsp; France &nbsp; / &nbsp; Radio</p>
     <h1>Armstrong’s superheterodyne receiver</h1><p class="basis">Notebook record · August</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Edwin Armstrong described a receiver in wartime Paris that translated a selected signal to a convenient intermediate frequency.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Give different stations the benefit of one carefully adjusted amplifier and filter.</p></div>
     <div><h2>Drawback</h2><p>Two different stations can produce the same difference frequency. An input filter must reject the unwanted image.</p></div>
     <a class="under" href="../stories/fleming-valve.html">Compare · 1904 · Fleming’s thermionic valve →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="superheterodyne" data-study="102" data-kind="signal" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Armstrong’s superheterodyne receiver</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Station</button><button type="button" aria-pressed="false"><span>02</span>Mix</button><button type="button" aria-pressed="false"><span>03</span>Select</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Station.</b> A received tone and a local oscillator have different frequencies.</li><li><b>Mix.</b> Multiplication produces slow and fast components together.</li><li><b>Select.</b> Keep the difference component. Retune the oscillator to hold this frequency fixed.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>One filter for many stations</h3></div><div><p>Mix 1,000 kHz with 1,455 kHz. Multiplication produces components at 455 and 2,455 kHz. Select the difference. A 1,100 kHz station and a 1,555 kHz oscillator give the same 455 kHz result.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Edwin Armstrong described a receiver in wartime Paris that translated a selected signal to a convenient intermediate frequency.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>One filter for many stations</h3></div><div><p>Mix 1,000 kHz with 1,455 kHz. Multiplication produces components at 455 and 2,455 kHz. Select the difference. A 1,100 kHz station and a 1,555 kHz oscillator give the same 455 kHz result.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="102"><div><h4>What frequency survives mixing?</h4><p>Select the absolute difference from a 260 kHz reference.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Second frequency <b>260440 Hz</b></label><input id="variable" type="range" min="260000" max="262000" step="10" value="260440"><div class="result"><output for="variable">440 Hz</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the tuned input, oscillator, converter and fixed filter in Armstrong’s circuit. The numerical example uses a chosen intermediate frequency.</p>
+ <h4>Proposed verification</h4><p>Compute both mixer products for two stations. Check that the desired component remains inside the same passband.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://exhibitions.library.columbia.edu/exhibits/show/jewels/themes/science/171" target="_blank" rel="noopener">Columbia University Libraries Online Exhibitions ↗</a> <a href="https://reach.ieee.org/primary-sources/edwin-h-armstrong-of-paris-france-method-of-receiving-high-frequency-oscillations-patent-1342885-application-filed-feb-8-1919-patented-june-8-1920/" target="_blank" rel="noopener">Edwin H. Armstrong, of Paris, France Method of Receiving High-Frequency Oscillations Patent # 1,342,885 Application filed Feb. 8, 1919 - Patented June 8, 1920 - IEEE Reach ↗</a> <a href="https://patents.google.com/patent/US1342885A/en" target="_blank" rel="noopener">Armstrong · Receiving high frequency oscillations ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why tune by changing frequency twice?</h2><p>Mix an illustrative 1,000 kHz station with a local oscillation at 1,455 kHz. A nonlinear element produces sum and difference components. A filter passes the difference at 455 kHz, carrying the programme variations with it.</p>
         <p>A station at 1,910 kHz also differs from the oscillator by 455 kHz. Once both have reached that filter they are difficult to separate. Selection must begin before mixing.</p>
 
@@ -108,5 +122,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

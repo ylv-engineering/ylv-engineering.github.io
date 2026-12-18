@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1887 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>Berliner gramophone</h1><p class="basis">US 372786 · 8 November</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Emile Berliner’s lateral trace carries the waveform from side to side. The recording path developed from experiments with a cylindrical support toward flat discs. The patent gives a fixed reference point within that development.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could the groove steer a reproducer sideways on a flat disc?</p><p>Sideways motion lets the groove walls steer the replay point across a flat disc.</p></div>
     <div><h2>Drawback</h2><p>A drawn line still has to become a playable groove. Follow the separate jobs of engraver and reproducer.</p></div>
     <a class="under" href="../stories/engraver.html">Compare · 1888 · Berliner engraver and reproducer →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="berliner" data-study="23" data-kind="press" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Berliner gramophone</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Master</button><button type="button" aria-pressed="false"><span>02</span>Negative</button><button type="button" aria-pressed="false"><span>03</span>Copies</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Master.</b> A lateral wiggle in a flat master can be copied over the whole face.</li><li><b>Negative.</b> The metal tool carries the reverse relief of that path.</li><li><b>Copies.</b> Separate the faces. The same tool can shape another playable disc.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Sequence<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Tool clearance<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why a flat master scales</h3></div><div><p>The whole face of a disc can separate from a tool in one axial motion. A raised spiral on the tool forms a recessed spiral on the copy. Lateral modulation follows the bends of that spiral, even where its depth stays constant.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Emile Berliner’s lateral trace carries the waveform from side to side. The recording path developed from experiments with a cylindrical support toward flat discs. The patent gives a fixed reference point within that development.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why a flat master scales</h3></div><div><p>The whole face of a disc can separate from a tool in one axial motion. A raised spiral on the tool forms a recessed spiral on the copy. Lateral modulation follows the bends of that spiral, even where its depth stays constant.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="23"><div><h4>What separates from the mould?</h4><p>Start with a groove. Each ideal contact copy exchanges hills and hollows. Count the metal negative as the first transfer.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Transfers <b>2 steps</b></label><input id="variable" type="range" min="1" max="6" step="1" value="2"><div class="result"><output for="variable">Recessed groove</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the lateral master, reversed relief and pressing faces separately using Berliner’s specification. Surface finish remains specimen dependent.</p>
+ <h4>Proposed verification</h4><p>Compare lateral displacement on the two faces at equal angular positions and note any geometric reversal.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/item/berl.11010111/" target="_blank" rel="noopener">Gramophone patent 372,786 · 8 November 1887 ↗</a> <a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/" target="_blank" rel="noopener">The Gramophone ↗</a> <a href="https://www.loc.gov/item/berlp0163/" target="_blank" rel="noopener">Two photographs of early Berliner engraver and gramophone ↗</a> <a href="https://americanhistory.si.edu/collections/object/nmah_852883" target="_blank" rel="noopener">Volta laboratory · electrotype negative, October 1881 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>From one trace to a run of records</h2><p>A thin, protected surface on a zinc disc received the trace. The exposed path could be etched, then copied into a metal negative. That intermediate object allowed a factory to press a series of records without asking the original performer to repeat each take.</p>
         <p>The drawing is a retrospective view of the recording apparatus. The horn points toward the head over the table. Compare that with a tracing point on a finished disc. The first machine prepares the pattern. The second has to recover it many times in different homes.</p>
         <h3>Historical context</h3><p>The advantage for a manufacturer was the potential to make a reverse metal form and press copies. The change from individually recorded performances to repeatable pressings took years of materials work.</p>
@@ -110,5 +124,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

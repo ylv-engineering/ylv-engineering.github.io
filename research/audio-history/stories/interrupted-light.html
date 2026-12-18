@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1880 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Optics</p>
     <h1>Bell’s interrupted-light receiver</h1><p class="basis">Reported in 1880</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>While testing a beam of light, Bell and Tainter tried listening to a piece of hard rubber that had served as a screen. When flashes fell on the sheet, Bell heard a musical tone.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could interrupted light directly produce an audible rhythm?</p><p>Regular interruptions made light produce a repeatable audible pulse train.</p></div>
     <div><h2>Drawback</h2><p>A steady rhythm alone carries no words. How could a mirror put the changing shape of speech onto a beam?</p></div>
     <a class="under" href="../stories/photophone.html">Compare · 1880 · Bell and Tainter photophone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="interrupted-light" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Why does a flashing beam produce a note?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Interrupt</button><button type="button" aria-pressed="false"><span>02</span>Absorb</button><button type="button" aria-pressed="false"><span>03</span>Sound</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Interrupt.</b> The wheel moves a row of openings across a beam. Light passes through only when a hole aligns.</li><li><b>Absorb.</b> The dark target absorbs each flash. Watch the outgoing beam turn on and off.</li><li><b>Sound.</b> Repeated heating and cooling drive pressure changes. The repetition rate of the flashes sets the pitch.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Open aperture<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Absorbed power<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Can the wheel transmit speech?</h3><p class="prompt">Switch to Mechanism and choose Chopper. Count the openings that cross the beam in one turn.</p></div><div><p>Twelve equal holes at ten revolutions per second produce 120 flashes per second. Hole width changes the fraction of time the beam is open and therefore the harmonic balance. An irregular pattern still repeats once per revolution. To send live speech, Bell and Tainter instead varied the light with a speaking mirror.</p><p>The wheel also makes a useful measuring source. In photoacoustic gas analysis, a selected wavelength deposits energy in an absorbing gas. Periodic heating generates pressure changes. A microphone measures the response at the interruption frequency. The light source supplies a known rhythm and the sample determines the response.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a> <a href="../#person-tainter">Charles Sumner Tainter →</a> <a href="https://www.ipm.fraunhofer.de/en/bu/gas-and-process-technology/expertise/spectroscopy/photoacoustic-spectroscopy.html">Fraunhofer IPM · Photoacoustic spectroscopy ↗</a> <a href="photophone.html#mechanism">Compare the speaking mirror →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">While testing a beam of light, Bell and Tainter tried listening to a piece of hard rubber that had served as a screen. When flashes fell on the sheet, Bell heard a musical tone.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Can the wheel transmit speech?</h3><p class="prompt">Switch to Mechanism and choose Chopper. Count the openings that cross the beam in one turn.</p></div><div><p>Twelve equal holes at ten revolutions per second produce 120 flashes per second. Hole width changes the fraction of time the beam is open and therefore the harmonic balance. An irregular pattern still repeats once per revolution. To send live speech, Bell and Tainter instead varied the light with a speaking mirror.</p><p>The wheel also makes a useful measuring source. In photoacoustic gas analysis, a selected wavelength deposits energy in an absorbing gas. Periodic heating generates pressure changes. A microphone measures the response at the interruption frequency. The light source supplies a known rhythm and the sample determines the response.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a> <a href="../#person-tainter">Charles Sumner Tainter →</a> <a href="https://www.ipm.fraunhofer.de/en/bu/gas-and-process-technology/expertise/spectroscopy/photoacoustic-spectroscopy.html">Fraunhofer IPM · Photoacoustic spectroscopy ↗</a> <a href="photophone.html#mechanism">Compare the speaking mirror →</a></div></div></div><div class="example" data-calculation="72"><div><h4>How many events cross a fixed point?</h4><p>Twelve evenly spaced features produce twelve events per turn.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Rotation <b>10 turns/s</b></label><input id="variable" type="range" min="1" max="30" step="1" value="10"><div class="result"><output for="variable">120 events/s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Verify the opening count, beam radius and absorber material against the particular experiment. The twelve-hole wheel is a numerical illustration.</p>
+ <h4>Proposed verification</h4><p>Compare flashes per second with the rotation count and measure the lag between absorbed light and pressure.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://ajsonline.org/api/v1/articles/64037-on-the-production-and-reproduction-of-sound-by-light.pdf" target="_blank" rel="noopener">A. G. Bell · On the production and reproduction of sound by light, 1880 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Can a sheet of rubber make a note?</h2><p>A rotating wheel lets light through a succession of holes. Each flash deposits a little energy in the absorbing target. Repeated heating and cooling can make the material and nearby air expand and contract. The resulting pressure fluctuations can reach an ear through a listening tube.</p>
         <p>Count the interruptions. A wheel with twelve equally spaced openings turning ten times per second would produce 120 light pulses per second. Double its speed and the repetition rate doubles. These figures illustrate the relationship.</p>
         <h3>Historical context</h3><p>Bell’s account describes bringing the sheet close to the ear and then mounting it as a diaphragm. A range of solids gave different results. These observations helped establish the phenomenon now called the photoacoustic effect.</p>
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1925 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Loudspeaker</p>
     <h1>Rice and Kellogg’s cone loudspeaker</h1><p class="basis">Published research</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Chester Rice and Edward Kellogg developed a direct-radiating moving-coil loudspeaker. The cone itself faces the room.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Avoid a long horn by driving a large, light radiating surface with an electrical amplifier.</p></div>
     <div><h2>Drawback</h2><p>At low frequencies air can flow around the rim from front to back. A baffle or enclosure must keep the two sides apart.</p></div>
     <a class="under" href="../stories/magnavox-park.html">Compare · 1915 · Jensen and Pridham’s outdoor loudspeaker →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="rice-kellogg" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How does current move the cone?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Field</button><button type="button" aria-pressed="false"><span>02</span>Force</button><button type="button" aria-pressed="false"><span>03</span>Radiate</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Field.</b> The two pole pieces establish a strong magnetic field across the gap. The copper winding sits in that gap.</li><li><b>Force.</b> Reverse the direction of current and the force reverses. Look at the attached coil from the side.</li><li><b>Radiate.</b> The paper cone carries the motion to a larger area of air. Rings show the direction of radiation. Real cone travel depends on mass and suspension.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Signed current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Axial force<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Push and pull</h3></div><div><p>For active wire length L in a magnetic flux density B, the axial force is approximately BLI. Reversing current reverses force. At resonance the same force can give much more travel than it does away from resonance.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Chester Rice and Edward Kellogg developed a direct-radiating moving-coil loudspeaker. The cone itself faces the room.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Push and pull</h3></div><div><p>For active wire length L in a magnetic flux density B, the axial force is approximately BLI. Reversing current reverses force. At resonance the same force can give much more travel than it does away from resonance.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="111"><div><h4>What force acts on the winding?</h4><p>Axial force = BLI for a perpendicular field. Use 0.5 T and 1 m of active wire.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Current <b>50 mA</b></label><input id="variable" type="range" min="-100" max="100" step="5" value="50"><div class="result"><output for="variable">25 mN</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Establish pole geometry, active wire length, cone mass and suspension stiffness from the applicable drawing. The removable basket is illustrative.</p>
+ <h4>Proposed verification</h4><p>Compare displacement with current below and above resonance. Record where force remains proportional while travel changes.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/Archive-Radio-World/20s/25/Radio-World-1925-Jun-20.pdf#page=10" target="_blank" rel="noopener">Page 10 — RADIO WORLD — June 20, 1925 ↗</a> <a href="https://collection.sciencemuseumgroup.org.uk/objects/co8355702/bth-type-rk-loudspeaker" target="_blank" rel="noopener">BTH Type RK Loudspeaker ↗</a> <a href="https://patents.google.com/patent/US1707570A/en" target="_blank" rel="noopener">Rice · Loudspeaker ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Can a cone move room air directly?</h2><p>The coil sits in a narrow magnetic gap. Current in the winding produces an axial force that reverses with the current. The cone follows while its suspension keeps the coil centred.</p>
         <p>When the front compresses air the rear produces a rarefaction. If both reach the listener by nearly equal paths, their pressures cancel. A panel lengthens the path around the edge.</p>
 
@@ -108,5 +122,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

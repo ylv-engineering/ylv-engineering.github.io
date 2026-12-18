@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1948 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>Columbia’s long-playing microgroove disc</h1><p class="basis">Introduction · June</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Columbia combined a 33⅓ rpm turntable speed with closely spaced microgrooves and a quiet vinyl surface. A twelve-inch side could approach twenty-three minutes.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep a musical movement together and reduce the interruptions of a stack of short discs.</p></div>
     <div><h2>Drawback</h2><p>A fine groove requires a compatible pickup. The shortest wavelengths crowd together near the label, where poor tracking is most audible.</p></div>
     <a class="under" href="../stories/program-transcription.html">Compare · 1931 · RCA Victor Program Transcription →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="columbia-lp" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Why is the inner groove harder to read?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Outer turn</button><button type="button" aria-pressed="false"><span>02</span>Spiral</button><button type="button" aria-pressed="false"><span>03</span>Inner turn</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Outer turn.</b> Follow the stylus from above. The longer outer circumference carries more vinyl beneath the tip in one revolution.</li><li><b>Spiral.</b> Every turn lasts the same time. The pickup travels slowly towards the label as the spiral radius falls.</li><li><b>Inner turn.</b> The same note must fit into a shorter length. The model spreads the turns apart so the spiral is visible.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Groove radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Length per cycle<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why the inner groove is difficult</h3></div><div><p>At 33⅓ rpm and 140 mm radius, the surface travels about 0.49 m/s. At 70 mm the speed halves. A 10 kHz tone now occupies about 24 micrometres per cycle, making stylus geometry more critical.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Columbia combined a 33⅓ rpm turntable speed with closely spaced microgrooves and a quiet vinyl surface. A twelve-inch side could approach twenty-three minutes.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why the inner groove is difficult</h3></div><div><p>At 33⅓ rpm and 140 mm radius, the surface travels about 0.49 m/s. At 70 mm the speed halves. A 10 kHz tone now occupies about 24 micrometres per cycle, making stylus geometry more critical.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="139"><div><h4>How fast does the surface pass?</h4><p>Surface speed = 2π × radius × rpm / 60. Assume 60 rpm and a 1 kHz tone.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Radius <b>70 mm</b></label><input id="variable" type="range" min="20" max="150" step="5" value="70"><div class="result"><output for="variable">439.823 mm/s · 439.823 µm per cycle</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Check the pressing’s start and end radii, groove pitch and recommended stylus. Record the actual transfer speed.</p>
+ <h4>Proposed verification</h4><p>Compare the length of a fixed-frequency cycle at both radii and check where tip tracing becomes limiting.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://blogs.loc.gov/now-see-hear/2019/04/inside-the-archival-box-the-first-long-playing-disc/" target="_blank" rel="noopener">Inside the Archival Box · The First Long-Playing Disc ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How did a symphony fit on fewer sides?</h2><p>Count turns before counting minutes. At 33⅓ rpm a twenty-three-minute side needs about 767 turns. Smaller spacing lets many turns share a limited radial band. A suitable stylus can follow the finer detail.</p>
         <p>At the outer edge, each revolution covers more distance than it does near the label. The same high note becomes physically shorter as the arm moves in. A mastering engineer must consider level and programme order.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

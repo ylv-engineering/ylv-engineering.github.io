@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1938 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Hearing aid</p>
     <h1>Maico body-worn hearing aid</h1><p class="basis">Museum object</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A hearing aid put a microphone, an amplifier and an earpiece within a short distance of each other. In a body-worn design they could still be separated by a cord.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Bring amplified conversation to the wearer without requiring a fixed table unit.</p></div>
     <div><h2>Drawback</h2><p>Batteries and cables add bulk. Leakage limits how much gain the user can apply before feedback.</p></div>
     <a class="under" href="../stories/baldwin-headset.html">Compare · 1910 · Nathaniel Baldwin’s headset →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="maico-aid" data-study="158" data-kind="route" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Maico body-worn hearing aid</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Speech</button><button type="button" aria-pressed="false"><span>02</span>Gain</button><button type="button" aria-pressed="false"><span>03</span>Return</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Speech.</b> Speech reaches the microphone on the wearer’s body.</li><li><b>Gain.</b> An amplifier feeds a much louder copy to the ear.</li><li><b>Return.</b> A leaking earmould can send enough sound back to sustain a whistle.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Source<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Receiver<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>When a leak whistles</h3></div><div><p>Suppose amplifier gain is 100 and 2% of the output returns to the microphone. Loop magnitude is 2. At a frequency where the returned signal reinforces the input, a disturbance can grow. Reducing leakage to 0.5% brings the magnitude down to 0.5.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A hearing aid put a microphone, an amplifier and an earpiece within a short distance of each other. In a body-worn design they could still be separated by a cord.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>When a leak whistles</h3></div><div><p>Suppose amplifier gain is 100 and 2% of the output returns to the microphone. Loop magnitude is 2. At a frequency where the returned signal reinforces the input, a disturbance can grow. Reducing leakage to 0.5% brings the magnitude down to 0.5.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="158"><div><h4>Does a returning disturbance grow?</h4><p>Loop magnitude = 100 × leakage fraction. Growth requires a reinforcing phase too.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Leakage <b>2 %</b></label><input id="variable" type="range" min="0" max="3" step="0.1" value="2"><div class="result"><output for="variable">2 × per pass</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Trace microphone, amplifier, cord and earmould. Establish acoustic leakage independently of electrical gain.</p>
+ <h4>Proposed verification</h4><p>Evaluate loop gain and phase from measured component responses on a fixture. Document the effect of a change in seal.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://beckerexhibits.wustl.edu/s/how-did-we-get-hear/item/3086" target="_blank" rel="noopener">Becker Medical Library · Maico vacuum tube hearing aid ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why keep the receiver at the ear?</h2><p>The microphone converts a pressure fluctuation into a small electrical signal. The valves use power from batteries to increase the signal available to the receiver. A fitted mould directs sound into the ear canal.</p>
         <p>If sound leaks back to the microphone, part of the output joins the next input. At a frequency where the returning signal reinforces itself strongly enough, the aid can whistle without any outside tone.</p>
 
@@ -94,5 +108,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

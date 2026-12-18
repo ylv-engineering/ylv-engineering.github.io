@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1931 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>RCA Victor Program Transcription</h1><p class="basis">Consumer introduction</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>RCA Victor offered long sides well before Columbia’s postwar LP. The shared speed disguises important differences in playback requirements.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Reduce interruptions during a long movement with a 33⅓ rpm home record.</p></div>
     <div><h2>Drawback</h2><p>Customers need a suitable turntable and pickup. Slower travel also squeezes high notes into shorter lengths of groove.</p></div>
     <a class="under" href="../stories/vitaphone.html">Compare · 1926 · Vitaphone and Don Juan →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="program-transcription" data-study="119" data-kind="disc" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · RCA Victor Program Transcription</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Speed</button><button type="button" aria-pressed="false"><span>02</span>Pitch</button><button type="button" aria-pressed="false"><span>03</span>Length</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Speed.</b> Slow the turntable and each revolution lasts longer.</li><li><b>Pitch.</b> Narrow the space between turns to fit more revolutions.</li><li><b>Length.</b> The last turn moves least groove per second. Short wavelengths become difficult to trace.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Minutes per side</h3></div><div><p>A band with 1,000 turns lasts 30 minutes at 33⅓ rpm and about 12.8 minutes at 78 rpm. Slower speed also shortens the recorded wavelength. The inner turns impose the hardest resolution test.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">RCA Victor offered long sides well before Columbia’s postwar LP. The shared speed disguises important differences in playback requirements.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Minutes per side</h3></div><div><p>A band with 1,000 turns lasts 30 minutes at 33⅓ rpm and about 12.8 minutes at 78 rpm. Slower speed also shortens the recorded wavelength. The inner turns impose the hardest resolution test.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="119"><div><h4>How fast does the surface pass?</h4><p>Surface speed = 2π × radius × rpm / 60. Assume 60 rpm and a 1 kHz tone.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Radius <b>70 mm</b></label><input id="variable" type="range" min="20" max="150" step="5" value="70"><div class="result"><output for="variable">439.823 mm/s · 439.823 µm per cycle</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Measure recorded band width, groove pitch and speed on a programme transcription. Diameter alone cannot establish the running time.</p>
+ <h4>Proposed verification</h4><p>Compare calculated turns and playing time with the programme log. Include leader and runout.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.bsnpubs.com/stereoproject/rca33.html" target="_blank" rel="noopener">Part 2 - RCA Program Transcription Album Discs (1931-33) ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why did slow discs reach homes twice?</h2><p>At the same radius, a 33⅓ rpm groove travels about 43 percent as fast as a 78 rpm groove. A given note has the same number of cycles per second. Each cycle must therefore fit into less than half the length.</p>
         <p>The inner turns pose the hardest test because the circumference is smallest there. Groove geometry, stylus shape and surface quality all matter alongside the nominal speed.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

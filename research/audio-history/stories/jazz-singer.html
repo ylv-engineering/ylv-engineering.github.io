@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1927 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Film sound</p>
     <h1>The Jazz Singer and synchronized speech</h1><p class="basis">Theatrical release</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Warner Bros. used Vitaphone for spoken passages as well as songs. Much of the storytelling still relied on silent-film techniques.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Make a filmed performer’s spoken words feel attached to the face the audience sees.</p></div>
     <div><h2>Drawback</h2><p>A round of applause can tolerate a small timing error. A close view of a mouth closing on a consonant reveals it immediately.</p></div>
     <a class="under" href="../stories/vitaphone.html">Compare · 1926 · Vitaphone and Don Juan →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="jazz-singer" data-study="146" data-kind="sync" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · The Jazz Singer and synchronized speech</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Gesture</button><button type="button" aria-pressed="false"><span>02</span>Word</button><button type="button" aria-pressed="false"><span>03</span>Offset</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Gesture.</b> A mouth movement gives a precise visual cue.</li><li><b>Word.</b> The corresponding consonant occupies a short arc of a disc.</li><li><b>Offset.</b> An example offset separates the sound from the visible gesture.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Picture progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Sound progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>How far can lips drift?</h3></div><div><p>A one-frame offset at 24 frames per second is about 42 ms. Compare a visible lip closure with the associated consonant. A constant mismatch points to alignment. A growing mismatch calls for a speed check.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Warner Bros. used Vitaphone for spoken passages as well as songs. Much of the storytelling still relied on silent-film techniques.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>How far can lips drift?</h3></div><div><p>A one-frame offset at 24 frames per second is about 42 ms. Compare a visible lip closure with the associated consonant. A constant mismatch points to alignment. A growing mismatch calls for a speed check.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="146"><div><h4>How quickly does sync drift?</h4><p>After one minute the offset equals 60 s × the fractional speed error.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Speed mismatch <b>1 %</b></label><input id="variable" type="range" min="0" max="3" step="0.05" value="1"><div class="result"><output for="variable">0.6 s · 14.4 frames at 24 fps</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Match the film version, sound disc and starting instructions. Record any changes introduced by restoration.</p>
+ <h4>Proposed verification</h4><p>Compare visible articulation and speech at several points. Estimate both initial offset and progressive drift.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/?loclr=blogcop" target="_blank" rel="noopener">Library of Congress · The Jazz Singer ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why does a spoken consonant expose a timing error?</h2><p>Try saying “paper” while watching a mirror. The lips close before the burst of air. The image supplies the closure and the sound supplies the release. Shifting one against the other breaks that relationship.</p>
         <p>With a separate disc, the operator had to align the beginning of both carriers. A missing stretch of film changes their relative timing from the splice onwards. Optical sound on a shared strip addressed that particular risk.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

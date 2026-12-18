@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1884 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Experiment</p>
     <h1>Volta photographic sound bench</h1><p class="basis">Laboratory photograph</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Instead of photographing a scene, the experimenters photographed changes in the brightness of a tiny slit. The apparatus stretched the passage of time across a moving plate.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a beam of light preserve a rapid vibration?</p><p>Brightness could capture rapid vibrations on a photographic surface.</p></div>
     <div><h2>Drawback</h2><p>A fixed exposure records only one instant. Moving glass gave each instant its own place.</p></div>
     <a class="under" href="../stories/glass-disc-1884.html">Compare · 1884 · The “barometer” glass disc →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="volta-bench" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How does a stream control exposure?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Concentrate</button><button type="button" aria-pressed="false"><span>02</span>Modulate</button><button type="button" aria-pressed="false"><span>03</span>Expose</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Concentrate.</b> A lens focuses light on a narrow slit. A coloured liquid jet crosses the path.</li><li><b>Modulate.</b> When more liquid covers the opening, less light reaches the sensitized surface.</li><li><b>Expose.</b> The plate moves during exposure. Successive changes in light become neighbouring marks along the plate.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Jet coverage<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Transmitted light<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Time on a moving plate</h3></div><div><p>At constant surface speed, twice the elapsed time occupies twice the distance. A finite slit averages the light arriving during its passage. Narrowing it preserves faster variations at the cost of less exposure.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a> <a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">Instead of photographing a scene, the experimenters photographed changes in the brightness of a tiny slit. The apparatus stretched the passage of time across a moving plate.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Time on a moving plate</h3></div><div><p>At constant surface speed, twice the elapsed time occupies twice the distance. A finite slit averages the light arriving during its passage. Narrowing it preserves faster variations at the cost of less exposure.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a> <a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><div class="example" data-calculation="14"><div><h4>How much light reaches the cell?</h4><p>Under uniform illumination a fully open slit admits 2 mW. Assume a linear response.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Clear fraction <b>50 %</b></label><input id="variable" type="range" min="0" max="100" step="1" value="50"><div class="result"><output for="variable">1 mW</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Locate the entrance slit, projector and sensitive surface in US 341213. The later patent illustrates alternatives to the early bench.</p>
+ <h4>Proposed verification</h4><p>Measure the projected slit width against travel per cycle. Distinguish optical blur from changes in exposure.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" target="_blank" rel="noopener">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a> <a href="https://patents.google.com/patent/US341213A/en" target="_blank" rel="noopener">US 341213 · The later radiant-energy patent ↗</a> <a href="https://ajsonline.org/api/v1/articles/64037-on-the-production-and-reproduction-of-sound-by-light.pdf" target="_blank" rel="noopener">A. G. Bell · On the production and reproduction of sound by light, 1880 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>A slit, a lens and a moving surface</h2><p>A photograph usually fixes a whole scene at one instant. This bench used a narrow opening and a moving surface to spread a sequence of changes across one plate. Each small part of the record corresponds to a different instant in the performance.</p>
         <p>The coloured liquid intercepted some light on its way through the slit. As a disturbance travelled down the jet, the amount reaching the emulsion changed. Let the surface stand still and successive flashes expose the same patch. Move it steadily and their order is preserved along a track.</p>
         <h3>Historical context</h3><p>The laboratory photograph by J. Harris Rogers shows the physical distance between the experimenter and the recording end of the bench. The later patent gives a diagrammatic view of the optics.</p>
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

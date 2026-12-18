@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1879 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Microphone</p>
     <h1>Francis Blake’s spring transmitter</h1><p class="basis">British patent · 20 January</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>One electrode touches the back of a diaphragm. Its other end meets a carbon contact carried by a weighted spring. Francis Blake used the different motions of those parts to keep a single contact working through speech.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a spring maintain useful pressure without immobilizing the plate?</p><p>A weighted spring helped maintain contact as the plate moved.</p></div>
     <div><h2>Drawback</h2><p>The pressure still had to leave the diaphragm free to vibrate. Compare the screw adjustment on Berliner’s metal ball.</p></div>
     <a class="under" href="../stories/berliner-contact.html">Compare · 1877 · Berliner’s loose-contact transmitter →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Historically reconstructed · Contact springs and retaining leaves ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="blake-transmitter" data-study="69" data-kind="contact" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Francis Blake’s spring transmitter</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Pressure</button><button type="button" aria-pressed="false"><span>02</span>Inertia</button><button type="button" aria-pressed="false"><span>03</span>Contact</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Pressure.</b> The light electrode follows the moving diaphragm.</li><li><b>Inertia.</b> The weighted support moves less in the same interval.</li><li><b>Contact.</b> Watch the red junction change as pressure varies between the two parts.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Motion<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Response<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Two springs, one junction</h3><p class="prompt">Look above the two feet. The left spring follows the plate farther than the right spring moves.</p></div><div><p>The light spring carries platinum and follows the diaphragm. The second carries carbon and a weight. Its inertia resists fast motion, while its spring allows slow adjustment. The pressure change depends on the difference between their motions. Move both exactly together and the junction cannot encode speech. The blue wiring shows a simplified battery and receiver test loop.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-hunnings">Henry Hunnings →</a> <a href="../#person-blake">Francis Blake →</a> <a href="https://atcaonline.com/wp-content/uploads/2020/06/Ralph-O-Meyer-3rd-Ed.pdf#page=21">Meyer · Telephone transmitters ↗</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">One electrode touches the back of a diaphragm. Its other end meets a carbon contact carried by a weighted spring. Francis Blake used the different motions of those parts to keep a single contact working through speech.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Two springs, one junction</h3><p class="prompt">Look above the two feet. The left spring follows the plate farther than the right spring moves.</p></div><div><p>The light spring carries platinum and follows the diaphragm. The second carries carbon and a weight. Its inertia resists fast motion, while its spring allows slow adjustment. The pressure change depends on the difference between their motions. Move both exactly together and the junction cannot encode speech. The blue wiring shows a simplified battery and receiver test loop.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-hunnings">Henry Hunnings →</a> <a href="../#person-blake">Francis Blake →</a> <a href="https://atcaonline.com/wp-content/uploads/2020/06/Ralph-O-Meyer-3rd-Ed.pdf#page=21">Meyer · Telephone transmitters ↗</a></div></div></div><div class="example" data-calculation="69"><div><h4>How much current crosses the contact?</h4><p>I = V / (R + 100 Ω). The 1 V test supply feeds a fixed load and the contact in series.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Combined contact resistance <b>100 Ω</b></label><input id="variable" type="range" min="10" max="300" step="5" value="100"><div class="result"><output for="variable">5 mA</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Historically reconstructed · component</small></summary>
+ <div class="evidence"><div><h3>Contact springs and retaining leaves</h3>
+ <p>Only this part of the model follows the historical source. The surrounding apparatus and scale are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>US 250126 shows thin iron seated on a lined rim, retaining leaves with pads, a light electrode support and a stronger weighted spring. The separate contact springs are distinct from the retaining leaves. The test wiring is simplified.</p>
+ <h4>Proposed verification</h4><p>Measure displacement on both sides of the junction and compare their difference with resistance. Record preload and the adjusting lever position.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://patents.google.com/patent/US250126A/en" target="_blank" rel="noopener">US 250126 · Blake’s speaking telephone ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How a contact stays in adjustment</h2><p>The lighter part can follow a rapid change of pressure. The heavier contact tends to stay where it is over the same short interval. Their relative movement varies the force at the junction, so the battery current carries a pattern of speech.</p>
         <p>The spring gives the weight a resting position and lets it yield to a slow movement. Without that flexibility a small change in assembly could separate the electrodes. With too much pressure the diaphragm would be loaded down.</p>
         <h3>Historical context</h3><p>Blake developed the design in 1878. The 1881 American specification traces its ancestry to an earlier US filing in January 1879 and lists the British patent that month. This entry follows that documented patent date.</p>
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

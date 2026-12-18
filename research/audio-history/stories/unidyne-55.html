@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1939 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Microphone</p>
     <h1>Shure Model 55 Unidyne</h1><p class="basis">Commercial introduction</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Shure’s Model 55 packaged a directional moving-coil system in a single microphone. The grille was part of an acoustic route to both sides of the diaphragm.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Allow more amplification of a talker before loudspeaker sound feeds back into the microphone.</p></div>
     <div><h2>Drawback</h2><p>Reflections reach the sensitive front even when a loudspeaker sits behind the microphone. Directionality cannot guarantee stability.</p></div>
     <a class="under" href="../stories/uniphase.html">Compare · 1938 · Bauer’s directional microphone patent →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="unidyne-55" data-study="129" data-kind="polar" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Shure Model 55 Unidyne</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Talker</button><button type="button" aria-pressed="false"><span>02</span>Turn</button><button type="button" aria-pressed="false"><span>03</span>Reject</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Talker.</b> The talker faces the sensitive side of the grille.</li><li><b>Turn.</b> Rotate the incident wave toward the side. The output falls.</li><li><b>Reject.</b> Put the monitor behind the microphone to reduce the signal returning to it.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Source angle<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Sensitivity<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A microphone and a monitor</h3></div><div><p>For an ideal cardioid the relative amplitude is (1 + cos θ)/2. At 120° the response is one quarter of the front value. Directing the least sensitive side toward a monitor reduces one path for feedback. Room reflections can bypass that null.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Shure’s Model 55 packaged a directional moving-coil system in a single microphone. The grille was part of an acoustic route to both sides of the diaphragm.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A microphone and a monitor</h3></div><div><p>For an ideal cardioid the relative amplitude is (1 + cos θ)/2. At 120° the response is one quarter of the front value. Directing the least sensitive side toward a monitor reduces one path for feedback. Room reflections can bypass that null.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="129"><div><h4>How does direction change sensitivity?</h4><p>Compare ideal signed figure-eight and cardioid responses at the same incidence.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Incidence <b>90 °</b></label><input id="variable" type="range" min="0" max="180" step="5" value="90"><div class="result"><output for="variable">Figure-eight 0 · Cardioid 0.5</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Measure port spacing, grille geometry and monitor position for the correct Unidyne version.</p>
+ <h4>Proposed verification</h4><p>Compare rear rejection with the measured monitor-to-capsule path. Include reflected sound in the interpretation.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.shure.com/en-US/about-us/history" target="_blank" rel="noopener">100 Years of Extraordinary Sound - Shure USA ↗</a> <a href="https://info.shure.com/en-US/insights/the-history-of-moving-coil-dynamic-microphones-and-artifacts-from-the-shure-archives" target="_blank" rel="noopener">The History of Moving Coil Dynamic Microphones from the Shure Archives - Shure USA ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Where should a stage monitor go?</h2><p>Face the pickup towards the talker and aim its less sensitive rear towards the return loudspeaker. Less of the amplified sound enters the microphone on the next pass.</p>
         <p>At a frequency where the signal returns in phase and strong enough to sustain itself, the loop can whistle. Moving the microphone or loudspeaker changes that return path as well as the apparent level.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

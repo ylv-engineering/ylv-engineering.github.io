@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1880 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Transmission</p>
     <h1>Bell and Tainter photophone</h1><p class="basis">Letter · 2 June</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A mirror on a roof, a beam of sunlight and a receiver at a laboratory window carried a conversation across Washington. The telephone wire between those two sites had disappeared.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could speech cross a gap without a wire?</p><p>A vibrating mirror let a beam carry speech across open air.</p></div>
     <div><h2>Drawback</h2><p>The receiver needed a clear beam. What would the listener hear if the light were interrupted regularly?</p></div>
     <a class="under" href="../stories/interrupted-light.html">Compare · 1880 · Bell’s interrupted-light receiver →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Historically reconstructed · Flexible transmitting mirror ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="photophone" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How does a mirror send a voice?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Speak</button><button type="button" aria-pressed="false"><span>02</span>Reflect</button><button type="button" aria-pressed="false"><span>03</span>Receive</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Speak.</b> Sound changes the curvature of a reflecting diaphragm. Watch the mirror flex at the left.</li><li><b>Reflect.</b> As the beam spreads, less of it reaches the distant collector. The amber path shows the fraction intercepted.</li><li><b>Receive.</b> The dish concentrates the light on selenium. In brighter light its resistance falls, increasing current through the telephone.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Mirror flex<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Received light<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A mirror as a valve</h3></div><div><p>Cover half the receiving lens and less light reaches the selenium. Now move the mirror so the spot repeatedly spreads beyond the lens. Its changing brightness varies the electrical resistance and therefore the receiver current. This is how an irregular speech waveform can travel on light.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a> <a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">A mirror on a roof, a beam of sunlight and a receiver at a laboratory window carried a conversation across Washington. The telephone wire between those two sites had disappeared.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A mirror as a valve</h3></div><div><p>Cover half the receiving lens and less light reaches the selenium. Now move the mirror so the spot repeatedly spreads beyond the lens. Its changing brightness varies the electrical resistance and therefore the receiver current. This is how an irregular speech waveform can travel on light.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a> <a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><div class="example" data-calculation="9"><div><h4>How much light reaches the cell?</h4><p>Under uniform illumination a fully open slit admits 2 mW. Assume a linear response.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Clear fraction <b>50 %</b></label><input id="variable" type="range" min="0" max="100" step="1" value="50"><div class="result"><output for="variable">1 mW</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Historically reconstructed · component</small></summary>
+ <div class="evidence"><div><h3>Flexible transmitting mirror</h3>
+ <p>Only this part of the model follows the historical source. The surrounding apparatus and scale are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>US 235496 describes a flexible reflector, including polished metal or a silvered surface. The mirror curvature, aperture and distances remain unscaled.</p>
+ <h4>Proposed verification</h4><p>Compare spot diameter and intercepted light at equal mirror deflections. Hold source brightness fixed to separate beam spread from source fluctuation.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://patents.google.com/patent/US235496A/en" target="_blank" rel="noopener">US 235496 · Bell and Tainter’s transmitting mirror ↗</a> <a href="https://tile.loc.gov/storage-services/service/mss/magbell/036/03600502/03600502.pdf#page=2" target="_blank" rel="noopener">Letter from Alexander Graham Bell to Mabel Hubbard Bell, June 2, 1880, with transcript ↗</a> <a href="https://ajsonline.org/api/v1/articles/64037-on-the-production-and-reproduction-of-sound-by-light.pdf" target="_blank" rel="noopener">A. G. Bell · On the production and reproduction of sound by light, 1880 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Sending a voice along a beam</h2><p>Bell described a silvered mica diaphragm in a June letter to Mabel. The speaker’s breath and voice flexed the mirror. As its curvature changed, the reflected light spread out or concentrated. The distant receiver intercepted a changing fraction of that light.</p>
         <p>A parabolic reflector gathered the beam on a selenium cell. Brighter light made it conduct more readily. Connected to a battery and telephone receiver, that changing resistance drove a second diaphragm. Put a screen across the beam and the voice would stop.</p>
         <h3>Historical context</h3><p>In the published account, Tainter operated the transmitter on the roof of the Franklin School in Washington. Bell received the signal at a laboratory window 213 metres away. The date of the letter records when Bell described his work.</p>
@@ -102,5 +116,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

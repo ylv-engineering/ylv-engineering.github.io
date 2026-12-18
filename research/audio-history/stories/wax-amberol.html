@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1908 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Edison’s four-minute wax Amberol</h1><p class="basis">New repertoire</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Edison packed about twice as many turns into each inch of usable cylinder. The motor could keep turning at the familiar rate.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Extend a selection without enlarging the cylinder or forcing the performer to stop halfway.</p></div>
     <div><h2>Drawback</h2><p>Closely spaced tracks need a finer point and accurate feed. A coarse two-minute reproducer risks crossing the finer grooves.</p></div>
     <a class="under" href="../stories/gold-moulded.html">Compare · 1902 · Edison Gold Moulded cylinders →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="wax-amberol" data-study="91" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison’s four-minute wax Amberol</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Pitch</button><button type="button" aria-pressed="false"><span>02</span>Halve</button><button type="button" aria-pressed="false"><span>03</span>Time</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Pitch.</b> Watch the advance during the first revolutions.</li><li><b>Halve.</b> Halve the feed per turn. The groove spacing is now much tighter.</li><li><b>Time.</b> The same remaining width can accommodate twice as many turns.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Buying time with smaller pitch</h3></div><div><p>A fixed width holds twice as many turns when the feed per revolution halves. At unchanged rpm that doubles duration. It also halves the space available for a groove and the land separating it from its neighbour.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Edison packed about twice as many turns into each inch of usable cylinder. The motor could keep turning at the familiar rate.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Buying time with smaller pitch</h3></div><div><p>A fixed width holds twice as many turns when the feed per revolution halves. At unchanged rpm that doubles duration. It also halves the space available for a groove and the land separating it from its neighbour.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="91"><div><h4>How much time fits?</h4><p>Seconds = 60 × turns / rpm. Use a constant 120 rpm and ignore the lead-in.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Turns available <b>100 turns</b></label><input id="variable" type="range" min="10" max="500" step="5" value="100"><div class="result"><output for="variable">50 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Determine turns per inch and effective tip radius for the fine-pitch cylinder. Document its usable axial width.</p>
+ <h4>Proposed verification</h4><p>Count turns over the same length on two- and four-minute carriers. Compare at equal shaft speed.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://npgallery.nps.gov/GetAsset/d4def728-c57e-44f7-a47f-46fe8b2375b6/original#page=129" target="_blank" rel="noopener">Edison Phonograph Monthly, Dec., 1908 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How could the same cylinder hold twice as much?</h2><p>At 160 revolutions per minute, 320 turns last two minutes. Give the same axial length 640 turns and it lasts four. The surface still travels around the mandrel at essentially the same speed.</p>
         <p>The carriage must advance only half as far per turn. Changing the motor alone would slow the music and lower pitch. Matching the feed and point preserves timing.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

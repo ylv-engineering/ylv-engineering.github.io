@@ -2,7 +2,8 @@
 const fs = require('node:fs')
 process.chdir(__dirname)
 const {stories,records,media,tracks,plates,refs,audioByStory,trackOwners,transfers,order:sequence} = require('./catalogue.js')
-const {principles,people}=require('./_principles.cjs')
+const {levels,status,historical}=require('./_levels.cjs')
+const {people}=require('./_principles.cjs')
 const models = require('./_mechanisms.cjs')
 const connections=require('./_connections.cjs')
 function connection(n){
@@ -112,7 +113,7 @@ function write(path,title,description,markup,demo=false){
 <footer class="site-footer"><span>© 2026 ylv laboratories</span><a href="#top">Back to top</a></footer>
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
-<script src="../reader.js"></script>${demo&&!demo.focus?'\n<script src="../'+(demo.signal?'signals':'mechanism')+'.js"></script>':''}${viewer?'\n<script type="module" src="../'+viewer+'.js"></script>':''}
+<script src="../reader.js"></script>${markup.includes('data-calculation=')?'\n<script type="module" src="../calculations.js"></script>':''}${demo&&!demo.focus?'\n<script src="../'+(demo.signal?'signals':'mechanism')+'.js"></script>':''}${viewer?'\n<script type="module" src="../'+viewer+'.js"></script>':''}
 </body></html>\n`
   fs.writeFileSync(path.slice(3),html.replace(/[ \t]+$/gm,''))
 }
@@ -160,10 +161,12 @@ stories.forEach(({slug,heading,body,related},i)=>{
   <article>
     <header class="story-title"><p class="label">${year} &nbsp; / &nbsp; ${escape(place)} &nbsp; / &nbsp; ${escape(category)}</p>
     <h1>${escape(title)}</h1><p class="basis">${escape(basis)}</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">${n===39?'Film frame':'Photograph'} ↓</a>${articleAudioLink(slug,sounds,hasFilm)}</nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">${n===39?'Film frame':'Photograph'} ↓</a>${articleAudioLink(slug,sounds,hasFilm)}</nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>${escape(lead)}</p></div>
     ${connection(n)}
-    ${reference||models.render(slug)}${principles(n)}${target&&n!==4?`<figure class="study-still"><img src="../media/model-${slug}.jpg" alt="${escape(title)}"><figcaption>ylv laboratories · interpretive study of ${escape(title)}</figcaption></figure>`:''}${transfer||target||n===4?listening:''}<div class="spread">
-      <div class="copy"><p class="lead">${escape(lead)}</p>
+    <div class="grade"><a href="#reconstruction">${status(n)}${historical[n]?' · '+escape(historical[n][0]):''} ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
+    ${reference||models.render(slug)}${levels(n)}${target&&n!==4?`<figure class="study-still"><img src="../media/model-${slug}.jpg" alt="${escape(title)}"><figcaption>ylv laboratories · interpretive study of ${escape(title)}</figcaption></figure>`:''}${transfer||target||n===4?listening:''}<div class="spread">
+      <div class="copy">
         <h2>${escape(heading)}</h2><p>${escape(body[0])}</p>
         <p>${escape(body[1])}</p>
         ${slug==='hughes-nails'?`<h3 id="hughes-letter">What Hughes compared</h3><p>In his <a class="under" href="${refs.hughes[1]}" target="_blank" rel="noopener noreferrer">August 1878 account ↗</a>, Hughes argued that ordinary conductors could detect very small vibrations. Edison’s telephone pressed a diaphragm against a carbon button. Hughes’s <a class="under" href="hughes-carbon.html#mechanism">carbon-pencil experiment</a> used a loose junction, as the nails did. A fair sensitivity test would apply the same sound pressure to each microphone and measure the output with the same battery and receiver. These animations illustrate the principle and have no calibrated gain.</p>`:''}${context?`<h3>Historical context</h3><p>${escape(context)}</p>`:''}

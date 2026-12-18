@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1882 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Copying</p>
     <h1>Tainter’s mechanical copying trial</h1><p class="basis">18 and 21 April · Volta Laboratory</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Two small discs survive from the same week. A copper electrotype carries a raised pattern dated 18 April. On 21 April Tainter marked a second plate to say its sound had been transferred from copper.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a follower transfer an existing recording to fresh material?</p><p>A follower could guide a cutter to transfer a pattern to a second disc.</p></div>
     <div><h2>Drawback</h2><p>Both discs had to keep time together. Compare making a copy by taking an impression.</p></div>
     <a class="under" href="../stories/composite-disc.html">Compare · 1881 · Tainter composite copy disc →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="volta-dubbing" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Can one disc cut another?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Trace</button><button type="button" aria-pressed="false"><span>02</span>Invert</button><button type="button" aria-pressed="false"><span>03</span>Cut</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Trace.</b> The feeler follows a raised copper pattern. Both discs turn together.</li><li><b>Invert.</b> The reading end rises. A pivot in the centre of this schematic linkage makes the opposite end fall.</li><li><b>Cut.</b> The descending point cuts more deeply into the blank. A raised feature becomes a hollow in the copy.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Source height<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Copy depth<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A copying lever</h3></div><div><p>With the cutter twice as far from the pivot as the follower, a small rotation doubles cutter travel and halves available force. A rigid link also copies unwanted vibration. Compare the same defect at corresponding positions on both discs.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Two small discs survive from the same week. A copper electrotype carries a raised pattern dated 18 April. On 21 April Tainter marked a second plate to say its sound had been transferred from copper.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A copying lever</h3></div><div><p>With the cutter twice as far from the pivot as the follower, a small rotation doubles cutter travel and halves available force. A rigid link also copies unwanted vibration. Compare the same defect at corresponding positions on both discs.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="75"><div><h4>A lever about a fixed pivot</h4><p>Output travel = input travel × arm ratio. Input arm 12 mm, travel 0.1 mm.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Output arm <b>6 mm</b></label><input id="variable" type="range" min="2" max="24" step="1" value="6"><div class="result"><output for="variable">0.05 mm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Trace both points and the pivot in the laboratory record. Determine arm ratio, copying speed and contact orientation.</p>
+ <h4>Proposed verification</h4><p>Map three corresponding features on the two carriers. Estimate displacement gain and registration error independently.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://phonozoic.net/volta-discography.pdf" target="_blank" rel="noopener">Patrick Feaster · A discography of Volta Laboratory recordings, 2015 ↗</a> <a href="https://sirismm.si.edu/EADpdfs/NMAH.AC.0124.pdf#page=12" target="_blank" rel="noopener">Tainter papers · Series 2, laboratory notes ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>One point reads while another cuts</h2><p>Imagine following a raised track with a feeler. Each small change of height moves it. Carry that movement through a linkage to a second point and the second point can cut a corresponding change of depth into another surface. Both carriers must advance together.</p>
         <p>The direction of the linkage matters. A peak on the copper negative must correspond to a depression on the new positive. A repeating error in the drive would alter timing. Play at the linkage could smooth out small, fast changes before they reached the cutter.</p>
         <h3>Historical context</h3><p>The museum numbers are 287671 and 287673. Both have a pitch near 1.3 mm per turn and are about fifteen centimetres across. The second is type metal. Tainter recorded the trials in volume six of his Home Notes.</p>
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1877 &nbsp; / &nbsp; France &nbsp; / &nbsp; Concept</p>
     <h1>Cros’s proposed sound reproducer</h1><p class="basis">Paper · April</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Charles Cros outlined a way to turn a sound trace back into sound. The crucial distinction is between a written proposal and a demonstrated machine.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a visible trace drive a diaphragm a second time?</p><p>Cros proposed turning a visible trace into a path a stylus could follow.</p></div>
     <div><h2>Drawback</h2><p>Making a durable relief took an extra step. Could a voice make a playable impression directly?</p></div>
     <a class="under" href="../stories/edison-tinfoil.html">Compare · 1877 · Edison tinfoil phonograph →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" aria-labelledby="how-title" data-model="cros">
 
     <div class="demo-heading"><h2 id="how-title">How does a groove turn back into sound?</h2><span>1877 proposal · interactive model</span></div>
@@ -79,8 +81,20 @@
       </div>
     </div>
 
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>What the metal must preserve</h3></div><div><p>Imagine tracing one wave on soot. A follower can smear it. A transferred ridge can push back against a point. The difficult step in Cros’s proposal is to preserve the sideways displacement while making a surface stiff enough to move a diaphragm.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Charles Cros outlined a way to turn a sound trace back into sound. The crucial distinction is between a written proposal and a demonstrated machine.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>What the metal must preserve</h3></div><div><p>Imagine tracing one wave on soot. A follower can smear it. A transferred ridge can push back against a point. The difficult step in Cros’s proposal is to preserve the sideways displacement while making a surface stiff enough to move a diaphragm.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="1"><div><h4>How does a 200 Hz note change?</h4><p>Pitch follows speed. Duration varies inversely. The original phrase lasts 10 s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Replay speed <b>125 % of original</b></label><input id="variable" type="range" min="50" max="200" step="5" value="125"><div class="result"><output for="variable">250 Hz · 8 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Recover the proposed transfer route from the paper. The substrate thickness, etch depth and follower radius are open questions.</p>
+ <h4>Proposed verification</h4><p>Trace a known curve before and after copying. Measure edge loss at the tightest bend. A successful copy alone would leave audible reproduction unproven.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" target="_blank" rel="noopener">History of the Cylinder Phonograph ↗</a> <a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/" target="_blank" rel="noopener">The Gramophone ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How could a line speak again?</h2><p>A drawn trace of a voice preserves a sequence of movements. To hear it, a second device has to follow that line at the right pace and move enough air for the ear to detect. In April 1877, Charles Cros put that second operation at the centre of his proposal.</p>
         <p>Consider a curve drawn on paper. One person can inspect the entire curve at once. A listener has to experience it in order, one instant after another. The physical problem was to turn the distance along the line back into elapsed time. The crank on Edison’s cylinder machine illustrates that link between motion and time. Cros proposed tracing the sound sideways on a disc and transferring the line to a durable surface before replay.</p>
         <h3>Historical context</h3><p>Read this alongside Edison’s work on telegraph repetition. Both ask how a transient vibration could become a persistent physical trace.</p>
@@ -116,6 +130,7 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script src="../mechanism.js"></script>
 <script type="module" src="../cros.js"></script>
 </body></html>

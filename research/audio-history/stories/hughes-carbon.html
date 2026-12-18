@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; England &nbsp; / &nbsp; Transmission</p>
     <h1>Hughes carbon-pencil microphones</h1><p class="basis">Objects dated 1878–90</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>David Edward Hughes experimented with contacts whose electrical resistance changed under vibration. One surviving arrangement suspends a horizontal carbon pencil against a vertical one.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a faint vibration control enough electrical power to reach an ear?</p><p>A carbon rod resting lightly on another turns small board vibrations into changes in current.</p></div>
     <div><h2>Drawback</h2><p>Too little contact pressure lets the rods part. Too much makes the junction unresponsive. A jolt can change the adjustment.</p></div>
     <a class="under" href="../stories/hughes-nails.html">Compare · 1878 · Hughes three-nail microphone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Historically reconstructed · Suspended pencil and upright carbon ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" aria-labelledby="how-title" data-model="hughes-carbon">
 
     <div class="demo-heading"><h2 id="how-title">How does sound set the board vibrating?</h2><span>Hughes · Carbon contact</span></div>
@@ -79,8 +81,20 @@
       </div>
     </div>
 
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Where the current comes from</h3><p class="prompt">Turn the waves off, then compare Fixed and Open. In both cases look for the lack of alternating motion at the receiver.</p></div><div><p>Pressure acts normal to the board. Compare its blue edge with the fixed rule. The suspended pencil lags the support, so the load on the junction changes. The battery supplies the current. With 1 V and 100 Ω in series with a junction that falls from 100 to 50 Ω, current rises from 5 to 6.7 mA. A fixed contact passes steady current and produces no continuing vibration. Choose Open to see a different cause of silence.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-hughes">David Edward Hughes →</a> <a href="../#person-richardson">Benjamin Ward Richardson →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">David Edward Hughes experimented with contacts whose electrical resistance changed under vibration. One surviving arrangement suspends a horizontal carbon pencil against a vertical one.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Where the current comes from</h3><p class="prompt">Turn the waves off, then compare Fixed and Open. In both cases look for the lack of alternating motion at the receiver.</p></div><div><p>Pressure acts normal to the board. Compare its blue edge with the fixed rule. The suspended pencil lags the support, so the load on the junction changes. The battery supplies the current. With 1 V and 100 Ω in series with a junction that falls from 100 to 50 Ω, current rises from 5 to 6.7 mA. A fixed contact passes steady current and produces no continuing vibration. Choose Open to see a different cause of silence.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-hughes">David Edward Hughes →</a> <a href="../#person-richardson">Benjamin Ward Richardson →</a></div></div></div><div class="example" data-calculation="5"><div><h4>How much current crosses the contact?</h4><p>I = V / (R + 100 Ω). The 1 V test supply feeds a fixed load and the contact in series.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Combined contact resistance <b>100 Ω</b></label><input id="variable" type="range" min="10" max="300" step="5" value="100"><div class="result"><output for="variable">5 mA</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Historically reconstructed · component</small></summary>
+ <div class="evidence"><div><h3>Suspended pencil and upright carbon</h3>
+ <p>Only this part of the model follows the historical source. The surrounding apparatus and scale are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Trace the suspended rod and upright carbon on the museum object. Measure suspension length, carbon diameters and board compliance. The illustrated feet are conjectural.</p>
+ <h4>Proposed verification</h4><p>Measure board and rod motion together. Compare resistance at the same board acceleration with the contact free and restrained.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co33059/experimental-carbon-pencil-microphone-1878-1890-microphone" target="_blank" rel="noopener">Experimental carbon pencil microphone, 1878-1890 ↗</a> <a href="https://collection.sciencemuseumgroup.org.uk/objects/co33053/experimental-microphones-1878-1890-microphone" target="_blank" rel="noopener">Experimental microphones, 1878-1890 ↗</a> <a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" target="_blank" rel="noopener">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a> <a href="https://www.gutenberg.org/files/43282/43282-h/43282-h.htm" target="_blank" rel="noopener">D. E. Hughes on the microphone · Scientific American, 10 August 1878 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>A microphone made of contacts</h2><p>Imagine a piece of charcoal resting on another. Even apparently smooth surfaces meet at tiny high points. A small increase in force can bring more of those points into electrical contact. The resistance falls and the battery sends more current through the series circuit. As pressure eases, the current falls again.</p>
         <p>A telephone receiver turns that changing current into a changing magnetic pull on a thin diaphragm. Try the fixed-contact setting. Current can still flow, but the diaphragm loses its repeated motion. The energy that makes a faint vibration audible at the far end comes from the battery.</p>
         <h3>Historical context</h3><p>Hughes described his experiments in 1878. The Science Museum Group gives a broader date range for the surviving carbon microphones. A second arrangement uses the narrow edges of two carbon pieces to concentrate the pressure.</p>
@@ -116,6 +130,7 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script src="../signals.js"></script>
 <script type="module" src="../instruments.js"></script>
 </body></html>

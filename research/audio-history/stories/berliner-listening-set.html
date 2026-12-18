@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1893 &nbsp; / &nbsp; Europe &nbsp; / &nbsp; Disc</p>
     <h1>Berliner hand-driven listening set</h1><p class="basis">Museum set · 1891–93</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The Science Museum’s set 1932-449 includes seven discs, a small cardboard horn, three sets of rubber listening tubes with earpieces and four wooden needle boxes.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could several listeners share a faint sound box?</p><p>A hand drive kept the player simple and gave the listener direct control of tempo.</p></div>
     <div><h2>Drawback</h2><p>A tired hand also changes pitch. What happens when a spring turns the disc?</p></div>
     <a class="under" href="../stories/johnson.html">Compare · 1896 · Johnson spring-driven gramophone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="berliner-listening-set" data-study="36" data-kind="disc" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Berliner hand-driven listening set</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Pickup</button><button type="button" aria-pressed="false"><span>02</span>Branch</button><button type="button" aria-pressed="false"><span>03</span>Share</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Pickup.</b> The groove drives one diaphragm.</li><li><b>Branch.</b> Tubes divide the available acoustic output among branches.</li><li><b>Share.</b> Follow the branches to three listeners. Extra branches change the load on the diaphragm.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Sharing acoustic power</h3></div><div><p>An ideal equal split among three matched tubes gives each one third of the available power, about 4.8 dB below the total. Real tubes change the load presented to the diaphragm. Adding a branch can alter what the others receive.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The Science Museum’s set 1932-449 includes seven discs, a small cardboard horn, three sets of rubber listening tubes with earpieces and four wooden needle boxes.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Sharing acoustic power</h3></div><div><p>An ideal equal split among three matched tubes gives each one third of the available power, about 4.8 dB below the total. Real tubes change the load presented to the diaphragm. Adding a branch can alter what the others receive.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="36"><div><h4>What delay does the longer path add?</h4><p>Delay = extra length / speed of sound. Assume air at 343 m/s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Extra path <b>34 cm</b></label><input id="variable" type="range" min="0" max="1000" step="1" value="34"><div class="result"><output for="variable">0.991 ms</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the branch joint, tube lengths and bore. The original diaphragm sees the combined load of the connected outlets.</p>
+ <h4>Proposed verification</h4><p>Compare each outlet at a fixed excitation with one, two and three branches connected. Record the load at the junction.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co117215/berliner-gramophone-1891-1893" target="_blank" rel="noopener">Berliner gramophone, 1891-1893 ↗</a> <a href="https://collection.sciencemuseumgroup.org.uk/objects/co117385/berliner-gramophone" target="_blank" rel="noopener">Berliner toy gramophone · Kämmer &amp; Reinhardt ↗</a> <a href="https://collection.sciencemuseumgroup.org.uk/objects/co449516/berliner-gramophone-with-nine-6-records" target="_blank" rel="noopener">Berliner gramophone with nine 6&quot; records ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>One horn or three pairs of ears</h2><p>A cardboard horn and three sets of earpieces offered different ways of sharing a disc. With tubes, several listeners could sit close to the table and hear the sound box directly. A horn sent the output into the room and let other people stand further back.</p>
         <p>The hand drive still required an operator. Imagine coordinating the turning hand, the needle and several listeners leaning toward one machine. Four needle boxes in the museum set record a less conspicuous part of the routine. The illustration shows how tubes were used on a cylinder machine for comparison with the disc outfit.</p>
         <h3>Historical context</h3><p>The horn offered room listening. Tubes brought sound directly to individual listeners. The same source could therefore support private or shared listening.</p>
@@ -103,5 +117,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

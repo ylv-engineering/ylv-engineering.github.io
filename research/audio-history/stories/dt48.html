@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1937 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Headphones</p>
     <h1>Beyer DT 48 headphones</h1><p class="basis">Model introduction</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Eugen Beyer’s DT 48 brought moving-coil drive to a headphone that remained in production through many revisions.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Give a technician a close listening position without a room speaker leaking back into a microphone.</p></div>
     <div><h2>Drawback</h2><p>The seal around the ear and the small enclosed air volume affect bass and resonance. Two listeners can hear different balances.</p></div>
     <a class="under" href="../stories/rice-kellogg.html">Compare · 1925 · Rice and Kellogg’s cone loudspeaker →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="dt48" data-study="127" data-kind="phones" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Beyer DT 48 headphones</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Current</button><button type="button" aria-pressed="false"><span>02</span>Motion</button><button type="button" aria-pressed="false"><span>03</span>Leak</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Current.</b> The copper winding sits in a fixed magnetic gap. Reversing current reverses the force.</li><li><b>Motion.</b> Watch the winding and silver diaphragm travel together. A small displacement compresses the air beside the ear.</li><li><b>Leak.</b> The pad opens slightly. Slow pressure changes escape through the gap even though the diaphragm keeps moving.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Coil current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Pressure change<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why a gap matters</h3></div><div><p>The enclosed air acts as a spring. A leak provides a path for a slow pressure change to escape. In a simple model the corner frequency is 1/(2πRC), with acoustic flow resistance R and compliance C. Halve R and the corner doubles. Actual pad behaviour requires a measured seal.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Eugen Beyer’s DT 48 brought moving-coil drive to a headphone that remained in production through many revisions.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why a gap matters</h3></div><div><p>The enclosed air acts as a spring. A leak provides a path for a slow pressure change to escape. In a simple model the corner frequency is 1/(2πRC), with acoustic flow resistance R and compliance C. Halve R and the corner doubles. Actual pad behaviour requires a measured seal.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="127"><div><h4>What force acts on the winding?</h4><p>Axial force = BLI for a perpendicular field. Use 0.5 T and 1 m of active wire.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Current <b>50 mA</b></label><input id="variable" type="range" min="-100" max="100" step="5" value="50"><div class="result"><output for="variable">25 mN</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Verify the production variant, diaphragm, voice coil, pad cavity and vent geometry. Later museum examples cannot establish the first production tolerances.</p>
+ <h4>Proposed verification</h4><p>Compare pressure responses with controlled leaks on a test fixture. Keep placement and drive level fixed.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://blog-en.beyerdynamic.com/time-travel-100-years-beyerdynamic/" target="_blank" rel="noopener">A journey through 100 years of beyerdynamic ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What changes when the room is only centimetres wide?</h2><p>The current produces force on a coil attached to a diaphragm. Instead of moving enough air for a hall, the diaphragm changes pressure in a small cavity next to the ear.</p>
         <p>A leak lets slow pressure changes escape. High frequencies interact with the shape of the ear and reflections inside the cup. Measuring a loose driver in air cannot predict the whole listening response.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

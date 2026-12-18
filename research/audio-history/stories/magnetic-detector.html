@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1903 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Radio</p>
     <h1>Marconi’s magnetic detector</h1><p class="basis">Production begins</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A moving iron band appears here in a receiver. Its job is to present fresh magnetic material to each arriving signal.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Hear successive wireless signals without manually resetting a detector after each one.</p></div>
     <div><h2>Drawback</h2><p>The mechanism needs a drive. Its train of clicks tells an operator about sparks and code, with little information about the shape of a voice.</p></div>
     <a class="under" href="../stories/paris-wire.html">Compare · 1900 · Poulsen’s Telegraphone in Paris →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="magnetic-detector" data-study="84" data-kind="reel" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Marconi’s magnetic detector</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Band</button><button type="button" aria-pressed="false"><span>02</span>Disturb</button><button type="button" aria-pressed="false"><span>03</span>Detect</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Band.</b> Fresh iron travels into the magnetic field.</li><li><b>Disturb.</b> A radio pulse changes the state of the magnetized band.</li><li><b>Detect.</b> A second coil detects the sudden change. The band keeps moving to renew the detector.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Radio burst<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Pickup response<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A detector that renews itself</h3></div><div><p>A moving bundle of iron wires passes magnets and two windings. Magnetic hysteresis lets the wire retain its previous state. A radio burst disturbs that state and the resulting rapid flux change induces a pulse in the telephone winding. Fresh wire moves into the active region. The coloured markers indicate zones of magnetization.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co8357583/experimental-form-of-marconi-company-magnetic-detector-1900-1910">Science Museum Group · Magnetic detector ↗</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">A moving iron band appears here in a receiver. Its job is to present fresh magnetic material to each arriving signal.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A detector that renews itself</h3></div><div><p>A moving bundle of iron wires passes magnets and two windings. Magnetic hysteresis lets the wire retain its previous state. A radio burst disturbs that state and the resulting rapid flux change induces a pulse in the telephone winding. Fresh wire moves into the active region. The coloured markers indicate zones of magnetization.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co8357583/experimental-form-of-marconi-company-magnetic-detector-1900-1910">Science Museum Group · Magnetic detector ↗</a></div></div></div><div class="example" data-calculation="84"><div><h4>How long does the wire spend in the coil?</h4><p>Assume a 10 mm active region. Residence time = length / wire speed.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Wire speed <b>20 mm/s</b></label><input id="variable" type="range" min="5" max="100" step="1" value="20"><div class="result"><output for="variable">0.5 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Use the developed moving-band arrangement as the reference. Record pole orientation, iron bundle construction, winding positions and transport speed.</p>
+ <h4>Proposed verification</h4><p>Compare the timing of field disturbances with the secondary pickup response. Separate continuous band motion from individual radio events.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co34836/marconi-magnetic-wireless-detector-serial-number" target="_blank" rel="noopener">Marconi magnetic wireless detector ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why keep a radio detector moving?</h2><p>A clockwork drive carries iron strands through the fields of permanent magnets. Magnetization lags behind the applied field. A burst from the aerial winding can provoke a sudden rearrangement.</p>
         <p>A second winding picks up the rapid change and sends a pulse to the headphones. Compare Poulsen’s recording wire. In this circuit the operator listens immediately and the band goes round again.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1898 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Columbia Type QQ</h1><p class="basis">Model listing · 1898</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The double-letter QQ is listed as a $10 version of the Q with a wooden cabinet and clockwork drive.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>What did a cabinet add to the basic clockwork outfit?</p><p>A wooden cabinet enclosed the clockwork of the QQ.</p></div>
     <div><h2>Drawback</h2><p>Its listed price was double that of the Q. A more elaborate case says little about the sound.</p></div>
     <a class="under" href="../stories/columbia-q.html">Compare · 1898 · Columbia Type Q →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="columbia-qq" data-study="57" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Columbia Type QQ</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Case</button><button type="button" aria-pressed="false"><span>02</span>Clockwork</button><button type="button" aria-pressed="false"><span>03</span>Access</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Case.</b> A cabinet surrounds the lower drive.</li><li><b>Clockwork.</b> The shaft still has to deliver rotation above the cabinet.</li><li><b>Access.</b> Leave the head and mandrel accessible to change the recording.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Cabinet clearance</h3></div><div><p>Measure the largest rotating radius from the shaft and add the carriage envelope above it. A compact cabinet can reduce clearance for servicing without changing the maximum cylinder duration.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The double-letter QQ is listed as a $10 version of the Q with a wooden cabinet and clockwork drive.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Cabinet clearance</h3></div><div><p>Measure the largest rotating radius from the shaft and add the carriage envelope above it. A compact cabinet can reduce clearance for servicing without changing the maximum cylinder duration.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="57"><div><h4>Will the rotating shell clear the enclosure?</h4><p>Allow 33 mm from shaft centre to the nearest obstruction. Subtract half the outside diameter. Negative clearance means interference.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Outside diameter <b>60 mm</b></label><input id="variable" type="range" min="50" max="70" step="0.5" value="60"><div class="result"><output for="variable">3 mm clearance</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Recover the Q and QQ cabinet boundaries from a common dimensional reference. Locate the winding and servicing openings.</p>
+ <h4>Proposed verification</h4><p>Compare the swept carriage volume with the case fitted and removed. Check access to both travel limits.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/BOOKSHELF-ARH/Radio-Programming/Encyclopedia-of-Recorded-Sound-in-the-United-States-Marco.pdf#page=180" target="_blank" rel="noopener">Columbia record players · Grand and Q models, p. 132 ↗</a> <a href="https://www.rosenberg-library-museum.org/treasures/graphophone-ca-1898" target="_blank" rel="noopener">Graphophone, ca. 1898 ↗</a> <a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1899-07/phonoscope13hunt-1899-07.pdf#page=16" target="_blank" rel="noopener">The Phonoscope · July 1899, p. 16 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>When a cabinet changes the description</h2><p>The July advertisement gives a useful sequence of choices. A buyer could obtain the small player alone, add the ability to record, or pay $10 for an outfit that included a wood cabinet. Each step changed the contents a collector might now expect to find together.</p>
         <p>The model chronology gives QQ its own designation. The advertisement describes a package by price and fittings. Those two ways of describing a sale can overlap without being identical. A photograph of the original designation carries more weight than the mere presence of a wooden box.</p>
         <h3>Historical context</h3><p>At twice the $5 reference price of the Q, the cabinet treatment was part of the product distinction. A matching case matters to an identification.</p>
@@ -102,5 +116,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

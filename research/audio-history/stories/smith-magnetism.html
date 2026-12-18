@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Experiment</p>
     <h1>Oberlin Smith’s magnetic experiments</h1><p class="basis">Experiments in 1878 · published in 1888</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Smith investigated steel wire and threads containing steel particles as possible recording carriers. With magnetism, the stored pattern could be invisible.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a moving carrier store sound without wearing away under a point?</p><p>A voice could leave a magnetic pattern without a stylus scratching the carrier.</p></div>
     <div><h2>Drawback</h2><p>The moving thread may induce too little voltage to drive an earpiece at a useful level.</p></div>
     <a class="under" href="../stories/poulsen.html">Compare · 1898 · Poulsen magnetic wire apparatus →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" aria-labelledby="how-title" data-model="smith-magnetism">
 
     <div class="demo-heading"><h2 id="how-title">Can a thread hold a sound without a groove?</h2><span>1878 experiments · 1888 proposal</span></div>
@@ -79,8 +81,20 @@
       </div>
     </div>
 
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Which part produces sound?</h3><p class="prompt">Select Voice out. Follow the moving marker in the blue wires from the pickup to the receiver at right.</p></div><div><p>Track the blue loop on the right during replay. Changing magnetic flux Φ induces a coil voltage e = −N dΦ/dt, where N is the turn count. The receiver converts current into force on its diaphragm. A stationary, strongly magnetized patch produces no sustained voltage. The red and blue loops show alternate connections. The animation assumes adequate sensitivity, an unresolved question for Smith’s proposal.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-smith">Oberlin Smith →</a> <a href="https://www.open.edu/openlearn/history-the-arts/recording-music-and-sound/content-section-3">Open University · Magnetic recording ↗</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">Smith investigated steel wire and threads containing steel particles as possible recording carriers. With magnetism, the stored pattern could be invisible.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Which part produces sound?</h3><p class="prompt">Select Voice out. Follow the moving marker in the blue wires from the pickup to the receiver at right.</p></div><div><p>Track the blue loop on the right during replay. Changing magnetic flux Φ induces a coil voltage e = −N dΦ/dt, where N is the turn count. The receiver converts current into force on its diaphragm. A stationary, strongly magnetized patch produces no sustained voltage. The red and blue loops show alternate connections. The animation assumes adequate sensitivity, an unresolved question for Smith’s proposal.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-smith">Oberlin Smith →</a> <a href="https://www.open.edu/openlearn/history-the-arts/recording-music-and-sound/content-section-3">Open University · Magnetic recording ↗</a></div></div></div><div class="example" data-calculation="7"><div><h4>How much material carries a cycle?</h4><p>Wavelength = speed / frequency. The test frequency is 5 kHz.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Carrier speed <b>500 mm/s</b></label><input id="variable" type="range" min="100" max="1000" step="10" value="500"><div class="result"><output for="variable">100 µm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Separate Smith’s particle-filled thread proposal from the later wire drawing. Required evidence includes particle distribution, coil turns and carrier speed.</p>
+ <h4>Proposed verification</h4><p>Check induced voltage during motion and at rest. Reverse travel and check polarity before interpreting any signal as recovered speech.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/" target="_blank" rel="noopener">1898: Poulsen records voice on magnetic wire ↗</a> <a href="https://museufaraday.tecnico.ulisboa.pt/HistTecnology/OberlinSmith1888.pdf" target="_blank" rel="noopener">Oberlin Smith · Some Possible Forms of Phonograph, The Electrical World, 8 September 1888, figs. 4–6 ↗</a> <a href="https://www.aes.org/wp-content/uploads/2025/03/Engel_Hammar-Magnetic_Tape_History.pdf" target="_blank" rel="noopener">Friedrich Engel and Peter Hammar · Early magnetic recording experiments, Audio Engineering Society ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What does a magnetic record look like?</h2><p>Picture a thread spun with fragments of hardened steel. As it passes through a small coil, each fragment briefly encounters the magnetic field made by the microphone current. A fragment can retain some magnetization after it leaves. A louder or quieter part of the sound can therefore leave a different magnetic pattern along the thread.</p>
         <p>On a second pass, the changing magnetic flux through the coil induces a voltage. Stop the thread and the pattern stays in place, but the induced voltage disappears. The model uses colour to make that invisible pattern visible. Look for the fastest change between adjacent colours. That is where the idealized pickup gives a large signal.</p>
         <h3>Historical context</h3><p>Smith began investigating magnetic recording in Bridgeton, New Jersey, in 1878. Ten years later he published sketches and a description in The Electrical World. His account leaves open whether the recovered signal could drive a receiver loudly enough.</p>
@@ -116,6 +130,7 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script src="../signals.js"></script>
 <script type="module" src="../instruments.js"></script>
 </body></html>

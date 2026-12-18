@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1881 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Volta experimental graphophone</h1><p class="basis">September demonstration</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-22">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-22">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>On a modified Edison machine in Washington, a speaker quoted Shakespeare and then gave the machine a voice of its own. A metal cylinder still holds that September performance in wax.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a cutter leave a more durable record than a dent in foil?</p><p>Filling a metal spiral with wax let a cutter remove material to record speech.</p></div>
     <div><h2>Drawback</h2><p>The channel still fixed the track. What changes when wax covers the whole cylinder?</p></div>
     <a class="under" href="../stories/wax-graphophone.html">Compare · 1886 · Bell–Tainter cylinder graphophone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="volta-graphophone" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">What changed inside the cylinder?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Prepare</button><button type="button" aria-pressed="false"><span>02</span>Cut</button><button type="button" aria-pressed="false"><span>03</span>Advance</button></div>
@@ -66,7 +68,19 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Prepare.</b> Wax fills a broad spiral channel in the drum. The surrounding metal guides the recording path.</li><li><b>Cut.</b> Sound drives the point into the soft filling. Watch the cutting edge remove a shaving of wax.</li><li><b>Advance.</b> The drum turns and moves along its axis. The next revolution brings a fresh strip under the point.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Diaphragm travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Cut depth<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why cut wax?</h3></div><div><p>A point ploughing wax must displace material to make a groove. Softer wax reduces the force required, but a playback point can then deform the trace. Compare the cutting edge with the shape a follower would need.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a> <a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><section class="sound-block"><h2>Listen to the optical transfer</h2>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why cut wax?</h3></div><div><p>A point ploughing wax must displace material to make a groove. Softer wax reduces the force required, but a playback point can then deform the trace. Compare the cutting edge with the shape a follower would need.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a> <a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><div class="example" data-calculation="11"><div><h4>How much time fits?</h4><p>Seconds = 60 × turns / rpm. Use a constant 120 rpm and ignore the lead-in.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Turns available <b>100 turns</b></label><input id="variable" type="range" min="10" max="500" step="5" value="100"><div class="result"><output for="variable">50 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the boundary between the wax filling and the metal channel on the original. Measure channel width and usable wax depth.</p>
+ <h4>Proposed verification</h4><p>Use a sacrificial profile to compare the depth before and after a follower pass. Check whether the edge rides on the metal.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://americanhistory.si.edu/collections/object/nmah_855751" target="_blank" rel="noopener">Experimental Graphophone and Recording ↗</a> <a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" target="_blank" rel="noopener">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a> <a href="https://phonozoic.net/volta-discography.pdf" target="_blank" rel="noopener">Patrick Feaster · A discography of Volta Laboratory recordings, 2015 ↗</a> <a href="https://irene.cornell7.net/volta-release-2013.html" target="_blank" rel="noopener">IRENE · 2013 transfers of the graphophone, composite disc and Bell’s voice ↗</a></div></div></div>
+ </details></div><section class="sound-block"><h2>Listen to the optical transfer</h2>
     <p class="provenance">Archival transfer. The animation is silent. The recording includes the effects of preservation and playback.</p>
     <p>Wax in a cylinder groove · Smithsonian, Berkeley Lab and Library of Congress · MP3 listening copy</p>
 
@@ -80,7 +94,7 @@
     <audio controls preload="none" src="../media/melville.mp3" aria-label="The graphophone introduces itself · Volta Laboratory · Washington, DC · 312123"></audio>
     <p>Listen for trills framing a line from Hamlet and a joke about the machine’s parentage. Tainter attributed the voice to Alexander Melville Bell. The filtered optical transfer is noisy.</p>
   </div></div></section><div class="spread">
-      <div class="copy"><p class="lead">On a modified Edison machine in Washington, a speaker quoted Shakespeare and then gave the machine a voice of its own. A metal cylinder still holds that September performance in wax.</p>
+      <div class="copy">
         <h2>A wax groove inside a metal one</h2><p>The Volta team widened the spiral channel in an Edison cylinder and filled it with wax. The metal drum controlled the path. A vibrating cutter removed wax at different depths, leaving a vertical record inside the channel.</p>
         <p>The speaker rolls a consonant, quotes Hamlet and gives the machine a family history. The trills make a repeated vibration easy to recognize. The longer sentence asks more of the machine. It must preserve changes of consonant and vowel fast enough for a listener to follow words.</p>
         <h3>Historical context</h3><p>The graphophone went into a sealed Smithsonian deposit in October 1881. Tainter later attributed the voice to Alexander Melville Bell, Alexander Graham Bell’s father. The wording on the card provides a separate check on what is heard.</p>
@@ -109,5 +123,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

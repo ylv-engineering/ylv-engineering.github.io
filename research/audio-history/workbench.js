@@ -103,6 +103,16 @@ export function bench(tools){
  }
  // Dedicated geometry for processes that a generic carrier cannot explain.
  if(id===69){
+  const cover=tools.cover(group(base),'faceplate')
+  box(cover,-1.64,1.92,1.1,3.31,3.46,.16,wood)
+  for(const s of [-1,1])box(cover,-1.64,1.92+s*1.74,0,3.48,.12,2.34,bronze)
+  for(const s of [-1,1]){
+    // The retaining leaves bear on pads near the centre of the iron plate.
+    link([-2.53,2+s*.84,0],[-2.63,2+s*.28,0],tin,.039)
+    drum(-2.65,2+s*.28,0,.079,.075,soot,'x')
+  }
+  link([-.43,.43,0],[.01,1.32,-.18],brass,.057)
+  drum(0,1.32,-.18,.095,.34,tin,'x')
   stand(-2.85,2,.92,brass)
   const film=drum(-2.7,2,0,.86,.043,tin,'x')
   box(base,-1.18,.27,0,2.66,.34,1,wood)
@@ -199,6 +209,14 @@ export function bench(tools){
     wire(base,pts,brass,.067)
    }
    box(base,0,1.97,-.22,7.42,4,.18,wood)
+   const lid=tools.cover(group(base),'cabinet')
+   for(const s of [-1,1])box(lid,0,1.98+s*2,.39,7.75,.17,1.58,bronze)
+   box(lid,0,1.98,1.16,7.49,3.94,.14,wood)
+   for(const x of [-1.87,1.87]){
+     box(lid,x,1.98,1.25,3.65,3.72,.11,bronze)
+     box(lid,x,1.98,1.31,3.47,3.54,.09,wood)
+     ball(lid,.19*Math.sign(x),1.98,1.38,.088,rim)
+   }
    const dots=range(28,i=>ball(base,0,0,0,.065,rim)),out=sound(3.56,1.15)
    run([['Throat',-3.39,3.51,0],['Fold',.54,3.01,0],['Mouth',3.45,1.14,0]],({t})=>{
      dots.forEach((d,i)=>{const f=(i/28+1.5*t)%1;d.position.copy(route.getPointAt(f));d.scale.setScalar(.78+.56*f)})
@@ -238,6 +256,11 @@ export function bench(tools){
    },[-1.5,2,0])
  }else if(kind==='phones'){
   const bey=id===127
+  const shell=tools.cover(group(base),'earcup')
+  const cap=group(shell,-1.67,y,0)
+  cap.rotation.z=-Math.PI/2
+  mesh(cap,new T.CylinderGeometry(1.72,1.72,3.38,80,1,true, -Math.PI/2,Math.PI),iron)
+  for(const j of [-1,1])ring(cap,1.74,.047,j*1.65,brass)
   // Axial section. The front half of each cylindrical housing is removed.
   function half(x,r,w,m){
    const g=group(base,x,y,0);g.rotation.z=-Math.PI/2
@@ -330,6 +353,16 @@ export function bench(tools){
    return [drum(x,h,0,.193,.41,bronze),box(base,x,h,.2,.035,1,.035,ink)]
   })
   if(weight)drum(-1.95,h,0,.08,3.65,tin,'x')
+  if(has(31,37,41,42,43,44,45,46,48,50,51,53,56,57,58,59,61,62,63,92,94)){
+   const body=tools.cover(group(base),'case')
+   for(const j of [-1,1]){
+    box(body,cx,.65,j*(r+.25),w+1.75,1.34,.12,wood)
+    box(body,cx+j*(w*.5+.81),.65,0,.12,1.34,2*r+.5,wood)
+    box(body,cx,1.29,j*(r+.25),w+1.75,.076,.14,bronze)
+   }
+   box(body,cx,.61,r+.346,.96,.3,.065,brass)
+   for(const x of [-.36,.36])ball(body,cx+x,.61,r+.38,.035,iron)
+  }
   const token=coin&&drum(-3.28,3,0,.26,.081,brass,'z')
   if(coin){box(base,-3.28,.8,0,.88,1.6,1,wood);panel(-3.28,1.64,0,.68,.15,iron)}
   const motor=has(37,42,41,48,50,51,57)&&drum(-3.1,.93,0,.68,.66,iron,'z')
@@ -423,6 +456,15 @@ export function bench(tools){
   },[0,1.77,0],{el:doc?.86:.37})
  }
  else if(kind==='reel'){
+  if(has(117,125,131,132,134,136,138,143,157)){
+    const cases=tools.cover(group(base),'head shield')
+    box(cases,0,1.94,.54,2.61,1.85,.14,iron)
+    box(cases,0,2.84,0,2.61,.12,1.16,bronze)
+    for(const j of [-1,1]){
+      box(cases,1.24*j,1.94,0,.12,1.85,1.13,iron)
+      ball(cases,j*1.11,2.62,.625,.066,tin)
+    }
+  }
   const steel=has(55,81,117,84,157),thin=has(55,81,157),r=thin?.82:1.19
   const reels=[-2.75,2.75].map(x=>{
    const d=drum(x,2.1,0,r,.66,steel?iron:bronze,'z')

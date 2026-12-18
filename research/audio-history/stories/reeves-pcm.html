@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1937 &nbsp; / &nbsp; France &nbsp; / &nbsp; Digital audio</p>
     <h1>Alec Reeves and pulse-code modulation</h1><p class="basis">Proposal</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Reeves proposed describing successive speech amplitudes with numbers. A line could then carry a pattern of decisions.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Pass speech through many repeaters by deciding which symbol arrived and sending a fresh one.</p></div>
     <div><h2>Drawback</h2><p>Finite levels introduce rounding error. More precision requires more bits and accurate timing at each end.</p></div>
     <a class="under" href="../stories/transcontinental.html">Compare · 1914 · The transcontinental telephone line →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="reeves-pcm" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">What gets lost between two digital levels?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Sample</button><button type="button" aria-pressed="false"><span>02</span>Round</button><button type="button" aria-pressed="false"><span>03</span>Encode</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Sample.</b> The red marker follows the smooth input. Read the height at equally spaced times, marked by columns.</li><li><b>Round.</b> The gold columns stop at the closest of eight allowed heights. The difference from the input is quantization error.</li><li><b>Encode.</b> The lamps on the right show the binary weights 4, 2 and 1 from top to bottom. Add the lit weights to read the selected level.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Continuous input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Eight possible levels<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Counting levels</h3></div><div><p>Three binary digits allow eight codes. With levels from zero to seven, rounding a sample of 4.4 gives 4, or binary 100. The error is −0.4 of one step. Faster sampling alone cannot make that step smaller.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Reeves proposed describing successive speech amplitudes with numbers. A line could then carry a pattern of decisions.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Counting levels</h3></div><div><p>Three binary digits allow eight codes. With levels from zero to seven, rounding a sample of 4.4 gives 4, or binary 100. The error is −0.4 of one step. Faster sampling alone cannot make that step smaller.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="126"><div><h4>How many values can be encoded?</h4><p>Each added bit doubles the count of distinct binary words.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Word length <b>3 bits</b></label><input id="variable" type="range" min="1" max="16" step="1" value="3"><div class="result"><output for="variable">8 values</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the sampling clock, decision levels and pulse code in Reeves’s proposal. The three-bit illustration uses a reduced code set.</p>
+ <h4>Proposed verification</h4><p>Check every code transition against the corresponding threshold and measure the largest rounding error within range.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.comsoc.org/node/19016" target="_blank" rel="noopener">Pulse-code Modulation ↗</a> <a href="https://patents.google.com/patent/US2272070A/en" target="_blank" rel="noopener">Reeves · Electric signalling system ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Can a repeater rebuild a signal rather than amplify its errors?</h2><p>In a simple binary example three bits distinguish eight levels. Assign a sample to the nearest level and transmit its code. A receiver builds a stepped approximation and smooths it with a filter.</p>
         <p>A small disturbance that leaves the code readable can disappear at a repeater. A mistaken high-order bit, however, can create a large amplitude error. Filtering before sampling is also necessary to keep high frequencies from folding into the speech band.</p>
 
@@ -107,5 +121,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

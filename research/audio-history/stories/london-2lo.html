@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1922 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Broadcast</p>
     <h1>London station 2LO</h1><p class="basis">BBC service begins</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A Marconi transmitter put the BBC’s London service on the air. The Science Museum preserves part of the 1.5 kW apparatus.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Distribute a programme to many homes through a common transmitter.</p></div>
     <div><h2>Drawback</h2><p>Every listener shares failures before transmission. Local aerials and interference still make reception vary from house to house.</p></div>
     <a class="under" href="../stories/brant-rock.html">Compare · 1906 · Fessenden’s Brant Rock radiotelephone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="london-2lo" data-study="106" data-kind="route" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · London station 2LO</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Studio</button><button type="button" aria-pressed="false"><span>02</span>Feed</button><button type="button" aria-pressed="false"><span>03</span>Air</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Studio.</b> A studio provides one continuous source.</li><li><b>Feed.</b> A fixed connection delivers the signal to the transmitter.</li><li><b>Air.</b> The outgoing wave reaches several listening positions at different distances.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Source<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Receiver<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Where the network branches</h3></div><div><p>A studio line has a defined destination. An aerial radiates a field that many independent receivers can sample. Compare a broken studio connection with one disconnected receiving aerial to locate the shared point of failure.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A Marconi transmitter put the BBC’s London service on the air. The Science Museum preserves part of the 1.5 kW apparatus.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Where the network branches</h3></div><div><p>A studio line has a defined destination. An aerial radiates a field that many independent receivers can sample. Compare a broken studio connection with one disconnected receiving aerial to locate the shared point of failure.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="106"><div><h4>When does the radio wave arrive?</h4><p>Use 300,000 km/s and a direct path. This excludes the studio line, production delays and the time taken to announce an event.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Radio path <b>30 km</b></label><input id="variable" type="range" min="1" max="300" step="1" value="30"><div class="result"><output for="variable">0.1 ms</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Establish the studio connection and transmitter location for the stated date. Distinguish the illustrated branches from physical lines.</p>
+ <h4>Proposed verification</h4><p>Compare a break in the common feed with a fault in one receiver. Account for different receiving distances.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co8229226/main-part-of-marconi-15kw-transmitter-from-2lo" target="_blank" rel="noopener">Main part of Marconi 1.5KW transmitter from 2LO ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How can one studio serve thousands of receivers?</h2><p>Audio from the studio controls the amplitude of a much faster oscillation. The aerial radiates a wave whose envelope carries the music. Each home receiver selects that carrier and detects the slower variation.</p>
         <p>Doubling the number of listeners does not require twice the transmitter output. A telephone exchange, in contrast, has to establish a path for each conversation.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Edison exhibition phonograph</h1><p class="basis">St. Louis · envelope dated 22 June 1878</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-21">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-21">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The Edison Speaking Phonograph Company organized demonstrations. A skilled operator could make a recording in front of a crowd, wind back and let the audience hear its own words.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could an audience verify that the machine had really recorded a visitor?</p><p>In 1877 Edison showed that dents in foil could reproduce speech. The 1878 exhibition put that method to a public test. A visitor could supply an unexpected phrase and hear it back.</p></div>
     <div><h2>Drawback</h2><p>A souvenir was harder to play twice. Once removed, creased foil could no longer sit precisely over the original spiral.</p></div>
     <a class="under" href="../stories/edison-tinfoil.html">Compare · 1877 · Edison tinfoil phonograph →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="exhibition-phonograph" data-study="4" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison exhibition phonograph</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Foil</button><button type="button" aria-pressed="false"><span>02</span>Return</button><button type="button" aria-pressed="false"><span>03</span>Replay</button></div>
@@ -66,7 +68,19 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Foil.</b> A fresh strip takes a line of dents as the drum advances.</li><li><b>Return.</b> Lift the point before winding back or the return trip cuts across the message.</li><li><b>Replay.</b> Lower the follower. The same dents now drive the diaphragm. Compare the recording below.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why the audience mattered</h3></div><div><p>An unfamiliar phrase let the crowd check the sequence of words. The returning point supplies the second test. Lift it while winding back, then follow the original path. A displaced point can miss the dents even with the correct crank speed.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><section class="sound-block"><h2>Listen to the surviving foil</h2>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why the audience mattered</h3></div><div><p>An unfamiliar phrase let the crowd check the sequence of words. The returning point supplies the second test. Lift it while winding back, then follow the original path. A displaced point can miss the dents even with the correct crank speed.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><div class="example" data-calculation="4"><div><h4>How does a 200 Hz note change?</h4><p>Pitch follows speed. Duration varies inversely. The original phrase lasts 10 s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Replay speed <b>125 % of original</b></label><input id="variable" type="range" min="50" max="200" step="5" value="125"><div class="result"><output for="variable">250 Hz · 8 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Recover the exhibit machine’s drive and foil fastening from period views. The recovered sheet documents a performance, with limited evidence about the head.</p>
+ <h4>Proposed verification</h4><p>Compare successive fold crossings in the optical transfer. Variation in spacing can reveal a speed change or surface deformation.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" target="_blank" rel="noopener">History of the Cylinder Phonograph ↗</a> <a href="https://www.youtube.com/watch?v=NL9-PrmeG7g" target="_blank" rel="noopener">The Earliest Voice Recording - Heard 1st Time Since 1878 - Schenectady GE - YouTube ↗</a> <a href="https://www.loc.gov/pictures/item/89714876/" target="_blank" rel="noopener">Edison seated with phonograph, c. 1878 ↗</a> <a href="https://irene.cornell7.net/Tinfoil.html" target="_blank" rel="noopener">IRENE · Optical imaging of the 1878 St. Louis Edison tinfoil, including the filtered WAV and scan photographs ↗</a> <a href="https://www.loc.gov/static/programs/national-recording-preservation-board/documents/St-Louis-Tinfoil_Stephens-Hunter.pdf" target="_blank" rel="noopener">Library of Congress · The St. Louis tinfoil, National Recording Registry essay ↗</a></div></div></div>
+ </details></div><section class="sound-block"><h2>Listen to the surviving foil</h2>
     <p class="provenance">Archival transfer. The animation is silent. The recording includes the effects of preservation and playback.</p>
     <p>miSci collection · Optical recovery by Berkeley Lab and the Library of Congress, 2012.</p>
     <div class="foil-guide"><h3>What is making that sound?</h3>
@@ -86,7 +100,7 @@
     <small>MP3 listening copy · <a class="under" href="../media/stlouis.wav" download>Download original filtered WAV (3.1 MB)</a></small>
     <p>Start with the faint pulses from the folds. Listen for the cornet, then a voice reciting “Mary Had a Little Lamb” and “Old Mother Hubbard” between bursts of laughter. This is the full filtered optical transfer, including the lead-in.</p>
   </div></div></section><div class="spread">
-      <div class="copy"><p class="lead">The Edison Speaking Phonograph Company organized demonstrations. A skilled operator could make a recording in front of a crowd, wind back and let the audience hear its own words.</p>
+      <div class="copy">
         <h2>The audience supplied the test</h2><p>A prepared performance could leave a crowd wondering whether the sound had been hidden inside the cabinet. An audience member’s unexpected phrase made a stronger demonstration. The words had just been spoken, and the operator could return them before the speaker left the room.</p>
         <p>What could the visitor take home? Once the operator removed the foil, the spiral opened into a series of nearly parallel tracks. Folding the sheet to fit an envelope damaged those tracks in the same places on successive turns. The marks from packing and the vibrations of the performance are now mixed together in the transfer.</p>
         <h3>Historical context</h3><p>The souvenir envelope bears the handwritten date 22 June 1878. That is strong evidence for the exhibition date. The identities of the people heard on the foil are less certain. The sheet entered the museum collection in Schenectady in 1978.</p>
@@ -128,5 +142,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1901 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>Victor’s disc and player business</h1><p class="basis">Incorporation · October</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Eldridge Johnson’s Victor Talking Machine Company joined a mechanical problem to a publishing problem. One successful take had to reach many parlours.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Give households that bought a player a continuing supply of new performances.</p></div>
     <div><h2>Drawback</h2><p>A pressing multiplies every fault in its source. It also ties purchasers to a compatible groove and playback system.</p></div>
     <a class="under" href="../stories/us-gramophone.html">Compare · 1894 · United States Gramophone Company player →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="victor-company" data-study="82" data-kind="press" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Victor’s disc and player business</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Master</button><button type="button" aria-pressed="false"><span>02</span>Tool</button><button type="button" aria-pressed="false"><span>03</span>Run</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Master.</b> One performance fills the original surface.</li><li><b>Tool.</b> Separate the tool with reversed relief.</li><li><b>Run.</b> Use the same profile for each record in the run.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Sequence<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Tool clearance<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>One master, many copies</h3></div><div><p>The expensive recording operation happens once. Each additional pressing consumes material and some tool life. A flaw at the same place on several copies points upstream toward shared tooling or a common master.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Eldridge Johnson’s Victor Talking Machine Company joined a mechanical problem to a publishing problem. One successful take had to reach many parlours.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>One master, many copies</h3></div><div><p>The expensive recording operation happens once. Each additional pressing consumes material and some tool life. A flaw at the same place on several copies points upstream toward shared tooling or a common master.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="82"><div><h4>How far does one master go?</h4><p>To supply 2,000 copies, divide the order by the life of one pressing tool and round up. Ignore rejected copies.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Good copies per tool <b>200 copies</b></label><input id="variable" type="range" min="10" max="1000" step="10" value="200"><div class="result"><output for="variable">10 tools</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Separate the playable copy, production tool and retail player in the historical record. A company date alone cannot identify a press design.</p>
+ <h4>Proposed verification</h4><p>Look for a common groove defect on independently sourced copies. Map it to angular and radial position.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf" target="_blank" rel="noopener">Library of Congress · Recorded sound timeline ↗</a> <a href="https://www.loc.gov/collections/african-american-band-music/articles-and-essays/african-american-performers-1892-1916/" target="_blank" rel="noopener">African American Performers on Early Sound Recordings, 1892 to 1916 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why sell records alongside the machine?</h2><p>In the lateral system the walls steer the point sideways. In the factory a raised metal counterpart of the groove can press the same path into many softened blanks.</p>
         <p>At home the stylus pushes a diaphragm. The spring motor supplies the energy lost to friction and to making sound. An inexpensive copy still needs a steady motor and a suitable pickup.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

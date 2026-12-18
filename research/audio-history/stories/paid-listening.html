@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1889 &nbsp; / &nbsp; USA &nbsp; / &nbsp; System</p>
     <h1>Coin-operated phonograph stations</h1><p class="basis">Early public installations</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-20">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-20">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>An operator placed a phonograph in a public location and added a payment mechanism. Access to a performance could be sold repeatedly without selling the machine.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a passer-by hear one selection without buying a phonograph?</p><p>Charging for a single hearing put recorded music within reach of people without a machine.</p></div>
     <div><h2>Drawback</h2><p>Repeated public play put wear and upkeep in the operator’s hands. Compare the Grand coin mechanism.</p></div>
     <a class="under" href="../stories/slot-grand.html">Compare · 1899 · Columbia Slot Grand SG →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="paid-listening" data-study="29" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Coin-operated phonograph stations</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Coin</button><button type="button" aria-pressed="false"><span>02</span>Release</button><button type="button" aria-pressed="false"><span>03</span>Reset</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Coin.</b> A coin releases a waiting mechanism.</li><li><b>Release.</b> The point advances during one paid performance.</li><li><b>Reset.</b> Raise the point and reset the feed before admitting the next customer.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>One coin, one cycle</h3></div><div><p>A latch can release a stopped drive. A separate end condition must lift the point before the return. Trace the order of those events. Releasing a second coin too early could start the next turn partway through the selection.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">An operator placed a phonograph in a public location and added a payment mechanism. Access to a performance could be sold repeatedly without selling the machine.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>One coin, one cycle</h3></div><div><p>A latch can release a stopped drive. A separate end condition must lift the point before the return. Trace the order of those events. Releasing a second coin too early could start the next turn partway through the selection.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="29"><div><h4>How much time fits?</h4><p>Seconds = 60 × turns / rpm. Use a constant 120 rpm and ignore the lead-in.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Turns available <b>100 turns</b></label><input id="variable" type="range" min="10" max="500" step="5" value="100"><div class="result"><output for="variable">50 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the coin gate, latch and reset from the same installation. A later sales illustration can establish only a comparison.</p>
+ <h4>Proposed verification</h4><p>Follow one complete credit cycle. Check that the point clears the cylinder before the carriage returns.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://americanhistory.si.edu/explore/stories/what-did-1889-sound" target="_blank" rel="noopener">What did 1889 sound like? ↗</a> <a href="https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/north-american-phonograph-company/" target="_blank" rel="noopener">North American Phonograph Company ↗</a> <a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1898-12/phonoscope13hunt-1898-12.pdf#page=4" target="_blank" rel="noopener">The Phonoscope · December 1898, p. 4 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What did the coin buy?</h2><p>A public machine had to collect payment, begin a performance and become available to the next listener. The owner could keep the apparatus and its record while selling access to each play. That arrangement made the condition of the carrier and the reliability of the reset central to the business.</p>
         <p>A later Columbia advertisement makes the cost of conversion visible. It offered a clockwork Eagle for $10 and a coin-operated Eagle for $20. The open and closed views show where the extra mechanism went. The advertisement dates from 1898, nine years after the early installations described here.</p>
         <h3>Historical context</h3><p>In February 1890 the Automatic Phonograph Exhibition Company formed to exploit a coin-slot attachment. Public amusement increasingly competed with office dictation for the same underlying technology.</p>
@@ -123,5 +137,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

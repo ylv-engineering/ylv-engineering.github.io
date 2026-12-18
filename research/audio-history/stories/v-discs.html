@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1943 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>V-Discs for service personnel</h1><p class="basis">Wartime distribution</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The American V-Disc programme sent music to troops abroad. The record now had to survive a supply chain as well as sound convincing in a room.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Supply recorded entertainment to scattered military audiences without depending on a live radio link.</p></div>
     <div><h2>Drawback</h2><p>A physical shipment can be delayed or damaged. Recipients still need a compatible player and usable needles.</p></div>
     <a class="under" href="../stories/columbia-double.html">Compare · 1908 · Columbia double-disc records →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="v-discs" data-study="133" data-kind="press" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · V-Discs for service personnel</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Session</button><button type="button" aria-pressed="false"><span>02</span>Copies</button><button type="button" aria-pressed="false"><span>03</span>Dispatch</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Session.</b> A performance is selected for distribution.</li><li><b>Copies.</b> A common tool repeats the groove pattern.</li><li><b>Dispatch.</b> Separate copies travel to different destinations. Each needs a compatible player.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Sequence<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Tool clearance<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A record for distant players</h3></div><div><p>A pressed copy can travel without the recording equipment. Playback still requires a matching speed, groove and stylus. A label can establish the intended audience and issue. Wear on one example says more about its own journey than the entire production run.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The American V-Disc programme sent music to troops abroad. The record now had to survive a supply chain as well as sound convincing in a room.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A record for distant players</h3></div><div><p>A pressed copy can travel without the recording equipment. Playback still requires a matching speed, groove and stylus. A label can establish the intended audience and issue. Wear on one example says more about its own journey than the entire production run.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="133"><div><h4>How far does one master go?</h4><p>To supply 2,000 copies, divide the order by the life of one pressing tool and round up. Ignore rejected copies.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Good copies per tool <b>200 copies</b></label><input id="variable" type="range" min="10" max="1000" step="10" value="200"><div class="result"><output for="variable">10 tools</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the exact issue, pressing material, label and distribution record. Separate manufacturing evidence from subsequent use.</p>
+ <h4>Proposed verification</h4><p>Compare recurring defects across copies of the same matrix and document damage confined to individual discs.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.neh.gov/divisions/research/featured-project/war-vinyl-and-print-music-the-troops-during-world-war-ii" target="_blank" rel="noopener">War, Vinyl and Print · Music for the Troops during World War II ↗</a> <a href="https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/vintage-audio-formats-and-equiment-information/guide-to-vintage-audio-formats/" target="_blank" rel="noopener">Guide to Vintage Audio Formats ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How do you send music where a broadcast cannot reach?</h2><p>A pressed groove required no radio reception. A listener supplied the drive and pickup at the destination. A tougher pressing material could reduce the loss of whole discs during shipping.</p>
         <p>A more resilient material still has a delicate groove. An abrasive point or excess force can damage the modulation even when the disc survives a fall. Mechanical durability and replay life are separate tests.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -85,3 +85,11 @@
  .stage3.system-view .orbit-tools {bottom:-46px;right:0}
  .stage3.system-view .drag-tip {bottom:-39px;left:.36rem}
 }
+
+.section-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.5rem 1rem;padding:.5rem;background:#e7e1d7;font-size:.9rem}
+.section-tools[hidden],.section-tools [hidden]{display:none!important}
+#mechanism .section-tools button{padding:.34rem .78rem;background:#f8f6ef;color:#493f35;border:1px solid #cfc4b5}
+#mechanism .section-tools button[aria-pressed=true]{background:#284e57;color:white;border-color:#284e57}
+.section-tools label{display:inline-flex;align-items:center;gap:.6rem}
+.section-tools input{width:8rem;padding:0;accent-color:#284e57}
+.section-tools output{font-variant-numeric:tabular-nums;min-width:5rem}

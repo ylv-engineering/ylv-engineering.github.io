@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1912 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>Edison Diamond Disc</h1><p class="basis">Player development</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Edison transferred vertical recording to a thick flat disc. The machine took responsibility for advancing the reproducer.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Make the groove carry fine changes of depth while a mechanism supplies the slow inward travel.</p></div>
     <div><h2>Drawback</h2><p>A dedicated reproducer and mechanical feed tie the record to a particular system. A lateral steel-needle player can damage the surface.</p></div>
     <a class="under" href="../stories/pathe-sapphire.html">Compare · 1905 · Pathé’s sapphire discs →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="diamond-disc" data-study="96" data-kind="disc" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison Diamond Disc</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Screw</button><button type="button" aria-pressed="false"><span>02</span>Diamond</button><button type="button" aria-pressed="false"><span>03</span>Depth</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Screw.</b> The drive advances the head at the average groove pitch.</li><li><b>Diamond.</b> A diamond rests on the moving floor of the groove.</li><li><b>Depth.</b> Watch the vertical vibration superimposed on the slow inward travel.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why the screw matters</h3></div><div><p>A powered feed supplies the slow inward movement of the reproducer. The tip follows rapid depth changes. A feed error of 0.01 mm per turn accumulates to 1 mm after 100 turns, enough to make alignment a serious concern.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">Edison transferred vertical recording to a thick flat disc. The machine took responsibility for advancing the reproducer.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why the screw matters</h3></div><div><p>A powered feed supplies the slow inward movement of the reproducer. The tip follows rapid depth changes. A feed error of 0.01 mm per turn accumulates to 1 mm after 100 turns, enough to make alignment a serious concern.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><div class="example" data-calculation="96"><div><h4>How fast does the surface pass?</h4><p>Surface speed = 2π × radius × rpm / 60. Assume 60 rpm and a 1 kHz tone.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Radius <b>70 mm</b></label><input id="variable" type="range" min="20" max="150" step="5" value="70"><div class="result"><output for="variable">439.823 mm/s · 439.823 µm per cycle</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the powered feed, pivot and diamond profile. Match the record’s depth modulation to the correct head.</p>
+ <h4>Proposed verification</h4><p>Compare measured inward travel per revolution with the mean groove pitch. Inspect the accumulated offset at the inside radius.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-edison-disc-phonograph/" target="_blank" rel="noopener">History of the Edison Disc Phonograph ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why drive the arm from the motor?</h2><p>Separate two movements. The motor carries the head gradually across the disc. At the same time a diamond follows much faster rises and falls in the bottom of the groove.</p>
         <p>A typical lateral machine lets the spiral walls carry the arm towards the centre. Matching dimensions and rotational speed alone cannot make those two systems interchangeable.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

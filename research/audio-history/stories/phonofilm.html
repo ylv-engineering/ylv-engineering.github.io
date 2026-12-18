@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1923 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Film sound</p>
     <h1>De Forest Phonofilm</h1><p class="basis">Public presentation · April</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Phonofilm put a narrow photographic record beside the pictures. A changing shade of grey stood for a changing audio signal.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep picture and sound on one strip so a separate phonograph cannot drift out of step.</p></div>
     <div><h2>Drawback</h2><p>Exposure, development and print contrast can all change the sound. Dirt in the track interrupts the reading light.</p></div>
     <a class="under" href="../stories/photographic-speech.html">Compare · 1885 · Photographic speech disc →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="phonofilm" data-study="107" data-kind="optical" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · De Forest Phonofilm</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Expose</button><button type="button" aria-pressed="false"><span>02</span>Develop</button><button type="button" aria-pressed="false"><span>03</span>Read</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Expose.</b> Brightness changes while the exposed band keeps its width.</li><li><b>Develop.</b> Darker areas of developed film absorb more of the scanning beam.</li><li><b>Read.</b> The cell sees less light through a denser part of the track.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Recorded variation<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Transmission<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Expose, develop, read</h3></div><div><p>A recording lamp changes film exposure. Development maps exposure to density. Playback maps density to transmitted light. A nonlinear step anywhere along that sequence can distort the waveform even when film speed is exact.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Phonofilm put a narrow photographic record beside the pictures. A changing shade of grey stood for a changing audio signal.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Expose, develop, read</h3></div><div><p>A recording lamp changes film exposure. Development maps exposure to density. Playback maps density to transmitted light. A nonlinear step anywhere along that sequence can distort the waveform even when film speed is exact.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="107"><div><h4>Transmission through a photographic track</h4><p>Transmitted fraction = 10 raised to the negative optical density.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Optical density <b>1 </b></label><input id="variable" type="range" min="0" max="3" step="0.05" value="1"><div class="result"><output for="variable">10% transmitted</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Determine the slit dimensions, film velocity and emulsion response. Identify whether a surviving print reverses the original density.</p>
+ <h4>Proposed verification</h4><p>Compare transmitted light with a calibrated density wedge and check how the finite slit averages rapid changes.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.fiafnet.org/images/tinyUpload/2022/07/English-COMPLETO_1.pdf#page=141" target="_blank" rel="noopener">FIAF Technical Commission · Optical recording and Phonofilm ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How can film carry the voice as well as the face?</h2><p>A microphone and electrical circuit vary the exposing light. As film moves, successive instants occupy successive short lengths of the track. A dark patch later passes less reading light than a pale one.</p>
         <p>A narrow slit isolates a short interval. A photocell converts the transmitted light to current. A wide slit averages several rapid changes together and loses high frequencies.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

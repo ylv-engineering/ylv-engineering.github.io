@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1904 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Radio</p>
     <h1>Fleming’s thermionic valve</h1><p class="basis">Experimental valve</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Fleming put the one-way conduction observed in hot lamps to work in a radio receiver.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Extract a detectable change from radio oscillations too rapid to follow with an earpiece.</p></div>
     <div><h2>Drawback</h2><p>The filament needs heating power. The two electrodes rectify a signal but supply no independent means of controlling gain.</p></div>
     <a class="under" href="../stories/edison-effect.html">Compare · 1883 · The Edison effect lamp →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="fleming-valve" data-study="85" data-kind="signal" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Fleming’s thermionic valve</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Carrier</button><button type="button" aria-pressed="false"><span>02</span>Rectify</button><button type="button" aria-pressed="false"><span>03</span>Smooth</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Carrier.</b> The blue trace alternates around zero.</li><li><b>Rectify.</b> A hot cathode supplies electrons. The cold plate passes current chiefly in one direction.</li><li><b>Smooth.</b> Average the pulses to follow the slower message.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why half a wave is useful</h3></div><div><p>A symmetrical alternating current averages to zero over whole cycles. Suppress one polarity and a positive average remains. A slow load can follow variation of that average while rejecting much of the rapid carrier.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Fleming put the one-way conduction observed in hot lamps to work in a radio receiver.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why half a wave is useful</h3></div><div><p>A symmetrical alternating current averages to zero over whole cycles. Suppress one polarity and a positive average remains. A slow load can follow variation of that average while rejecting much of the rapid carrier.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="85"><div><h4>How much direct current remains?</h4><p>For an ideal half-wave rectifier passing the positive half of a sine wave, average current = peak / π. Real junctions have a threshold and losses.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Peak current <b>2 mA</b></label><input id="variable" type="range" min="0" max="10" step="0.1" value="2"><div class="result"><output for="variable">0.637 mA average</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Locate the heated element, collector and indicating circuit in Fleming’s patent. The scope view abstracts the actual valve and load.</p>
+ <h4>Proposed verification</h4><p>From a documented characteristic compare positive and negative conduction, then estimate the envelope for two load time constants.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co467863/one-of-flemings-first-thermionic-diode-valves-1889" target="_blank" rel="noopener">Science Museum Group · Fleming experimental valve ↗</a> <a href="https://patents.google.com/patent/US803684A/en" target="_blank" rel="noopener">Fleming · Rectification of alternating current ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What can current in one direction reveal?</h2><p>Heat a filament in an evacuated envelope. Electrons can escape its surface. A positive collecting plate attracts them. Reverse the voltage and the cold plate supplies very few electrons for a return journey.</p>
         <p>The resulting current pulses all point the same way. A following circuit can smooth over individual radio cycles while retaining slower variations in their strength.</p>
 
@@ -107,5 +121,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

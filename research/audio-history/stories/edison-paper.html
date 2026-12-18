@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1877 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Experiment</p>
     <h1>Edison paper-strip experiments</h1><p class="basis">Development sequence</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Edison’s starting point was a telegraph repeater. He tried a vibrating diaphragm with a point against moving paraffined paper to see whether a spoken message could leave a useful impression.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a telegraph strip capture the rapid motions of speech?</p><p>A moving strip gave successive vibrations their own places on paper.</p></div>
     <div><h2>Drawback</h2><p>Replay meant finding the same narrow path. A screw could guide a cylinder back along it.</p></div>
     <a class="under" href="../stories/edison-tinfoil.html">Compare · 1877 · Edison tinfoil phonograph →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" aria-labelledby="how-title" data-model="edison-paper">
 
     <div class="demo-heading"><h2 id="how-title">How does paper remember a voice?</h2><span>July experiment · simplified model</span></div>
@@ -79,8 +81,20 @@
       </div>
     </div>
 
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Read the spacing</h3></div><div><p>Mark two peaks a millimetre apart. At 100 mm/s the follower meets 100 peaks each second. Reverse the strip and the order of the peaks reverses too. Returning to the start and reading backwards are different operations.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">Edison’s starting point was a telegraph repeater. He tried a vibrating diaphragm with a point against moving paraffined paper to see whether a spoken message could leave a useful impression.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Read the spacing</h3></div><div><p>Mark two peaks a millimetre apart. At 100 mm/s the follower meets 100 peaks each second. Reverse the strip and the order of the peaks reverses too. Returning to the start and reading backwards are different operations.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><div class="example" data-calculation="2"><div><h4>How does a 200 Hz note change?</h4><p>Pitch follows speed. Duration varies inversely. The original phrase lasts 10 s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Replay speed <b>125 % of original</b></label><input id="variable" type="range" min="50" max="200" step="5" value="125"><div class="result"><output for="variable">250 Hz · 8 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the paper treatment and the contact that impressed it. Roller diameter and stylus force in this scene are assumptions.</p>
+ <h4>Proposed verification</h4><p>Measure spacing on a test strip before and after reversing the feed. Look for slip independently of distortion at the point.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" target="_blank" rel="noopener">History of the Cylinder Phonograph ↗</a> <a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" target="_blank" rel="noopener">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>From a telegraph message to a voice</h2><p>A telegraph repeater could store a sequence of marks and send it again. A speech recorder had to do something subtler. The marks had to follow the changing displacement of a vibrating surface, including the small fluctuations within a syllable.</p>
         <p>A strip gives the recording point a fresh surface for as long as the paper keeps moving. The drum in the illustration solves the same problem more compactly. Rotation carries the surface past the point while a thread shifts the drum along its axis. Together those motions stop the second turn overwriting the first.</p>
         <h3>Historical context</h3><p>The paper carried the record lengthwise. Changing the support to a rotating drum gave the point a controlled path beneath it.</p>
@@ -116,6 +130,7 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script src="../mechanism.js"></script>
 <script type="module" src="../edison.js"></script>
 </body></html>

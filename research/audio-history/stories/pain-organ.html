@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1882 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Mechanical music</p>
     <h1>Robert Pain’s perforated-paper organ</h1><p class="basis">US patent · 3 January</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A moving paper strip can make an instrument play without preserving a pressure waveform. Each opening selects a passage in the wind chest. Its position across the sheet selects a note and its length helps set the duration.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a strip of paper instruct an instrument when to play?</p><p>Holes in paper could schedule notes very precisely.</p></div>
     <div><h2>Drawback</h2><p>The holes specify timing and notes. The pipes determine the timbre, so the strip cannot preserve a particular voice.</p></div>
     <a class="under" href="../stories/edison-paper.html">Compare · 1877 · Edison paper-strip experiments →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="pain-organ" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">What does a moving score control?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Feed</button><button type="button" aria-pressed="false"><span>02</span>Open</button><button type="button" aria-pressed="false"><span>03</span>Play</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Feed.</b> Each lane of the paper lines up with a different opening in the wind chest.</li><li><b>Open.</b> When a slot reaches the reading bar, air passes through. The active ports light up.</li><li><b>Play.</b> Two aligned holes give a chord. Longer slots keep the port open longer. Speed changes duration while the reeds retain their tuning.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Open ports<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Notes sounding<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>How long is a note?</h3></div><div><p>A hole 15 mm long travelling at 30 mm/s holds a port open for half a second. Doubling roll speed halves duration. The length and boundary conditions of the pipe determine pitch.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A moving paper strip can make an instrument play without preserving a pressure waveform. Each opening selects a passage in the wind chest. Its position across the sheet selects a note and its length helps set the duration.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>How long is a note?</h3></div><div><p>A hole 15 mm long travelling at 30 mm/s holds a port open for half a second. Doubling roll speed halves duration. The length and boundary conditions of the pipe determine pitch.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="76"><div><h4>How long does the port stay open?</h4><p>Duration = length / speed. Assume a roll speed of 30 mm/s and negligible port width.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Hole length <b>15 mm</b></label><input id="variable" type="range" min="3" max="60" step="1" value="15"><div class="result"><output for="variable">0.5 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Check the tracker openings, valve order and pipe ranks against US 251727. The short animated roll is an example score.</p>
+ <h4>Proposed verification</h4><p>Compare the measured hole length divided by roll speed with the actual valve-open interval.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://patents.google.com/patent/US251727A/en" target="_blank" rel="noopener">US 251727 · Robert W ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What does a hole in a music roll store?</h2><p>Pressure from a bellows fills the chest above the paper. When a slot reaches the appropriate port, air can flow into the instrument. As the trailing edge passes, the paper covers the opening and cuts off the supply. Two slots abreast can sound together.</p>
         <p>Run the same strip faster. A given opening spends less time above the port and the notes follow one another sooner. The vibrating element that produces each note still has its own tuning. A phonograph running faster changes both the tempo and the pitch.</p>
         <h3>Historical context</h3><p>Pain’s 1882 contribution concerned a removable air chest and flexible seals. Positive pressure helped push the edges into contact with the moving strip. A leak at that interface would waste air and weaken control over the notes.</p>
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

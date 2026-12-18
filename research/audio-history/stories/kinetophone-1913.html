@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1913 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Film sound</p>
     <h1>Edison’s projecting Kinetophone</h1><p class="basis">Theatre system</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Edison returned to the picture and phonograph combination with the audience now looking at a screen.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Bring synchronized speech from an individual viewing cabinet to a theatre audience.</p></div>
     <div><h2>Drawback</h2><p>A splice can remove picture frames while the cylinder keeps every syllable. A common drive cannot replace missing frames.</p></div>
     <a class="under" href="../stories/kinetophone.html">Compare · 1895 · Edison Kinetophone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="kinetophone-1913" data-study="97" data-kind="sync" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison’s projecting Kinetophone</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Link</button><button type="button" aria-pressed="false"><span>02</span>Turn</button><button type="button" aria-pressed="false"><span>03</span>Stop</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Link.</b> Align the cylinder and picture before starting.</li><li><b>Turn.</b> A linked drive advances both at a fixed ratio.</li><li><b>Stop.</b> Stop both together. A missing length of film would still leave an offset.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Picture progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Sound progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>The limits of mechanical lock</h3></div><div><p>A common drive can hold a ratio between film travel and cylinder rotation. Remove a section of film and every later event is early by the duration removed. The shaft can hold the new offset perfectly.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Edison returned to the picture and phonograph combination with the audience now looking at a screen.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>The limits of mechanical lock</h3></div><div><p>A common drive can hold a ratio between film travel and cylinder rotation. Remove a section of film and every later event is early by the duration removed. The shaft can hold the new offset perfectly.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="97"><div><h4>How quickly does sync drift?</h4><p>After one minute the offset equals 60 s × the fractional speed error.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Speed mismatch <b>1 %</b></label><input id="variable" type="range" min="0" max="3" step="0.05" value="1"><div class="result"><output for="variable">0.6 s · 14.4 frames at 24 fps</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Recover the pulley or shaft ratio and the start reference for each transport. Establish the film version and any missing footage.</p>
+ <h4>Proposed verification</h4><p>Compare offset over time on either side of a splice. A single jump differs from steadily accumulating error.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/biography/life-of-thomas-alva-edison/" target="_blank" rel="noopener">Life of Thomas Alva Edison ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How could a voice stay with a projected face?</h2><p>A mechanical connection links the projector and cylinder drive. The operator must align a starting picture with the corresponding point on the recording. Equal running rates then preserve that initial offset.</p>
         <p>Imagine losing eight frames in a repair. At an illustrative sixteen frames per second the picture now reaches every later gesture half a second early. A speed adjustment treats a different problem.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1911 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Dictation</p>
     <h1>The Dictaphone at the typist’s desk</h1><p class="basis">Documented use · 1911</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>An office cylinder held working speech. A surviving illustration shows a typist using a Dictaphone in 1911.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Separate the time a letter was dictated from the time a typist was available to take it down.</p></div>
     <div><h2>Drawback</h2><p>Repeated starts and uncertain words make locating a phrase important. Shaving a reusable blank destroys the previous message.</p></div>
     <a class="under" href="../stories/perfected.html">Compare · 1888 · Edison Improved and Perfected phonographs →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="dictation-cylinder" data-study="94" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · The Dictaphone at the typist’s desk</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Speak</button><button type="button" aria-pressed="false"><span>02</span>Pause</button><button type="button" aria-pressed="false"><span>03</span>Repeat</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Speak.</b> Cut dictation onto a rotating blank.</li><li><b>Pause.</b> Pause the travel while a typist catches up.</li><li><b>Repeat.</b> Back up a short distance to repeat the last phrase.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Backing up a phrase</h3></div><div><p>At 120 rpm, reversing the carriage by six groove turns returns the typist to a point three seconds earlier. A repeat mechanism must lift the point across the intervening turns and reseat it accurately.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">An office cylinder held working speech. A surviving illustration shows a typist using a Dictaphone in 1911.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Backing up a phrase</h3></div><div><p>At 120 rpm, reversing the carriage by six groove turns returns the typist to a point three seconds earlier. A repeat mechanism must lift the point across the intervening turns and reseat it accurately.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="94"><div><h4>How much time fits?</h4><p>Seconds = 60 × turns / rpm. Use a constant 120 rpm and ignore the lead-in.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Turns available <b>100 turns</b></label><input id="variable" type="range" min="10" max="500" step="5" value="100"><div class="result"><output for="variable">50 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Trace the backspace lever and the head lift before axial return. Measure the number of turns moved per operation.</p>
+ <h4>Proposed verification</h4><p>Compare repeat interval with turns skipped divided by rotational rate. Verify reseating before the repeat.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://soundandscience.net/artefacts/dictaphone-dictation-machine/" target="_blank" rel="noopener">Sound and Science ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What did an office need from replay?</h2><p>The speaker moves a recording diaphragm through a speaking tube. A cutter follows the turning wax and leaves the words in its surface. The cylinder can then move to a second desk.</p>
         <p>A typist needs to pause after a phrase, return to an unclear name and resume at the right word. These short movements make access to the groove as important as the total playing time.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; England &nbsp; / &nbsp; Microphone</p>
     <h1>Hunnings’s granular transmitter</h1><p class="basis">British patent · 16 September</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Henry Hunnings backed a thin metal diaphragm with loose particles of conducting material. Each grain touches its neighbours at a few points. Together the contacts form a network across a narrow gap.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could the current survive a break at one contact?</p><p>Edison pressed a single button. Hunnings filled the space behind the diaphragm with loose conducting grains. If one path breaks, current can still cross by another.</p></div>
     <div><h2>Drawback</h2><p>Packing can leave the grains little room to move. Compare loose and packed fillings under the same sound pressure.</p></div>
     <a class="under" href="../stories/carbon-button.html">Compare · 1878 · Edison’s carbon-button transmitter →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Historically reconstructed · Conducting filling between two plates ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="hunnings-granules" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Can current get through a shifting pile of grains?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Air → plate</button><button type="button" aria-pressed="false"><span>02</span>Paths</button><button type="button" aria-pressed="false"><span>03</span>Packing</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Air → plate.</b> Sound moves the silver wall of the chamber. The brass wall stays put. Watch the grains nearest the moving wall.</li><li><b>Paths.</b> Follow the red routes between the walls. One can break while another carries current. Pressing harder brings more grains into contact and lowers the combined resistance.</li><li><b>Packing.</b> Try Packed, then Loose. A tightly packed filling still conducts but changes little under pressure. Compare the lower trace and the motion at the receiver.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Air pressure<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Battery current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A network that rearranges itself</h3><p class="prompt">Pause during a compression. Compare the three highlighted paths using Loose, Gap and Packed.</p></div><div><p>Follow one highlighted route across the gap. Resistances add along a chain. Parallel chains add conductance. If two paths of 200 Ω each bridge the plates their equivalent resistance is 100 Ω. Break one and the resistance doubles. A packed filling can conduct well while changing very little. Compare Packed with Gap at the same instant.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-hunnings">Henry Hunnings →</a> <a href="../#person-blake">Francis Blake →</a> <a href="https://atcaonline.com/wp-content/uploads/2020/06/Ralph-O-Meyer-3rd-Ed.pdf#page=21">Meyer · Telephone transmitters ↗</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">Henry Hunnings backed a thin metal diaphragm with loose particles of conducting material. Each grain touches its neighbours at a few points. Together the contacts form a network across a narrow gap.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A network that rearranges itself</h3><p class="prompt">Pause during a compression. Compare the three highlighted paths using Loose, Gap and Packed.</p></div><div><p>Follow one highlighted route across the gap. Resistances add along a chain. Parallel chains add conductance. If two paths of 200 Ω each bridge the plates their equivalent resistance is 100 Ω. Break one and the resistance doubles. A packed filling can conduct well while changing very little. Compare Packed with Gap at the same instant.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-hunnings">Henry Hunnings →</a> <a href="../#person-blake">Francis Blake →</a> <a href="https://atcaonline.com/wp-content/uploads/2020/06/Ralph-O-Meyer-3rd-Ed.pdf#page=21">Meyer · Telephone transmitters ↗</a></div></div></div><div class="example" data-calculation="68"><div><h4>How much current crosses the contact?</h4><p>I = V / (R + 100 Ω). The 1 V test supply feeds a fixed load and the contact in series.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Combined contact resistance <b>100 Ω</b></label><input id="variable" type="range" min="10" max="300" step="5" value="100"><div class="result"><output for="variable">5 mA</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Historically reconstructed · component</small></summary>
+ <div class="evidence"><div><h3>Conducting filling between two plates</h3>
+ <p>Only this part of the model follows the historical source. The surrounding apparatus and scale are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>US 246512 specifies a thin metal diaphragm, a fixed brass or other metal disc and a powder depth of about 1/16 in (1.59 mm). The enlarged spheres represent paths through the filling.</p>
+ <h4>Proposed verification</h4><p>Measure the unloaded gap and the spread of resistance at the same pressure after successive cycles. Separate settling from a broken connection.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://patents.google.com/patent/US246512A/en" target="_blank" rel="noopener">US 246512 · Hunnings’s transmitter ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why fill the gap with grains?</h2><p>Picture a current finding several routes from the diaphragm to a fixed metal plate. When the diaphragm moves inward, existing contacts tighten and new paths may open. As it moves back, the network relaxes. The total resistance follows the changing load.</p>
         <p>A single loose contact is especially sensitive to its setting. Many paths can keep current flowing when one junction opens. They also create a new problem. If the grains settle into a compact mass, they have less freedom to rearrange. Position and packing now matter.</p>
         <h3>Historical context</h3><p>The British patent dates to September 1878. The later American specification gives that date and describes the construction in detail. Hunnings allowed several conducting materials, including fragments of coke.</p>
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

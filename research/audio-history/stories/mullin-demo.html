@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1946 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Tape</p>
     <h1>Jack Mullin demonstrates tape in San Francisco</h1><p class="basis">IRE meeting · May</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Mullin showed engineers what a high-quality magnetic recording could deliver after wartime German development. An American broadcast industry organized around live shows and discs now had another option.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Convince broadcasters that a delayed performance could preserve the quality expected from a live studio.</p></div>
     <div><h2>Drawback</h2><p>A convincing demonstration still depended on scarce machines, compatible tape, skilled alignment and reliable spare parts.</p></div>
     <a class="under" href="../stories/ac-bias.html">Compare · 1941 · High-frequency bias reaches the Magnetophon →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="mullin-demo" data-study="136" data-kind="reel" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Jack Mullin demonstrates tape in San Francisco</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Store</button><button type="button" aria-pressed="false"><span>02</span>Rewind</button><button type="button" aria-pressed="false"><span>03</span>Replay</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Store.</b> A recorded passage accumulates on the right reel.</li><li><b>Rewind.</b> Reverse travel brings the beginning back to the head.</li><li><b>Replay.</b> Run forward again to hear the original sequence.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why rewind matters</h3></div><div><p>A magnetic pattern can be read again after the source stops. A change of replay speed changes the time scale of every recorded event. Compare intervals between repeated attacks before assuming that a difference came from the performance.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Mullin showed engineers what a high-quality magnetic recording could deliver after wartime German development. An American broadcast industry organized around live shows and discs now had another option.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why rewind matters</h3></div><div><p>A magnetic pattern can be read again after the source stops. A change of replay speed changes the time scale of every recorded event. Compare intervals between repeated attacks before assuming that a difference came from the performance.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="136"><div><h4>How does a 200 Hz note change?</h4><p>Pitch follows speed. Duration varies inversely. The original phrase lasts 10 s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Replay speed <b>125 % of original</b></label><input id="variable" type="range" min="50" max="200" step="5" value="125"><div class="result"><output for="variable">250 Hz · 8 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the recorder, performer, source material and switching procedure in the demonstration account.</p>
+ <h4>Proposed verification</h4><p>Check whether recording and replay levels were matched. Separate delay, level and bandwidth when interpreting observer reports.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://durenberger.com/wp-content/uploads/2019/11/JACK-MULLIN-VIEWS.pdf#page=2" target="_blank" rel="noopener">Jack Mullin · Tape recording recollections ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Could a recorded programme pass for live sound?</h2><p>The recorder had to maintain constant linear speed, make quiet passages audible above hiss and leave enough room for peaks. Bias, tape formulation and electronic equalization all contributed.</p>
         <p>The shift from a fixed disc side to a long strip changed editing too. A producer could locate a pause, remove a length of tape and rejoin the ends. A badly chosen cut still produces an audible jump.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

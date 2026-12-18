@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1910 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Headphones</p>
     <h1>Nathaniel Baldwin’s headset</h1><p class="basis">Receivers completed</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A radio operator trying to catch a faint call needed both hands free for tuning and writing. Baldwin mounted a sensitive receiver at each ear.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Hear weak wireless signals while working at the receiver controls.</p></div>
     <div><h2>Drawback</h2><p>A small gap increases sensitivity but gives the diaphragm less room before it strikes a pole.</p></div>
     <a class="under" href="../stories/hughes-audiometer.html">Compare · 1879 · Hughes and Richardson’s audiometer →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="baldwin-headset" data-study="149" data-kind="phones" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Nathaniel Baldwin’s headset</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Bias</button><button type="button" aria-pressed="false"><span>02</span>Pull</button><button type="button" aria-pressed="false"><span>03</span>Release</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Bias.</b> A magnet holds an iron diaphragm under a steady pull.</li><li><b>Pull.</b> Current strengthens the field on one half cycle.</li><li><b>Release.</b> As the field weakens the spring of the plate draws it back.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Coil current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Pressure change<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A pull in either direction</h3></div><div><p>Magnetic attraction varies approximately with the square of the gap field. With a steady field B and a small alternating field b, the square contains a term 2Bb that follows the signal. Without bias the b² term can dominate and double the frequency.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A radio operator trying to catch a faint call needed both hands free for tuning and writing. Baldwin mounted a sensitive receiver at each ear.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A pull in either direction</h3></div><div><p>Magnetic attraction varies approximately with the square of the gap field. With a steady field B and a small alternating field b, the square contains a term 2Bb that follows the signal. Without bias the b² term can dominate and double the frequency.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="149"><div><h4>Why bias the pole piece?</h4><p>With force proportional to field squared, compare (B + 0.1)² with (B − 0.1)². At zero bias the two pulls are equal.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Steady field <b>1 units</b></label><input id="variable" type="range" min="0" max="2" step="0.05" value="1"><div class="result"><output for="variable">0.4 difference in force units</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Establish pole orientation, fixed winding resistance and diaphragm clearance. Check the bias field separately from the signal.</p>
+ <h4>Proposed verification</h4><p>Compare the change of force for equal positive and negative signal excursions. Identify any doubled-frequency component.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collections.lib.utah.edu/dl_files/78/49/78499517b0bfdbe5c97d7e639888f8d1083597a4.pdf#page=7" target="_blank" rel="noopener">Utah Historical Quarterly · Nathaniel Baldwin and radio ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How can such a small current move iron?</h2><p>A permanent magnet already pulls on a thin iron diaphragm. Wind a coil around a pole and a signal can add to that field or subtract from it. A small change in pull is enough to set the diaphragm vibrating.</p>
         <p>Imagine the pull as proportional to the square of field strength. Without a steady field, reversing the current would still attract the iron. The steady magnetic bias lets a small change in either direction become a corresponding change around the resting force.</p>
 
@@ -94,5 +108,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1899 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Edison Concert phonograph</h1><p class="basis">Introduction · 1899</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The Concert took cylinders about 4¼ inches long and five inches across. The machine was listed at $125 and individual large records at $4.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a large cylinder accommodate a longer path per turn?</p><p>A five-inch cylinder moves more surface under the point per turn than a smaller cylinder.</p></div>
     <div><h2>Drawback</h2><p>The larger records required matching hardware. Compare Columbia’s approach to the same format.</p></div>
     <a class="under" href="../stories/grand-gg.html">Compare · 1898 · Columbia Graphophone Grand GG →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="edison-concert" data-study="60" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison Concert phonograph</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Radius</button><button type="button" aria-pressed="false"><span>02</span>Arc</button><button type="button" aria-pressed="false"><span>03</span>Detail</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Radius.</b> Compare the large cylinder with the smaller outline at its end.</li><li><b>Arc.</b> The same rotation carries the outer surface farther.</li><li><b>Detail.</b> At the same rpm a short vibration has more space along the groove on the larger carrier.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Surface travel per revolution</h3></div><div><p>A radius of 25 mm gives about 157 mm of travel per turn. A radius of 50 mm gives about 314 mm. At a common rotation rate the same vibration occupies twice as much space on the larger cylinder.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The Concert took cylinders about 4¼ inches long and five inches across. The machine was listed at $125 and individual large records at $4.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Surface travel per revolution</h3></div><div><p>A radius of 25 mm gives about 157 mm of travel per turn. A radius of 50 mm gives about 314 mm. At a common rotation rate the same vibration occupies twice as much space on the larger cylinder.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="60"><div><h4>How fast does the surface pass?</h4><p>Surface speed = 2π × radius × rpm / 60. Assume 60 rpm and a 1 kHz tone.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Radius <b>70 mm</b></label><input id="variable" type="range" min="20" max="150" step="5" value="70"><div class="result"><output for="variable">439.823 mm/s · 439.823 µm per cycle</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Record the Concert mandrel and groove pitch against a standard cylinder. Use a scale reference independent of the advertised price.</p>
+ <h4>Proposed verification</h4><p>Measure the distance passed under the point in one turn and compare it with the circumference.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" target="_blank" rel="noopener">History of the Cylinder Phonograph ↗</a> <a href="https://www.worldradiohistory.com/BOOKSHELF-ARH/Radio-Programming/Encyclopedia-of-Recorded-Sound-in-the-United-States-Marco.pdf#page=180" target="_blank" rel="noopener">Columbia record players · Grand and Q models, p. 132 ↗</a> <a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1899-07/phonoscope13hunt-1899-07.pdf#page=19" target="_blank" rel="noopener">The Phonoscope · July 1899, p. 19 ↗</a> <a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1898-12/phonoscope13hunt-1898-12.pdf#page=20" target="_blank" rel="noopener">The Phonoscope · December 1898, p. 20 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>A larger circumference in the same length</h2><p>The Concert cylinder is almost the same length as the standard example, but five inches across instead of roughly 2 3/16. At equal rotational speed, a point at the outer surface of the larger cylinder travels about 2.29 times as far in each second.</p>
         <p>More surface passing the point gives the recording a greater linear distance in which to describe each vibration. The diameter alone does not give the playing time. Look at the July advertisement to see the scale of the associated horn and compare its support with the compact Gem printed below it.</p>
         <h3>Historical context</h3><p>The larger carrier supported louder reproduction. Its length closely resembled a standard cylinder, but its diameter required different hardware. The market proved limited.</p>
@@ -109,5 +123,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

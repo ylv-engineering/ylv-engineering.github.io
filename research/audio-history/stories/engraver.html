@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1888 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>Berliner engraver and reproducer</h1><p class="basis">Franklin Institute · 16 May</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The Library of Congress preserves paired photographs of the early recording and playback machines. A note on the reverse ties the reproducer to a Philadelphia demonstration.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a delicate original become a track a player could follow?</p><p>Separate machines let the engraver make the original and a simpler player follow the finished track.</p></div>
     <div><h2>Drawback</h2><p>A player alone needs a supply of compatible discs. How were the two sold together?</p></div>
     <a class="under" href="../stories/us-gramophone.html">Compare · 1894 · United States Gramophone Company player →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="engraver" data-study="24" data-kind="disc" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Berliner engraver and reproducer</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Engrave</button><button type="button" aria-pressed="false"><span>02</span>Exchange</button><button type="button" aria-pressed="false"><span>03</span>Follow</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Engrave.</b> A recording point moves across the radius as it writes the wiggle.</li><li><b>Exchange.</b> Lift the point. The two operations shared a geometry but used different machines.</li><li><b>Follow.</b> A playback needle follows the sideways path. The groove now supplies the motion.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>What the two machines share</h3></div><div><p>A recorder and a player can have different mechanisms. They must agree on groove direction, speed, tip clearance and the direction of modulation. A vertical follower alone would miss most of the sideways information.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The Library of Congress preserves paired photographs of the early recording and playback machines. A note on the reverse ties the reproducer to a Philadelphia demonstration.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>What the two machines share</h3></div><div><p>A recorder and a player can have different mechanisms. They must agree on groove direction, speed, tip clearance and the direction of modulation. A vertical follower alone would miss most of the sideways information.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="24"><div><h4>How does a 200 Hz note change?</h4><p>Pitch follows speed. Duration varies inversely. The original phrase lasts 10 s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Replay speed <b>125 % of original</b></label><input id="variable" type="range" min="50" max="200" step="5" value="125"><div class="result"><output for="variable">250 Hz · 8 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Record the two spindle datums and head angles. Preserve the distinction between the engraver and the separate player.</p>
+ <h4>Proposed verification</h4><p>Measure radial tracking error after moving a test disc between fixtures. Check whether the follower is free along the recorded axis.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/item/berlp0163/" target="_blank" rel="noopener">Two photographs of early Berliner engraver and gramophone ↗</a> <a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/timeline/" target="_blank" rel="noopener">Emile Berliner · chronology ↗</a> <a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/" target="_blank" rel="noopener">The Gramophone ↗</a> <a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" target="_blank" rel="noopener">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Two machines at one demonstration</h2><p>The Library of Congress keeps two photographs under one catalogue number. A note on the back connects the reproducing machine to Berliner’s May lecture in Philadelphia. The distinction between the two machines is essential to understanding his demonstration.</p>
         <p>In the later drawing, a small reservoir beside the table supplies liquid during tracing. The engraver makes a pattern for subsequent processing. A household listener needs none of that equipment. The finished groove guides the reproducing point as the record revolves. Separating those jobs made standardized playback equipment practical.</p>
         <h3>Historical context</h3><p>Berliner's team tried celluloid and hard rubber. A master, its negative and the copy made from it occupy different places in the process.</p>
@@ -103,5 +117,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

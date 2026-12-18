@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1906 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Radio</p>
     <h1>Fessenden’s Brant Rock radiotelephone</h1><p class="basis">December demonstration</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A sustained radio oscillation gave Fessenden a carrier whose amplitude could follow speech.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Transmit the shape of a spoken word over radio instead of asking an operator to spell it in code.</p></div>
     <div><h2>Drawback</h2><p>Producing a continuous high-frequency current required a demanding machine. Modulating substantial power put stress on the microphone.</p></div>
     <a class="under" href="../stories/fleming-valve.html">Compare · 1904 · Fleming’s thermionic valve →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="brant-rock" data-study="88" data-kind="signal" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Fessenden’s Brant Rock radiotelephone</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Generate</button><button type="button" aria-pressed="false"><span>02</span>Modulate</button><button type="button" aria-pressed="false"><span>03</span>Radiate</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Generate.</b> The alternator supplies a fast periodic wave.</li><li><b>Modulate.</b> Speech varies its height while the spacing stays steady.</li><li><b>Radiate.</b> The aerial receives the changing envelope on a continuous carrier.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A carrier with a changing envelope</h3></div><div><p>If a carrier amplitude follows 1 + 0.5 sin(ωt), its peaks range from 0.5 to 1.5. A detector can follow that envelope. Push the modulation beyond unity and a simple envelope detector loses the sign of part of the message.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A sustained radio oscillation gave Fessenden a carrier whose amplitude could follow speech.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A carrier with a changing envelope</h3></div><div><p>If a carrier amplitude follows 1 + 0.5 sin(ωt), its peaks range from 0.5 to 1.5. A detector can follow that envelope. Push the modulation beyond unity and a simple envelope detector loses the sign of part of the message.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="88"><div><h4>Does the envelope cross zero?</h4><p>Minimum signed amplitude = 1 − modulation depth as a fraction.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Modulation depth <b>50 %</b></label><input id="variable" type="range" min="0" max="150" step="5" value="50"><div class="result"><output for="variable">0.5 · carrier units</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Separate alternator frequency, modulation stage and radiating circuit. Establish which details are attested for the reported transmission.</p>
+ <h4>Proposed verification</h4><p>Compare peak and minimum envelope amplitudes with the assumed depth. Avoid inferring the historical programme from the test trace.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/BOOKSHELF-ARH/History/Radio%27s-First-Two-Decades-1987.pdf#page=34" target="_blank" rel="noopener">Radio’s First Two Decades · Fessenden ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why replace a train of sparks?</h2><p>An alternator produced rapid, regular cycles. Changes at the microphone varied the size of successive cycles. The envelope connecting their peaks followed the much slower voice vibration.</p>
         <p>At the receiving end a detector converted that changing envelope back to an audio current. A strong carrier alone could occupy the receiver without producing an intelligible word.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

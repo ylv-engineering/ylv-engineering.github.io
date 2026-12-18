@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1928 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Microphone</p>
     <h1>Neumann CMV 3</h1><p class="basis">Series production</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The bottle-shaped CMV 3 brought a condenser capsule and its first electrical stage together in a manufactured microphone.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Get a delicate condenser signal into a cable without letting cable capacitance dominate the capsule.</p></div>
     <div><h2>Drawback</h2><p>Local electronics need power and space. The large housing and supply make a portable setup cumbersome.</p></div>
     <a class="under" href="../stories/wente-condenser.html">Compare · 1916 · Wente’s condenser transmitter →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="neumann-bottle" data-study="114" data-kind="signal" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Neumann CMV 3</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Capsule</button><button type="button" aria-pressed="false"><span>02</span>Buffer</button><button type="button" aria-pressed="false"><span>03</span>Line</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Capsule.</b> A condenser capsule supplies voltage at high impedance.</li><li><b>Buffer.</b> A nearby valve senses the signal with little loading.</li><li><b>Line.</b> The buffered signal can drive a cable with less high-frequency loss.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why the first valve sits nearby</h3></div><div><p>A small charge change produces ΔV = ΔQ/C. Add cable capacitance equal to the capsule capacitance and the voltage change halves in a simple parallel model. A local buffer drives the cable from a lower source impedance.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The bottle-shaped CMV 3 brought a condenser capsule and its first electrical stage together in a manufactured microphone.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why the first valve sits nearby</h3></div><div><p>A small charge change produces ΔV = ΔQ/C. Add cable capacitance equal to the capsule capacitance and the voltage change halves in a simple parallel model. A local buffer drives the cable from a lower source impedance.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="114"><div><h4>Capacitance from the cable</h4><p>A 50 pF capsule shares a fixed charge change with the cable. Voltage ratio = 50 / (50 + cable capacitance).</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Cable capacitance <b>50 pF</b></label><input id="variable" type="range" min="0" max="250" step="5" value="50"><div class="result"><output for="variable">50% of unloaded voltage</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Verify the capsule connection, local valve position and cable length. Record source impedance and cable capacitance.</p>
+ <h4>Proposed verification</h4><p>Compare the estimated capsule loading with and without the buffer. Keep microphone sensitivity and cable effects separate.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.neumann.com/en-gb/history-products/" target="_blank" rel="noopener">Neumann Product History ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why put a valve in the microphone?</h2><p>A tiny change in charge on a small capacitance can produce a useful voltage. Put a long cable directly across that capacitance and the same charge change produces a smaller voltage.</p>
         <p>The nearby valve presents a light electrical load to the capsule. The following circuit can drive the cable more effectively. The conspicuous bottle houses more than the part exposed to sound.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

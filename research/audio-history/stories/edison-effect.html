@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1883 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Electronics</p>
     <h1>The Edison effect lamp</h1><p class="basis">Application · 15 November</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A metal collector inside an incandescent lamp let an external meter register a current even though the collector did not touch the hot filament. The observation became important to the later history of audio electronics.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a separate electrode detect a current inside a lamp?</p><p>An extra electrode made current across a gap inside a lamp measurable.</p></div>
     <div><h2>Drawback</h2><p>A meter reading alone cannot reproduce speech. Compare a transmitter that varies current with each vibration.</p></div>
     <a class="under" href="../stories/carbon-button.html">Compare · 1878 · Edison’s carbon-button transmitter →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="edison-effect" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Which way can the charge travel?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Heat</button><button type="button" aria-pressed="false"><span>02</span>Attract</button><button type="button" aria-pressed="false"><span>03</span>Reverse</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Heat.</b> The hot filament emits electrons. The surrounding space contains very little gas.</li><li><b>Attract.</b> A positive collector attracts the emitted electrons. Watch the dots move across the gap.</li><li><b>Reverse.</b> A negative collector turns them back. The cooler electrode emits very little in return.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Collector bias<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Collected current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A current across empty space</h3></div><div><p>A hot filament emits electrons. A positive collector can attract them across the evacuated space. Reverse its voltage and the cold collector cannot readily supply the return stream. That asymmetry is the useful observation.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">A metal collector inside an incandescent lamp let an external meter register a current even though the collector did not touch the hot filament. The observation became important to the later history of audio electronics.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A current across empty space</h3></div><div><p>A hot filament emits electrons. A positive collector can attract them across the evacuated space. Reverse its voltage and the cold collector cannot readily supply the return stream. That asymmetry is the useful observation.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><div class="example" data-calculation="77"><div><h4>How much direct current remains?</h4><p>For an ideal half-wave rectifier passing the positive half of a sine wave, average current = peak / π. Real junctions have a threshold and losses.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Peak current <b>2 mA</b></label><input id="variable" type="range" min="0" max="10" step="0.1" value="2"><div class="result"><output for="variable">0.637 mA average</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the auxiliary electrode inside the lamp and the external indicating branch in US 307031. The drawing simplifies the instrument and supply.</p>
+ <h4>Proposed verification</h4><p>Use documented readings to compare collector response at equal filament conditions and opposite electrode polarities.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.si.edu/object/edison-effect-lamp%3Anmah_712678" target="_blank" rel="noopener">Smithsonian · Edison Effect lamp ↗</a> <a href="https://patents.google.com/patent/US307031A/en" target="_blank" rel="noopener">US 307031 · Edison’s indicator circuit ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How current crossed an empty space</h2><p>Heat lets some electrons escape from the filament. Hold the collector positive relative to the emitting surface and it attracts them. A circuit outside the bulb completes the path. Reversing the field repels the emitted electrons and greatly reduces the collected current.</p>
         <p>The extra electrode stays comparatively cool and supplies few electrons of its own. This asymmetry is the basis of a thermionic rectifier. A later device would put a control grid in the path, allowing a small signal to control a larger plate current.</p>
         <h3>Historical context</h3><p>Edison proposed using the current as an indicator of the condition of a lighting circuit. The application dates to November 1883 and the patent to October 1884. The Smithsonian’s lamp record also describes the laboratory observation.</p>
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

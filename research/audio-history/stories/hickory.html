@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1889 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Edison doll trial · EDIS 1565</h1><p class="basis">Probably early 1889</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-3">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-3">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>This metal carrier holds Hickory, Dickory, Dock. It is three inches across and half an inch wide, with 50 square-cut vertical turns per inch. The park’s transfer runs at 95 rpm.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Would another small metal carrier preserve familiar words?</p><p>A second nursery rhyme gives us another example of speech on a tiny ring.</p></div>
     <div><h2>Drawback</h2><p>Playback speed changes the apparent voice. Compare the transfer speeds before judging the speakers.</p></div>
     <a class="under" href="../stories/doll-prototype.html">Compare · 1888 · Edison metal doll cylinder · EDIS 1279 →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="hickory" data-study="27" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison doll trial · EDIS 1565</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Width</button><button type="button" aria-pressed="false"><span>02</span>Turns</button><button type="button" aria-pressed="false"><span>03</span>Time</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Width.</b> The short band gives the point little room to advance.</li><li><b>Turns.</b> Fifty turns per inch on half an inch leave at most 25 turns.</li><li><b>Time.</b> At 95 rpm each turn lasts about 0.63 seconds. Full width would give about 16 seconds.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>What fits on a ring?</h3></div><div><p>At 50 turns per inch, half an inch fits 25 turns. At 95 rpm these take 15.8 seconds. Any margin left at either end directly shortens the phrase that will fit.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">This metal carrier holds Hickory, Dickory, Dock. It is three inches across and half an inch wide, with 50 square-cut vertical turns per inch. The park’s transfer runs at 95 rpm.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>What fits on a ring?</h3></div><div><p>At 50 turns per inch, half an inch fits 25 turns. At 95 rpm these take 15.8 seconds. Any margin left at either end directly shortens the phrase that will fit.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="27"><div><h4>How much time fits?</h4><p>Seconds = 60 × turns / rpm. Use a constant 120 rpm and ignore the lead-in.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Turns available <b>100 turns</b></label><input id="variable" type="range" min="10" max="500" step="5" value="100"><div class="result"><output for="variable">50 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Measure the usable width between the first and last complete turns. Check the reported turn density against a calibrated image.</p>
+ <h4>Proposed verification</h4><p>Compare the counted turns divided by replay rate with the transfer duration. Note unused margins.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.nps.gov/edis/learn/photosmultimedia/hickory-dickory-dock-edison-talking-doll-cylinder-metal-tenhp-collection.htm" target="_blank" rel="noopener">Talking doll · EDIS 1565 ↗</a> <a href="https://www.nps.gov/edis/learn/photosmultimedia/twinkle-twinkle-little-star-edison-talking-doll-cylinder-metal-prototype-design-tenhp-collection.htm" target="_blank" rel="noopener">Talking doll · EDIS 1279 ↗</a> <a href="https://www.nps.gov/edis/learn/photosmultimedia/twinkle-twinkle-little-star-edison-talking-doll-cylinder-brown-wax-tenhp-collection.htm" target="_blank" rel="noopener">Talking doll · EDIS 1263 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>A half-inch recording surface</h2><p>The metal ring is half an inch wide. At 50 turns per inch that gives room for about 25 turns if the whole width is used. At 95 revolutions per minute those turns take about 15.8 seconds. Margins and lead-in space change the usable total.</p>
         <p>The same calculation for the earlier 0.4-inch prototype gives about 20 turns. Changing the width and the speed together kept both recordings on the scale of a short nursery rhyme. The mechanism shown here is the later wax version. Its similar shape conceals a different track density.</p>
         <h3>Historical context</h3><p>The earlier ring is smaller but has the same track density. The production wax specimen retains the three-inch diameter while packing more turns into each inch.</p>
@@ -132,5 +146,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

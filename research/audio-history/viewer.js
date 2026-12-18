@@ -74,6 +74,12 @@ function mountViewer(create){
 
   const api={host,T,V,tau,scene,group,mesh,finish,solid,ring,box,ball,shaft,ground,
     brass,rim,bronze,iron,wood,soot,tin,floor,red,clear,smooth,clamp}
+  const covers=[]
+  api.cover=(part,name='Housing')=>{
+    part.visible=false
+    covers.push({part,name})
+    return part
+  }
   const mechanism=group(scene)
   const model=create({...api,scene:mechanism})
   const assembly=assemblyView(api)
@@ -84,6 +90,36 @@ function mountViewer(create){
   switcher.setAttribute('aria-label','Model scope')
   switcher.innerHTML='<button type="button" data-mode="system">Full system</button><button type="button" data-mode="detail">Mechanism</button>'
   panel.prepend(switcher)
+  // Keep the section in the instrument's coordinates as the camera orbits.
+  const section=document.createElement('div')
+  section.className='section-tools'
+  section.innerHTML='<button type="button" aria-pressed="false">Cutaway</button><label hidden>Depth <input type="range" min="-100" max="100" step="1" value="0" aria-label="Section depth"></label><output hidden></output>'
+  const slice=section.querySelector('button'),depth=section.querySelector('input'),position=section.querySelector('output')
+  const plane=new T.Plane(V(0,0,-1),0)
+  const bounds=new T.Box3().setFromObject(mechanism)
+  const spanZ=Math.max(.6,Math.min(4,Math.max(Math.abs(bounds.min.z),Math.abs(bounds.max.z))))
+  function cut(on){
+   slice.setAttribute('aria-pressed',String(on))
+   depth.parentNode.hidden=position.hidden=!on
+   plane.constant=spanZ*Number(depth.value)/100
+   position.textContent=depth.value==='0'?'Centre':Math.abs(+depth.value)+'% '+(+depth.value<0?'back':'front')
+   renderer.clippingPlanes=on?[plane]:[]
+  }
+  slice.onclick=()=>{cut(slice.getAttribute('aria-pressed')!=='true');refresh()}
+  depth.oninput=()=>{cut(true);refresh()}
+  for(const {part,name} of covers){
+   const b=document.createElement('button')
+   b.type='button';b.setAttribute('aria-pressed','false')
+   b.textContent='Fit '+name
+   b.onclick=()=>{
+    part.visible=!part.visible
+    b.setAttribute('aria-pressed',String(part.visible))
+    b.textContent=(part.visible?'Remove ':'Fit ')+name
+    refresh()
+   }
+   section.prepend(b)
+  }
+  panel.querySelector('.view-tools').after(section)
   const views=[...panel.querySelectorAll('.view-tools button')]
   const flatIndex=views.length-1
   const tags=Array.from({length:model.labelCount||3},()=>{
@@ -96,7 +132,8 @@ function mountViewer(create){
   let view=0, az=-.42, el=.59, zoom=1, width=0, height=0
   function labelAt(i,text,xyz,x,y){
     const {label,path}=tags[i]
-    const v=xyz?.project(camera)
+    const behind=xyz&&renderer.clippingPlanes.length&&plane.distanceToPoint(xyz)<-.025
+    const v=behind?null:xyz?.project(camera)
     const visible=v&&Math.abs(v.x)<.98&&Math.abs(v.y)<.98&&zoom<=1.3
     label.hidden=!visible
     path.style.display=visible?'':'none'
@@ -105,6 +142,7 @@ function mountViewer(create){
     label.style.left=100*x+'%'
     label.style.top=100*y+'%'
     const dx=width*(v.x+1)*.5,dy=height*(1-v.y)*.5
+    if(overview&&(text==='Voice'||text==='Listener'))path.style.display='none'
     path.setAttribute('d',`M${width*x},${height*y}L${dx},${dy}h.1`)
   }
 
@@ -139,6 +177,11 @@ function mountViewer(create){
     if(index!==0)overview=false
     switcher.querySelectorAll('button').forEach((button,i)=>button.setAttribute('aria-pressed',String(overview===(i===0))))
     get('.view-tools').hidden=overview
+    section.hidden=overview||index===flatIndex
+    if(section.hidden){
+     cut(false)
+     for(const b of section.querySelectorAll('button[aria-pressed=true]'))b.click()
+    }
     stage.classList.toggle('system-view',overview)
     view=index
     zoom=1

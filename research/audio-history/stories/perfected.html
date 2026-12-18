@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1888 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Edison Improved and Perfected phonographs</h1><p class="basis">Introduction sequence · by May and after</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-15">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-15">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The Improved appeared by May and the Perfected followed. Edison used solid wax cylinders. Early light-coloured formulations included ceresin, beeswax and stearic wax.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a record keep its shape after leaving the machine?</p><p>Solid wax let a record leave the machine as a complete cylinder, ready to mount elsewhere.</p></div>
     <div><h2>Drawback</h2><p>Taking a recording session on the road also meant transporting a drive, blanks and a sensitive recording head.</p></div>
     <a class="under" href="../stories/wangemann.html">Compare · 1889 · Wangemann’s travelling recording equipment →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="perfected" data-study="25" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison Improved and Perfected phonographs</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Feed</button><button type="button" aria-pressed="false"><span>02</span>Wax</button><button type="button" aria-pressed="false"><span>03</span>Return</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Feed.</b> The rotating mandrel carries wax under the head.</li><li><b>Wax.</b> A feed advances the point by a small distance each turn.</li><li><b>Return.</b> Lift and reset the carriage so the follower can start at the outer end.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Feed and rotation</h3></div><div><p>If the feed screw advances 0.25 mm each turn, 50 mm of space allows 200 turns. At 100 rpm that means two minutes. A governor can steady the pitch while the screw controls the recording time available.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">The Improved appeared by May and the Perfected followed. Edison used solid wax cylinders. Early light-coloured formulations included ceresin, beeswax and stearic wax.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Feed and rotation</h3></div><div><p>If the feed screw advances 0.25 mm each turn, 50 mm of space allows 200 turns. At 100 rpm that means two minutes. A governor can steady the pitch while the screw controls the recording time available.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a></div></div></div><div class="example" data-calculation="25"><div><h4>How much time fits?</h4><p>Seconds = 60 × turns / rpm. Use a constant 120 rpm and ignore the lead-in.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Turns available <b>100 turns</b></label><input id="variable" type="range" min="10" max="500" step="5" value="100"><div class="result"><output for="variable">50 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Establish the governor, mandrel taper and feed pitch for the particular machine. The surviving recordings do not determine these dimensions.</p>
+ <h4>Proposed verification</h4><p>Compare startup and settled speeds under the same stylus load, then measure the carriage return error.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" target="_blank" rel="noopener">History of the Cylinder Phonograph ↗</a> <a href="https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/timeline/" target="_blank" rel="noopener">National Recording Preservation Plan · timeline ↗</a> <a href="https://www.nps.gov/edis/learn/photosmultimedia/theo-wangemann-1889-1890-european-recordings.htm" target="_blank" rel="noopener">Theo Wangemann’s 1889-90 European Recordings - Thomas Edison National Historical Park (U.S. National Park Service) ↗</a> <a href="https://www.nps.gov/edis/learn/photosmultimedia/very-early-recorded-sound.htm" target="_blank" rel="noopener">Very Early Recorded Sound · Thomas Edison National Historical Park ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>The same year in music and speech</h2><p>In London, George Gouraud recorded a large chorus at the Crystal Palace, a cornet and piano performance, and a toast by the composer Arthur Sullivan. An Edison message from New Jersey gives a contrasting example of a single speaker.</p>
         <p>Try the chorus first. Its distant sound makes the shape of the music easier to follow than the words. Then play the cornet. A sustained note makes changes in pitch easier to notice. Finally compare the two speakers. These are different occasions and distances from the horn, so their differences cannot be attributed to a single machine setting.</p>
         <h3>Historical context</h3><p>The North American Phonograph Company initially emphasized office dictation and leasing. Within a year, travelling operators were also recording singers, instrumentalists and public figures.</p>
@@ -153,5 +167,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

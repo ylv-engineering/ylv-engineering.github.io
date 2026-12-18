@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1908 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>Columbia double-disc records</h1><p class="basis">Trade announcement · September</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Columbia announced a shift to double-faced discs in the American trade press. The reverse became a second playing surface.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Use the second face of a disc to offer another selection without adding another slab of record material.</p></div>
     <div><h2>Drawback</h2><p>Each side still stops at the label. Two selections can be sold together but cannot play continuously on a single turntable.</p></div>
     <a class="under" href="../stories/victor-company.html">Compare · 1901 · Victor’s disc and player business →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="columbia-double" data-study="90" data-kind="press" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Columbia double-disc records</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Face A</button><button type="button" aria-pressed="false"><span>02</span>Press</button><button type="button" aria-pressed="false"><span>03</span>Face B</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Face A.</b> One tool carries the first selection.</li><li><b>Press.</b> Place the blank between opposing tools.</li><li><b>Face B.</b> The reverse face receives an independent selection in the same stroke.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Sequence<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Tool clearance<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Two faces in one stroke</h3></div><div><p>Trace each stamper to its own master. The blank takes relief on both surfaces simultaneously. A defect confined to one tool should recur on one side only. Off-centre mounting can affect both sides.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Columbia announced a shift to double-faced discs in the American trade press. The reverse became a second playing surface.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Two faces in one stroke</h3></div><div><p>Trace each stamper to its own master. The blank takes relief on both surfaces simultaneously. A defect confined to one tool should recur on one side only. Off-centre mounting can affect both sides.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="90"><div><h4>How many discs can the two stampers finish?</h4><p>Side A lasts 600 pressings. With no spare tools, the shorter life sets the number of complete discs.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Side B tool life <b>400 pressings</b></label><input id="variable" type="range" min="100" max="1000" step="10" value="400"><div class="result"><output for="variable">400 discs</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Match the stampers to their respective masters and establish the centring reference shared by both faces.</p>
+ <h4>Proposed verification</h4><p>Compare eccentricity of each side relative to the same spindle hole. A shared offset and a one-sided defect have different causes.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/Archive-Talking-Machine/00s/Talking-Machine-1908-09.pdf#page=38" target="_blank" rel="noopener">The Talking Machine World · Columbia announces double-faced discs ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Where could another performance fit?</h2><p>A press can close two different stampers around one charge of material. Both faces acquire an independent spiral. The two masters can carry different performers, dates and matrix numbers.</p>
         <p>The listener now turns the carrier over. In the factory a decision about which masters to pair determines what the purchaser takes home. A cracked disc can lose both selections at once.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

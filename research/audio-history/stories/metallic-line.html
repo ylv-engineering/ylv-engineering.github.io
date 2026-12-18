@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1884 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Transmission</p>
     <h1>The Boston–New York copper circuit</h1><p class="basis">Experimental call · 27 March</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A telephone line can pick up neighbouring currents as readily as it carries speech. On the Boston–New York route, copper conductors and a complete metallic circuit helped engineers tackle distance and interference together.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a telephone circuit reject interference from neighbouring wires?</p><p>Taking the difference between two wires can suppress interference shared by both.</p></div>
     <div><h2>Drawback</h2><p>Unequal pickup leaves noise behind. Compare using two paths to preserve differences between sounds at the opera.</p></div>
     <a class="under" href="../stories/ader-opera.html">Compare · 1881 · Ader’s two-ear opera transmission →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="metallic-line" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">What cancels in a pair of wires?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Send</button><button type="button" aria-pressed="false"><span>02</span>Disturb</button><button type="button" aria-pressed="false"><span>03</span>Subtract</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Send.</b> The wanted signal appears with opposite signs on the two conductors. The receiver responds to the difference.</li><li><b>Disturb.</b> A nearby field adds the same ripple to each wire in this ideal example. Watch the two markers rise together.</li><li><b>Subtract.</b> Subtracting the two voltages removes their shared ripple. Unequal pickup in a real line leaves some interference.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>One wire<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Difference<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Subtraction on the line</h3></div><div><p>Suppose the two conductors carry +1 and −1 mV and both acquire 5 mV of interference. Their new voltages are 6 and 4 mV. Subtract them and the original 2 mV difference survives. Unequal pickup leaves a residual.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">A telephone line can pick up neighbouring currents as readily as it carries speech. On the Boston–New York route, copper conductors and a complete metallic circuit helped engineers tackle distance and interference together.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Subtraction on the line</h3></div><div><p>Suppose the two conductors carry +1 and −1 mV and both acquire 5 mV of interference. Their new voltages are 6 and 4 mV. Subtract them and the original 2 mV difference survives. Unequal pickup leaves a residual.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-bell">Alexander Graham Bell →</a></div></div></div><div class="example" data-calculation="78"><div><h4>How much interference remains?</h4><p>The first conductor receives 5 mV of interference. The receiver subtracts the second conductor.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Pickup on second wire <b>5 mV</b></label><input id="variable" type="range" min="0" max="10" step="0.1" value="5"><div class="result"><output for="variable">0 mV residual</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Trace both conductors through the cable arrangement in US 244426. Determine how often each changes position relative to neighbouring circuits.</p>
+ <h4>Proposed verification</h4><p>Compare interference common to both conductors with the residual after subtraction. Quantify the effect of unequal coupling.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://muse.jhu.edu/pub/1/oa_edited_volume/chapter/848208" target="_blank" rel="noopener">Johns Hopkins University Press · October–December 1884, notes on the New York line ↗</a> <a href="https://patents.google.com/patent/US244426A/en" target="_blank" rel="noopener">US 244426 · Bell’s 1881 proposal for pairing the wires of telephone circuits ↗</a> <a href="https://www.telephonecollectors.info/index.php/browse/document-repository/catalogs-manuals/bell-system-we/history-books-1/11178-att-events-in-telephone-history-1974-ocr-r/file#page=37" target="_blank" rel="noopener">AT&amp;T · Events in Telephone History, 1974, entries for 1883 and 1884 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why a telephone needs a return path</h2><p>In an earth-return circuit a single long wire carries the outgoing current and the ground completes the loop. A metallic circuit provides a second wire. If both wires encounter much the same disturbance, a receiver connected between them responds to much less of it.</p>
         <p>Imagine an unwanted voltage added equally to both terminals. Their difference remains unchanged. Unequal exposure leaves a residual buzz. Twisting conductors or periodically exchanging their positions helps to equalize the exposure along a route.</p>
         <h3>Historical context</h3><p>Emile Berliner supervised the New York end during the 27 March 1884 test. After about ninety minutes a cable failed at a river crossing. The telephone company’s chronology places the opening of commercial service on 4 September.</p>
@@ -102,5 +116,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

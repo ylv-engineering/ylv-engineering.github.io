@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1898 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Columbia Graphophone Grand GG</h1><p class="basis">Model listing · 1898</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Thomas Macdonald’s design played five-inch-diameter Grand cylinders. The reference describes a 4½-inch mandrel and a 56-inch horn. It lists $300 initially, then $150.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a wider cylinder give each vibration more surface to occupy?</p><p>A large cylinder offers more surface travel per turn for the groove.</p></div>
     <div><h2>Drawback</h2><p>Its size also sets a minimum size for the support. How much smaller could the machine around it become?</p></div>
     <a class="under" href="../stories/home-grand.html">Compare · 1899 · Columbia Home Grand HG →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="grand-gg" data-study="58" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Columbia Graphophone Grand GG</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Diameter</button><button type="button" aria-pressed="false"><span>02</span>Velocity</button><button type="button" aria-pressed="false"><span>03</span>Horn</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Diameter.</b> The Grand mandrel carries a larger cylinder.</li><li><b>Velocity.</b> A wider circumference moves more material under the point per revolution.</li><li><b>Horn.</b> A large horn couples that vibration to the room and needs its own space.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why go larger?</h3></div><div><p>At equal angular speed a larger cylinder passes more material under the tip per second. A 50% radius increase gives a 50% longer wavelength at the same pitch. It leaves the number of revolutions per minute unchanged.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Thomas Macdonald’s design played five-inch-diameter Grand cylinders. The reference describes a 4½-inch mandrel and a 56-inch horn. It lists $300 initially, then $150.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why go larger?</h3></div><div><p>At equal angular speed a larger cylinder passes more material under the tip per second. A 50% radius increase gives a 50% longer wavelength at the same pitch. It leaves the number of revolutions per minute unchanged.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="58"><div><h4>How fast does the surface pass?</h4><p>Surface speed = 2π × radius × rpm / 60. Assume 60 rpm and a 1 kHz tone.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Radius <b>70 mm</b></label><input id="variable" type="range" min="20" max="150" step="5" value="70"><div class="result"><output for="variable">439.823 mm/s · 439.823 µm per cycle</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Measure mandrel diameter and horn throat separately. A larger carrier and a different acoustic outlet change distinct parts of the system.</p>
+ <h4>Proposed verification</h4><p>Compare surface speeds at equal rpm before comparing projection at a fixed listening position.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/BOOKSHELF-ARH/Radio-Programming/Encyclopedia-of-Recorded-Sound-in-the-United-States-Marco.pdf#page=180" target="_blank" rel="noopener">Columbia record players · Grand and Q models, p. 132 ↗</a> <a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" target="_blank" rel="noopener">History of the Cylinder Phonograph ↗</a> <a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1898-12/phonoscope13hunt-1898-12.pdf#page=20" target="_blank" rel="noopener">The Phonoscope · December 1898, p. 20 ↗</a> <a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1899-07/phonoscope13hunt-1899-07.pdf#page=16" target="_blank" rel="noopener">The Phonoscope · July 1899, p. 16 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>The horn had its own price</h2><p>F. M. Prescott advertised the Grand in December 1898 at $300 with a recorder, reproducer, shaving knife and oak cabinet. The same page prices a 56-inch brass horn at $10, a horn stand at $1.50 and a case for twelve records at $7.50.</p>
         <p>The separate lines complicate the word complete. A buyer reading only the headline might imagine every pictured accessory included. The price list exposes the choices. It also gives $5 for a record and $2.50 for a blank. An operator planning to make recordings had a different shopping list from a listener.</p>
         <h3>Historical context</h3><p>The larger diameter increased the distance passing the stylus in each turn. A household adopting the format also needed compatible records.</p>
@@ -109,5 +123,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

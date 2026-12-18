@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1926 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Film sound</p>
     <h1>Vitaphone and Don Juan</h1><p class="basis">Premiere · August</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A large disc turning at 33⅓ rpm carried the score and effects for a reel of Don Juan. Projector and turntable had to share a time base.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Give a theatre a continuous orchestral score through a reel change interval.</p></div>
     <div><h2>Drawback</h2><p>A broken film splice or a skipped groove shifts every subsequent cue until the operator realigns the two carriers.</p></div>
     <a class="under" href="../stories/kinetophone-1913.html">Compare · 1913 · Edison’s projecting Kinetophone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="vitaphone" data-study="112" data-kind="sync" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Vitaphone and Don Juan</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Marks</button><button type="button" aria-pressed="false"><span>02</span>Lock</button><button type="button" aria-pressed="false"><span>03</span>Slip</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Marks.</b> Line up the picture and the start of the groove.</li><li><b>Lock.</b> Coupled drives preserve the intended speed ratio.</li><li><b>Slip.</b> A simulated needle skip changes the offset even though both speeds remain right.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Picture progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Sound progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Keeping the start mark</h3></div><div><p>At 24 frames per second, a two-frame error is about 83 ms. Equal motor speeds keep that offset constant. A skipped groove adds a different error in one jump, equal to the duration of a record turn.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A large disc turning at 33⅓ rpm carried the score and effects for a reel of Don Juan. Projector and turntable had to share a time base.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Keeping the start mark</h3></div><div><p>At 24 frames per second, a two-frame error is about 83 ms. Equal motor speeds keep that offset constant. A skipped groove adds a different error in one jump, equal to the duration of a record turn.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="112"><div><h4>How quickly does sync drift?</h4><p>After one minute the offset equals 60 s × the fractional speed error.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Speed mismatch <b>1 %</b></label><input id="variable" type="range" min="0" max="3" step="0.05" value="1"><div class="result"><output for="variable">0.6 s · 14.4 frames at 24 fps</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the disc speed, projector ratio and starting marks for the release print. Check the duration of one complete side.</p>
+ <h4>Proposed verification</h4><p>Compare the sound displacement of one skipped turn with the corresponding number of picture frames.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/Archive-Talking-Machine/20s/Talking-Machine-1926-08.pdf#page=156" target="_blank" rel="noopener">THE TALKING MACHINE WORLD — August 15, 1926 ↗</a> <a href="https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf" target="_blank" rel="noopener">Library of Congress · Recorded sound timeline ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How can a disc last a whole reel?</h2><p>The operator lines up a frame and places the pickup at a specified start. Linked operation keeps the disc and film advancing at their intended ratio. The timing depends on both starting position and rate.</p>
         <p>At 33⅓ rpm one revolution lasts 1.8 seconds. Jumping a single groove can therefore move a sound nearly two seconds away from its picture even if both motors run perfectly.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

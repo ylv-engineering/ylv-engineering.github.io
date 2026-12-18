@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1939 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Speech synthesis</p>
     <h1>Homer Dudley’s Vocoder</h1><p class="basis">Bell Laboratories publication</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A vowel can stay recognizable even if a different source supplies its buzz. Dudley used that separation between excitation and vocal tract to analyse and rebuild speech.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Describe the changing shape of speech with slowly varying controls that could take less transmission bandwidth.</p></div>
     <div><h2>Drawback</h2><p>Coarse bands blur fine resonances. A mistaken decision between buzz and noise can make a consonant hard to identify.</p></div>
     <a class="under" href="../stories/reeves-pcm.html">Compare · 1937 · Alec Reeves and pulse-code modulation →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="dudley-vocoder" data-study="154" data-kind="signal" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Homer Dudley’s Vocoder</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Analyse</button><button type="button" aria-pressed="false"><span>02</span>Control</button><button type="button" aria-pressed="false"><span>03</span>Rebuild</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Analyse.</b> Three frequency measurements analyse an illustrative test signal. This silent model uses three tones in place of speech.</li><li><b>Control.</b> The blue, gold and red bars follow the levels in the low, middle and high bands. The original phase is discarded.</li><li><b>Rebuild.</b> New oscillations weighted by those levels add to form the reconstructed waveform.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>What the bars retain</h3></div><div><p>The demonstration measures three known test frequencies over a sliding window. For each band it combines sine and cosine projections as √(I² + Q²). Newly phased oscillators receive those amplitudes. Compare peaks in the two traces. The changing spectral balance can survive while individual peaks move. A speech instrument also needs a suitable excitation source.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A vowel can stay recognizable even if a different source supplies its buzz. Dudley used that separation between excitation and vocal tract to analyse and rebuild speech.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>What the bars retain</h3></div><div><p>The demonstration measures three known test frequencies over a sliding window. For each band it combines sine and cosine projections as √(I² + Q²). Newly phased oscillators receive those amplitudes. Compare peaks in the two traces. The changing spectral balance can survive while individual peaks move. A speech instrument also needs a suitable excitation source.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="154"><div><h4>How many cycles enter one analysis window?</h4><p>For a 200 Hz tone, cycles = 200 × duration in seconds. A longer window averages across more of a changing syllable.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Window length <b>25 ms</b></label><input id="variable" type="range" min="5" max="100" step="5" value="25"><div class="result"><output for="variable">5 cycles</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the original analysis channels, envelope smoothing and excitation controls. The demonstration uses three known tones.</p>
+ <h4>Proposed verification</h4><p>Compare the changing band amplitudes before and after synthesis. Evaluate the timing and phase information lost by the analysis.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/30s/Bell-Laboratories-Record-1939-12.pdf#page=26" target="_blank" rel="noopener">Homer Dudley · The Vocoder · Bell Laboratories Record, December 1939 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What can survive when the waveform is discarded?</h2><p>Divide the signal among filters covering different frequency bands. Measure how the energy in each band rises and falls. For a sustained vowel a few bands stay strong. A hiss puts much of its energy higher.</p>
         <p>At the receiver a periodic source or noise feeds a matching set of filters. Each band is turned up or down according to the transmitted controls. Summing their outputs reconstructs an approximation of the speech.</p>
 
@@ -94,5 +108,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1900 &nbsp; / &nbsp; France &nbsp; / &nbsp; Magnetic recording</p>
     <h1>Poulsen’s Telegraphone in Paris</h1><p class="basis">Paris exhibition</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Poulsen took magnetic recording from the workshop to the Paris exhibition. A visitor could hear a voice retrieved from apparently unchanged steel.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep a telephone message without cutting a fragile surface or fitting a new blank for the next caller.</p></div>
     <div><h2>Drawback</h2><p>The wire returns very little electrical energy. Listening through an earpiece is easier than filling a room.</p></div>
     <a class="under" href="../stories/poulsen.html">Compare · 1898 · Poulsen magnetic wire apparatus →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="paris-wire" data-study="81" data-kind="reel" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Poulsen’s Telegraphone in Paris</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Speak</button><button type="button" aria-pressed="false"><span>02</span>Magnetize</button><button type="button" aria-pressed="false"><span>03</span>Induce</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Speak.</b> The voice controls current in a coil.</li><li><b>Magnetize.</b> A moving wire preserves a succession of fields.</li><li><b>Induce.</b> Move the pattern past a coil again. A changing flux induces the listening signal.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Two passes over wire</h3></div><div><p>The writing head changes magnetization along the wire. The reading head responds to the change of flux as the pattern passes. Doubling speed doubles the reproduced frequency and can change output level as well.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-smith">Oberlin Smith →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">Poulsen took magnetic recording from the workshop to the Paris exhibition. A visitor could hear a voice retrieved from apparently unchanged steel.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Two passes over wire</h3></div><div><p>The writing head changes magnetization along the wire. The reading head responds to the change of flux as the pattern passes. Doubling speed doubles the reproduced frequency and can change output level as well.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-smith">Oberlin Smith →</a></div></div></div><div class="example" data-calculation="81"><div><h4>How much material carries a cycle?</h4><p>Wavelength = speed / frequency. The test frequency is 5 kHz.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Carrier speed <b>500 mm/s</b></label><input id="variable" type="range" min="100" max="1000" step="10" value="500"><div class="result"><output for="variable">100 µm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Record wire dimensions, head position and transport arrangement from the exhibition evidence. Distinguish subsequent production versions.</p>
+ <h4>Proposed verification</h4><p>Align a test pattern with shaft position. Check how a change in relative speed affects both the interval and level of reproduced pulses.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.nature.com/articles/064183a0" target="_blank" rel="noopener">Nature · The Telegraphone, 1901 ↗</a> <a href="https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/" target="_blank" rel="noopener">1898: Poulsen records voice on magnetic wire ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How can a smooth wire remember a voice?</h2><p>Pass a varying telephone current through a coil on an iron core. The field near its tip follows the voice. Relative motion between that tip and the steel leaves a sequence of magnetized regions.</p>
         <p>Connect the winding to a receiver for the return pass. A rapid change of flux induces a larger voltage than a slow one. Stop halfway and the stored message stays put while the voltage falls away.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

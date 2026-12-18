@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1895 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Edison Type M listening set</h1><p class="basis">Museum object · circa 1895</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-18">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-18">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The Science Museum groups its Type M phonograph with listening devices and spare parts under accession 1971-457.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a listener hear a weak cylinder more clearly?</p><p>A set of listening accessories let the owner direct a faint sound to the ear.</p></div>
     <div><h2>Drawback</h2><p>Tubes tie listeners to the machine. Compare a disc outfit supplied with both tubes and a horn.</p></div>
     <a class="under" href="../stories/berliner-listening-set.html">Compare · 1893 · Berliner hand-driven listening set →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="type-m" data-study="41" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison Type M listening set</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Power</button><button type="button" aria-pressed="false"><span>02</span>Drive</button><button type="button" aria-pressed="false"><span>03</span>Listen</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Power.</b> The electrical supply turns a motor.</li><li><b>Drive.</b> A rotating shaft brings the cylinder beneath a mechanical reproducer.</li><li><b>Listen.</b> Follow the pickup to the listening tube. Motor power alone does not amplify the signal.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Motor and load</h3></div><div><p>A battery motor draws more current as the load rises. Shaft speed depends on both supply voltage and resisting torque. Listen through a tube and the sound box sees a different acoustic load than it would with a horn.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The Science Museum groups its Type M phonograph with listening devices and spare parts under accession 1971-457.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Motor and load</h3></div><div><p>A battery motor draws more current as the load rises. Shaft speed depends on both supply voltage and resisting torque. Listen through a tube and the sound box sees a different acoustic load than it would with a horn.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="41"><div><h4>How does a 200 Hz note change?</h4><p>Pitch follows speed. Duration varies inversely. The original phrase lasts 10 s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Replay speed <b>125 % of original</b></label><input id="variable" type="range" min="50" max="200" step="5" value="125"><div class="result"><output for="variable">250 Hz · 8 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the motor supply, drive ratio, arm and listening attachment on the same model.</p>
+ <h4>Proposed verification</h4><p>Measure steady speed under two mechanical loads. Keep the electrical input and the acoustic load as separate observations.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co117124/phonograph-type-m-with-listening-devices-c-1895-phonographs" target="_blank" rel="noopener">Phonograph Type M with listening devices, c 1895. ↗</a> <a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1899-07/phonoscope13hunt-1899-07.pdf#page=4" target="_blank" rel="noopener">The Phonoscope · July 1899, p. 4 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>The equipment beyond the motor</h2><p>The museum record groups the machine with its listening devices and spares. There is a practical reason to keep that association. A turning cylinder does not explain whether an operator expected to address a room, supply a private listener or transcribe words at a desk.</p>
         <p>Compare the forked tubes in the illustration with the dealer display of horns, stands and carrying cases. Neither establishes the original contents of this particular Type M set. Together they show how a small group of detachable fittings could change the working arrangement without changing the machine’s name.</p>
         <h3>Historical context</h3><p>A working outfit included more than the motor and carriage. The multipart museum inventory identifies fittings that owners might later separate.</p>
@@ -122,5 +136,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

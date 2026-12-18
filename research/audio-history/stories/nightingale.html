@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1924 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Microphone</p>
     <h1>The Marconi–Sykes microphone outdoors</h1><p class="basis">Nightingale broadcasts</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The BBC’s garden broadcasts paired Beatrice Harrison’s cello with birdsong. A microphone usually associated with studio work had to operate outside.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Detect a quiet, unpredictable outdoor source while keeping the musician intelligible.</p></div>
     <div><h2>Drawback</h2><p>The same sensitivity captures insects, wind and other nearby sounds. More gain cannot separate them.</p></div>
     <a class="under" href="../stories/magnavox-park.html">Compare · 1915 · Jensen and Pridham’s outdoor loudspeaker →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="nightingale" data-study="108" data-kind="route" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · The Marconi–Sykes microphone outdoors</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Bird</button><button type="button" aria-pressed="false"><span>02</span>Distance</button><button type="button" aria-pressed="false"><span>03</span>Relay</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Bird.</b> The outdoor microphone receives a nearby performance.</li><li><b>Distance.</b> A more distant source reaches the same microphone at a lower level.</li><li><b>Relay.</b> The line carries the mixture. Moving the microphone changes the balance before transmission.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Equal mix<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Distance weighted mix<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Two sources, one microphone</h3></div><div><p>For equal compact sources in an open field, direct pressure falls roughly as 1/distance. Moving twice as far from one source reduces its pressure by about 6 dB. The two coloured paths illustrate how a microphone move can favour either contributor. The positions are illustrative.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The BBC’s garden broadcasts paired Beatrice Harrison’s cello with birdsong. A microphone usually associated with studio work had to operate outside.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Two sources, one microphone</h3></div><div><p>For equal compact sources in an open field, direct pressure falls roughly as 1/distance. Moving twice as far from one source reduces its pressure by about 6 dB. The two coloured paths illustrate how a microphone move can favour either contributor. The positions are illustrative.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="108"><div><h4>What changes in an open field?</h4><p>For a compact source, direct pressure falls as 1 / distance. Compare with 1 m.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Source distance <b>2 m</b></label><input id="variable" type="range" min="0.5" max="6" step="0.1" value="2"><div class="result"><output for="variable">-6.021 dB</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Use the documented microphone type and outdoor arrangement. Source positions here illustrate balance and are independent of the original distances.</p>
+ <h4>Proposed verification</h4><p>Compare the two contributions at equal distance and after a measured move. Check the direct-field estimate against reflections and source direction.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co8355868/marconi-sykes-magnetophone-microphone-microphone" target="_blank" rel="noopener">Marconi-Sykes Magnetophone microphone ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How do you pick up a bird beside a cello?</h2><p>A moving conductor in a magnetic field develops a voltage. Attach the conductor to a diaphragm and sound supplies that motion. This reverses the energy conversion in a moving-coil loudspeaker.</p>
         <p>Place the microphone closer to the cello and the player gains level relative to the garden. Move it away and the balance shifts towards the surrounding space. There is no separate channel for the bird.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

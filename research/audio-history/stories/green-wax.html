@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1884 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>A green wax disc on brass</h1><p class="basis">Probably 1884 · range 1883–85</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-26">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-26">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>In a shallow brass tray, a ring of green wax carries a spiral recording. Its surface is opaque. A reader can recover sound by measuring how the floor of the groove rises and falls.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a shallow wax coating on a rigid disc preserve speech?</p><p>Wax on a rigid support could hold fine changes in groove depth.</p></div>
     <div><h2>Drawback</h2><p>Recovering words still depends on resolving those changes. Try following Bell’s numbers on another disc.</p></div>
     <a class="under" href="../stories/bell-voice.html">Compare · 1885 · Bell’s voice on a wax disc →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="green-wax" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Where is the sound in a vertical cut?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Find the turn</button><button type="button" aria-pressed="false"><span>02</span>Follow</button><button type="button" aria-pressed="false"><span>03</span>Measure</button></div>
@@ -66,7 +68,19 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Find the turn.</b> The brass rim holds a layer of wax. The space between spiral turns is the feed pitch.</li><li><b>Follow.</b> Look along one groove. Its floor rises and falls much faster than the spiral moves inward.</li><li><b>Measure.</b> The red probe tracks height. The side profile exaggerates the variations a modern optical scan can read without touching the wax.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Groove depth<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Follower travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A slow slope and a fast ripple</h3></div><div><p>A tilted disc produces a height swing once per revolution. Speech adds much faster changes. Estimate the slow baseline over many adjacent samples before treating the remaining motion as recorded vibration.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><section class="sound-block"><h2>Listen to the optical transfer</h2>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A slow slope and a fast ripple</h3></div><div><p>A tilted disc produces a height swing once per revolution. Speech adds much faster changes. Estimate the slow baseline over many adjacent samples before treating the remaining motion as recorded vibration.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="79"><div><h4>How often does eccentricity disturb the pickup?</h4><p>A tilted or off-centre disc imposes one slow disturbance per turn. Compare that rate with a 200 Hz note.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Disc speed <b>60 rpm</b></label><input id="variable" type="range" min="30" max="150" step="1" value="60"><div class="result"><output for="variable">1 Hz · 200 note cycles per turn</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Locate the brass support and surviving wax layer. Determine the vertical reference plane without erasing the recorded relief.</p>
+ <h4>Proposed verification</h4><p>Compare baseline estimates over adjacent turns and preserve the raw height profile alongside the corrected trace.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://phonozoic.net/volta-discography.pdf" target="_blank" rel="noopener">Patrick Feaster · A discography of Volta Laboratory recordings, 2015 ↗</a> <a href="https://irene.cornell7.net/volta-release.html" target="_blank" rel="noopener">IRENE · 2011 optical transfers, scan details and playback speeds ↗</a></div></div></div>
+ </details></div><section class="sound-block"><h2>Listen to the optical transfer</h2>
     <p class="provenance">Archival transfer. The animation is silent. The recording includes the effects of preservation and playback.</p>
     <p>Green wax on brass · vertical cut · Smithsonian, Berkeley Lab and Library of Congress · MP3 listening copy</p>
 
@@ -80,7 +94,7 @@
     <audio controls preload="none" src="../media/green-wax.mp3" aria-label="The green wax experiment · Volta Laboratory · Washington, DC · 287920"></audio>
     <p>Listen for changing patterns beneath the noise. The project lists a replay speed of 60 rpm. A close date and a speaker identification remain uncertain.</p>
   </div></div></section><div class="spread">
-      <div class="copy"><p class="lead">In a shallow brass tray, a ring of green wax carries a spiral recording. Its surface is opaque. A reader can recover sound by measuring how the floor of the groove rises and falls.</p>
+      <div class="copy">
         <h2>Reading a surface by height</h2><p>Move radially across the surface and the large repeated hollows tell you where the turns lie. Move along one hollow and a much finer variation appears at its bottom. It is that second profile that carries the vibration.</p>
         <p>The modern scan team reports a groove depth of about 135 micrometres and a signal amplitude around 35 micrometres. A scanner has to follow the large profile without mistaking the overall slope or wobble of the disc for the signal.</p>
         <h3>Historical context</h3><p>Feaster places the object in 1883–85, probably 1884. He connects the brass tray and colour to experiments described in Chichester Bell’s notes. The disc itself is about 270 mm across.</p>
@@ -107,5 +121,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

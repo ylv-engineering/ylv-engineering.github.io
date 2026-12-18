@@ -1,3 +1,4 @@
+import {portrait} from './portrait.js'
 // Units use the viewer's geometry, material and lighting conventions. Each
 // module faces the viewer, sits at y=0 and fits a four-unit-wide mounting.
 const tau=Math.PI*2,sin=t=>Math.sin(tau*t),cos=t=>Math.cos(tau*t)
@@ -79,38 +80,9 @@ export function library(api){
    for(let j=-3;j<=3;j++)box(g,0,.31,j*r*.21,1.74*r*Math.sqrt(1-(j*.21)**2),.05,.035,bronze)
    moves.push((t,a)=>plate.position.y=.235+.052*a)
   }
-  // A relief profile and a pinna distinguish a person from a transducer.
-  function ear(parent,x,y,size){
-   const g=group(parent,x,y,.36)
-   g.scale.setScalar(size)
-   const outline=[[0,-.83],[-.29,-.62],[-.38,-.2],[-.52,.34],[-.35,.8],[.13,.91],[.47,.61],[.47,.08],[.26,-.52],[0,-.83]]
-   wire(g,outline.map(([a,b])=>[a,b,0]),brass,.118)
-   wire(g,[[-.36,.21,.01],[-.12,.49,.04],[.17,.4,.07],[.13,.05,.08],[-.07,-.28,.09]],rim,.079)
-   ball(g,-.17,-.12,.04,.146,bronze)
-  }
-  if(kind!=='mouth'&&kind!=='listener')deck()
+  if(kind==='mouth'||kind==='listener')return portrait(api,root,kind==='mouth')
+  deck()
   switch(kind){
-   case 'mouth':{
-    const face=new T.Shape()
-    face.moveTo(-1.58,.18)
-    face.lineTo(-1.4,1.13)
-    face.bezierCurveTo(-2,1.95,-1.69,3.43,-.53,3.43)
-    face.bezierCurveTo(.36,3.43,.63,2.98,.61,2.41)
-    for(const [x,y] of [[.95,1.99],[.63,1.93],[.71,1.75],[.39,1.62],[.7,1.49],[.65,1.13],[.09,1.04],[.03,.18]])face.lineTo(x,y)
-    mesh(root,new T.ExtrudeGeometry(face,{depth:.34,bevelSize:.033,bevelThickness:.055,bevelSegments:3}),honey,0,0,-.15)
-    ball(root,.36,2.38,.24,.073,iron)
-    ear(root,-.93,1.97,.43)
-    const lip=ball(root,.65,1.48,.085,.118,bronze)
-    moves.push((t,a)=>lip.position.y=1.48+.063*a)
-    break
-   }
-   case 'listener':{
-    ear(root,.32,1.68,1.48)
-    const receiver=cyl(-1.08,1.62,0,.63,.5,iron,'x')
-    const film=solid(receiver,.61,.055,.31,rim)
-    moves.push((t,a)=>film.position.y=.31+.075*a)
-    break
-   }
    case 'sound':case 'horn':{
     const bell=kind==='horn'?horn():null
     if(!bell){

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1907 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Valve</p>
     <h1>De Forest’s grid Audion</h1><p class="basis">Patent application</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A wire grid sits between the heated source of electrons and the collecting plate. Small electrical changes close to the source can affect many passing electrons.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Let a small incoming voltage control a larger flow of current from a separate supply.</p></div>
     <div><h2>Drawback</h2><p>Grid bias and residual gas made early operation sensitive to adjustment. A large swing can drive a stage out of its useful range.</p></div>
     <a class="under" href="../stories/fleming-valve.html">Compare · 1904 · Fleming’s thermionic valve →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="audion-grid" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Where does the extra energy come from?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Heat</button><button type="button" aria-pressed="false"><span>02</span>Control</button><button type="button" aria-pressed="false"><span>03</span>Collect</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Heat.</b> The hot filament releases electrons. The moving dots represent individual charges travelling towards the positive plate.</li><li><b>Control.</b> A more negative grid repels more electrons. Watch the stream thin out at the mesh as the upper trace falls.</li><li><b>Collect.</b> The plate supply provides the energy. Compare the lower trace with the grid voltage. Near cutoff the current no longer follows the entire swing.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Grid voltage<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Plate current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>The supply pays for gain</h3></div><div><p>Transconductance measures the change in plate current per volt of grid change. A 0.1 V swing at 2 mA/V changes current by 0.2 mA. Through a 10 kΩ load that can produce a 2 V change, provided the valve stays in its working region.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A wire grid sits between the heated source of electrons and the collecting plate. Small electrical changes close to the source can affect many passing electrons.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>The supply pays for gain</h3></div><div><p>Transconductance measures the change in plate current per volt of grid change. A 0.1 V swing at 2 mA/V changes current by 0.2 mA. Through a 10 kΩ load that can produce a 2 V change, provided the valve stays in its working region.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="89"><div><h4>What appears across a 10 kΩ load?</h4><p>Voltage magnitude = current change × load resistance.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Current change <b>0.2 mA</b></label><input id="variable" type="range" min="0" max="1" step="0.01" value="0.2"><div class="result"><output for="variable">2 V</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the relative positions of filament, grid and plate for the specific Audion variant. The grid spacing is exaggerated.</p>
+ <h4>Proposed verification</h4><p>Compare grid bias and plate current using published curves. Locate the interval where a proportional approximation is reasonable.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://patents.google.com/patent/US879532A/en" target="_blank" rel="noopener">Space telegraphy. ↗</a> <a href="https://tubes.mit.edu/6S917/_static/2024/resources/saga_of_tube.pdf#page=63" target="_blank" rel="noopener">The Saga of the Vacuum Tube · The Audion ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What did a third electrode buy?</h2><p>Make the grid more negative relative to the filament and fewer electrons pass. Let it become less negative and plate current rises. A load in the plate circuit converts the changing flow into a voltage.</p>
         <p>The power supply provides the extra energy. Later amplifier stages could repeat this operation to drive a cutter or a loudspeaker. A receiver adjusted merely to detect a station need not deliver faithful amplification.</p>
 
@@ -107,5 +121,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1893 &nbsp; / &nbsp; France &nbsp; / &nbsp; Cylinder</p>
     <h1>Jumeau and Lioret talking doll</h1><p class="basis">Christmas market · 1893</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-1">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-1">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Doll maker Émile Jumeau enlisted clockmaker Henri Lioret. Lioret used a key-wound spring and a mouldable celluloid cylinder. It could carry speech or nursery music.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a doll complete a phrase without a child keeping time?</p><p>A key-wound spring let the doll finish a phrase after the child let go.</p></div>
     <div><h2>Drawback</h2><p>The mechanism still had to fit inside the body alongside a short cylinder. Compare the hand-cranked solution.</p></div>
     <a class="under" href="../stories/talking-doll.html">Compare · 1890 · Edison Talking Doll →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="jumeau" data-study="37" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Jumeau and Lioret talking doll</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Wind</button><button type="button" aria-pressed="false"><span>02</span>Release</button><button type="button" aria-pressed="false"><span>03</span>Regulate</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Wind.</b> A key winds the spring before the child hears anything.</li><li><b>Release.</b> Stored energy drives the celluloid carrier after the hand leaves.</li><li><b>Regulate.</b> A regulated drive can keep the words more even than direct hand turning.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Stored energy and speed</h3></div><div><p>A spring removes the immediate dependence on the child’s hand. Spring torque still falls as it unwinds. Compare the time for a turn near the beginning and end before assuming a constant pitch.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Doll maker Émile Jumeau enlisted clockmaker Henri Lioret. Lioret used a key-wound spring and a mouldable celluloid cylinder. It could carry speech or nursery music.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Stored energy and speed</h3></div><div><p>A spring removes the immediate dependence on the child’s hand. Spring torque still falls as it unwinds. Compare the time for a turn near the beginning and end before assuming a constant pitch.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="37"><div><h4>How does a 200 Hz note change?</h4><p>Pitch follows speed. Duration varies inversely. The original phrase lasts 10 s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Replay speed <b>125 % of original</b></label><input id="variable" type="range" min="50" max="200" step="5" value="125"><div class="result"><output for="variable">250 Hz · 8 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Check the spring barrel, regulator and cylinder dimensions against a Lioret example. The Edison trial transfers cannot identify its sound.</p>
+ <h4>Proposed verification</h4><p>Measure turn intervals early and late in the spring run. Separate the drive variation from irregularities in the carrier.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.bnf.fr/fr/bebe-jumeau-poupee-parlante-xixe-siecle" target="_blank" rel="noopener">Le « Bébé Jumeau », poupée parlante du XIXe siècle ↗</a> <a href="https://www.nps.gov/edis/learn/photosmultimedia/edison-talking-doll-recordings-1888-1890.htm" target="_blank" rel="noopener">Edison Talking Doll Recordings, 1888-1890 - Thomas Edison National Historical Park (U.S. National Park Service) ↗</a> <a href="https://www.nps.gov/edis/learn/photosmultimedia/twinkle-twinkle-little-star-edison-talking-doll-cylinder-brown-wax-tenhp-collection.htm" target="_blank" rel="noopener">Talking doll · EDIS 1263 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>The clockmaker inside the doll</h2><p>The French doll had to leave the workshop in time for Christmas. Lioret’s clockmaking experience offered an answer to uneven hand motion. The child could wind a spring first and let the mechanism turn the cylinder during the recitation.</p>
         <p>The BnF describes a French recording in which the doll addresses its mother and looks forward to a puppet show. Another cylinder could give it a nursery tune. That repertoire makes sense of the decision to mould copies. The American comparison below uses a crank and a different carrier. Its voice belongs to Edison’s experiments, not to Jumeau.</p>
         <h3>Historical context</h3><p>Compare the winding key and moulded carrier with Edison’s hand-cranked wax doll. Materials choice affected both durability and the ability to duplicate the same performance.</p>
@@ -134,5 +148,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

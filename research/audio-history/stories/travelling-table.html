@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1886 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>Tainter moving-turntable graphophone</h1><p class="basis">Surviving duplicate · patent in 1888</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A seven-inch horizontal table turns and travels sideways under an arm. Together these motions trace a spiral of about 150 grooves per inch.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could the disc itself supply both motions needed for a spiral?</p><p>Feeding the table sideways lets the head stay in place as it traces a spiral.</p></div>
     <div><h2>Drawback</h2><p>The drive now has to move the whole rotating platform. Compare the upright disc supports.</p></div>
     <a class="under" href="../stories/upright-graphophones.html">Compare · 1884 · Volta experimental disc graphophones →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="travelling-table" data-study="21" data-kind="disc" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Tainter moving-turntable graphophone</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Table</button><button type="button" aria-pressed="false"><span>02</span>Slide</button><button type="button" aria-pressed="false"><span>03</span>Spiral</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Table.</b> Follow the centre spindle as the plate turns.</li><li><b>Slide.</b> The entire table moves sideways under a stationary support.</li><li><b>Spiral.</b> The distance from point to spindle falls on every turn. The path is a spiral.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>The radius is relative</h3></div><div><p>Move the table 0.25 mm during each turn under a fixed cutter. After 40 turns the radius changes by 10 mm. A moving cutter can make the same spiral if the relative displacement is identical.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">A seven-inch horizontal table turns and travels sideways under an arm. Together these motions trace a spiral of about 150 grooves per inch.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>The radius is relative</h3></div><div><p>Move the table 0.25 mm during each turn under a fixed cutter. After 40 turns the radius changes by 10 mm. A moving cutter can make the same spiral if the relative displacement is identical.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><div class="example" data-calculation="21"><div><h4>How much time fits?</h4><p>Seconds = 60 × turns / rpm. Use a constant 120 rpm and ignore the lead-in.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Turns available <b>100 turns</b></label><input id="variable" type="range" min="10" max="500" step="5" value="100"><div class="result"><output for="variable">50 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Read the screw travel and table guides from the patent drawings. Determine which parts move relative to the bed.</p>
+ <h4>Proposed verification</h4><p>Mark the centre at successive turns. Fit the radial change per turn and check whether the last groove clears the hub.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" target="_blank" rel="noopener">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>A spiral without a swinging arm</h2><p>The seven-inch table turns while sliding sideways. The point can therefore stay in one lateral position on the frame and still approach a different radius on each revolution. At 150 turns per inch, the feed shifts the contact by about 0.17 millimetres per turn.</p>
         <p>Two kinds of motion are easy to confuse in the drawings. The slow feed makes room for the next turn of the spiral. The much faster vibration carries the recorded sound. Measuring the feed tells us how closely the turns are packed. It cannot establish whether the recording vibration is lateral or vertical.</p>
         <h3>Historical context</h3><p>The surviving machine duplicated one taken to Europe. Tainter received US 385886 on 10 July 1888. The date of the physical apparatus precedes the patent.</p>
@@ -106,5 +120,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

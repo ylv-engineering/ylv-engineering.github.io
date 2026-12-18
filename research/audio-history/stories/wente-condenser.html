@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1916 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Microphone</p>
     <h1>Wente’s condenser transmitter</h1><p class="basis">Patent filing · 20 December</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Edward Wente used a thin tensioned diaphragm as one plate of a capacitor. The second plate stays still.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Measure speech over a wider frequency range without relying on rubbing or shifting carbon contacts.</p></div>
     <div><h2>Drawback</h2><p>The capsule needs an electrical charge and a very high impedance input. Stray capacitance can steal signal.</p></div>
     <a class="under" href="../stories/carbon-button.html">Compare · 1878 · Edison’s carbon-button transmitter →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="wente-condenser" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">What moves in a condenser capsule?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Pressure</button><button type="button" aria-pressed="false"><span>02</span>Gap</button><button type="button" aria-pressed="false"><span>03</span>Voltage</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Pressure.</b> Air pushes the flexible silver membrane towards the brass backplate. Only the centre bows. The rim stays clamped.</li><li><b>Gap.</b> Watch the short red line between the plates. A smaller separation increases capacitance.</li><li><b>Voltage.</b> The meter shows capacitance. At nearly constant charge the voltage moves in the opposite direction. A nearby high-impedance amplifier senses that change.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Gap width<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Capacitance<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A gap measured electrically</h3></div><div><p>For parallel plates C ≈ εA/d. A 10% smaller gap increases capacitance by about 11%. At nearly fixed charge the voltage falls by 10%. A cable adds capacitance that can dilute the voltage change.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Edward Wente used a thin tensioned diaphragm as one plate of a capacitor. The second plate stays still.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A gap measured electrically</h3></div><div><p>For parallel plates C ≈ εA/d. A 10% smaller gap increases capacitance by about 11%. At nearly fixed charge the voltage falls by 10%. A cable adds capacitance that can dilute the voltage change.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="100"><div><h4>Capacitance from the cable</h4><p>A 50 pF capsule shares a fixed charge change with the cable. Voltage ratio = 50 / (50 + cable capacitance).</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Cable capacitance <b>50 pF</b></label><input id="variable" type="range" min="0" max="250" step="5" value="50"><div class="result"><output for="variable">50% of unloaded voltage</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>US 1333744 discusses control of diaphragm resonance. Measure diaphragm tension, spacing, backplate geometry and cable capacitance separately.</p>
+ <h4>Proposed verification</h4><p>Compare measured capacitance with the parallel-plate estimate and identify the effect of stray capacitance.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://patents.google.com/patent/US1333744" target="_blank" rel="noopener">Telephone-transmitter ↗</a> <a href="https://www.shure.com/en-US/insights/the-history-of-condenser-microphones-and-artifacts-from-the-shure-archives" target="_blank" rel="noopener">The History of Condenser Microphones and Artifacts from the Shure Archives - Shure USA ↗</a> <a href="https://patents.google.com/patent/US1333744A/en" target="_blank" rel="noopener">Wente · Condenser telephone transmitter ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Can a microphone work without touching contacts?</h2><p>For a simple air gap the capacitance is proportional to plate area divided by separation. As sound presses the diaphragm closer, capacitance rises. If charge changes little over a cycle, the voltage falls.</p>
         <p>A high resistance lets the charge adjust slowly. A nearby amplifier then senses the tiny rapid voltage changes without discharging the capsule. Air trapped behind the diaphragm also damps its motion.</p>
 
@@ -108,5 +122,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

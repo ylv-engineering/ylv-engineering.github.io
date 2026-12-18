@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1917 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Recording</p>
     <h1>Victor’s acoustic jazz session</h1><p class="basis">New York · 26 February</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Victor recorded the Original Dixieland Jazz Band’s Livery Stable Blues in New York. Its instrumentation makes an acoustic balance problem unusually easy to picture.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Fit an ensemble with sharply different volumes onto a single acoustic master.</p></div>
     <div><h2>Drawback</h2><p>Once the parts meet at the diaphragm, an engineer cannot lower one loud instrument independently on replay.</p></div>
     <a class="under" href="../stories/internal-horn.html">Compare · 1906 · Victor’s internal-horn Victrola →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="livery-stable" data-study="101" data-kind="horn" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Victor’s acoustic jazz session</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Balance</button><button type="button" aria-pressed="false"><span>02</span>Collect</button><button type="button" aria-pressed="false"><span>03</span>Cut</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Balance.</b> Place the louder players farther from the mouth.</li><li><b>Collect.</b> Sound travels from the broad opening toward the small diaphragm.</li><li><b>Cut.</b> Their combined pressure drives one cutter. Individual parts cannot be adjusted later.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Input vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Outlet vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Mixing before electricity</h3></div><div><p>In a free field, halving the distance to a compact source roughly doubles its direct pressure at the horn. Moving one player changes the recorded balance before cutting. Moving the whole group also changes the proportion of room reflections.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Victor recorded the Original Dixieland Jazz Band’s Livery Stable Blues in New York. Its instrumentation makes an acoustic balance problem unusually easy to picture.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Mixing before electricity</h3></div><div><p>In a free field, halving the distance to a compact source roughly doubles its direct pressure at the horn. Moving one player changes the recorded balance before cutting. Moving the whole group also changes the proportion of room reflections.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="101"><div><h4>What changes in an open field?</h4><p>For a compact source, direct pressure falls as 1 / distance. Compare with 1 m.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Source distance <b>2 m</b></label><input id="variable" type="range" min="0.5" max="6" step="0.1" value="2"><div class="result"><output for="variable">-6.021 dB</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Recover performer positions and horn orientation from session evidence. The sound path represents an ensemble balance experiment.</p>
+ <h4>Proposed verification</h4><p>Compare the ratios of two source pressures as one position changes. Document room reflections separately.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/item/jukebox-186254/" target="_blank" rel="noopener">Livery stable blues ↗</a> <a href="https://www.loc.gov/collections/national-jukebox/articles-and-essays/acoustical-recording/" target="_blank" rel="noopener">Library of Congress · Acoustical recording ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Who mixed the instruments before a mixing desk?</h2><p>Cornet, clarinet, trombone, piano and percussion deliver different amounts of energy to a recording horn. Moving one musician changes the proportion of that instrument in the combined pressure at the throat.</p>
         <p>The diaphragm and cutter must respond to the sum. A transient that drives the cutter too far compromises everything sounding at that instant. Electrical microphones would later loosen the link between placement and available cutting power.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

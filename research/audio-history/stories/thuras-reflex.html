@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1930 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Loudspeaker</p>
     <h1>Thuras’s vented loudspeaker enclosure</h1><p class="basis">Bell Laboratories patent filing</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The back of a cone pushes when its front pulls. A carefully sized cabinet opening gives that rear radiation a different timing at low frequencies.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Extend low-frequency output from a given cone without an enormous open baffle.</p></div>
     <div><h2>Drawback</h2><p>Below the tuning region bass falls rapidly and cone excursion can become excessive. A narrow port can also make wind noise.</p></div>
     <a class="under" href="../stories/rice-kellogg.html">Compare · 1925 · Rice and Kellogg’s cone loudspeaker →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="thuras-reflex" data-study="160" data-kind="vent" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Thuras’s vented loudspeaker enclosure</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Above</button><button type="button" aria-pressed="false"><span>02</span>Tuning</button><button type="button" aria-pressed="false"><span>03</span>Below</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Above.</b> Above tuning the cone provides most of the motion.</li><li><b>Tuning.</b> Near resonance the air in the port moves strongly while the cone moves less.</li><li><b>Below.</b> Below tuning the port and cone outputs increasingly oppose one another.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Cone motion<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Vent airflow<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Air as a moving mass</h3></div><div><p>The vent air moves against the spring of the enclosed air. In a simple Helmholtz model resonance varies as √(S/(V L)), with vent area S, cabinet volume V and effective vent length L. Doubling volume lowers the tuning frequency by a factor of √2.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The back of a cone pushes when its front pulls. A carefully sized cabinet opening gives that rear radiation a different timing at low frequencies.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Air as a moving mass</h3></div><div><p>The vent air moves against the spring of the enclosed air. In a simple Helmholtz model resonance varies as √(S/(V L)), with vent area S, cabinet volume V and effective vent length L. Doubling volume lowers the tuning frequency by a factor of √2.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="160"><div><h4>Cabinet volume and tuning</h4><p>At fixed vent geometry, tuning varies as 1 / √volume. Use 50 Hz at 40 L as the reference.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Net air volume <b>40 L</b></label><input id="variable" type="range" min="5" max="100" step="1" value="40"><div class="result"><output for="variable">50 Hz</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>US 1869178 describes the air mass in the passage and stiffness of enclosed air. Measure internal free volume, passage area and end geometry.</p>
+ <h4>Proposed verification</h4><p>Compare the calculated tuning with the frequency of minimum cone travel and maximum port contribution. Account for effective length.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://patents.google.com/patent/US1869178A/en" target="_blank" rel="noopener">Albert L. Thuras · US 1,869,178 · Sound translating device ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why does a hole have a tuning frequency?</h2><p>Air trapped inside the box acts like a spring. Air in the vent moves roughly as a plug with mass. Together they form a resonator. Lengthening the passage adds moving mass and lowers its resonant frequency.</p>
         <p>Near tuning, the port carries much of the useful output while the cone moves relatively little. Far below tuning the two outputs increasingly oppose each other. The cone loses much of the restoring load supplied by a sealed cabinet.</p>
 
@@ -94,5 +108,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

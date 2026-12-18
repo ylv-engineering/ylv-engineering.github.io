@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1895 &nbsp; / &nbsp; USA &nbsp; / &nbsp; System</p>
     <h1>Dickson experimental sound film</h1><p class="basis">Filmed between September 1894 and April 1895</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Film frame ↓</a><a class="under" href="#film-clip">Film ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Film frame ↓</a><a class="under" href="#film-clip">Film ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>In the Black Maria studio a violinist leans into a large recording horn as two men dance. William Heise operated the camera. The phonograph itself sits outside the frame.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could the sound of a performance travel with its moving image?</p><p>Recording the violin and filming the dancers gave later listeners a way to connect gesture and sound.</p></div>
     <div><h2>Drawback</h2><p>Separate carriers can drift apart. How could a cabinet present both to one viewer?</p></div>
     <a class="under" href="../stories/kinetophone.html">Compare · 1895 · Edison Kinetophone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="dickson" data-study="39" data-kind="sync" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Dickson experimental sound film</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Camera</button><button type="button" aria-pressed="false"><span>02</span>Horn</button><button type="button" aria-pressed="false"><span>03</span>Drift</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Camera.</b> A photographed gesture and a note start together.</li><li><b>Horn.</b> Two separate drives advance film and sound.</li><li><b>Drift.</b> A small illustrative speed error accumulates. Compare the restored excerpt below.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Picture progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Sound progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>The bow as a clock</h3></div><div><p>Choose a visible change in bow direction and compare its timing with the recorded attack. A fixed offset can be corrected once. An offset that grows through the performance points to a speed mismatch.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">In the Black Maria studio a violinist leans into a large recording horn as two men dance. William Heise operated the camera. The phonograph itself sits outside the frame.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>The bow as a clock</h3></div><div><p>Choose a visible change in bow direction and compare its timing with the recorded attack. A fixed offset can be corrected once. An offset that grows through the performance points to a speed mismatch.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="39"><div><h4>How quickly does sync drift?</h4><p>After one minute the offset equals 60 s × the fractional speed error.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Speed mismatch <b>1 %</b></label><input id="variable" type="range" min="0" max="3" step="0.05" value="1"><div class="result"><output for="variable">0.6 s · 14.4 frames at 24 fps</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Document camera speed, cylinder transfer rate and the later synchronization separately. Preserve the original time references.</p>
+ <h4>Proposed verification</h4><p>Measure image-to-audio offset near the beginning and end. A change between them estimates relative drift.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/item/00694117" target="_blank" rel="noopener">[Dickson experimental sound film] ↗</a> <a href="https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00016765/00016765.mp4" target="_blank" rel="noopener">Dickson film · Library of Congress synchronized presentation (MP4, 113 MB) ↗</a> <a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/early-edison-experiments-with-sight-and-sound/" target="_blank" rel="noopener">Edison’s experiments with sight and sound ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Two machines, one performance</h2><p>Watch the distance between the violin and the mouth of the horn. The player stays within a narrow working area while the two dancers cross the picture. The musicians’ recording space and the camera’s field of view overlap, but they have different boundaries.</p>
         <p>The cylinder and film were separate physical records. To reunite them, restorers had to choose which stretch of sound belonged with the short surviving image and how fast the two should run together. The excerpt here uses the synchronization in the Library presentation. Replay it muted and follow the bow, then restore the volume and compare the accents.</p>
         <h3>Historical context</h3><p>Film and cylinder ran separately. Reuniting them required a later synchronization effort. The Library describes a silent viewing print and also provides a presentation that joins the surviving sound to the picture.</p>
@@ -98,5 +112,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

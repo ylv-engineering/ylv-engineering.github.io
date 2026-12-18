@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1933 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Radio</p>
     <h1>Armstrong’s wideband FM</h1><p class="basis">US patents · December</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Armstrong described a system in which the programme shifts the instantaneous carrier frequency. The received amplitude can be limited before detection.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Reduce the audible effect of interference that adds unwanted amplitude changes to a carrier.</p></div>
     <div><h2>Drawback</h2><p>Wide deviation consumes spectrum. A weak signal can still suffer severe noise when reception falls below a useful threshold.</p></div>
     <a class="under" href="../stories/london-2lo.html">Compare · 1922 · London station 2LO →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="armstrong-fm" data-study="121" data-kind="signal" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Armstrong’s wideband FM</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Message</button><button type="button" aria-pressed="false"><span>02</span>Deviation</button><button type="button" aria-pressed="false"><span>03</span>Recover</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Message.</b> Watch the slow blue input wave.</li><li><b>Deviation.</b> Wave peaks crowd together on a positive swing and spread on a negative swing.</li><li><b>Recover.</b> Read the changing spacing to recover the input. Carrier height stays fixed.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Output<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>What survives a limiter?</h3></div><div><p>A limiter can remove amplitude fluctuations from a sufficiently strong FM signal. The timing of its cycles still varies. A discriminator converts those timing changes back into voltage. Interference that moves the zero crossings can still be heard.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Armstrong described a system in which the programme shifts the instantaneous carrier frequency. The received amplitude can be limited before detection.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>What survives a limiter?</h3></div><div><p>A limiter can remove amplitude fluctuations from a sufficiently strong FM signal. The timing of its cycles still varies. A discriminator converts those timing changes back into voltage. Interference that moves the zero crossings can still be heard.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="121"><div><h4>What happens to cycle spacing?</h4><p>Add the deviation to a 1 MHz test carrier. The period in microseconds is 1,000 divided by the frequency in kHz.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Instantaneous deviation <b>0 kHz</b></label><input id="variable" type="range" min="-75" max="75" step="5" value="0"><div class="result"><output for="variable">1 µs</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Recover the deviation, limiter and discriminator from the particular receiver design. The animated carrier is slowed.</p>
+ <h4>Proposed verification</h4><p>Compare the recovered signal under amplitude variation and then frequency variation. Identify where limiting fails.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/BOOKSHELF-ARH/History/Behind-the-Tube-Inglis-1990.pdf#page=139" target="_blank" rel="noopener">Behind the Tube · Armstrong and FM ↗</a> <a href="https://patents.google.com/patent/US1941069A/en" target="_blank" rel="noopener">Radiosignaling ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Can a receiver discard changes in level?</h2><p>On an amplitude-modulated wave, clipping the peaks would destroy information. On an ideal FM wave the message survives in the changing time between cycles. A limiter removes much of the unwanted variation in height.</p>
         <p>A frequency discriminator then turns departures above and below the centre frequency into positive and negative output. Wider excursions can improve noise performance if the receiver admits the needed bandwidth.</p>
 
@@ -107,5 +121,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1881 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Experiment</p>
     <h1>Volta air-jet reproducer</h1><p class="basis">Notebook · 7 July</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Tainter aimed a narrow jet of compressed air into a groove. The record could make a sound even when no solid point touched the recording surface.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a groove drive a receiver without a needle rubbing on the record?</p><p>A jet could sense variations in groove depth without dragging a point over the surface.</p></div>
     <div><h2>Drawback</h2><p>The nozzle still needed a steady air supply and a small, carefully controlled gap above the groove.</p></div>
     <a class="under" href="../stories/volta-graphophone.html">Compare · 1881 · Volta experimental graphophone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="volta-air" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Can air follow a cut without touching it?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Supply</button><button type="button" aria-pressed="false"><span>02</span>Restrict</button><button type="button" aria-pressed="false"><span>03</span>Release</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Supply.</b> The nozzle stays still over an enlarged length of groove. Air flows continuously towards the record.</li><li><b>Restrict.</b> A high spot passes close to the nozzle. The narrow opening throttles the flow.</li><li><b>Release.</b> A hollow leaves more clearance. Repeated changes in air flow create pressure waves. Follow the blue jet and the moving surface.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Groove depth<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Escaping air<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>The gap is the valve</h3></div><div><p>A narrow air passage is very sensitive to clearance. Too wide and a change in groove height barely affects the flow. Too close and a high spot hits the nozzle. A replica would need a measurement of surface runout before choosing the operating gap.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">Tainter aimed a narrow jet of compressed air into a groove. The record could make a sound even when no solid point touched the recording surface.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>The gap is the valve</h3></div><div><p>A narrow air passage is very sensitive to clearance. Too wide and a change in groove height barely affects the flow. Too close and a high spot hits the nozzle. A replica would need a measurement of surface runout before choosing the operating gap.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-tainter">Charles Sumner Tainter →</a></div></div></div><div class="example" data-calculation="10"><div><h4>How much does the opening change?</h4><p>For a rectangular slot of fixed width, a 2 µm lift adds 2 µm divided by the resting gap to the open area as a fraction. Airflow also depends on pressure.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Resting clearance <b>20 µm</b></label><input id="variable" type="range" min="5" max="100" step="1" value="20"><div class="result"><output for="variable">10% more area</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>The later US 341212 describes faint reproduction at about 0.01 in (0.254 mm) clearance in one test. Treat this as a reported experiment.</p>
+ <h4>Proposed verification</h4><p>Map the clearance around a complete turn using a substitute surface. Compare runout with the nominal gap before evaluating airflow.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" target="_blank" rel="noopener">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a> <a href="https://patents.google.com/patent/US341212A/en" target="_blank" rel="noopener">US 341212 · A later patent drawing of the Volta air-jet reproducer ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>An air valve made from a groove</h2><p>Hold the nozzle very near a turning record. As the floor rises, the space for air to escape narrows. A deeper part of the cut opens the passage. A steady air supply becomes a train of pressure changes controlled by the old recording.</p>
         <p>Tainter’s 7 July note reports opening a valve until the gauge read about 100 pounds and hearing intelligible speech from at least eight feet away. A jet broad enough to span several turns would mix different instants of the recording.</p>
         <h3>Historical context</h3><p>This arrangement takes its power from the compressed air. The rotating carrier sets the timing. The 1886 patent shows several ways of listening to the fluctuating pressure, including a tube leading to an earpiece.</p>
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

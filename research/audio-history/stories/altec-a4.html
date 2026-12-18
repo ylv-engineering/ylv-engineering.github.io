@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1945 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Loudspeaker</p>
     <h1>Altec A-4 Voice of the Theatre</h1><p class="basis">System introduction</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The A-4 combined a large low-frequency cabinet with a separate high-frequency horn. The system had to behave as one source through the transition.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Deliver clear dialogue and low-frequency weight across a large seating area with the power available in a cinema.</p></div>
     <div><h2>Drawback</h2><p>Both sections contribute near the crossover. Poor alignment makes their sound cancel in some seats and reinforce in others.</p></div>
     <a class="under" href="../stories/rice-kellogg.html">Compare · 1925 · Rice and Kellogg’s cone loudspeaker →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="altec-a4" data-study="135" data-kind="horn" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Altec A-4 Voice of the Theatre</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Split</button><button type="button" aria-pressed="false"><span>02</span>Bass</button><button type="button" aria-pressed="false"><span>03</span>Treble</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Split.</b> A crossover divides low and high frequencies before the drivers.</li><li><b>Bass.</b> The larger lower opening carries the slow pressure changes.</li><li><b>Treble.</b> A smaller upper horn projects the higher band. The two outputs meet in the auditorium.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Input vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Outlet vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Two radiators, one crossover</h3></div><div><p>Both sections can contribute near the crossover. Equal pressures arriving in phase add to twice the amplitude. With a half-cycle relative delay they cancel at that position. Compare the distances from the two acoustic centres to the listener.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The A-4 combined a large low-frequency cabinet with a separate high-frequency horn. The system had to behave as one source through the transition.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Two radiators, one crossover</h3></div><div><p>Both sections can contribute near the crossover. Equal pressures arriving in phase add to twice the amplitude. With a half-cycle relative delay they cancel at that position. Compare the distances from the two acoustic centres to the listener.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="135"><div><h4>What delay does the longer path add?</h4><p>Delay = extra length / speed of sound. Assume air at 343 m/s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Extra path <b>34 cm</b></label><input id="variable" type="range" min="0" max="1000" step="1" value="34"><div class="result"><output for="variable">0.991 ms</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Trace the dividing network and both acoustic paths from the driver diaphragms to the listening point.</p>
+ <h4>Proposed verification</h4><p>Measure each section independently and together near crossover. Compare the combined result with the predicted phase relationship.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.audioheritage.org/html/history/lansing/altec.htm" target="_blank" rel="noopener">Lansing Heritage · Altec Lansing ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why split a cinema speaker in two?</h2><p>A crossover divides the electrical programme. Large cone drivers move substantial air for bass. A smaller high-frequency driver couples to a horn that directs shorter wavelengths towards the audience.</p>
         <p>Follow one frequency that both sections reproduce. If one path is half a wavelength longer, the arrivals oppose each other. Driver position and listening angle can matter as much as nominal crossover frequency.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

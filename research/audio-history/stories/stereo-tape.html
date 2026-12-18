@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1942 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Stereo</p>
     <h1>Two channels on the Magnetophon K 7</h1><p class="basis">Studio equipment</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The RRG used an AEG K 7 transport in equipment for stereophonic recording and reproduction with high-frequency bias.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Carry two perspectives of one performance through the same speed changes and edits.</p></div>
     <div><h2>Drawback</h2><p>An angled playback gap reads one track slightly earlier than the other. Narrower tracks also collect less signal per channel.</p></div>
     <a class="under" href="../stories/blumlein.html">Compare · 1931 · Blumlein’s two-channel sound patent →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="stereo-tape" data-study="132" data-kind="reel" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Two channels on the Magnetophon K 7</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Inputs</button><button type="button" aria-pressed="false"><span>02</span>Tracks</button><button type="button" aria-pressed="false"><span>03</span>Outputs</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Inputs.</b> The left and right signals can vary independently.</li><li><b>Tracks.</b> Two gaps write adjacent strips on the same moving tape.</li><li><b>Outputs.</b> Reading both at once keeps the channels on a common time base.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Left input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Right input<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Read across the tape</h3></div><div><p>Choose a pair of marks at one distance along the strip. Their amplitudes can differ while their recording times agree. A longitudinal displacement of 0.1 mm between gaps at 0.5 m/s would delay one channel by 0.2 ms.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The RRG used an AEG K 7 transport in equipment for stereophonic recording and reproduction with high-frequency bias.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Read across the tape</h3></div><div><p>Choose a pair of marks at one distance along the strip. Their amplitudes can differ while their recording times agree. A longitudinal displacement of 0.1 mm between gaps at 0.5 m/s would delay one channel by 0.2 ms.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="132"><div><h4>How much material carries a cycle?</h4><p>Wavelength = speed / frequency. The test frequency is 5 kHz.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Carrier speed <b>500 mm/s</b></label><input id="variable" type="range" min="100" max="1000" step="10" value="500"><div class="result"><output for="variable">100 µm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Record track width, guard band and longitudinal alignment of both gaps. The spacing in the drawing is exaggerated.</p>
+ <h4>Proposed verification</h4><p>Compare the arrival times of a common event on both tracks. Convert any offset to distance using measured tape speed.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://aes.org/publications/elibrary/elibrary-page/?id=4778" target="_blank" rel="noopener">Audio Engineering Society · German broadcasting and magnetic recording ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What keeps two tape channels together?</h2><p>Two head gaps laid down parallel magnetic patterns along one strip. Both tracks encounter the same transport and the same physical splice. This removes the need to start two independent machines together.</p>
         <p>Alignment across the width remains critical. A small timing difference has a greater effect at high frequency. Summing misaligned channels can cancel part of a recording that sounded clear through either channel alone.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

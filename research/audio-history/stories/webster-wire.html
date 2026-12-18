@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1947 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Wire recorder</p>
     <h1>Webster-Chicago Model 80</h1><p class="basis">Museum dating, circa 1947</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A long recording could fit on a small spool of steel. The challenge for a domestic recorder was to wind thousands of turns of thin wire without building a mound in one spot.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Make a reusable household recorder with long playing time and compact reels.</p></div>
     <div><h2>Drawback</h2><p>Very thin steel is difficult to handle or edit. A tangle can obstruct the entire recording.</p></div>
     <a class="under" href="../stories/paris-wire.html">Compare · 1900 · Poulsen’s Telegraphone in Paris →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="webster-wire" data-study="157" data-kind="reel" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Webster-Chicago Model 80</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Wind</button><button type="button" aria-pressed="false"><span>02</span>Traverse</button><button type="button" aria-pressed="false"><span>03</span>Reverse</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Wind.</b> The take-up spool rotates continuously.</li><li><b>Traverse.</b> The guide distributes turns across the spool width.</li><li><b>Reverse.</b> At the flange the guide reverses while the spool keeps turning.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Laying wire evenly</h3></div><div><p>One layer ideally advances the guide by about one wire diameter per revolution. Too little travel piles up turns. Too much leaves gaps into which the next layer can fall. Direction has to reverse at each flange.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A long recording could fit on a small spool of steel. The challenge for a domestic recorder was to wind thousands of turns of thin wire without building a mound in one spot.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Laying wire evenly</h3></div><div><p>One layer ideally advances the guide by about one wire diameter per revolution. Too little travel piles up turns. Too much leaves gaps into which the next layer can fall. Direction has to reverse at each flange.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="157"><div><h4>How much material carries a cycle?</h4><p>Wavelength = speed / frequency. The test frequency is 5 kHz.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Carrier speed <b>500 mm/s</b></label><input id="variable" type="range" min="100" max="1000" step="10" value="500"><div class="result"><output for="variable">100 µm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Determine wire diameter, spool width and guide advance per turn. Record where the traverse reverses.</p>
+ <h4>Proposed verification</h4><p>Compare the predicted number of adjacent turns with a photographed layer. Inspect accumulation at both flanges.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.thehenryford.org/collections/explore/artifact/42924" target="_blank" rel="noopener">The Henry Ford · Webster-Chicago Model 80 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why does the guide travel up and down?</h2><p>The take-up spool rotates while a guide traverses its width. Each new turn lands a little farther along the hub. At the flange the traverse reverses and another layer starts.</p>
         <p>The wire passes the magnetic head in a narrow groove. On playback a change of magnetization passing the head induces a voltage. A break can be joined with a small knot, but a loose loop can snarl before it ever reaches the head.</p>
 
@@ -94,5 +108,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

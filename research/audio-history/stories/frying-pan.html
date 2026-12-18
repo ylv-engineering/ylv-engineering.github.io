@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1932 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Electric guitar</p>
     <h1>Rickenbacker A-22 “Frying Pan”</h1><p class="basis">Early production</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A steel string can generate an electrical signal even when the body beneath it is a poor acoustic radiator. The cast body of this lap steel makes that change particularly easy to see.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Let a Hawaiian guitar carry over an ensemble without having to drive a larger resonant body.</p></div>
     <div><h2>Drawback</h2><p>An ordinary nylon string barely affects the magnetic field. Pickup position also changes which harmonics come through strongly.</p></div>
     <a class="under" href="../stories/armature-pickup.html">Compare · 1925 · An electrical pickup for an acoustic arm →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="frying-pan" data-study="152" data-kind="string" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Rickenbacker A-22 “Frying Pan”</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Pluck</button><button type="button" aria-pressed="false"><span>02</span>Flux</button><button type="button" aria-pressed="false"><span>03</span>Voltage</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Pluck.</b> Follow the steel string vibrating between the supports.</li><li><b>Flux.</b> Its motion changes the flux through the winding.</li><li><b>Voltage.</b> The induced voltage peaks as the string crosses its resting position.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Displacement<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Induced voltage<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A pickup samples one place</h3></div><div><p>A string can move strongly in one mode and have a node at the pickup in another. At the centre an ideal string’s second harmonic has a node. Moving the pickup changes tone even when the string and its tuning stay fixed.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A steel string can generate an electrical signal even when the body beneath it is a poor acoustic radiator. The cast body of this lap steel makes that change particularly easy to see.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A pickup samples one place</h3></div><div><p>A string can move strongly in one mode and have a node at the pickup in another. At the centre an ideal string’s second harmonic has a node. Moving the pickup changes tone even when the string and its tuning stay fixed.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="152"><div><h4>Where does the second mode disappear?</h4><p>A point pickup samples a standing wave. Compare signed shapes sin(πx) and sin(2πx), where x is fractional distance from one end.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Pickup location <b>50 % of string</b></label><input id="variable" type="range" min="0" max="75" step="1" value="50"><div class="result"><output for="variable">First 1 · Second 0</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Determine string length, pickup location, magnet orientation and the gap beneath each string.</p>
+ <h4>Proposed verification</h4><p>Compare harmonic amplitudes at two pickup positions. Check whether the missing partial has a node at either position.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.metmuseum.org/art/collection/search/729575" target="_blank" rel="noopener">The Metropolitan Museum of Art · A-22 Electro Hawaiian guitar ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why does the pickup need a moving string?</h2><p>Horseshoe magnets surround the strings at the pickup. A vibrating steel string changes the magnetic flux linked with a coil. The induced voltage depends on how quickly that flux changes.</p>
         <p>At either extreme the string pauses before reversing. For small excursions the voltage then passes through zero. At the middle the string moves fastest. An amplifier supplies the power to put that motion into the room through a loudspeaker.</p>
 
@@ -94,5 +108,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

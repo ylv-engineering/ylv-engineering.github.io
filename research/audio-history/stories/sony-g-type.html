@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1950 &nbsp; / &nbsp; Japan &nbsp; / &nbsp; Tape</p>
     <h1>Tokyo Tsushin Kogyo G-Type</h1><p class="basis">Introduction</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The company later known as Sony introduced the G-Type for institutional use. A local supply of suitable recording tape mattered as much as the recorder itself.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Make long spoken records available to institutions that needed to review testimony or instruction.</p></div>
     <div><h2>Drawback</h2><p>Sony reports a weight of 35 kilograms and a price of ¥160,000. Moving or purchasing the machine was a serious commitment.</p></div>
     <a class="under" href="../stories/ampex-200a.html">Compare · 1948 · Ampex Model 200A →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="sony-g-type" data-study="143" data-kind="reel" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Tokyo Tsushin Kogyo G-Type</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Speak</button><button type="button" aria-pressed="false"><span>02</span>Paper</button><button type="button" aria-pressed="false"><span>03</span>Review</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Speak.</b> The microphone feeds a recording head.</li><li><b>Paper.</b> The magnetic surface travels on a paper base.</li><li><b>Review.</b> The replay head reads the recorded changes. The backing must stay flat against it.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why the backing matters</h3></div><div><p>A magnetic layer has to stay close to the head. A wrinkle increases spacing, and the shortest recorded wavelengths lose the most signal. Compare backing flatness and tensile strength separately from the magnetic coating.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The company later known as Sony introduced the G-Type for institutional use. A local supply of suitable recording tape mattered as much as the recorder itself.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why the backing matters</h3></div><div><p>A magnetic layer has to stay close to the head. A wrinkle increases spacing, and the shortest recorded wavelengths lose the most signal. Compare backing flatness and tensile strength separately from the magnetic coating.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="143"><div><h4>How much material carries a cycle?</h4><p>Wavelength = speed / frequency. The test frequency is 5 kHz.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Carrier speed <b>500 mm/s</b></label><input id="variable" type="range" min="100" max="1000" step="10" value="500"><div class="result"><output for="variable">100 µm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Determine paper thickness, coating side, guide alignment and capstan dimensions for the G-Type. The comparison replica is identified separately.</p>
+ <h4>Proposed verification</h4><p>Compare output over flat and wrinkled sections of reference material. Track spacing loss separately from speed variation.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.sony.com/en/SonyInfo/CorporateInfo/History/sonyhistory-a.html" target="_blank" rel="noopener">Product &amp; Technology Milestones−Home Audio - Sony Group Portal ↗</a> <a href="https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/1-02.html" target="_blank" rel="noopener">Sony · Developing a paper recording tape ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Who needed a machine heavier than a suitcase?</h2><p>A light backing supports the magnetic coating. The transport must pull it steadily past the head without stretching or tearing it. Uneven coating or a crease increases spacing and weakens the short wavelengths first.</p>
         <p>For spoken records, a user may need to rewind to a disputed word immediately. Rapid access, clear consonants and enough continuous running time matter more than a specification taken in isolation.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

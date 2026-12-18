@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1885 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Reproducer</p>
     <h1>Bell and Tainter’s floating reproducer</h1><p class="basis">Application · 27 June</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A drive screw can deliver the head to approximately the right place. The groove itself knows the exact path. Chichester Bell and Charles Sumner Tainter allowed the reproducing point to move sideways so that it could follow small errors in the feed.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a playback point stay in a groove that wanders?</p><p>A little freedom lets the playback point follow local deviations in the groove.</p></div>
     <div><h2>Drawback</h2><p>The carriage must still advance it across the record. Compare how the cutter established that path.</p></div>
     <a class="under" href="../stories/wax-graphophone.html">Compare · 1886 · Bell–Tainter cylinder graphophone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="floating-stylus" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How does the groove guide the playback point?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Feed</button><button type="button" aria-pressed="false"><span>02</span>Correct</button><button type="button" aria-pressed="false"><span>03</span>Reproduce</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Feed.</b> A carriage moves towards the spindle at a steady average rate. The model exaggerates a small offset between groove centre and axle.</li><li><b>Correct.</b> Watch the free end move sideways relative to its support. It follows the slowly wandering track.</li><li><b>Reproduce.</b> A separate, quicker vertical motion follows the changing groove depth. This is the movement that excites the diaphragm.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Lateral error<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head correction<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Letting the point float</h3></div><div><p>The feed screw predicts an average groove position. Eccentricity moves the groove away from that prediction once per turn. Lateral compliance lets the stylus follow the error while the recording drives it vertically.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A drive screw can deliver the head to approximately the right place. The groove itself knows the exact path. Chichester Bell and Charles Sumner Tainter allowed the reproducing point to move sideways so that it could follow small errors in the feed.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Letting the point float</h3></div><div><p>The feed screw predicts an average groove position. Eccentricity moves the groove away from that prediction once per turn. Lateral compliance lets the stylus follow the error while the recording drives it vertically.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="80"><div><h4>How often does eccentricity disturb the pickup?</h4><p>A tilted or off-centre disc imposes one slow disturbance per turn. Compare that rate with a 200 Hz note.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Disc speed <b>60 rpm</b></label><input id="variable" type="range" min="30" max="150" step="1" value="60"><div class="result"><output for="variable">1 Hz · 200 note cycles per turn</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the stylus joint and the freedoms permitted by the suspension in US 341214. Its lateral travel is separate from the cutting motion.</p>
+ <h4>Proposed verification</h4><p>Compare the lateral motion needed to track an eccentric turn with the available compliance before the joint reaches its stop.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://patents.google.com/patent/US341214A/en" target="_blank" rel="noopener">US 341214 · Bell and Tainter’s recording and reproducing apparatus ↗</a> <a href="https://www.gutenberg.org/files/30112/30112-h/30112-h.htm" target="_blank" rel="noopener">L. J. Newville · The Volta Laboratory, figs. 1–8 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why a playback point needs sideways freedom</h2><p>Imagine the spiral centre lying slightly away from the spindle. Once per revolution the groove wanders to one side and back. A rigid feed would try to push the point into a wall. A loose mounting allows a small correction while the carriage keeps moving.</p>
         <p>The recording has another direction of motion. In a vertical cut, rapid changes in the depth of the floor move the point and excite the diaphragm. The mounting has to accommodate slow sideways drift while still transmitting those quicker vertical movements.</p>
         <h3>Historical context</h3><p>The June application became US 341,214 on 4 May 1886. It covered several related designs, including cutting away material and supporting a reproducer so that the recorded path could guide it. The later cylinder entry follows the resulting instrument.</p>
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

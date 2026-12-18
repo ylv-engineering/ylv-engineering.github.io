@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1890 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Disc</p>
     <h1>Kämmer &amp; Reinhardt toy gramophone</h1><p class="basis">Waltershausen · circa 1890</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>After Berliner’s 1889 German visit, Kämmer &amp; Reinhardt made hand-turned machines for small records. Early discs included celluloid and later hard rubber. Some reached England.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a toy offer several interchangeable recorded performances?</p><p>A small disc let the owner change performances by lifting one record off the table.</p></div>
     <div><h2>Drawback</h2><p>The listener still had to turn steadily and find a way to hear the small sound box.</p></div>
     <a class="under" href="../stories/berliner-listening-set.html">Compare · 1893 · Berliner hand-driven listening set →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="toy-gramophone" data-study="32" data-kind="disc" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Kämmer &amp; Reinhardt toy gramophone</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Start</button><button type="button" aria-pressed="false"><span>02</span>Crank</button><button type="button" aria-pressed="false"><span>03</span>Speed</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Start.</b> A small pressed disc sits beneath a light arm.</li><li><b>Crank.</b> The hand controls how quickly each length of groove passes the needle.</li><li><b>Speed.</b> Slow the rotation and the same wiggles drive the diaphragm less often.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A test with a marked disc</h3></div><div><p>Count frames between successive crossings of a mark on the rim. Unequal counts reveal speed variation. Shorter intervals predict an upward pitch shift even if the groove itself is perfect.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">After Berliner’s 1889 German visit, Kämmer &amp; Reinhardt made hand-turned machines for small records. Early discs included celluloid and later hard rubber. Some reached England.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A test with a marked disc</h3></div><div><p>Count frames between successive crossings of a mark on the rim. Unequal counts reveal speed variation. Shorter intervals predict an upward pitch shift even if the groove itself is perfect.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="32"><div><h4>How does a 200 Hz note change?</h4><p>Pitch follows speed. Duration varies inversely. The original phrase lasts 10 s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Replay speed <b>125 % of original</b></label><input id="variable" type="range" min="50" max="200" step="5" value="125"><div class="result"><output for="variable">250 Hz · 8 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Match the spindle and groove to the toy disc. Establish crank ratio and sound-box clearance from a surviving set.</p>
+ <h4>Proposed verification</h4><p>Measure period over several turns at constant handle rate and identify any cyclic drive error.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co117385/berliner-gramophone" target="_blank" rel="noopener">Berliner toy gramophone · Kämmer &amp; Reinhardt ↗</a> <a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/gramophone/" target="_blank" rel="noopener">The Gramophone ↗</a> <a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/timeline/" target="_blank" rel="noopener">Emile Berliner · chronology ↗</a> <a href="https://collection.sciencemuseumgroup.org.uk/objects/co117215/berliner-gramophone-1891-1893" target="_blank" rel="noopener">Berliner gramophone, 1891-1893 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>A small market for small discs</h2><p>The German toy business let Berliner try out the pairing of a hand-operated machine and a stock of pressed records. A five-inch disc left little room for a long spiral. How much music fitted depended on the usable radii, the spacing of the turns and the speed of rotation.</p>
         <p>A child turning the handle controlled the pace of the performance. The drive was simple, but the industrial process that put a repeatable track on the disc was already complex. The recorder illustrated here belongs to the production side of that system. It shows why the toy itself did not need a cutting apparatus.</p>
         <h3>Historical context</h3><p>The toy paired a low-complexity player with pressed recordings. The small German five-inch issues belong to an earlier commercial setting than the later American seven-inch discs.</p>
@@ -104,5 +118,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

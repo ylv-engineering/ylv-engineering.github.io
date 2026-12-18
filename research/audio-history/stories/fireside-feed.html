@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1909 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Edison Fireside combination phonograph</h1><p class="basis">Museum example · circa 1909</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The Fireside offered two playing times in a single cylinder machine. A change in gear ratio solved only part of the problem.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Keep an existing two-minute collection playable while adding the new four-minute records.</p></div>
     <div><h2>Drawback</h2><p>The user must match both the feed and the reproducing point to the record. A machine set for the wrong pitch can push the stylus sideways.</p></div>
     <a class="under" href="../stories/wax-amberol.html">Compare · 1908 · Edison’s four-minute wax Amberol →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="fireside-feed" data-study="92" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison Fireside combination phonograph</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Turn</button><button type="button" aria-pressed="false"><span>02</span>Shift</button><button type="button" aria-pressed="false"><span>03</span>Feed</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Turn.</b> The mandrel establishes the rotation rate.</li><li><b>Shift.</b> Change the feed ratio without slowing the mandrel.</li><li><b>Feed.</b> The carriage now travels half as far per turn for the finer groove.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why the feed needs gears</h3></div><div><p>Changing mandrel speed to match the tighter spiral would also alter musical pitch. Instead change the ratio of carriage advance to shaft turns. After ten turns a half-rate feed has moved the head half the old distance.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The Fireside offered two playing times in a single cylinder machine. A change in gear ratio solved only part of the problem.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why the feed needs gears</h3></div><div><p>Changing mandrel speed to match the tighter spiral would also alter musical pitch. Instead change the ratio of carriage advance to shaft turns. After ten turns a half-rate feed has moved the head half the old distance.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="92"><div><h4>How much time fits?</h4><p>Seconds = 60 × turns / rpm. Use a constant 120 rpm and ignore the lead-in.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Turns available <b>100 turns</b></label><input id="variable" type="range" min="10" max="500" step="5" value="100"><div class="result"><output for="variable">50 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Recover gear counts and the shift linkage from the correct Fireside version. The displayed wheels illustrate the feed ratio.</p>
+ <h4>Proposed verification</h4><p>Measure carriage travel for ten shaft turns in each position. Check for half advance at unchanged mandrel speed.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co117114/edison-fireside-phonograph-c-1909" target="_blank" rel="noopener">Edison 'Fireside' phonograph, c.1909 ↗</a> <a href="https://npgallery.nps.gov/GetAsset/d4def728-c57e-44f7-a47f-46fe8b2375b6/original#page=129" target="_blank" rel="noopener">Edison Phonograph Monthly, Dec., 1908 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How can two record standards share a drive?</h2><p>Count the mandrel turns needed to carry the head an inch. A two-minute cylinder needs roughly 100. A four-minute cylinder needs roughly 200. The feed mechanism sets that relationship.</p>
         <p>A compatible reproducer must also fit the narrower groove. A selector changes how fast the carriage walks along the bed. It cannot make a large stylus tip smaller.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

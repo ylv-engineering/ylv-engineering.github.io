@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1885 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>Photographic speech disc</h1><p class="basis">Recording · 11 March</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-27">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-27">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>In the noise of a photographic record a voice gives the day, month and year. The disc carries its own evidence for a date that would otherwise be difficult to establish.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a photographic record preserve enough speech to identify its date?</p><p>A spoken date lets the recording help identify itself.</p></div>
     <div><h2>Drawback</h2><p>Noise can hide individual syllables. Compare the shorter, repeated listening task on the “barometer” disc.</p></div>
     <a class="under" href="../stories/glass-disc-1884.html">Compare · 1884 · The “barometer” glass disc →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="photographic-speech" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">What changes if the band stays the same width?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Illuminate</button><button type="button" aria-pressed="false"><span>02</span>Attenuate</button><button type="button" aria-pressed="false"><span>03</span>Recover</button></div>
@@ -66,7 +68,19 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Illuminate.</b> A narrow window samples a fixed width of the track. This time the image itself grows lighter and darker.</li><li><b>Attenuate.</b> A dense part of the image transmits less light. Watch the dark bands travel past the reader.</li><li><b>Recover.</b> Changes of transmission preserve the signal. Compare the changing width in the November experiment with the changing density here.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Optical density<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Light through slit<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Measuring density</h3></div><div><p>Photographic density D gives transmission 10⁻ᴰ. A change from D = 1 to D = 2 cuts transmitted light from 10% to 1%. A reader must distinguish a change in darkening from the changing width seen in the other glass disc.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><section class="sound-block"><h2>Listen to the optical transfer</h2>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Measuring density</h3></div><div><p>Photographic density D gives transmission 10⁻ᴰ. A change from D = 1 to D = 2 cuts transmitted light from 10% to 1%. A reader must distinguish a change in darkening from the changing width seen in the other glass disc.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="17"><div><h4>Transmission through a photographic track</h4><p>Transmitted fraction = 10 raised to the negative optical density.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Optical density <b>1 </b></label><input id="variable" type="range" min="0" max="3" step="0.05" value="1"><div class="result"><output for="variable">10% transmitted</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Obtain a calibrated transmission scan with a clear reference patch. The original emulsion response and development remain uncertain.</p>
+ <h4>Proposed verification</h4><p>Compare density and clear width independently over several cycles. Correct the illumination gradient before interpreting modulation.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://americanhistory.si.edu/collections/object/nmah_852778" target="_blank" rel="noopener">Glass disc · March 1885 ↗</a> <a href="https://phonozoic.net/volta-discography.pdf" target="_blank" rel="noopener">Patrick Feaster · A discography of Volta Laboratory recordings, 2015 ↗</a> <a href="https://irene.cornell7.net/volta-release.html" target="_blank" rel="noopener">IRENE · 2011 optical transfers, scan details and playback speeds ↗</a></div></div></div>
+ </details></div><section class="sound-block"><h2>Listen to the optical transfer</h2>
     <p class="provenance">Archival transfer. The animation is silent. The recording includes the effects of preservation and playback.</p>
     <p>Photographic glass · variable density · Smithsonian, Berkeley Lab and Library of Congress · MP3 listening copy</p>
 
@@ -80,7 +94,7 @@
     <audio controls preload="none" src="../media/march-plate.mp3" aria-label="A spoken date on glass · Volta Laboratory · Washington, DC · 287654.11"></audio>
     <p>Listen for the date, a rolled R, a familiar nursery rhyme and a sustained tone. This is the optical recovery team’s extracted recording, with the background noise retained.</p>
   </div></div></section><div class="spread">
-      <div class="copy"><p class="lead">In the noise of a photographic record a voice gives the day, month and year. The disc carries its own evidence for a date that would otherwise be difficult to establish.</p>
+      <div class="copy">
         <h2>A voice fixes a date</h2><p>The March plate begins near its centre and winds outward. Its variable-density track records changes in exposure. An unidentified speaker gives the date, repeats a nursery rhyme, rolls an R and produces a tone. That mixture of repeated and unexpected sounds makes this an unusually useful test.</p>
         <p>The disc is about 345 mm across. Its two bands are separated by a gap. In each band the optical density changes within the track. A scanning system can follow the spiral and measure brightness at successive positions. In a uniform passage, changes in transport speed can sound like a wavering pitch.</p>
         <h3>Historical context</h3><p>The Smithsonian describes playback from the centre out. Feaster describes the appearance of the plate with the emulsion facing up. Turning a transparent disc over reverses the apparent direction of a spiral.</p>
@@ -108,5 +122,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

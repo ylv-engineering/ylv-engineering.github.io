@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1897 &nbsp; / &nbsp; England &nbsp; / &nbsp; Disc</p>
     <h1>English gramophone and sound box</h1><p class="basis">Museum attribution · 1897</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The Science Museum catalogues an English gramophone with a detachable sound box and a separately listed record under an HMV heading.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could the pickup be removed without dismantling the drive?</p><p>A detachable sound box separates the part that reads the groove from the drive beneath it.</p></div>
     <div><h2>Drawback</h2><p>A good pickup still reproduces every change in turntable speed. Compare the spring motor.</p></div>
     <a class="under" href="../stories/johnson.html">Compare · 1896 · Johnson spring-driven gramophone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="english-soundbox" data-study="52" data-kind="disc" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · English gramophone and sound box</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Lift</button><button type="button" aria-pressed="false"><span>02</span>Attach</button><button type="button" aria-pressed="false"><span>03</span>Vibrate</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Lift.</b> The sound box lifts away from the arm.</li><li><b>Attach.</b> Seating it brings the vibrating plate and the stylus into position together.</li><li><b>Vibrate.</b> A sideways needle movement can now drive the diaphragm.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Leverage at the needle</h3></div><div><p>A pivot converts tip motion into diaphragm motion. With a 12 mm input arm and 6 mm output arm, small output travel is half the tip travel. The ideal force doubles. Flexure and friction consume some of that advantage.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The Science Museum catalogues an English gramophone with a detachable sound box and a separately listed record under an HMV heading.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Leverage at the needle</h3></div><div><p>A pivot converts tip motion into diaphragm motion. With a 12 mm input arm and 6 mm output arm, small output travel is half the tip travel. The ideal force doubles. Flexure and friction consume some of that advantage.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="52"><div><h4>A lever about a fixed pivot</h4><p>Output travel = input travel × arm ratio. Input arm 12 mm, travel 0.1 mm.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Output arm <b>6 mm</b></label><input id="variable" type="range" min="2" max="24" step="1" value="6"><div class="result"><output for="variable">0.05 mm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Establish lever arms from pivot to needle and pivot to diaphragm. Measure the gasket compliance separately.</p>
+ <h4>Proposed verification</h4><p>Compare a small tip displacement with diaphragm motion and the ratio predicted by the two lever lengths.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co8087600/gramophone-by-hmv-1897-gramophones" target="_blank" rel="noopener">Gramophone by HMV, 1897 ↗</a> <a href="https://www.loc.gov/collections/emile-berliner/articles-and-essays/timeline/" target="_blank" rel="noopener">Emile Berliner · chronology ↗</a> <a href="https://www.gutenberg.org/cache/epub/41538/pg41538-images.html#Fig189" target="_blank" rel="noopener">Edward W. Byrn · The Progress of Invention in the Nineteenth Century (1900) ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What a name on a museum page means</h2><p>The sound box is where the mechanical motion of the point becomes an audible vibration. It can be detached and catalogued separately. The disc, sound box and player in this group therefore carry evidence at three different scales.</p>
         <p>The institutional title applies a familiar brand name to an early object. Compare that descriptive convenience with the 1898 London company date. Before dating the whole set from one name, distinguish a modern catalogue heading, a maker’s inscription and a later replacement part. The recorder illustration shows the reverse conversion, from sound into motion.</p>
         <h3>Historical context</h3><p>The object illustrates the difference between a modern catalogue heading and period company history. The Library dates formation of the London Berliner company to 1898.</p>
@@ -102,5 +116,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1895 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Cylinder</p>
     <h1>Edison Spring Motor phonograph</h1><p class="basis">Appearance 1895 · announcement 1896</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A wound spring supplied the energy to turn the cylinder. This helped bring a self-contained machine into homes without the electrical arrangements used by some earlier models.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a cylinder play in a home without an electrical supply?</p><p>Stored spring energy could turn a cylinder without an electrical supply.</p></div>
     <div><h2>Drawback</h2><p>Playing time still depended on the wind. How did the drive fit into a household machine?</p></div>
     <a class="under" href="../stories/edison-home.html">Compare · 1896 · Edison Home phonograph →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="spring-motor" data-study="42" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison Spring Motor phonograph</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Wind</button><button type="button" aria-pressed="false"><span>02</span>Store</button><button type="button" aria-pressed="false"><span>03</span>Run</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Wind.</b> Wind the spring with the handle.</li><li><b>Store.</b> The barrel holds the stored energy while the mechanism waits.</li><li><b>Run.</b> Release the drive. The cylinder can now turn without a battery or continuous cranking.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Winding and regulation</h3></div><div><p>A ratchet holds energy between turns of the winding key. A governor opposes excess speed during release. Removing either part produces a different failure, loss of stored energy or loss of speed control.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A wound spring supplied the energy to turn the cylinder. This helped bring a self-contained machine into homes without the electrical arrangements used by some earlier models.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Winding and regulation</h3></div><div><p>A ratchet holds energy between turns of the winding key. A governor opposes excess speed during release. Removing either part produces a different failure, loss of stored energy or loss of speed control.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="42"><div><h4>How often does a once-per-turn error repeat?</h4><p>Repetition rate = rpm / 60. One interval lasts 60 / rpm seconds.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Shaft speed <b>80 rpm</b></label><input id="variable" type="range" min="30" max="200" step="5" value="80"><div class="result"><output for="variable">1.333 Hz · 0.75 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the ratchet, barrel, train and governor. Obtain gear counts and spring dimensions from a matching mechanism.</p>
+ <h4>Proposed verification</h4><p>Compare output turns per winding turn and the speed curve during release. Locate any interval dominated by the brake.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/" target="_blank" rel="noopener">History of the Cylinder Phonograph ↗</a> <a href="https://www.loc.gov/programs/national-recording-preservation-plan/tools-and-resources/historical-background/north-american-phonograph-company/" target="_blank" rel="noopener">North American Phonograph Company ↗</a> <a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1898-12/phonoscope13hunt-1898-12.pdf#page=19" target="_blank" rel="noopener">The Phonoscope · December 1898, p. 19 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>What winding changed</h2><p>A hand crank can supply motion directly, but the hand then has to follow the music for the whole performance. In a spring drive the work is stored before playback. The gear train releases it, and a governor limits the speed as the spring unwinds.</p>
         <p>That separation gave the operator time to manage a record and a listening horn. It also made the winding key part of the working equipment. In the later dealer illustration, locate the winding handle on the side and compare its position with the feed mechanism above. This drawing illustrates the layout of a later outfit.</p>
         <h3>Historical context</h3><p>The North American bankruptcy constrained sales. In January 1896 Edison established National Phonograph and subsequently announced the Spring Motor under the new company.</p>
@@ -109,5 +123,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1928 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Broadcast</p>
     <h1>Recorded programmes for radio stations</h1><p class="basis">Transcription services</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A transcription put the programme schedule partly in the hands of the local station.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Distribute a prepared programme to stations that could not share a live network connection or time slot.</p></div>
     <div><h2>Drawback</h2><p>The copy has to arrive before airtime. A damaged surface or a late cue can spoil a programme that went perfectly in the studio.</p></div>
     <a class="under" href="../stories/london-2lo.html">Compare · 1922 · London station 2LO →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="radio-transcription" data-study="115" data-kind="disc" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Recorded programmes for radio stations</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Cut</button><button type="button" aria-pressed="false"><span>02</span>Transport</button><button type="button" aria-pressed="false"><span>03</span>Air</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Cut.</b> The original programme occupies a physical length of groove.</li><li><b>Transport.</b> Raise the arm to represent delivery to a second location.</li><li><b>Air.</b> Start a local copy at the scheduled hour. The studio can now be silent.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Separating place from time</h3></div><div><p>A broadcast can be recorded once and played elsewhere at a chosen hour. A copy running 1% fast finishes a half-hour programme roughly 18 seconds early. Speed accuracy matters to the station schedule as well as to pitch.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A transcription put the programme schedule partly in the hands of the local station.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Separating place from time</h3></div><div><p>A broadcast can be recorded once and played elsewhere at a chosen hour. A copy running 1% fast finishes a half-hour programme roughly 18 seconds early. Speed accuracy matters to the station schedule as well as to pitch.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="115"><div><h4>How does a 200 Hz note change?</h4><p>Pitch follows speed. Duration varies inversely. The original phrase lasts 10 s.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Replay speed <b>125 % of original</b></label><input id="variable" type="range" min="50" max="200" step="5" value="125"><div class="result"><output for="variable">250 Hz · 8 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the source disc, physical delivery route, scheduled start and local player for a particular programme.</p>
+ <h4>Proposed verification</h4><p>Compare the scheduled and measured side durations. Separate a start offset from a playback-speed error.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/static/managed-content/uploads/sites/6/2017/02/recorded_sound_timeline-2013.pdf" target="_blank" rel="noopener">Library of Congress · Recorded sound timeline ↗</a> <a href="https://www.otrr.org/FILES/Articles/Elizabeth%20McLeod/Documenting%20Early%20Radio.htm" target="_blank" rel="noopener">Documenting Early Radio ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Could a station schedule a performance twice?</h2><p>A studio performance became a disc that could be distributed. At the station a pickup converted the groove into a signal suitable for the broadcast chain. The same material could reach several markets on different days.</p>
         <p>The recorded duration is now fixed. A station can plan the next announcement precisely, provided the turntable runs at the intended speed. A one percent error can move a ten-minute ending by roughly six seconds.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

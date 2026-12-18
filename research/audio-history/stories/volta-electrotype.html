@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1881 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>A sideways groove in copper</h1><p class="basis">17–20 October · Volta Laboratory</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-23">Listen ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#take-23">Listen ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>On this small metal disc a ridge winds from side to side. The ridge preserves the path of a groove once cut in a paraffin mixture. A modern scanner can follow that path even though a conventional point would struggle to stay on top.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a fragile sideways groove survive copying?</p><p>A copper shell preserved the sideways bends of a fragile original.</p></div>
     <div><h2>Drawback</h2><p>The copper carries a ridge. A playback point designed for a groove cannot simply follow the top of that ridge.</p></div>
     <a class="under" href="../stories/composite-disc.html">Compare · 1881 · Tainter composite copy disc →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="volta-electrotype" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How does a groove become a ridge?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Cut</button><button type="button" aria-pressed="false"><span>02</span>Form</button><button type="button" aria-pressed="false"><span>03</span>Separate</button></div>
@@ -66,7 +68,19 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Cut.</b> A sideways deviation of the track carries the signal. Watch the darker line across the wax.</li><li><b>Form.</b> A conducting surface allows copper to build up against the cut. The deposit fills each recess.</li><li><b>Separate.</b> Lift the copper. The profile is inverted and the wandering line survives as a raised rib on the underside.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Wax relief<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Copper relief<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Count each reversal</h3></div><div><p>Metal grows against a grooved surface. The first separated metal face therefore has raised relief. Mould against it once more and the groove returns. Inspect which side of a surviving electrotype faced the original before reading its profile.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><section class="sound-block"><h2>Listen to the optical transfer</h2>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Count each reversal</h3></div><div><p>Metal grows against a grooved surface. The first separated metal face therefore has raised relief. Mould against it once more and the groove returns. Inspect which side of a surviving electrotype faced the original before reading its profile.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="74"><div><h4>What separates from the mould?</h4><p>Start with a groove. Each ideal contact copy exchanges hills and hollows. Count the metal negative as the first transfer.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Transfers <b>2 steps</b></label><input id="variable" type="range" min="1" max="6" step="1" value="2"><div class="result"><output for="variable">Recessed groove</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the groove-bearing original, conducting deposit and separated electrotype. Establish which surviving surface faces the stylus.</p>
+ <h4>Proposed verification</h4><p>Compare profiles of matching features after reversing one face. Measure any loss at the sharpest edges.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://americanhistory.si.edu/collections/object/nmah_852883" target="_blank" rel="noopener">Volta laboratory · electrotype negative, October 1881 ↗</a> <a href="https://phonozoic.net/volta-discography.pdf" target="_blank" rel="noopener">Patrick Feaster · A discography of Volta Laboratory recordings, 2015 ↗</a> <a href="https://irene.cornell7.net/volta-release.html" target="_blank" rel="noopener">IRENE · 2011 optical transfers, scan details and playback speeds ↗</a></div></div></div>
+ </details></div><section class="sound-block"><h2>Listen to the optical transfer</h2>
     <p class="provenance">Archival transfer. The animation is silent. The recording includes the effects of preservation and playback.</p>
     <p>Copper electrotype · partial transfer · Smithsonian, Berkeley Lab and Library of Congress · MP3 listening copy</p>
 
@@ -80,7 +94,7 @@
     <audio controls preload="none" src="../media/electrotype.mp3" aria-label="A lateral groove recovered from copper · Volta Laboratory · Washington, DC · 312119 [1]"></audio>
     <p>The damaged outer turns are absent. The team set 120 rpm by ear and applied a low-pass filter. Treat pitch and duration as estimates.</p>
   </div></div></section><div class="spread">
-      <div class="copy"><p class="lead">On this small metal disc a ridge winds from side to side. The ridge preserves the path of a groove once cut in a paraffin mixture. A modern scanner can follow that path even though a conventional point would struggle to stay on top.</p>
+      <div class="copy">
         <h2>Why a negative can still speak</h2><p>A conductive surface on the original allowed a metal layer to grow over it. When separated, the metal face carried the inverse relief. Every narrow valley in the original had become a narrow crest. The sideways excursions remained in the centreline.</p>
         <p>Look down on the ridge. Smoothly changing radius describes the spiral feed. Much quicker deviations to either side carry the sound. To recover a signal the reader has to distinguish the two motions. It also has to account for the reversal of the copied face.</p>
         <h3>Historical context</h3><p>Patrick Feaster dates item 312119 [1] to a few days in October 1881. A second electrotype under the same number carries concentric test circles. Mixed documentation after sealed packages were opened once led to an earlier attribution.</p>
@@ -108,5 +122,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

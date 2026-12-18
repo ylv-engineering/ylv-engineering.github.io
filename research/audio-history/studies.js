@@ -236,6 +236,14 @@ function build(api){
    const material=button?'Carbon button':grains?'Carbon grains':'Metal ball'
    const buttonDisc=button&&drum(-1.56,y,0,.59,.86,soot,'x',fixed)
    const nodes=[],routes=[]
+   if(grains||button){
+     const jacket=api.cover(group(base,-1.51,y),'capsule')
+     jacket.rotation.z=-Math.PI/2
+     mesh(jacket,new T.CylinderGeometry(1.15,1.15,1.03,84,1,true),bronze)
+     for(const d of [-.52,.52])ring(jacket,1.14,.064,d,rim)
+     for(let j=0;j<12;j++)ball(jacket,1.061*cos(j/12),-.55,1.061*sin(j/12),.055,tin)
+     mesh(jacket,new T.LatheGeometry([new T.Vector2(1.12,-.53),new T.Vector2(.64,-.61),new T.Vector2(.45,-.81),new T.Vector2(.56,-.97)],60),iron)
+   }
    if(button||grains){
      stand(-.99,y,grains?1.1:.76,brass)
      if(grains){
@@ -381,6 +389,10 @@ function build(api){
     },[-.52,2,0],{az:-.22,el:.19,scale:3.75})
  }else if(slug==='rice-kellogg'){
    const driver=group(base),waves=sound(1.8,2)
+   const frame=api.cover(group(base,1.32,2),'basket')
+   frame.rotation.z=-Math.PI/2
+   ring(frame,1.77,.089,0,iron)
+   for(let j=0;j<8;j++)wire(frame,[[1.76*cos(j/8),0,1.76*sin(j/8)],[1.69*cos(j/8),-.55,1.69*sin(j/8)],[.94*cos(j/8),-2.38,.94*sin(j/8)]],iron,.079)
    post(-1.9,1.98)
    box(base,-2,2,0,.42,2.53,1.16,iron)
    for(const sign of [-1,1])box(base,-1.31,2+sign*.98,0,1.33,.52,1.16,bronze)
@@ -401,7 +413,7 @@ function build(api){
  }else if(slug==='audion-grid'){
    const bulb=group(base)
    solid(bulb,1.68,.32,.23,bronze)
-   const envelope=solid(bulb,1.61,3.32,2.03,pane)
+   const envelope=api.cover(solid(bulb,1.61,3.32,2.03,pane),'glass')
    envelope.material.opacity=.12
    ring(bulb,1.62,.06,3.69,rim)
    wire(base,[[-1.2,.36,0],[-1.2,3.06,0],[-.94,3.05,0],[-.94,.36,0]],red,.062)
@@ -420,6 +432,10 @@ function build(api){
      post(0,.87,s*.85)
      box(base,0,2,s*.92,.77,2.33,1.21,s===1?pane:iron)
    }
+   const cage=api.cover(group(base,0,2),'grille')
+   for(let i=-10;i<=10;i++)ring(cage,1.59,.035,i*.16,iron)
+   for(let i=0;i<12;i++)box(cage,1.58*cos(i/12),0,1.58*sin(i/12),.042,3.28,.042,bronze)
+   for(const h of [-1.72,1.72])solid(cage,1.62,.19,h,iron)
    const foil=group(base)
    for(let j=0;j<26;j++)box(foil,0,.7+j*.1,0,.044,.128,.49,blue).rotation.z=j%2?.52:-.52
    const front=sound(-2.4,2),rear=sound(2.4,2,0,-1)
@@ -529,6 +545,17 @@ function build(api){
    },[.62,1.49,.27],{scale:5.3,az:.27,y:1.4})
  }else if(slug==='chalk-receiver'){
   // A transverse axle makes the surface tangent parallel to the diaphragm axis.
+  const shell=api.cover(group(base),'cover')
+  box(shell,-.46,1.79,1.18,5.02,3.33,.11,wood)
+  box(shell,-.46,3.46,0,5.15,.13,2.5,bronze)
+  for(const y of [.4,3.21])for(const x of [-2.7,1.83])drum(x,y,1.26,.061,.05,brass,'z',shell)
+  // US 221957, a moisture roller below the chalk and a spring preload above.
+  box(base,-1.27,.17,0,1.4,.26,1.75,blue)
+  const roller=drum(-1.27,.31,0,.18,1.32,ink,'z')
+  box(base,-.45,3.26,-.48,3.84,.093,.27,bronze)
+  wire(base,[[-1.27,3.26,-.48],[-1.27,3.26,0],[-1.27,2.68,0]],tin,.033)
+  for(let j=0;j<6;j++)ring(base,.123,.026,2.73+j*.077,brass).position.x=-1.27
+  post(1.39,3.31,-.48)
   const roll=drum(-1.27,1.49,0,1,1.63,paper,'z')
   solid(roll,.12,3.21,0,iron)
   for(let j=0;j<18;j++)box(roll,cos(j/18),0,sin(j/18),.026,1.59,.026,tin)
@@ -550,7 +577,7 @@ function build(api){
   controls([['Crank',-1.27,1.49,1.46],['Contact',-1.27,2.58,0],['Diaphragm',2.1,3,.22]],
   ['The top of the chalk drum slides to the right.','More current reduces the drag in this example.','The spring and the centre of the diaphragm move together.'],
   ({t,v})=>{
-   if(driving)roll.rotation.y=-t*tau*3
+   if(driving){roll.rotation.y=-t*tau*3;roller.rotation.y=t*tau*3/.18}
    arrow.visible=driving
    const stroke=driving?.24*(v-.5):0
    arm.position.x=-1.27+stroke;film.position.y=.13+stroke

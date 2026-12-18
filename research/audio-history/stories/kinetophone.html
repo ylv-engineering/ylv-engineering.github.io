@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1895 &nbsp; / &nbsp; USA &nbsp; / &nbsp; System</p>
     <h1>Edison Kinetophone</h1><p class="basis">Offered by spring 1895</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#film-clip">Film ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a><a class="under" href="#film-clip">Film ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A Kinetoscope cabinet combined moving pictures with a phonograph. A viewer looked into the cabinet and heard a cylinder through paired rubber tubes.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could a single viewer watch and listen at one station?</p><p>One cabinet put moving pictures and cylinder sound within reach of the same viewer.</p></div>
     <div><h2>Drawback</h2><p>Starting both together cannot guarantee that a bow stroke will stay aligned with its note.</p></div>
     <a class="under" href="../stories/dickson.html">Compare · 1895 · Dickson experimental sound film →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="kinetophone" data-study="40" data-kind="sync" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Edison Kinetophone</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Picture</button><button type="button" aria-pressed="false"><span>02</span>Tubes</button><button type="button" aria-pressed="false"><span>03</span>Listener</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Picture.</b> One viewer watches a strip of pictures.</li><li><b>Tubes.</b> A cylinder runs nearby while tubes bring the sound to the same viewer.</li><li><b>Listener.</b> Starting together gives an impression of unity even if exact alignment drifts.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Picture progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Sound progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>A linked start</h3></div><div><p>A viewer can start a picture and a record at the same instant and still lose alignment. A 1% speed difference accumulates 0.6 seconds of error in a minute. The Dickson excerpt is a later synchronization of separate evidence.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">A Kinetoscope cabinet combined moving pictures with a phonograph. A viewer looked into the cabinet and heard a cylinder through paired rubber tubes.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>A linked start</h3></div><div><p>A viewer can start a picture and a record at the same instant and still lose alignment. A 1% speed difference accumulates 0.6 seconds of error in a minute. The Dickson excerpt is a later synchronization of separate evidence.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="40"><div><h4>How quickly does sync drift?</h4><p>After one minute the offset equals 60 s × the fractional speed error.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Speed mismatch <b>1 %</b></label><input id="variable" type="range" min="0" max="3" step="0.05" value="1"><div class="result"><output for="variable">0.6 s · 14.4 frames at 24 fps</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Trace viewing position, paired tubes and start linkage from an identified cabinet. The Dickson film is a separate experiment.</p>
+ <h4>Proposed verification</h4><p>Follow one start through both transports. Document whether the coupling controls initial alignment, running speed or both.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/early-edison-experiments-with-sight-and-sound/" target="_blank" rel="noopener">Edison’s experiments with sight and sound ↗</a> <a href="https://www.loc.gov/item/00694117" target="_blank" rel="noopener">[Dickson experimental sound film] ↗</a> <a href="https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00016765/00016765.mp4" target="_blank" rel="noopener">Dickson film · Library of Congress synchronized presentation (MP4, 113 MB) ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Where the audience stood</h2><p>An individual viewer leaned into the cabinet to see the moving image. A pair of acoustic tubes delivered the accompanying cylinder. The cabinet fixed both the position of the eyes and the distance from the reproducing head to the ears.</p>
         <p>A picture could have an appropriate accompaniment without every gesture lining up with a sound. The related Black Maria experiment lets us ask a more demanding question. Can a listener follow the violin bow from one change of direction to the next? The later synchronized excerpt is a comparison, not a recreation of the 1895 viewer’s programme.</p>
         <h3>Historical context</h3><p>This arrangement offered an individual audiovisual experience. Matching the general character of a scene and a tune was easier than keeping a speaking mouth synchronized with a voice.</p>
@@ -107,5 +121,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

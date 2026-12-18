@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1879 &nbsp; / &nbsp; England &nbsp; / &nbsp; Measurement</p>
     <h1>Hughes and Richardson’s audiometer</h1><p class="basis">Royal Society · May</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>David Hughes and Benjamin Ward Richardson used a sliding coil and a telephone earpiece to compare the faintest sounds a listener could detect. A pointer converted a listening judgement into a position on a scale.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could a doctor compare the faintest sounds a person could detect?</p><p>Sliding a coil let the experimenter approach the point where a listener lost the sound.</p></div>
     <div><h2>Drawback</h2><p>The threshold depended on the listener and receiver as well as the source. Compare detecting faint vibrations with a loose contact.</p></div>
     <a class="under" href="../stories/hughes-carbon.html">Compare · 1878 · Hughes carbon-pencil microphones →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="hughes-audiometer" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Where does the sound disappear?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Strong side</button><button type="button" aria-pressed="false"><span>02</span>Approach</button><button type="button" aria-pressed="false"><span>03</span>Balance</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Strong side.</b> The sliding coil sits near the larger winding. One induced voltage dominates.</li><li><b>Approach.</b> Slide towards the smaller winding. Its contribution increasingly cancels the first.</li><li><b>Balance.</b> Near the shorter winding the two effects cancel. The pointer stops at the model’s balance position. A listener may lose the sound earlier. Drag the timeline back to compare positions.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Pickup position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal magnitude<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Who moves the pointer?</h3><p class="prompt">Drag to the end. The red pointer stays at the balance mark even as the timeline continues.</p></div><div><p>The examiner slides the pickup. Sound cannot push it along the ruler. The induced voltage is proportional to the difference in coupling to the two opposed windings. At balance the two contributions cancel. The demonstration holds there. A listener can stop reporting sound before that point. Record the slider position at that judgement and repeat from the other side. Travel percentages here describe the model. They have no calibration in pascals or decibels.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-hughes">David Edward Hughes →</a> <a href="../#person-richardson">Benjamin Ward Richardson →</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5317929/">Contemporary report · 1879 ↗</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">David Hughes and Benjamin Ward Richardson used a sliding coil and a telephone earpiece to compare the faintest sounds a listener could detect. A pointer converted a listening judgement into a position on a scale.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Who moves the pointer?</h3><p class="prompt">Drag to the end. The red pointer stays at the balance mark even as the timeline continues.</p></div><div><p>The examiner slides the pickup. Sound cannot push it along the ruler. The induced voltage is proportional to the difference in coupling to the two opposed windings. At balance the two contributions cancel. The demonstration holds there. A listener can stop reporting sound before that point. Record the slider position at that judgement and repeat from the other side. Travel percentages here describe the model. They have no calibration in pascals or decibels.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-hughes">David Edward Hughes →</a> <a href="../#person-richardson">Benjamin Ward Richardson →</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5317929/">Contemporary report · 1879 ↗</a></div></div></div><div class="example" data-calculation="71"><div><h4>What does the scale measure?</h4><p>The described 200 divisions span 20 cm. This converts distance only.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Scale position <b>100 divisions</b></label><input id="variable" type="range" min="0" max="200" step="1" value="100"><div class="result"><output for="variable">100 mm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Richardson describes a 20 cm bar with 200 divisions. A division represents 1 mm of travel. The screen’s percentage covers only the illustrated approach to balance.</p>
+ <h4>Proposed verification</h4><p>Map induced voltage against coil position under unchanged excitation. Determine the electrical minimum independently of any listener’s response.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.bitnick.it/Formato%20Word/Proc.%20R.%20Soc.%20Lond.-1879-Hughes-56-65.pdf#page=11" target="_blank" rel="noopener">B. W. Richardson · Royal Society account of the audiometer, p. 65 ↗</a> <a href="https://www.nature.com/articles/020102a0" target="_blank" rel="noopener">Nature · The Audiometer, 29 May 1879 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Turning down a sound by moving a coil</h2><p>A key varied the current in two fixed coils. A third coil between them picked up a voltage from each. The two contributions opposed each other. Near the place where they balanced, very little signal reached the telephone.</p>
         <p>Move the pickup away from the balance point and one contribution grows stronger. Richardson could approach a faint sound from either side and record where the listener first reported it. The coils were deliberately unequal, so the quiet point was displaced from the middle.</p>
         <h3>Historical context</h3><p>Richardson described a twenty-centimetre bar divided into two hundred parts. One fixed winding used a hundred metres of wire and the other six. The sliding pickup itself used a hundred metres.</p>
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

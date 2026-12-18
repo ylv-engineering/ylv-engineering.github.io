@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1915 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Loudspeaker</p>
     <h1>Jensen and Pridham’s outdoor loudspeaker</h1><p class="basis">Golden Gate Park · December</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>An outdoor demonstration in San Francisco put the moving coil to a practical test. A small motion at the microphone had to move a great deal of air at the far end.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Project speech outdoors beyond the range of a passive speaking horn.</p></div>
     <div><h2>Drawback</h2><p>A horn directs energy unevenly. A listener well to one side can hear a different balance from someone on axis.</p></div>
     <a class="under" href="../stories/chalk-receiver.html">Compare · 1879 · Edison’s loud-speaking telephone →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="magnavox-park" data-study="99" data-kind="horn" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Jensen and Pridham’s outdoor loudspeaker</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Current</button><button type="button" aria-pressed="false"><span>02</span>Coil</button><button type="button" aria-pressed="false"><span>03</span>Project</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Current.</b> An amplified signal supplies current to the winding.</li><li><b>Coil.</b> The winding drives a diaphragm in the magnetic gap.</li><li><b>Project.</b> The expanding horn channels that motion toward the audience.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Input vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Outlet vibration<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why project sound?</h3></div><div><p>A horn can direct more of the available acoustic power toward an audience. Compare levels at the same distance on axis and to one side. A higher reading in front alone cannot establish an increase in total radiated power.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">An outdoor demonstration in San Francisco put the moving coil to a practical test. A small motion at the microphone had to move a great deal of air at the far end.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why project sound?</h3></div><div><p>A horn can direct more of the available acoustic power toward an audience. Compare levels at the same distance on axis and to one side. A higher reading in front alone cannot establish an increase in total radiated power.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="99"><div><h4>What changes in an open field?</h4><p>For a compact source, direct pressure falls as 1 / distance. Compare with 1 m.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Source distance <b>2 m</b></label><input id="variable" type="range" min="0.5" max="6" step="0.1" value="2"><div class="result"><output for="variable">-6.021 dB</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Determine the microphone position, amplifier load and horn coverage for the demonstration. The illustrated flare is generic.</p>
+ <h4>Proposed verification</h4><p>Map the pressure at equal distances over several angles. Compare directional gain with the total radiated power.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://acousticsresearchcentre.no/a-brief-history-of-electroacoustics-pt-4-early-moving-coil-loudspeakers-2/" target="_blank" rel="noopener">A brief history of electroacoustics, pt. 4 · Early moving coil loudspeakers ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How can a small coil address a crowd?</h2><p>Run the speech current through a coil in a magnetic gap. The current and field exert a force. Reverse the current and the force reverses. A diaphragm attached to the coil follows that motion.</p>
         <p>The narrow throat loads the diaphragm. An expanding passage couples it to a broad mouth, helping transfer energy into the air. The electrical source supplies the power the speaker’s lungs could never deliver alone.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

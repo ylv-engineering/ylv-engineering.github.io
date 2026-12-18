@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1941 &nbsp; / &nbsp; Germany &nbsp; / &nbsp; Tape</p>
     <h1>High-frequency bias reaches the Magnetophon</h1><p class="basis">Public demonstration · June</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Walter Weber and Hans-Joachim von Braunmühl’s work at German radio led to an improved Magnetophon demonstration in 1941.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Make weak sounds leave a more proportional magnetic pattern and reduce low-level distortion.</p></div>
     <div><h2>Drawback</h2><p>Too little bias leaves distortion. Too much reduces short-wavelength output. The optimum depends on tape and speed.</p></div>
     <a class="under" href="../stories/beecham-tape.html">Compare · 1936 · Beecham’s orchestra on Type C tape →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="ac-bias" data-study="131" data-kind="reel" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · High-frequency bias reaches the Magnetophon</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Add</button><button type="button" aria-pressed="false"><span>02</span>Write</button><button type="button" aria-pressed="false"><span>03</span>Average</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Add.</b> Rapid alternating bias rides on a slower signal.</li><li><b>Write.</b> The combined field drives the coating through repeated reversals.</li><li><b>Average.</b> As the field fades beyond the gap a smoother average pattern remains.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Moving the operating point</h3></div><div><p>A small signal alone may explore a strongly nonlinear part of the magnetic response. A much faster bias current sweeps the material through a wider range. The final retained pattern depends on how the field falls away at the gap. The visible ripple represents the applied field.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Walter Weber and Hans-Joachim von Braunmühl’s work at German radio led to an improved Magnetophon demonstration in 1941.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Moving the operating point</h3></div><div><p>A small signal alone may explore a strongly nonlinear part of the magnetic response. A much faster bias current sweeps the material through a wider range. The final retained pattern depends on how the field falls away at the gap. The visible ripple represents the applied field.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="131"><div><h4>How much material carries a cycle?</h4><p>Wavelength = speed / frequency. The test frequency is 5 kHz.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Carrier speed <b>500 mm/s</b></label><input id="variable" type="range" min="100" max="1000" step="10" value="500"><div class="result"><output for="variable">100 µm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the bias source, gap and tape formulation in the reference machine. The visible ripple depicts the applied field.</p>
+ <h4>Proposed verification</h4><p>Compare residual distortion and sensitivity against bias level for the same test material. Report the response after replay.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.fktg.org/sites/default/files/musik_abgrund.pdf#page=1" target="_blank" rel="noopener">Friedrich Engel · The 1941 demonstration ↗</a> <a href="https://aes.org/aeshc/pdf/mcknight_some-popular-misconceptions.pdf#page=1" target="_blank" rel="noopener">McKnight and McKnight · Independent discoveries of AC bias ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why add a signal the listener should never hear?</h2><p>Superimpose a rapid alternating current on the audio in the record head. A particle leaving the gap encounters reversals that become gradually weaker as it moves away. The slower audio component shifts the balance between them.</p>
         <p>The remaining magnetization can now follow small audio changes more smoothly. Bias is applied during recording. Adding a whistle during playback cannot restore information a poorly biased recording missed.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

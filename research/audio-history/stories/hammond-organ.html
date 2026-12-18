@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1935 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Electric organ</p>
     <h1>Hammond tonewheel organ</h1><p class="basis">Commercial introduction</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>In a Hammond organ the tone generators run even when nobody is playing. Pressing a key connects selected signals to the amplifier.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Supply many sustained, adjustable tones from a compact instrument without ranks of organ pipes.</p></div>
     <div><h2>Drawback</h2><p>Motor speed sets tuning across the instrument. Gears, bearings and electrical contacts require maintenance.</p></div>
     <a class="under" href="../stories/symphonion.html">Compare · 1889 · Symphonion twin-disc musical box →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="hammond-organ" data-study="153" data-kind="wheel" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Hammond tonewheel organ</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Spin</button><button type="button" aria-pressed="false"><span>02</span>Octave</button><button type="button" aria-pressed="false"><span>03</span>Mix</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Spin.</b> Each tooth changes the magnetic path as it passes the pickup.</li><li><b>Octave.</b> The second wheel has twice as many teeth. Its voltage completes two cycles for every one below.</li><li><b>Mix.</b> Raise the second contribution and the combined waveform changes shape.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Lower pitch<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Mixture<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Building an octave</h3></div><div><p>A wheel with 24 teeth making ten revolutions per second presents 240 teeth per second to the pickup. A 48-tooth wheel on the same shaft gives 480. Changing the contribution of the second wheel alters the mixture without retuning either one.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">In a Hammond organ the tone generators run even when nobody is playing. Pressing a key connects selected signals to the amplifier.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Building an octave</h3></div><div><p>A wheel with 24 teeth making ten revolutions per second presents 240 teeth per second to the pickup. A 48-tooth wheel on the same shaft gives 480. Changing the contribution of the second wheel alters the mixture without retuning either one.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="153"><div><h4>How many events cross a fixed point?</h4><p>Twelve evenly spaced features produce twelve events per turn.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Rotation <b>10 turns/s</b></label><input id="variable" type="range" min="1" max="30" step="1" value="10"><div class="result"><output for="variable">120 events/s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Record tonewheel tooth counts, gear ratios and the drawbar routing. The displayed pair illustrates one octave.</p>
+ <h4>Proposed verification</h4><p>Compare calculated tooth passage frequencies with the measured spectrum and identify any leakage from adjacent wheels.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://music.si.edu/object-day/hammond-electric-organ" target="_blank" rel="noopener">Smithsonian Music · Hammond electric organ ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Why does a toothed wheel have a pitch?</h2><p>As each steel tooth passes a magnet and coil, the magnetic path changes. The voltage completes one cycle for each tooth. A wheel with 16 teeth making 20 revolutions per second would give 320 Hz.</p>
         <p>At the same shaft speed a second wheel with twice as many teeth contributes an octave above. Drawbars set the contributions of different pitches. Combining these voltages changes the shape of each cycle and the character of the note.</p>
 
@@ -94,5 +108,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

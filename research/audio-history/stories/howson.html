@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1887 &nbsp; / &nbsp; Australia &nbsp; / &nbsp; Cylinder</p>
     <h1>Howson weight-driven phonograph</h1><p class="basis">Melbourne · built before 1887</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Edward Slee Howson made an Edison-type working model with a weight drive in Melbourne. Museums Victoria dates the work from his employment history.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could the crank turn evenly without a steady hand?</p><p>A falling weight takes the work of turning the machine out of the operator’s hand.</p></div>
     <div><h2>Drawback</h2><p>The available drop limits the run. Compare a later design that uses three weights.</p></div>
     <a class="under" href="../stories/lioret-weights.html">Compare · 1898 · Lioret three-weight phonograph →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="howson" data-study="22" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Howson weight-driven phonograph</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Weight</button><button type="button" aria-pressed="false"><span>02</span>Cord</button><button type="button" aria-pressed="false"><span>03</span>Drive</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Weight.</b> The falling mass pulls on the cord round the axle.</li><li><b>Cord.</b> Watch how far the drum turns for a short drop.</li><li><b>Drive.</b> The available drop limits the run. Lift the weight to store energy again.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>The cost of a longer run</h3></div><div><p>A descending mass can supply at most mgh of work. A 1 kg mass falling 1 m supplies about 9.8 J. Doubling the available drop doubles the energy. A gear train can trade torque for speed but cannot add energy.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Edward Slee Howson made an Edison-type working model with a weight drive in Melbourne. Museums Victoria dates the work from his employment history.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>The cost of a longer run</h3></div><div><p>A descending mass can supply at most mgh of work. A 1 kg mass falling 1 m supplies about 9.8 J. Doubling the available drop doubles the energy. A gear train can trade torque for speed but cannot add energy.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="22"><div><h4>Energy available from one kilogram</h4><p>Potential energy = mass × gravity × drop. Losses reduce useful output.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Drop <b>1 m</b></label><input id="variable" type="range" min="0.1" max="2" step="0.1" value="1"><div class="result"><output for="variable">9.81 J</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Trace the cord from the falling mass to the winding drum. Determine effective drum radius as successive layers unwind.</p>
+ <h4>Proposed verification</h4><p>Compare predicted and observed shaft turns for a fixed drop. Variation can reveal a changing radius or slip.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collections.museumsvictoria.com.au/items/409362" target="_blank" rel="noopener">Phonograph - Replica, Edison Howson, Original 1878-1887 ↗</a> <a href="https://collection.sciencemuseumgroup.org.uk/objects/co117130/lioret-weight-driven-phonograph" target="_blank" rel="noopener">&quot;Lioret&quot; weight driven phonograph ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How an Australian copy acquired a date</h2><p>Howson’s work history supplies a boundary. He made this model while employed by an electrical company in Melbourne. In 1887 he went to the Victorian Postmaster-General’s department, so the museum places construction before that change of job.</p>
         <p>The comparison drawing shows a hand-operated Edison arrangement. Howson substituted a falling weight as its energy source. A weight can deliver motion until it reaches the end of its travel, whereas a hand can continue turning. The specimen tells a local story about copying a technical idea and adapting its drive.</p>
         <h3>Historical context</h3><p>This local reconstruction shows how a mechanism travelled through technical practice as well as factory sales. The museum places its construction before Howson changed jobs in 1887.</p>
@@ -102,5 +116,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

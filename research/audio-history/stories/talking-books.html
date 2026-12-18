@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1934 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Disc</p>
     <h1>Talking books on slow discs</h1><p class="basis">Library acquisitions</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The Library of Congress purchased talking books made by the American Foundation for the Blind on twelve-inch discs at 33⅓ rpm.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Let a reader follow a book by ear with fewer interruptions and fewer discs to handle.</p></div>
     <div><h2>Drawback</h2><p>A listener can lose a place mid-side. Physical order and side identification become essential across a whole book.</p></div>
     <a class="under" href="../stories/program-transcription.html">Compare · 1931 · RCA Victor Program Transcription →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="talking-books" data-study="123" data-kind="disc" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Talking books on slow discs</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Read</button><button type="button" aria-pressed="false"><span>02</span>Pack</button><button type="button" aria-pressed="false"><span>03</span>Listen</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Read.</b> A narrator feeds a continuous programme to the cutter.</li><li><b>Pack.</b> Slow rotation gives more time on each turn.</li><li><b>Listen.</b> A listener can hear a long passage before changing the disc.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn progress<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Reading radius<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>How many words fit?</h3></div><div><p>At 150 words per minute a 20-minute side holds about 3,000 words. Packing turns more closely extends the reading time but leaves less room for large groove excursions. Intelligibility and side changes pull the design in different directions.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The Library of Congress purchased talking books made by the American Foundation for the Blind on twelve-inch discs at 33⅓ rpm.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>How many words fit?</h3></div><div><p>At 150 words per minute a 20-minute side holds about 3,000 words. Packing turns more closely extends the reading time but leaves less room for large groove excursions. Intelligibility and side changes pull the design in different directions.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="123"><div><h4>How much time fits?</h4><p>Seconds = 60 × turns / rpm. Use a constant 120 rpm and ignore the lead-in.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Turns available <b>100 turns</b></label><input id="variable" type="range" min="10" max="500" step="5" value="100"><div class="result"><output for="variable">50 s</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Identify the edition, recording speed, track pitch and supplied reproducer. Establish the usable duration from the spoken programme.</p>
+ <h4>Proposed verification</h4><p>Compare recorded words per side with measured reading rate. Include announcements and end margins.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.loc.gov/nls/news-and-updates/quarterly-newsletter-news/news-october-december-2024/" target="_blank" rel="noopener">News October–December 2024 - National Library Service for the Blind and Print Disabled (NLS) ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>How much of a chapter fits before a turn?</h2><p>A slower turntable lets the same number of groove turns last longer. With speech, a publisher can give priority to intelligible consonants and a consistent voice level when choosing the recorded bandwidth.</p>
         <p>Reducing side changes helps continuity. Yet a page number has no automatic counterpart on a continuous spiral. The case, labels and sequence are functional parts of this reading system.</p>
 
@@ -100,5 +114,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

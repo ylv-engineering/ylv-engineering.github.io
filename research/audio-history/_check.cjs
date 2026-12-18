@@ -31,6 +31,18 @@ for(const [i,n] of order.entries()){
   assert(!html.includes('Hear example'),slug)
   assert(!/voice-study|data-voice|voice\.js|#speech|Play simulation|AudioContext/.test(html),slug)
   assert(html.includes('class="principle"'),slug)
+  for(const id of ['introduction','engineering','reconstruction']){
+    assert.equal(html.split('id="'+id+'"').length,2,slug+' '+id)
+  }
+  assert(html.includes('Proposed verification')&&html.includes('href="../#standards"'),slug)
+  assert(html.includes('data-calculation="'+n+'"'),slug)
+  const example=require('./calculations.js')[n]
+  const {min,max,step,start,compute}=example
+  assert(start>=min&&start<=max&&step>0,slug)
+  assert.notEqual(compute(min),compute(max),slug)
+  for(let j=0;j<=Math.round((max-min)/step);j++){
+    assert(!/NaN|undefined|Infinity/.test(compute(min+j*step)),slug)
+  }
   if(n===4)assert.equal(html.match(/data-seek=/g)?.length,4)
   if(n===7)assert(html.includes('id="carrier"')&&html.includes('id="iles"'))
   if([66,67,68].includes(n))assert(html.includes('class="setting"')&&cases[slug]?.steps.length===3,slug)

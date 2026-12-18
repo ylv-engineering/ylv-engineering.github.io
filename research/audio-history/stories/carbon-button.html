@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1878 &nbsp; / &nbsp; USA &nbsp; / &nbsp; Microphone</p>
     <h1>Edison’s carbon-button transmitter</h1><p class="basis">US patent · 30 April</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>A thin diaphragm presses on a small button of carbon made from lampblack. The voice only has to change the pressure. A local battery supplies the energy that travels down the line.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Could compressed carbon give a diaphragm a controllable resistance?</p><p>Berliner varied the pressure at a metal point. Edison put a black disc of compressed lampblack immediately behind the silver diaphragm. Both let speech control battery power.</p></div>
     <div><h2>Drawback</h2><p>The button needs an initial squeeze. Too much pressure leaves little variation for the induction coil to pass down the line.</p></div>
     <a class="under" href="../stories/berliner-contact.html">Compare · 1877 · Berliner’s loose-contact transmitter →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Historically reconstructed · Battery and induction-coil circuits ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="carbon-button" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">Where is the carbon button?</h2><span>Interactive study · simplified motion</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Air → plate</button><button type="button" aria-pressed="false"><span>02</span>Squeeze</button><button type="button" aria-pressed="false"><span>03</span>Two circuits</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Air → plate.</b> Look just behind the silver diaphragm. The black puck sits between its centre and a fixed brass backing.</li><li><b>Squeeze.</b> The moving plate squeezes the lampblack button against the backing. Its resistance falls and the battery drives more current through the first winding.</li><li><b>Two circuits.</b> The red battery loop ends at the first winding. Its changing field induces a signal in the blue line winding. A constant squeeze cannot sustain sound in the receiver.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Air pressure<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Primary current<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why there are two loops</h3><p class="prompt">Pause the model and select Fixed. The primary carries current while the line winding loses its changing field.</p></div><div><p>Trace the red battery circuit from the carbon button through the first winding and back. Its changing current changes flux through the neighbouring blue winding. The line voltage follows the rate of flux change. Hold the diaphragm displaced and the secondary signal dies away even though the battery still supplies current.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a> <a href="https://edison.rutgers.edu/images/archive/patents/00203016.PDF#page=3">Edison · US 203016, circuit connections ↗</a></div></div></div><div class="spread">
-      <div class="copy"><p class="lead">A thin diaphragm presses on a small button of carbon made from lampblack. The voice only has to change the pressure. A local battery supplies the energy that travels down the line.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why there are two loops</h3><p class="prompt">Pause the model and select Fixed. The primary carries current while the line winding loses its changing field.</p></div><div><p>Trace the red battery circuit from the carbon button through the first winding and back. Its changing current changes flux through the neighbouring blue winding. The line voltage follows the rate of flux change. Hold the diaphragm displaced and the secondary signal dies away even though the battery still supplies current.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small><div class="refs"><a href="../#person-edison">Thomas Alva Edison →</a> <a href="https://edison.rutgers.edu/images/archive/patents/00203016.PDF#page=3">Edison · US 203016, circuit connections ↗</a></div></div></div><div class="example" data-calculation="67"><div><h4>How much current crosses the contact?</h4><p>I = V / (R + 100 Ω). The 1 V test supply feeds a fixed load and the contact in series.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Combined contact resistance <b>100 Ω</b></label><input id="variable" type="range" min="10" max="300" step="5" value="100"><div class="result"><output for="variable">5 mA</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Historically reconstructed · component</small></summary>
+ <div class="evidence"><div><h3>Battery and induction-coil circuits</h3>
+ <p>Only this part of the model follows the historical source. The surrounding apparatus and scale are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>US 203016 places a lampblack button in the battery and primary circuit. The secondary supplies the line. Measure button resistance under load and determine both winding counts.</p>
+ <h4>Proposed verification</h4><p>Compare the induced signal during a change of pressure and a sustained displacement. Record primary current independently.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://patents.google.com/patent/US203016A/en" target="_blank" rel="noopener">US 203016 · Edison’s telephone circuits ↗</a> <a href="https://edison.rutgers.edu/life-of-edison/inventions?catid=911&amp;id=541%3Atelephone-transmitter&amp;view=article" target="_blank" rel="noopener">Rutgers · Edison’s telephone transmitter ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>A voice controls battery power</h2><p>Start at the mouthpiece. The diaphragm moves a little farther inward during a compression of the air. Pressure on the carbon increases, its resistance falls and more current flows through the primary winding. During the opposite half of the vibration the pressure eases.</p>
         <p>The secondary winding responds to changes in the magnetic field. A steady squeeze can maintain a current in the battery circuit, but it cannot sustain a note in the receiver. Speech works because its pressure is continually changing.</p>
         <h3>Historical context</h3><p>Edison had a lampblack button by the end of 1877. The Menlo Park team settled the diaphragm arrangement in February 1878. The March filing and April grant document the circuit that followed.</p>
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1898 &nbsp; / &nbsp; France &nbsp; / &nbsp; Cylinder</p>
     <h1>Lioret three-weight phonograph</h1><p class="basis">Museum set · circa 1898</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>Three weights supply the drive on this tripod-mounted phonograph. The museum inventories thirteen large and seven small records in a box, plus an original oil bottle.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>How could falling weights sustain the drive of a cylinder?</p><p>Weights supply turning force without a wound spring.</p></div>
     <div><h2>Drawback</h2><p>The drive needs height for the weights to fall. Compare the layout of a cased spring machine.</p></div>
     <a class="under" href="../stories/lioret-two.html">Compare · 1895 · Lioret No. 2 →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="lioret-weights" data-study="54" data-kind="cyl" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · Lioret three-weight phonograph</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Weights</button><button type="button" aria-pressed="false"><span>02</span>Drop</button><button type="button" aria-pressed="false"><span>03</span>Stop</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Weights.</b> Three suspended masses store energy when raised.</li><li><b>Drop.</b> Room below the winding drums determines how far the weights can fall.</li><li><b>Stop.</b> Once they reach the bottom the machine must be reset.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Turn phase<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Head position<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Three stores of energy</h3></div><div><p>Add the work of the individual weights as Σmgh. If the masses and drops are equal, three weights supply three times the energy of one. Whether they act together or in sequence determines the torque history.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">Three weights supply the drive on this tripod-mounted phonograph. The museum inventories thirteen large and seven small records in a box, plus an original oil bottle.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Three stores of energy</h3></div><div><p>Add the work of the individual weights as Σmgh. If the masses and drops are equal, three weights supply three times the energy of one. Whether they act together or in sequence determines the torque history.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="54"><div><h4>Energy available from one kilogram</h4><p>Potential energy = mass × gravity × drop. Losses reduce useful output.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Drop <b>1 m</b></label><input id="variable" type="range" min="0.1" max="2" step="0.1" value="1"><div class="result"><output for="variable">9.81 J</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Record each falling mass, available drop and cord route. Determine whether all three drives act together.</p>
+ <h4>Proposed verification</h4><p>Compare each weight’s displacement per output turn. Use the sum of their work to estimate available energy.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://collection.sciencemuseumgroup.org.uk/objects/co117130/lioret-weight-driven-phonograph" target="_blank" rel="noopener">&quot;Lioret&quot; weight driven phonograph ↗</a> <a href="https://collection.sciencemuseumgroup.org.uk/objects/co117132/lioret-spring-motor-driven-phonograph-no-2-with-records" target="_blank" rel="noopener">Lioret spring motor driven phonograph (No. 2) with records ↗</a> <a href="https://tile.loc.gov/storage-services/public/gdcmassbookdig/phonoscope13hunt-1899-07/phonoscope13hunt-1899-07.pdf#page=4" target="_blank" rel="noopener">The Phonoscope · July 1899, p. 4 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>The drive as part of the furniture</h2><p>A hanging weight requires room to fall. The tripod is therefore part of the drive arrangement as well as a support. A tabletop Spring Motor and a tall gravity-driven apparatus make different demands on the room before either produces a sound.</p>
         <p>The twenty records divide into thirteen large and seven small examples. Preserving that distinction is more informative than reporting the total alone. The trade illustration shows another reason that stands accompanied talking machines. A large horn could need its own support. The pictured American stand is unrelated to the French weight drive.</p>
         <h3>Historical context</h3><p>The unusual drive and two carrier sizes make this a useful alternative to the tabletop spring machines. Its accessory group also records a historical maintenance practice.</p>
@@ -102,5 +116,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>

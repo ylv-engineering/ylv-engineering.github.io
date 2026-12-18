@@ -48,5 +48,20 @@ for (const button of document.querySelectorAll('[data-seek]')) {
   }
 }
 
+// A permalink to a reading level should land on its contents even on
+// repeat visits or when the user collapsed it without changing the hash.
+function revealLevel(){
+ const node=document.getElementById(location.hash.slice(1))
+ if(node?.matches('.levels details')){
+   node.open=true
+   requestAnimationFrame(()=>node.scrollIntoView({block:'start'}))
+ }
+}
+window.addEventListener('hashchange',revealLevel)
+for(const a of document.querySelectorAll('a[href="#engineering"],a[href="#reconstruction"]')){
+ a.addEventListener('click',()=>{document.getElementById(a.hash.slice(1)).open=true})
+}
+revealLevel()
+
 // Load after the catalogue and reader controls have initialized.
 import('./notes.js')

@@ -31,12 +31,14 @@
   <article>
     <header class="story-title"><p class="label">1930 &nbsp; / &nbsp; Britain &nbsp; / &nbsp; Tape</p>
     <h1>The BBC trials the Blattnerphone</h1><p class="basis">Operational trial</p>
-    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <nav class="story-media" aria-label="Story media"><a class="under" href="#mechanism">Animation ↓</a><a class="under" href="#engineering">Engineering ↓</a><a class="under" href="#reconstruction">Reconstruction ↓</a><a class="under" href="#photograph">Photograph ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 &nbsp; Introduction</span><p>The BBC tried recording on a moving ribbon of steel. A broadcaster could rewind a speech and give a later audience the same performance.</p></div>
     <div class="comparison">
     <div><h2>Motivation</h2><p>Delay a live speech for a later transmission without interrupting it for repeated disc changes.</p></div>
     <div><h2>Drawback</h2><p>Heavy steel reels resist changes of speed. Small fluctuations make a sustained musical pitch waver.</p></div>
     <a class="under" href="../stories/paris-wire.html">Compare · 1900 · Poulsen’s Telegraphone in Paris →</a>
   </div>
+    <div class="grade"><a href="#reconstruction">Conceptual ↓</a><small>Silent 3D study · Choose Mechanism for cutaway controls</small></div>
     <section id="mechanism" class="study" data-model="blattnerphone" data-study="117" data-kind="reel" aria-labelledby="how-title">
     <div class="demo-heading"><h2 id="how-title">How it works · The BBC trials the Blattnerphone</h2><span>Simplified model · motion exaggerated</span></div>
     <div class="demo-steps" role="group" aria-label="Jump to a step" hidden><button type="button" aria-pressed="true"><span>01</span>Supply</button><button type="button" aria-pressed="false"><span>02</span>Head</button><button type="button" aria-pressed="false"><span>03</span>Take-up</button></div>
@@ -66,8 +68,20 @@
     <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>Supply.</b> A broad strip leaves a large supply spool.</li><li><b>Head.</b> Steel must pass close to the head despite its stiffness.</li><li><b>Take-up.</b> The take-up reel collects the strip under tension.</li></ol>
       <small>Illustrative motion and relative levels. Timing, travel and spacing are exaggerated.</small>
     </div><div class="traces" hidden><div>Travel<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>Signal<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
-  </section><div class="principle"><div><p class="label">Working principle</p><h3>Why steel needs large reels</h3></div><div><p>Approximate outer bending strain by thickness divided by twice the bend radius. Halving reel radius doubles that strain. Repeated bending and head contact make stiffness a transport constraint independent of magnetic sensitivity.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="spread">
-      <div class="copy"><p class="lead">The BBC tried recording on a moving ribbon of steel. A broadcaster could rewind a speech and give a later audience the same performance.</p>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> Engineering <small>Principle and calculation</small></summary>
+ <div class="principle"><div><p class="label">Working principle</p><h3>Why steel needs large reels</h3></div><div><p>Approximate outer bending strain by thickness divided by twice the bend radius. Halving reel radius doubles that strain. Repeated bending and head contact make stiffness a transport constraint independent of magnetic sensitivity.</p><small>Silent teaching model · Motion and dimensions are illustrative. Worked examples use assumed values.</small></div></div><div class="example" data-calculation="117"><div><h4>How much material carries a cycle?</h4><p>Wavelength = speed / frequency. The test frequency is 5 kHz.</p><small>Independent example · The slider leaves the animation and recordings unchanged.</small></div>
+ <div><label for="variable">Carrier speed <b>500 mm/s</b></label><input id="variable" type="range" min="100" max="1000" step="10" value="500"><div class="result"><output for="variable">100 µm</output><button type="button">Reset</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> Reconstruction <small>Conceptual</small></summary>
+ <div class="evidence"><div><h3>Conceptual model</h3>
+ <p>The model explains the process. Its proportions and animated motion are illustrative.</p>
+ <a href="../#standards">How we classify models →</a></div>
+ <div><h4>Construction evidence</h4><p>Establish the steel strip thickness, guide curvature and minimum winding radius. Identify which head serves each pass.</p>
+ <h4>Proposed verification</h4><p>Calculate bending strain from measured thickness and radius. Check the inferred transport path against the machine photograph.</p>
+ <small>No replica measurements are available for this study. Use the sources below to check the design before fabrication.</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/UK/UK-Books/Broadcasting-in-Britain-1922-1972-Geddes-1972.pdf#page=17" target="_blank" rel="noopener">Broadcasting in Britain · The BBC trial ↗</a> <a href="https://collection.sciencemuseumgroup.org.uk/people/cp131282/louis-blattner" target="_blank" rel="noopener">Louis Blattner ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
         <h2>Could broadcasting escape the short disc side?</h2><p>The strip itself carries the magnetic pattern. The machine pulls it past a head, storing rapid changes over short distances. Reading those distances at a different speed changes the pitch.</p>
         <p>As one spool empties and the other fills, a turn represents a different length on each. The drive must regulate the passing strip as well as maintain enough tension to keep it near the head.</p>
 
@@ -101,5 +115,6 @@
 <dialog id="zoom" aria-label="Enlarged image"><button type="button">Close ×</button><img alt=""><p></p></dialog>
 <script src="../../playback.js"></script>
 <script src="../reader.js"></script>
+<script type="module" src="../calculations.js"></script>
 <script type="module" src="../studies.js"></script>
 </body></html>
