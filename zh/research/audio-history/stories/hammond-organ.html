@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="哈蒙德风琴的音轮发生器即使无人演奏也持续运转。按下琴键，会将选定的信号接入放大器。">
+<title>哈蒙德音轮风琴 | 隐律实验室</title>
+<link rel="icon" type="image/svg+xml" href="../../../../assets/brand/lab.svg">
+<link rel="stylesheet" href="../../../../style.css">
+<link rel="stylesheet" href="../../../../research/lab.css">
+<link rel="stylesheet" href="../../../../research/audio-history/history.css">
+<script src="../../../../menu.js" defer></script>
+<link rel="stylesheet" href="../../../../research/audio-history/cros.css">
+<link rel="stylesheet" href="../../../../research/audio-history/mechanism.css">
+<script src="../controls.js"></script>
+</head>
+<body class="story" id="top">
+<a href="#main" class="skip">跳至内容</a>
+<header class="site-header">
+  <a class="logo" href="../../"><img src="../../../../Logo/ylv_lab_logo.png" width="681" height="1101" alt=""><span>隐律实验室</span></a>
+  <nav aria-label="实验室">
+    <a href="../../#research">研究</a>
+    <a href="../../#evaluation">评估</a>
+    <a href="../">声音史</a>
+  </nav>
+  <div class="header-actions"><a class="lang-switch" lang="en" hreflang="en" href="../../../../research/audio-history/stories/hammond-organ.html">EN</a>
+  <a class="back" href="../../../" aria-label="返回 ylv.engineering">返回<span> ylv.engineering</span></a>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="面包屑导航">
+  <a href="../">声音史</a><span>/</span><a href="../#y1935">1935 目录</a><span>/</span>136
+</nav>
+  <article>
+    <header class="story-title"><p class="label">1935 / 美国 / 电风琴</p>
+    <h1>哈蒙德音轮风琴</h1><p class="basis">商业推出</p>
+    <nav class="story-media" aria-label="故事媒体"><a class="under" href="#mechanism">动画 ↓</a><a class="under" href="#engineering">工程 ↓</a><a class="under" href="#reconstruction">复原 ↓</a><a class="under" href="#photograph">照片 ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 引言</span><p>哈蒙德风琴的音轮发生器即使无人演奏也持续运转。按下琴键，会将选定的信号接入放大器。</p></div>
+    <div class="comparison">
+    <div><h2>研制动因</h2><p>用一台紧凑的乐器提供许多可持续、可调的音调，而无需成排的管风琴音管。</p></div>
+    <div><h2>缺陷</h2><p>电机转速决定整台乐器的音高。齿轮、轴承和电触点需要维护。</p></div>
+    <a class="under" href="../stories/symphonion.html">对比 · 1889 · Symphonion双盘八音盒 →</a>
+  </div>
+    <div class="grade"><a href="#reconstruction">概念性 ↓</a><small>无声 3D 模型 · 选择“机械结构”以使用剖视控件</small></div>
+    <section id="mechanism" class="study" data-model="hammond-organ" data-study="153" data-kind="wheel" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">工作原理 · 哈蒙德音轮风琴</h2><span>简化模型 · 动作经过夸张处理</span></div>
+    <div class="demo-steps" role="group" aria-label="跳转至步骤" hidden><button type="button" aria-pressed="true"><span>01</span>旋转</button><button type="button" aria-pressed="false"><span>02</span>八度</button><button type="button" aria-pressed="false"><span>03</span>混音</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="观察角度">
+        <button type="button" aria-pressed="true">整机</button>
+        <button type="button" aria-pressed="false">细部</button>
+        <button type="button" aria-pressed="false">俯视</button>
+        <button type="button" aria-pressed="false">静态图像</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="可旋转模型： 哈蒙德音轮风琴。使用方向键旋转视图，加号或减号缩放，Home 键重置。" aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="放大">+</button>
+          <button type="button" aria-label="缩小">−</button>
+          <button type="button" aria-label="重置相机">⌂</button>
+        </div>
+        <span class="drag-tip">拖动旋转</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../../../../research/audio-history/media/photo-hammond-organ.jpg" alt="故事插图"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ 动画演示</button><input type="range" min="0" max="1800" value="0" aria-label="动画位置"><button type="button" class="demo-reset" aria-label="返回起点">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>旋转。</b> 每个齿经过拾音器时都会改变磁路。</li><li><b>八度。</b> 第二个音轮的齿数加倍。下方音轮每产生一个电压周期，第二个音轮就产生两个周期。</li><li><b>混音。</b> 提高第二个音轮的贡献，合成波形的形状就会改变。</li></ol>
+      <small>动作和相对电平均为示意。时序、行程和间距经过夸张处理。</small>
+    </div><div class="traces" hidden><div>较低音高<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>混合<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> 工程 <small>原理与计算</small></summary>
+ <div class="principle"><div><p class="label">工作原理</p><h3>构建八度音</h3></div><div><p>一个有 24 个齿的音轮每秒转十圈，每秒向拾音器提供 240 个齿。同一轴上的 48 齿音轮则提供 480 个。改变第二个音轮的贡献会改变混合音色，而无需重新调谐任何一个音轮。</p><small>静音教学模型 · 运动和尺寸仅作示意。计算示例采用假定值。</small></div></div><div class="example" data-calculation="153"><div><h4>经过固定点的事件有多少次？</h4><p>十二个均匀分布的特征每转一圈产生十二次事件。</p><small>独立示例 · 滑块不会改变动画和录音。</small></div>
+ <div><label for="variable">旋转 <b>10 转/s</b></label><input id="variable" type="range" min="1" max="30" step="1" value="10"><div class="result"><output for="variable">120 次事件/s</output><button type="button">重置</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> 复原 <small>概念性</small></summary>
+ <div class="evidence"><div><h3>概念模型</h3>
+ <p>模型用于说明过程，其比例和动画动作均为示意。</p>
+ <a href="../#standards">模型分类方法 →</a></div>
+ <div><h4>结构证据</h4><p>记录音轮齿数、传动比和音栓拉杆的连接路径。所示的一对音轮演示一个八度。</p>
+ <h4>建议验证</h4><p>将计算出的齿通过频率与实测频谱进行比较，并识别来自相邻音轮的任何串扰。</p>
+ <small>本研究尚无复制品测量数据。制作前请依据以下来源核查设计。</small>
+ <div class="refs"><a href="https://music.si.edu/object-day/hammond-electric-organ" target="_blank" rel="noopener">Smithsonian Music · Hammond electric organ ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
+        <h2>为什么带齿的轮子会有音高？</h2><p>每颗钢齿经过磁铁和线圈时，磁路都会改变。每经过一颗齿，电压就完成一个周期。一个带有 16 颗齿的轮子若每秒转 20 圈，便会产生 320 Hz。</p>
+        <p>在相同轴速下，齿数加倍的第二个轮子会产生高一个八度的音。音栓拉杆设定不同音高成分所占的比例。叠加这些电压会改变每个周期的波形，从而改变音色。</p>
+
+        <h3>解读证据</h3><p>哈蒙德于 1934 年申请专利，商用电风琴随后于 1935 年问世。这里的两个轮子用于说明一套规模大得多的齿轮传动发声装置内部的频率关系。</p>
+      </div>
+      <aside aria-label="故事媒体">
+      <figure id="photograph">
+    <a href="../../../../research/audio-history/media/photo-hammond-organ.jpg" class="magnify" data-zoom aria-label="放大图片 — Hammond B-3，1958 年。这款后期的音轮乐器保留了手键盘上方的音栓拉杆。">
+      <img src="../../../../research/audio-history/media/photo-hammond-organ.jpg" alt="Hammond B-3，1958 年。这款后期的音轮乐器保留了手键盘上方的音栓拉杆。" ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>Hammond B-3，1958 年。这款后期的音轮乐器保留了手键盘上方的音栓拉杆。<small>bobistraveling · CC BY 2.0 · 维基共享资源 · 已调整尺寸 · <a class="under" href="https://creativecommons.org/licenses/by/2.0/">许可协议 ↗</a></small></figcaption>
+  </figure>
+      </aside>
+    </div>
+
+
+    <section class="credits"><h2>来源与致谢</h2>
+  <ul><li><a href="https://music.si.edu/object-day/hammond-electric-organ" rel="noopener noreferrer" target="_blank">Smithsonian Music · Hammond electric organ ↗</a> <small>music.si.edu</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Hammond_B-3_(1958)_tone-wheel_organ_-_MIM_Phoenix_AZ_(2017-12-04_14.14.22_by_bobistraveling_141422).jpg" rel="noopener noreferrer" target="_blank">照片 · bobistraveling · Hammond B-3 (1958) tone-wheel organ - MIM Phoenix AZ (2017-12-04 14.14.22 by bobistraveling 141422).jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
+  </article>
+  <nav class="pager" aria-label="按顺序阅读"><a href="../stories/magnetophon.html"><small>← 上一篇</small>AEG 与 BASF 的 Magnetophon 录音机</a><a href="../stories/beecham-tape.html"><small>下一篇 →</small>比彻姆管弦乐团的 Type C 磁带录音</a></nav>
+</main>
+<footer class="site-footer"><span>© 2026 隐律实验室</span><a href="#top">返回顶部</a></footer>
+<dialog id="zoom" aria-label="放大图像"><button type="button">关闭 ×</button><img alt=""><p></p></dialog>
+<script src="../../../../research/playback.js"></script>
+<script src="../../../../research/audio-history/reader.js"></script>
+<script type="module" src="../../../../research/audio-history/calculations.js"></script>
+<script type="module" src="../../../../research/audio-history/studies.js"></script>
+</body></html>

@@ -103,6 +103,7 @@ function write(path,title,description,markup,demo=false){
     .replace(/<title>.*?<\/title>/,()=>`<title>${escape(title)} | ylv laboratories</title>`)
     .replace(/<meta name="description".*?>/,()=>`<meta name="description" content="${escape(description)}">`)
     .replaceAll('href="..','href="../..').replaceAll('src="..','src="../..')
+    .replace('href="../../../zh/research/audio-history/"', () => `href="../../../zh/research/audio-history/${path.slice(3)}"`)
     .replace('href="history.css"','href="../history.css"')
     .replace('<body id="top">','<body class="story" id="top">')
     .replace('href="../../#audio-history"','href="../"')

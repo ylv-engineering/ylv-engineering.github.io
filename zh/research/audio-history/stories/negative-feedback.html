@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="布莱克提出，将放大器输出的一部分送回输入端进行相减。这样，驱动放大器的误差信号就会变小。">
+<title>哈罗德·布莱克的反馈放大器 | 隐律实验室</title>
+<link rel="icon" type="image/svg+xml" href="../../../../assets/brand/lab.svg">
+<link rel="stylesheet" href="../../../../style.css">
+<link rel="stylesheet" href="../../../../research/lab.css">
+<link rel="stylesheet" href="../../../../research/audio-history/history.css">
+<script src="../../../../menu.js" defer></script>
+<link rel="stylesheet" href="../../../../research/audio-history/cros.css">
+<link rel="stylesheet" href="../../../../research/audio-history/mechanism.css">
+<script src="../controls.js"></script>
+</head>
+<body class="story" id="top">
+<a href="#main" class="skip">跳至内容</a>
+<header class="site-header">
+  <a class="logo" href="../../"><img src="../../../../Logo/ylv_lab_logo.png" width="681" height="1101" alt=""><span>隐律实验室</span></a>
+  <nav aria-label="实验室">
+    <a href="../../#research">研究</a>
+    <a href="../../#evaluation">评估</a>
+    <a href="../">声音史</a>
+  </nav>
+  <div class="header-actions"><a class="lang-switch" lang="en" hreflang="en" href="../../../../research/audio-history/stories/negative-feedback.html">EN</a>
+  <a class="back" href="../../../" aria-label="返回 ylv.engineering">返回<span> ylv.engineering</span></a>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="面包屑导航">
+  <a href="../">声音史</a><span>/</span><a href="../#y1927">1927 目录</a><span>/</span>118
+</nav>
+  <article>
+    <header class="story-title"><p class="label">1927 / 美国 / 放大器</p>
+    <h1>哈罗德·布莱克的反馈放大器</h1><p class="basis">构想 · 8月</p>
+    <nav class="story-media" aria-label="故事媒体"><a class="under" href="#mechanism">动画 ↓</a><a class="under" href="#engineering">工程 ↓</a><a class="under" href="#reconstruction">复原 ↓</a><a class="under" href="#photograph">照片 ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 引言</span><p>布莱克提出，将放大器输出的一部分送回输入端进行相减。这样，驱动放大器的误差信号就会变小。</p></div>
+    <div class="comparison">
+    <div><h2>研制动因</h2><p>使电话线路中逐级设置的放大器在元件老化或温度变化时保持增益稳定。</p></div>
+    <div><h2>缺陷</h2><p>环路延迟足够大时，反而会增强其本应减小的误差。稳定性限制了可安全施加的校正量。</p></div>
+    <a class="under" href="../stories/transcontinental.html">对比 · 1914 · 横贯大陆的电话线路 →</a>
+  </div>
+    <div class="grade"><a href="#reconstruction">概念性 ↓</a><small>无声 3D 模型 · 选择“机械结构”以使用剖视控件</small></div>
+    <section id="mechanism" class="study" data-model="negative-feedback" data-study="113" data-kind="signal" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">工作原理 · 哈罗德·布莱克的反馈放大器</h2><span>简化模型 · 动作经过夸张处理</span></div>
+    <div class="demo-steps" role="group" aria-label="跳转至步骤" hidden><button type="button" aria-pressed="true"><span>01</span>误差</button><button type="button" aria-pressed="false"><span>02</span>增益</button><button type="button" aria-pressed="false"><span>03</span>回程</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="观察角度">
+        <button type="button" aria-pressed="true">整机</button>
+        <button type="button" aria-pressed="false">细部</button>
+        <button type="button" aria-pressed="false">俯视</button>
+        <button type="button" aria-pressed="false">静态图像</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="可旋转模型： 哈罗德·布莱克的反馈放大器。使用方向键旋转视图，加号或减号缩放，Home 键重置。" aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="放大">+</button>
+          <button type="button" aria-label="缩小">−</button>
+          <button type="button" aria-label="重置相机">⌂</button>
+        </div>
+        <span class="drag-tip">拖动旋转</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../../../../research/audio-history/media/photo-negative-feedback.jpg" alt="故事插图"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ 动画演示</button><input type="range" min="0" max="1800" value="0" aria-label="动画位置"><button type="button" class="demo-reset" aria-label="返回起点">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>误差。</b> 从输入指令中减去一部分输出。</li><li><b>增益。</b> 高增益级放大剩余的微小误差。</li><li><b>回程。</b> 切换反馈路径。比较同一输入在开环和闭环下的情况。红色路径将一半输出送回。</li></ol>
+      <small>动作和相对电平均为示意。时序、行程和间距经过夸张处理。</small>
+    </div><div class="traces" hidden><div>输入<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>输出<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> 工程 <small>原理与计算</small></summary>
+ <div class="principle"><div><p class="label">工作原理</p><h3>先相减，再相乘</h3><p class="prompt">在非零输入时定格，并切换反馈路径。读取同一瞬间的误差与输出。</p></div><div><p>设输入为 x，输出为 y。放大器接收 e = x − βy，并产生 y = Ae。整理可得 y/x = A/(1 + Aβ)。当 A = 4 时，闭合返回一半输出的路径，增益便从4降至1.33。在峰值处暂停并切换该路径。此计算假设延迟可忽略。实际电路还必须在相位随频率变化时保持稳定。</p><small>静音教学模型 · 运动和尺寸仅作示意。计算示例采用假定值。</small></div></div><div class="example" data-calculation="113"><div><h4>还剩多少增益？</h4><p>闭环增益 = A / (1 + Aβ)。前向增益 A = 4。假设无延迟。</p><small>独立示例 · 滑块不会改变动画和录音。</small></div>
+ <div><label for="variable">反馈比例 <b>50 %</b></label><input id="variable" type="range" min="0" max="100" step="1" value="50"><div class="result"><output for="variable">1.333 ×</output><button type="button">重置</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> 复原 <small>概念性</small></summary>
+ <div class="evidence"><div><h3>概念模型</h3>
+ <p>模型用于说明过程，其比例和动画动作均为示意。</p>
+ <a href="../#standards">模型分类方法 →</a></div>
+ <div><h4>结构证据</h4><p>在布莱克的专利说明书中追踪求和点、前向路径和反馈网络。瞬时代数计算忽略了电路随频率变化的相位。</p>
+ <h4>建议验证</h4><p>比较同一输入下的开环增益与闭环增益。工程复制品还需测量回路比的频率响应，并评估稳定性。</p>
+ <small>本研究尚无复制品测量数据。制作前请依据以下来源核查设计。</small>
+ <div class="refs"><a href="https://www.vanderheem.info/Negative-Feedback_Harold-S-Black_1937.pdf#page=1" target="_blank" rel="noopener">Harold Black and the negative-feedback amplifier - IEEE Control Systems Magazine ↗</a> <a href="https://technav.ieee.org/topic/feedback-amplifier/" target="_blank" rel="noopener">Feedback amplifier ↗</a> <a href="https://patents.google.com/patent/US2102671A/en" target="_blank" rel="noopener">Black · Wave translation system ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
+        <h2>为什么要放弃一部分增益？</h2><p>假设前向增益为 100，反馈比例为 0.09。闭环增益等于 100 除以 1 与 9 之和，即 10。将前向增益加倍，结果也只升至约 10.53。</p>
+        <p>该电路以富余增益换取稳定一致的性能。只要仍有足够增益，它还能减小环路内部产生的失真，但无法修复信号源中已有的失真。</p>
+
+        <h3>解读证据</h3><p>该日期指布莱克在贝尔实验室萌生这一见解的时间。他的正式论述发表，以及稳定增音机的商业化工程实现，都出现得更晚。</p>
+      </div>
+      <aside aria-label="故事媒体">
+      <figure id="photograph">
+    <a href="../../../../research/audio-history/media/photo-negative-feedback.jpg" class="magnify" data-zoom aria-label="放大图片 — 一台 1924 年推挽电子管放大器。它展示了可围绕其构建反馈路径的那类有源增益级。">
+      <img src="../../../../research/audio-history/media/photo-negative-feedback.jpg" alt="一台 1924 年推挽电子管放大器。它展示了可围绕其构建反馈路径的那类有源增益级。" ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>一台 1924 年推挽电子管放大器。它展示了可围绕其构建反馈路径的那类有源增益级。<small>摄影师不详 · 公有领域 · 维基共享资源 · 已调整尺寸</small></figcaption>
+  </figure>
+<figure>
+    <a href="../../../../research/audio-history/media/path-negative-feedback.svg" class="magnify" data-zoom aria-label="放大图片 — 输入差值 → 增益 → 反馈路径。为何要牺牲一部分放大能力？">
+      <img src="../../../../research/audio-history/media/path-negative-feedback.svg" alt="输入差值 → 增益 → 反馈路径。为何要牺牲一部分放大能力？" loading="lazy"><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>输入差值 → 增益 → 反馈路径。为何要牺牲一部分放大能力？<small>隐律实验室 · 原理示意图 · 1927</small></figcaption>
+  </figure>
+<figure>
+    <a href="../../../../research/audio-history/media/US2102671.jpg" class="magnify" data-zoom aria-label="放大图片 — 布莱克 · 波转换系统。第一幅图纸。放大查看原始标注。">
+      <img src="../../../../research/audio-history/media/US2102671.jpg" alt="布莱克 · 波转换系统。第一幅图纸。放大查看原始标注。" loading="lazy"><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>布莱克 · 波转换系统。第一幅图纸。放大查看原始标注。<small>美国专利 2102671 · Google Patents</small></figcaption>
+  </figure>
+      <p class="model-link"><a class="under" href="audion-grid.html#mechanism">▶ 3D · 观察微小的栅极电压如何控制屏极电流 →</a></p></aside>
+    </div>
+
+
+    <section class="credits"><h2>来源与致谢</h2>
+  <ul><li><a href="https://www.vanderheem.info/Negative-Feedback_Harold-S-Black_1937.pdf#page=1" rel="noopener noreferrer" target="_blank">Harold Black and the negative-feedback amplifier - IEEE Control Systems Magazine ↗</a> <small>vanderheem.info</small></li>
+<li><a href="https://technav.ieee.org/topic/feedback-amplifier/" rel="noopener noreferrer" target="_blank">Feedback amplifier ↗</a> <small>technav.ieee.org</small></li>
+<li><a href="https://patents.google.com/patent/US2102671A/en" rel="noopener noreferrer" target="_blank">Black · Wave translation system ↗</a> <small>patents.google.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Vacuum_tube_push-pull_amplifier_1924.jpg" rel="noopener noreferrer" target="_blank">照片 · Photographer unknown · Vacuum tube push-pull amplifier 1924.jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
+  </article>
+  <nav class="pager" aria-label="按顺序阅读"><a href="../stories/western-555.html"><small>← 上一篇</small>西方电气 555-W</a><a href="../stories/jazz-singer.html"><small>下一篇 →</small>《爵士歌手》与同步对白</a></nav>
+</main>
+<footer class="site-footer"><span>© 2026 隐律实验室</span><a href="#top">返回顶部</a></footer>
+<dialog id="zoom" aria-label="放大图像"><button type="button">关闭 ×</button><img alt=""><p></p></dialog>
+<script src="../../../../research/playback.js"></script>
+<script src="../../../../research/audio-history/reader.js"></script>
+<script type="module" src="../../../../research/audio-history/calculations.js"></script>
+<script type="module" src="../../../../research/audio-history/studies.js"></script>
+</body></html>

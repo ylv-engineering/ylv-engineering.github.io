@@ -4,7 +4,7 @@ const prefix = 'ylv.history.review.v1:'
 const repo = 'ylv-engineering/ylv-engineering.github.io'
 const issues = 'https://github.com/' + repo + '/issues'
 const query = 'repo:' + repo + ' is:issue in:title "History review"'
-const root = new URL('./', import.meta.url)
+const root = new URL(document.documentElement.lang === 'zh-CN' ? '../../zh/research/audio-history/' : './', import.meta.url)
 const here = location.pathname.replace(/\/index\.html$/, '/')
 const year = document.querySelector('.story-title .label')?.textContent.match(/(?:18|19)\d\d/)?.[0]
 const pageTitle = [year, here===root.pathname ? 'History catalogue' : document.querySelector('h1').textContent.trim()].filter(Boolean).join(' · ')
@@ -111,6 +111,7 @@ widget.innerHTML = `
     </div>
   </aside>`
 document.body.append(widget)
+window.localizeReview?.(widget)
 const get = s => widget.querySelector(s)
 const open = get('.notes-open'), panel = get('aside'), field = get('#note-text')
 const nav = [...widget.querySelectorAll('[data-view]')]

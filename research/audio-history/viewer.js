@@ -1,6 +1,7 @@
 import {assemblyView,systemKey} from './assembly.js'
 import * as T from './vendor/three-160.min.js'
 
+const localize=window.historyLabel || (text => text)
 const host=document.getElementById('mechanism')
 const get=s=>host.querySelector(s)
 const canvas=get('.stage3 canvas'), panel=get('.cros-view')
@@ -102,7 +103,7 @@ function mountViewer(create){
    slice.setAttribute('aria-pressed',String(on))
    depth.parentNode.hidden=position.hidden=!on
    plane.constant=spanZ*Number(depth.value)/100
-   position.textContent=depth.value==='0'?'Centre':Math.abs(+depth.value)+'% '+(+depth.value<0?'back':'front')
+   position.textContent=depth.value==='0'?'Centre':Math.abs(+depth.value)+'% '+localize(+depth.value<0?'back':'front')
    renderer.clippingPlanes=on?[plane]:[]
   }
   slice.onclick=()=>{cut(slice.getAttribute('aria-pressed')!=='true');refresh()}
@@ -110,11 +111,11 @@ function mountViewer(create){
   for(const {part,name} of covers){
    const b=document.createElement('button')
    b.type='button';b.setAttribute('aria-pressed','false')
-   b.textContent='Fit '+name
+   b.textContent=localize('Fit')+' '+localize(name)
    b.onclick=()=>{
     part.visible=!part.visible
     b.setAttribute('aria-pressed',String(part.visible))
-    b.textContent=(part.visible?'Remove ':'Fit ')+name
+    b.textContent=localize(part.visible?'Remove':'Fit')+' '+localize(name)
     refresh()
    }
    section.prepend(b)
@@ -138,7 +139,8 @@ function mountViewer(create){
     label.hidden=!visible
     path.style.display=visible?'':'none'
     if(!visible)return
-    if(label.textContent!==text)label.textContent=text
+    const shown=localize(text)
+    if(label.textContent!==shown)label.textContent=shown
     label.style.left=100*x+'%'
     label.style.top=100*y+'%'
     const dx=width*(v.x+1)*.5,dy=height*(1-v.y)*.5
@@ -154,7 +156,8 @@ function mountViewer(create){
     assembly.root.visible=overview
     const {target,span,cue,labels}=overview?assembly.update(frame,aspect,detail):detail
     if(overview)ground.visible=aspect>=1.45
-    if(get('.cros-cue').textContent!==cue)get('.cros-cue').textContent=cue
+    const caption=localize(cue)
+    if(get('.cros-cue').textContent!==caption)get('.cros-cue').textContent=caption
     const half=span/(2*zoom)
     Object.assign(camera,{left:-half*aspect,right:half*aspect,top:half,bottom:-half})
     camera.position.set(Math.sin(az)*Math.cos(el),Math.sin(el),Math.cos(az)*Math.cos(el))

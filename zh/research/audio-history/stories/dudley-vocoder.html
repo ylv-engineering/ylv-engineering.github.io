@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="即使改由不同的声源提供嗡鸣，元音仍可辨认。达德利利用激励与声道之间的这种分离，对语音进行分析和重建。">
+<title>霍默·达德利的声码器 | 隐律实验室</title>
+<link rel="icon" type="image/svg+xml" href="../../../../assets/brand/lab.svg">
+<link rel="stylesheet" href="../../../../style.css">
+<link rel="stylesheet" href="../../../../research/lab.css">
+<link rel="stylesheet" href="../../../../research/audio-history/history.css">
+<script src="../../../../menu.js" defer></script>
+<link rel="stylesheet" href="../../../../research/audio-history/cros.css">
+<link rel="stylesheet" href="../../../../research/audio-history/mechanism.css">
+<script src="../controls.js"></script>
+</head>
+<body class="story" id="top">
+<a href="#main" class="skip">跳至内容</a>
+<header class="site-header">
+  <a class="logo" href="../../"><img src="../../../../Logo/ylv_lab_logo.png" width="681" height="1101" alt=""><span>隐律实验室</span></a>
+  <nav aria-label="实验室">
+    <a href="../../#research">研究</a>
+    <a href="../../#evaluation">评估</a>
+    <a href="../">声音史</a>
+  </nav>
+  <div class="header-actions"><a class="lang-switch" lang="en" hreflang="en" href="../../../../research/audio-history/stories/dudley-vocoder.html">EN</a>
+  <a class="back" href="../../../" aria-label="返回 ylv.engineering">返回<span> ylv.engineering</span></a>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<nav class="trail" aria-label="面包屑导航">
+  <a href="../">声音史</a><span>/</span><a href="../#y1939">1939 目录</a><span>/</span>143
+</nav>
+  <article>
+    <header class="story-title"><p class="label">1939 / 美国 / 语音合成</p>
+    <h1>霍默·达德利的声码器</h1><p class="basis">贝尔实验室出版物</p>
+    <nav class="story-media" aria-label="故事媒体"><a class="under" href="#mechanism">动画 ↓</a><a class="under" href="#engineering">工程 ↓</a><a class="under" href="#reconstruction">复原 ↓</a><a class="under" href="#photograph">照片 ↓</a></nav></header>
+    <div class="opening" id="introduction"><span class="kicker">01 引言</span><p>即使改由不同的声源提供嗡鸣，元音仍可辨认。达德利利用激励与声道之间的这种分离，对语音进行分析和重建。</p></div>
+    <div class="comparison">
+    <div><h2>研制动因</h2><p>以缓慢变化的控制量描述语音不断变化的形态，从而降低所需的传输带宽。</p></div>
+    <div><h2>缺陷</h2><p>过宽的频段会模糊细微的共振。若在蜂音与噪声之间作出错误判决，可能使辅音难以辨认。</p></div>
+    <a class="under" href="../stories/reeves-pcm.html">对比 · 1937 · 亚历克·里夫斯与脉冲编码调制 →</a>
+  </div>
+    <div class="grade"><a href="#reconstruction">概念性 ↓</a><small>无声 3D 模型 · 选择“机械结构”以使用剖视控件</small></div>
+    <section id="mechanism" class="study" data-model="dudley-vocoder" data-study="154" data-kind="signal" aria-labelledby="how-title">
+    <div class="demo-heading"><h2 id="how-title">工作原理 · 霍默·达德利的声码器</h2><span>简化模型 · 动作经过夸张处理</span></div>
+    <div class="demo-steps" role="group" aria-label="跳转至步骤" hidden><button type="button" aria-pressed="true"><span>01</span>分析</button><button type="button" aria-pressed="false"><span>02</span>控制</button><button type="button" aria-pressed="false"><span>03</span>重建</button></div>
+
+    <div class="cros-view" hidden>
+      <div class="view-tools" role="group" aria-label="观察角度">
+        <button type="button" aria-pressed="true">整机</button>
+        <button type="button" aria-pressed="false">细部</button>
+        <button type="button" aria-pressed="false">俯视</button>
+        <button type="button" aria-pressed="false">静态图像</button>
+      </div>
+      <div class="stage3">
+        <canvas tabindex="0" role="img" aria-label="可旋转模型： 霍默·达德利的声码器。使用方向键旋转视图，加号或减号缩放，Home 键重置。" aria-describedby="step-copy"></canvas>
+        <svg aria-hidden="true" class="leaders"></svg>
+        <div class="labels3" aria-hidden="true"></div>
+        <div class="orbit-tools">
+          <button type="button" aria-label="放大">+</button>
+          <button type="button" aria-label="缩小">−</button>
+          <button type="button" aria-label="重置相机">⌂</button>
+        </div>
+        <span class="drag-tip">拖动旋转</span>
+      </div>
+      <div class="cros-cue" aria-live="polite"></div>
+    </div>
+    <div class="demo-drawings" hidden><img src="../../../../research/audio-history/media/photo-dudley-vocoder.jpg" alt="故事插图"></div>
+    <div class="demo-bar" hidden><button type="button" class="demo-start">▶ 动画演示</button><input type="range" min="0" max="1800" value="0" aria-label="动画位置"><button type="button" class="demo-reset" aria-label="返回起点">↺</button></div>
+    <div class="demo-text"><div><ol id="step-copy" aria-live="polite"><li><b>分析。</b> 三项频率测量对一个示例测试信号进行分析。此无声模型以三个纯音代替语音。</li><li><b>控制。</b> 蓝色、金色和红色条分别随低频、中频和高频频段的电平变化。原始相位被舍弃。</li><li><b>重建。</b> 以这些电平加权的新振荡相加，形成重建波形。</li></ol>
+      <small>动作和相对电平均为示意。时序、行程和间距经过夸张处理。</small>
+    </div><div class="traces" hidden><div>输入<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div><div>输出<svg viewBox="0 0 300 54" aria-hidden="true"><path/><line y2="54"/><circle r="3.6"/></svg></div></div></div>
+  </section><div class="levels">
+ <details id="engineering"><summary><span class="kicker">02</span> 工程 <small>原理与计算</small></summary>
+ <div class="principle"><div><p class="label">工作原理</p><h3>条形图保留了什么</h3></div><div><p>演示在滑动窗口内测量三个已知测试频率。对每个频段，它合并正弦与余弦投影，得到 √(I² + Q²)。相位重新生成的振荡器接收这些振幅。比较两条轨迹中的峰值。频谱平衡的变化可以保留下来，而单个峰值的位置可能改变。语音装置还需要合适的激励源。</p><small>静音教学模型 · 运动和尺寸仅作示意。计算示例采用假定值。</small></div></div><div class="example" data-calculation="154"><div><h4>一个分析窗口内包含多少个周期？</h4><p>对于 200 Hz 的音，周期数 = 200 × 以秒为单位的时长。窗口越长，对变化音节的平均范围就越大。</p><small>独立示例 · 滑块不会改变动画和录音。</small></div>
+ <div><label for="variable">窗口长度 <b>25 ms</b></label><input id="variable" type="range" min="5" max="100" step="5" value="25"><div class="result"><output for="variable">5 个周期</output><button type="button">重置</button></div></div></div></details>
+ <details id="reconstruction"><summary><span class="kicker">03</span> 复原 <small>概念性</small></summary>
+ <div class="evidence"><div><h3>概念模型</h3>
+ <p>模型用于说明过程，其比例和动画动作均为示意。</p>
+ <a href="../#standards">模型分类方法 →</a></div>
+ <div><h4>结构证据</h4><p>找出原始的分析通道、包络平滑和激励控制。演示使用三个已知纯音。</p>
+ <h4>建议验证</h4><p>比较合成前后不断变化的频段振幅。评估分析所丢失的时序与相位信息。</p>
+ <small>本研究尚无复制品测量数据。制作前请依据以下来源核查设计。</small>
+ <div class="refs"><a href="https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/30s/Bell-Laboratories-Record-1939-12.pdf#page=26" target="_blank" rel="noopener">Homer Dudley · The Vocoder · Bell Laboratories Record, December 1939 ↗</a></div></div></div>
+ </details></div><div class="spread">
+      <div class="copy">
+        <h2>丢弃波形后，还能保留什么？</h2><p>将信号送入覆盖不同频带的一组滤波器，测量每个频带能量的起伏。持续元音会使少数几个频带保持较强；嘶声的大部分能量则位于较高频段。</p>
+        <p>在接收端，周期信号源或噪声源向一组匹配的滤波器馈送信号。根据传来的控制信号调高或调低各频带，再将输出相加，便可重建近似的语音。</p>
+
+        <h3>解读证据</h3><p>达德利在十二月的文章中区分了他的自动分析器与博览会上演示的 Voder。训练有素的 Voder 操作员用手脚提供控制信号。这里的三个频带代表规模更大的滤波器组。</p>
+      </div>
+      <aside aria-label="故事媒体">
+      <figure id="photograph">
+    <a href="../../../../research/audio-history/media/photo-dudley-vocoder.jpg" class="magnify" data-zoom aria-label="放大图片 — 1939 年，相关设备 Voder 的一次演示。控制信号由人工操作员提供；Vocoder 则从语音中提取这些信号。">
+      <img src="../../../../research/audio-history/media/photo-dudley-vocoder.jpg" alt="1939 年，相关设备 Voder 的一次演示。控制信号由人工操作员提供；Vocoder 则从语音中提取这些信号。" ><span aria-hidden="true">+</span>
+    </a>
+    <figcaption>1939 年，相关设备 Voder 的一次演示。控制信号由人工操作员提供；Vocoder 则从语音中提取这些信号。<small>Internet Archive 图书图像 · 公有领域 · 维基共享资源 · 已调整尺寸</small></figcaption>
+  </figure>
+      </aside>
+    </div>
+
+
+    <section class="credits"><h2>来源与致谢</h2>
+  <ul><li><a href="https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/30s/Bell-Laboratories-Record-1939-12.pdf#page=26" rel="noopener noreferrer" target="_blank">Homer Dudley · The Vocoder · Bell Laboratories Record, December 1939 ↗</a> <small>worldradiohistory.com</small></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:VODER_demonstrated_on_1939_New_York_World_Fair_-_The_VODER_fascinates_the_crowds_-_Bell_Telephone_Quarterly_(January_1940).jpg" rel="noopener noreferrer" target="_blank">照片 · Internet Archive Book Images · VODER demonstrated on 1939 New York World Fair - The VODER fascinates the crowds - Bell Telephone Quarterly (January 1940).jpg ↗</a> <small>commons.wikimedia.org</small></li></ul></section>
+  </article>
+  <nav class="pager" aria-label="按顺序阅读"><a href="../stories/unidyne-55.html"><small>← 上一篇</small>舒尔 Model 55 Unidyne 传声器</a><a href="../stories/fantasound.html"><small>下一篇 →</small>影院中的 Fantasound</a></nav>
+</main>
+<footer class="site-footer"><span>© 2026 隐律实验室</span><a href="#top">返回顶部</a></footer>
+<dialog id="zoom" aria-label="放大图像"><button type="button">关闭 ×</button><img alt=""><p></p></dialog>
+<script src="../../../../research/playback.js"></script>
+<script src="../../../../research/audio-history/reader.js"></script>
+<script type="module" src="../../../../research/audio-history/calculations.js"></script>
+<script type="module" src="../../../../research/audio-history/studies.js"></script>
+</body></html>

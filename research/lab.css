@@ -62,3 +62,8 @@
   .sample {grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){.collection img{transition:none}}
+@media(max-width:1060px){
+  .site-header:has(.lang-switch){grid-template-columns:auto 1fr}
+  .site-header:has(.lang-switch) nav{grid-row:2;grid-column:1/-1;justify-content:space-between}
+  .header-actions .back span{display:none}
+}
